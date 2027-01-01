@@ -20,7 +20,7 @@ from mcl.words import LANGUAGE, SHORT, STATE, STEP, WORDS
 
 DATA = Path(__file__).parent / "data"
 SITE = "https://github.com/tamnd/math3-classics"
-BABEL = {"deu": "german", "lat": "latin", "fra": "french", "ita": "italian", "en": "english", "vi": "vietnamese", "eng": "english"}
+BABEL = {"deu": "german", "lat": "latin", "fra": "french", "ita": "italian", "vec": "italian", "en": "english", "vi": "vietnamese", "eng": "english"}
 FORMATS = ("web", "epub", "pdf")
 # pandoc has no words of its own for Sanskrit and Classical Chinese. The books do not use these words.
 TRANSLATIONS = re.compile(r"\[WARNING\] (Could not load translations for \S+\s+\S+\.yaml|The term \S+ has no translation defined\.)")
