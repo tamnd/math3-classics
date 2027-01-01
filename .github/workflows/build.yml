@@ -1,0 +1,41 @@
+name: Build
+
+# Builds the files of a release. ci.yml calls it for each pull request, and release.yml calls it for a release.
+on:
+  workflow_call:
+    inputs:
+      version:
+        description: The version that is printed in the files
+        type: string
+        default: draft
+
+permissions: {}
+
+# The run id is in the group, so a build never stops the build of a different caller.
+concurrency:
+  group: build-${{ github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  files:
+    name: Files
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Pack the repository
+        run: |
+          mkdir -p dist
+          git archive --format=zip --prefix="math3-classics-$VERSION/" -o "dist/math3-classics-$VERSION.zip" HEAD
+        env:
+          VERSION: ${{ inputs.version }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: files
+          path: dist
+          if-no-files-found: error
+          retention-days: 14

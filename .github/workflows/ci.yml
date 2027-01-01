@@ -53,15 +53,21 @@ jobs:
       - name: shellcheck
         run: shellcheck scripts/*.sh
 
+  build:
+    name: Build
+    uses: ./.github/workflows/build.yml
+    permissions:
+      contents: read
+
   # The one check that the rules of the branch main ask for.
   done:
     name: All checks
     if: always()
-    needs: [check, workflows]
+    needs: [check, workflows, build]
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions: {}
     steps:
-      - run: test "$RESULTS" = "success success"
+      - run: test "$RESULTS" = "success success success"
         env:
           RESULTS: ${{ join(needs.*.result, ' ') }}
