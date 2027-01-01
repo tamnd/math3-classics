@@ -12,6 +12,9 @@ uv run --locked ruff format --check
 step "programs: tests"
 uv run --locked pytest
 
+step "catalogue"
+uv run --locked mcl catalogue check
+
 step "documents"
 uv run --locked mcl docs check
 
