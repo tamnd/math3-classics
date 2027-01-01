@@ -25,6 +25,7 @@ FORMATS = ("web", "epub", "pdf")
 # pandoc has no words of its own for Sanskrit and Classical Chinese. The books do not use these words.
 TRANSLATIONS = re.compile(r"\[WARNING\] (Could not load translations for \S+\s+\S+\.yaml|The term \S+ has no translation defined\.)")
 MAKERS = {"author", "attributed"}
+NUMBER = re.compile(r"\d|[ivxlc]+\b")  # 674, 12r, 138 and 139, xiv
 
 
 class BuildError(Exception):
@@ -105,7 +106,10 @@ def block_text(block: Block, prefix: str, marks: str) -> str:
         lines = [f"| {line}" for line in text.split("\n")]
         return "\n".join([f"| {anchor}{lines[0][2:]}", *lines[1:]]) + marks
     if block.kind == "table":
-        return f"{anchor}{marks}\n\n{text}"
+        # The first cell has the address and the last cell of the head has the notes. A line of their own could be on the page before.
+        head, rows = text.split("\n", 1)
+        cells = head.strip().removeprefix("|").removesuffix("|")
+        return f"|{anchor}{cells.rstrip()}{marks} |\n{rows}"
     if block.kind == "open":
         return f"::: {{{block.attributes}}}"
     if block.kind == "close":
@@ -148,7 +152,7 @@ def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[st
                 block, page = replace(block, text=page + block.text), ""
             text = block_text(block, prefix, mark)
             if block.kind == "figure" and (image := figure.IMAGE.fullmatch(block.text)):
-                text = f"[]{{#{prefix}{block.name}}}{mark}\n\n{figure.block(book.folder / image[2], image[1])}"
+                text = figure.block(book.folder / image[2], image[1], f"{prefix}{block.name}", mark)
         if joined and out and (block.kind == "formula" or "cont" in block.classes):
             # No space after a formula, because LaTeX would start the next line with it.
             out[-1] += text if after_formula or mark else f"\n{text}"
@@ -169,14 +173,20 @@ def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[st
     return section.head["title"], "\n\n".join(out) + "\n"
 
 
+def place(where: str, page: str) -> str:
+    """Where an error of the source is: a page number, or the words of errata.yaml for a tablet or an inscription."""
+    return f"{page} {where}" if NUMBER.match(where) else where
+
+
 def about(book: Book) -> str:
     """The page that says where the text comes from and who or what made it."""
     w, work = WORDS[book.frame], book.work
     edition = work["edition"]
     lines = [f"{w['source']}: {edition.get('vi', edition['what']) if book.frame == 'vi' else edition['what']}"]
     if edition.get("url"):
-        lines.append(f"{w['scan']}: <{edition['url']}>")
-    lines += [f"{w['licence']}: {work['licence']}", w["marks"], f"**{w['steps']}**"]
+        lines.append(f"{w['online']}: <{edition['url']}>")
+    paged = any("{.pb" in path.read_text(encoding="utf-8") for path in sections(book.folder, book.part))
+    lines += [f"{w['licence']}: {work['licence']}", f"{w['marks']} {w['outside']}" if paged else w["outside"], f"**{w['steps']}**"]
     for entry in load_yaml(book.folder / "log.yaml") or []:
         if entry["part"] in (book.part, "orig", "notes"):
             what = f". {entry['what']}" if book.frame == "en" else "."
@@ -185,7 +195,7 @@ def about(book: Book) -> str:
     slips = load_yaml(book.folder / "errata.yaml") or []
     if slips:
         lines += [f"**{w['misprints']}**", w["misprints_intro"]]
-        lines += [f"{w['page']} {s['page']}. {w['printed']}: {s['printed']}. {w['correct']}: {s['correct']}." for s in slips]
+        lines += [f"{place(str(s['page']), w['page'])}. {w['printed']}: {s['printed']}. {w['correct']}: {s['correct']}." for s in slips]
     lines.append(f"{w['report']} <{SITE}/issues>")
     return f"# {w['about']} {{#about}}\n\n::: {{.imprint lang={book.frame}}}\n" + scripts.mark("\n\n".join(lines)) + "\n:::\n"
 
@@ -342,19 +352,24 @@ def build(root: Path, cat: Catalogue, out: Path, version: str, only: str | None 
     out.mkdir(parents=True, exist_ok=True)
     made: list[Path] = []
     pages: list[tuple[Book, dict[str, Any]]] = []
+    faults: list[str] = []  # all of them, so that one build is sufficient to see what is wrong
 
     def one(book: Book) -> tuple[list[Path], dict[str, Any]]:
         files = []
-        if "epub" in formats:
-            files.append(make_epub(book, out, version))
-        if "pdf" in formats:
-            files.append(make_pdf(book, out, version))
+        for name, make in (("epub", make_epub), ("pdf", make_pdf)):
+            if name in formats:
+                try:
+                    files.append(make(book, out, version))
+                except BuildError as error:
+                    faults.append(str(error))
         return files, make_web(book, out) if "web" in formats else {}
 
     with ThreadPoolExecutor(4) as pool:
         for book, (files, page) in zip(found, pool.map(one, found), strict=True):
             made += files
             pages.append((book, page))
+    if faults:
+        raise BuildError("\n".join(sorted(faults)))
     if "web" in formats and pages:
         made.append(write_index(pages, out, version))
     return made

@@ -121,8 +121,9 @@ def latex(path: Path) -> str:
     return "\n".join([*out, "\\end{tikzpicture}"])
 
 
-def block(path: Path, title: str) -> str:
-    """Both forms. pandoc keeps the one that the output can use."""
-    return (
-        f"```{{=html}}\n<figure>{web(path, title)}</figure>\n```\n\n```{{=latex}}\n\\begin{{center}}\n{latex(path)}\n\\end{{center}}\n```"
-    )
+def block(path: Path, title: str, name: str, notes: str = "") -> str:
+    """Both forms. pandoc keeps the one that the output can use. The numbers of the notes stand under the figure."""
+    parts = [f'```{{=html}}\n<figure id="{name}">{web(path, title)}\n```', f"```{{=latex}}\n\\begin{{center}}\n{latex(path)}\n```"]
+    if notes:
+        parts += ["```{=html}\n<figcaption>\n```", "```{=latex}\n\\nopagebreak\n\n```", notes, "```{=html}\n</figcaption>\n```"]
+    return "\n\n".join([*parts, "```{=html}\n</figure>\n```", "```{=latex}\n\\end{center}\n```"])
