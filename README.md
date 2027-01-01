@@ -6,7 +6,7 @@ The name in Vietnamese is *Tủ sách Toán học kinh điển*.
 
 ## What is in the repository
 
-- **The catalogue** lists the important works. It has the author, the date, the language, the size, the rights, and a link to a scan where we know one. A work in copyright is in the catalogue too, but its text is not in the library.
+- **The catalogue** lists the important works. It has the author, the date, the language, the size, the rights, and a link to a scan where we know one. A work in copyright is in the catalogue too, but its text is not in the library. See [the fields of a record](docs/catalogue.md).
 - **The library** has the texts. A text is in the library only when the law permits it. See [the rules for rights](docs/rights.md).
 - **The tools** check the catalogue, the rights and the texts. They also make the books and the web pages.
 
