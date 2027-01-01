@@ -93,7 +93,7 @@ def test_the_place_of_an_error_is_a_page_or_a_sign():
 
 def test_the_notes_of_a_table_are_in_its_head():
     table = Block("table", "t1", "| a | b |\n| --- | --- |\n| 1 | 2 |", 1)
-    assert book.block_text(table, "s01-", "[N]").split("\n")[0] == "|[]{#s01-t1} a | b[N] |"
+    assert book.block_text(table, "s01-", "[N]").split("\n")[0] == "|[]{#s01-t1} a | b[[N]]{.marks} |"
 
 
 def test_a_build_shows_all_its_faults(library, tmp_path, monkeypatch):

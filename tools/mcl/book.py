@@ -109,7 +109,8 @@ def block_text(block: Block, prefix: str, marks: str) -> str:
         # The first cell has the address and the last cell of the head has the notes. A line of their own could be on the page before.
         head, rows = text.split("\n", 1)
         cells = head.strip().removeprefix("|").removesuffix("|")
-        return f"|{anchor}{cells.rstrip()}{marks} |\n{rows}"
+        numbers = f"[{marks}]{{.marks}}" if marks else ""
+        return f"|{anchor}{cells.rstrip()}{numbers} |\n{rows}"
     if block.kind == "open":
         return f"::: {{{block.attributes}}}"
     if block.kind == "close":
