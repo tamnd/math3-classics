@@ -4,17 +4,20 @@
   name: Qadi Zada al-Rumi
   died: 1440
   years: d. c. 1440
+  wikidata: Q1386256
 
 - id: qian-baocong
   name: Qian Baocong
   born: 1892
   died: 1974
+  wikidata: Q2121533
 
 - id: qin-jiushao
   name: Qin Jiushao
   born: 1202
   died: 1261
   years: c. 1202 to 1261
+  wikidata: Q565225
 
 - id: quoc-v-le
   name: Quoc V. Le
@@ -23,8 +26,10 @@
   name: Qusta ibn Luqa
   died: 912
   years: d. c. 912
+  wikidata: Q1621474
 
 - id: qutb-al-din-al-shirazi
   name: Qutb al-Din al-Shirazi
   born: 1236
   died: 1311
+  wikidata: Q729903

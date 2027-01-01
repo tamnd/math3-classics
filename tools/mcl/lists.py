@@ -94,6 +94,30 @@ def next_january(cat: Catalogue, year: int) -> str:
     return "\n".join(lines) + "\n"
 
 
+def _years(values: list[int]) -> str:
+    return " or ".join(f"{-y} BCE" if y < 0 else str(y) for y in values) or "no year"
+
+
+def years_elsewhere(cat: Catalogue) -> str:
+    """The people whose years are not the same in Wikidata."""
+    rows: list[list[object]] = []
+    for key, (born, died) in cat.elsewhere.items():
+        person = cat.people[key]
+        pairs = [(person[name], years) for name, years in (("born", born), ("died", died)) if name in person and years]
+        if any(ours not in theirs for ours, theirs in pairs):
+            ours = " to ".join(_years([person[name]] if name in person else []) for name in ("born", "died"))
+            item = person["wikidata"]
+            rows.append([person["name"], ours, f"{_years(born)} to {_years(died)}", f"[{item}](https://www.wikidata.org/wiki/{item})"])
+    lines = ["# Where our years and the years of Wikidata are not the same", "", MADE, ""]
+    found = f"{len(cat.elsewhere)} of {len(cat.people)} people have an identifier of Wikidata."
+    lines.append(f"{found} {len(rows)} of them have different years.")
+    doubt = "A row does not say who is right. Many old dates are only an estimate."
+    repair = "To correct a row, find a source, and change our record or Wikidata."
+    origin = "A program found the identifiers by the name and the years on 1 January 2027."
+    lines += ["", f"{doubt} {repair}", "", f"{origin} A model looked at the matches that were not clear.", ""]
+    return "\n".join([*lines, *_table(["Person", "Our years", "Wikidata", "Identifier"], rows)]) + "\n"
+
+
 def make(cat: Catalogue, year: int) -> dict[str, str]:
     """The name and the content of each list."""
     results = run(cat, year)
@@ -101,6 +125,7 @@ def make(cat: Catalogue, year: int) -> dict[str, str]:
         FIRST_LIST: free_tier_a(cat, results, year),
         "differences.md": different(cat, results, year),
         "january.md": next_january(cat, year),
+        "years.md": years_elsewhere(cat),
     }
 
 

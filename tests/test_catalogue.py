@@ -5,7 +5,7 @@ import copy
 import pytest
 import yaml
 
-from mcl import catalogue, cli
+from mcl import catalogue, cli, lists
 
 WORK = {
     "id": "riemann-primzahlen",
@@ -95,3 +95,23 @@ def test_finds_faults_between_files(tmp_path):
     faults = "\n".join(catalogue.check(tmp_path))
     for fault in ("no area has the name old", "the id is also in", "two times", "belongs in a.yaml", "no record uses this person"):
         assert fault in faults
+
+
+def test_the_years_of_wikidata(tmp_path):
+    write(tmp_path, [WORK], [PERSON | {"wikidata": "Q42299"}])
+    table = tmp_path / "people" / "wikidata.csv"
+    table.write_text("id,wikidata,born,died\nbernhard-riemann,Q42299,1826,1866\n", encoding="utf-8")
+    assert catalogue.check(tmp_path) == []
+    assert "| Bernhard Riemann |" not in lists.years_elsewhere(catalogue.load(tmp_path))
+    table.write_text("id,wikidata,born,died\nbernhard-riemann,Q42299,1827 -5,1866\n", encoding="utf-8")
+    assert "| 1826 to 1866 | 1827 or 5 BCE to 1866 |" in lists.years_elsewhere(catalogue.load(tmp_path))
+    table.write_text("id,wikidata,born,died\nbernhard-riemann,Q1,1826,1866\n", encoding="utf-8")
+    assert any("does not have Q1" in fault for fault in catalogue.check(tmp_path))
+
+
+def test_two_people_cannot_have_one_identifier(tmp_path):
+    other = {"id": "b-riemann", "name": "B. Riemann", "wikidata": "Q42299"}
+    write(tmp_path, [WORK], [PERSON | {"wikidata": "Q42299"}, other])
+    rows = "id,wikidata,born,died\nbernhard-riemann,Q42299,1826,1866\nb-riemann,Q42299,,\n"
+    (tmp_path / "people" / "wikidata.csv").write_text(rows, encoding="utf-8")
+    assert any("bernhard-riemann has the same identifier" in fault for fault in catalogue.check(tmp_path))

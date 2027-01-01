@@ -8,6 +8,7 @@
   name: J. Barkley Rosser
   born: 1907
   died: 1989
+  wikidata: Q332905
 
 - id: j-c-c-mckinsey
   name: J. C. C. McKinsey
@@ -31,6 +32,7 @@
 - id: j-golius
   name: J. Golius
   died: 1667
+  wikidata: Q1368345
 
 - id: j-h-graf
   name: J. H. Graf
@@ -51,10 +53,12 @@
 - id: j-k-fotheringham
   name: J. K. Fotheringham
   died: 1936
+  wikidata: Q1421803
 
 - id: j-l-heiberg
   name: J. L. Heiberg
   died: 1928
+  wikidata: Q936503
 
 - id: j-oaks
   name: J. Oaks
@@ -75,15 +79,18 @@
 - id: jack-edmonds
   name: Jack Edmonds
   born: 1934
+  wikidata: Q92866
 
 - id: jacob-bernoulli
   name: Jacob Bernoulli
   born: 1655
   died: 1705
+  wikidata: Q122392
 
 - id: jacob-tsimerman
   name: Jacob Tsimerman
   born: 1988
+  wikidata: Q21823077
 
 - id: jacobus-de-sancto-martino
   name: Jacobus de Sancto Martino
@@ -97,75 +104,90 @@
   name: Jacques Charles François Sturm
   born: 1803
   died: 1855
+  wikidata: Q123485
 
 - id: jacques-hadamard
   name: Jacques Hadamard
   born: 1865
   died: 1963
+  wikidata: Q164425
 
 - id: jacques-herbrand
   name: Jacques Herbrand
   born: 1908
   died: 1931
+  wikidata: Q448086
 
 - id: jacques-lefevre-detaples
   name: Jacques Lefèvre d'Étaples
   born: 1455
   died: 1536
   years: c. 1455 to 1536
+  wikidata: Q356513
 
 - id: jadav-chandra-chakravarti
   name: Jadav Chandra Chakravarti
   born: 1855
   died: 1920
+  wikidata: Q31727210
 
 - id: jagannatha-samrat
   name: Jagannatha Samrat
   born: 1652
+  wikidata: Q3630640
 
 - id: jakob-steiner
   name: Jakob Steiner
   born: 1796
   died: 1863
+  wikidata: Q123514
 
 - id: james-clerk-maxwell
   name: James Clerk Maxwell
   born: 1831
   died: 1879
+  wikidata: Q9095
 
 - id: james-gregory
   name: James Gregory
   born: 1638
   died: 1675
+  wikidata: Q313906
 
 - id: james-joseph-sylvester
   name: James Joseph Sylvester
   born: 1814
   died: 1897
+  wikidata: Q310781
 
 - id: james-maynard
   name: James Maynard
   born: 1987
+  wikidata: Q19655060
 
 - id: james-mooney
   name: James Mooney
   born: 1861
   died: 1921
+  wikidata: Q1370358
 
 - id: james-o-c-ezeilo
   name: James O. C. Ezeilo
   born: 1930
   died: 2013
+  wikidata: Q12891811
 
 - id: james-orchard-halliwell
   name: James Orchard Halliwell
   born: 1820
   died: 1889
+  wikidata: Q321691
 
 - id: james-stirling
   name: James Stirling
   born: 1692
   died: 1770
+  wikidata: Q437734
 
 - id: james-w-alexander
   name: James W. Alexander
@@ -176,6 +198,7 @@
   name: James W. Cooley
   born: 1926
   died: 2016
+  wikidata: Q1384972
 
 - id: jamshid-ghiyath-al-din-al-kashi
   name: Jamshid Ghiyath al-Din al-Kashi
@@ -190,21 +213,25 @@
   name: Jan Łukasiewicz
   born: 1878
   died: 1956
+  wikidata: Q313454
 
 - id: jan-sniadecki
   name: Jan Śniadecki
   born: 1756
   died: 1830
+  wikidata: Q536339
 
 - id: janet-taylor
   name: Janet Taylor
   born: 1804
   died: 1870
+  wikidata: Q12390818
 
 - id: janos-bolyai
   name: János Bolyai
   born: 1802
   died: 1860
+  wikidata: Q16924
 
 - id: jarl-w-lindeberg
   name: Jarl W. Lindeberg
@@ -226,40 +253,48 @@
   name: Jean-Charles de Borda
   born: 1733
   died: 1799
+  wikidata: Q369762
 
 - id: jean-dieudonne
   name: Jean Dieudonné
   born: 1906
   died: 1992
+  wikidata: Q371957
 
 - id: jean-francois-gerbillon
   name: Jean-François Gerbillon
   born: 1654
   died: 1707
+  wikidata: Q2361499
 
 - id: jean-le-rond-dalembert
   name: Jean le Rond d'Alembert
   born: 1717
   died: 1783
+  wikidata: Q153232
 
 - id: jean-leray
   name: Jean Leray
   born: 1906
   died: 1998
+  wikidata: Q441143
 
 - id: jean-pierre-serre
   name: Jean-Pierre Serre
   born: 1926
+  wikidata: Q212063
 
 - id: jean-robert-argand
   name: Jean-Robert Argand
   born: 1768
   died: 1822
+  wikidata: Q315419
 
 - id: jean-victor-poncelet
   name: Jean-Victor Poncelet
   born: 1788
   died: 1867
+  wikidata: Q168452
 
 - id: jens-hoyrup
   name: Jens Høyrup
@@ -268,16 +303,19 @@
   name: Jerzy Neyman
   born: 1894
   died: 1981
+  wikidata: Q539544
 
 - id: jesse-douglas
   name: Jesse Douglas
   born: 1897
   died: 1965
+  wikidata: Q315404
 
 - id: jiao-xun
   name: Jiao Xun
   born: 1763
   died: 1820
+  wikidata: Q15904979
 
 - id: jibananda-vidyasagara
   name: Jibananda Vidyasagara
@@ -292,11 +330,13 @@
   name: Jo Tae-gu
   born: 1660
   died: 1723
+  wikidata: Q16184234
 
 - id: joachim-bouvet
   name: Joachim Bouvet
   born: 1656
   died: 1730
+  wikidata: Q3088895
 
 - id: joakim-faergeman
   name: Joakim Færgeman
@@ -305,6 +345,7 @@
   name: Joaquim Gomes de Souza
   born: 1829
   died: 1864
+  wikidata: Q10307195
 
 - id: jogesh-chandra-ray
   name: Jogesh Chandra Ray
@@ -316,73 +357,87 @@
   name: Johan de Witt
   born: 1625
   died: 1672
+  wikidata: Q318362
 
 - id: johan-jensen
   name: Johan Jensen
   born: 1859
   died: 1925
+  wikidata: Q434385
 
 - id: johann-benedict-listing
   name: Johann Benedict Listing
   born: 1808
   died: 1882
+  wikidata: Q62313
 
 - id: johann-bernoulli
   name: Johann Bernoulli
   born: 1667
   died: 1748
+  wikidata: Q227897
 
 - id: johann-heinrich-lambert
   name: Johann Heinrich Lambert
   born: 1728
   died: 1777
+  wikidata: Q122999
 
 - id: johann-radon
   name: Johann Radon
   born: 1887
   died: 1956
+  wikidata: Q78580
 
 - id: johann-schreck
   name: Johann Schreck
   born: 1576
   died: 1630
+  wikidata: Q1370440
 
 - id: johann-wrobel
   name: Johann Wrobel
-  died: 1956
-  years: d. before 1957
+  born: 1831
+  died: 1909
+  wikidata: Q1696694
 
 - id: johannes-de-sacrobosco
   name: Johannes de Sacrobosco
   born: 1195
   died: 1256
   years: c. 1195 to c. 1256
+  wikidata: Q433841
 
 - id: johannes-kepler
   name: Johannes Kepler
   born: 1571
   died: 1630
+  wikidata: Q8963
 
 - id: johannes-regiomontanus
   name: Johannes Regiomontanus
   born: 1436
   died: 1476
+  wikidata: Q76365
 
 - id: johannes-schoner
   name: Johannes Schöner
   born: 1477
   died: 1547
+  wikidata: Q62770
 
 - id: johannes-widmann
   name: Johannes Widmann
   born: 1460
   died: 1498
   years: c. 1460 to after 1498
+  wikidata: Q77354
 
 - id: john-arbuthnott
   name: John Arbuthnott
   born: 1667
   died: 1735
+  wikidata: Q435816
 
 - id: john-b-jones
   name: John B. Jones
@@ -392,48 +447,58 @@
 - id: john-bonnycastle
   name: John Bonnycastle
   died: 1821
+  wikidata: Q6222464
 
 - id: john-burnet
   name: John Burnet
   died: 1928
+  wikidata: Q725050
 
 - id: john-chamber
   name: John Chamber
   died: 1604
+  wikidata: Q15994350
 
 - id: john-colson
   name: John Colson
   born: 1680
   died: 1760
+  wikidata: Q1394680
 
 - id: john-couch-adams
   name: John Couch Adams
   born: 1819
   died: 1892
+  wikidata: Q20015
 
 - id: john-dee
   name: John Dee
   born: 1527
   died: 1609
+  wikidata: Q201484
 
 - id: john-f-nash-jr
   name: John F. Nash Jr.
   born: 1928
   died: 2015
+  wikidata: Q128736
 
 - id: john-fryer
   name: John Fryer
   born: 1839
   died: 1928
+  wikidata: Q10889011
 
 - id: john-g-thompson
   name: John G. Thompson
   born: 1932
+  wikidata: Q313168
 
 - id: john-graunt
   name: John Graunt
   born: 1620
   died: 1674
+  wikidata: Q454938
 
 - id: john-hawkins
   name: John Hawkins
@@ -443,26 +508,31 @@
   name: John Keill
   born: 1671
   died: 1721
+  wikidata: Q2747596
 
 - id: john-martin
   name: John Martin
   born: 1789
   died: 1869
+  wikidata: Q15994622
 
 - id: john-maynard-keynes
   name: John Maynard Keynes
   born: 1883
   died: 1946
+  wikidata: Q9317
 
 - id: john-napier
   name: John Napier
   born: 1550
   died: 1617
+  wikidata: Q159592
 
 - id: john-pasta
   name: John Pasta
   born: 1918
   died: 1981
+  wikidata: Q92688
 
 - id: john-pediasimus
   name: John Pediasimus
@@ -475,6 +545,7 @@
   born: 490
   died: 570
   years: c. 490 to 570 CE
+  wikidata: Q317632
 
 - id: john-taylor
   name: John Taylor
@@ -484,16 +555,19 @@
   name: John Tytler
   born: 1787
   died: 1837
+  wikidata: Q75292255
 
 - id: john-venn
   name: John Venn
   born: 1834
   died: 1923
+  wikidata: Q216811
 
 - id: john-von-neumann
   name: John von Neumann
   born: 1903
   died: 1957
+  wikidata: Q17455
 
 - id: john-w-milnor
   name: John W. Milnor
@@ -503,21 +577,25 @@
   name: John W. Tukey
   born: 1915
   died: 2000
+  wikidata: Q382207
 
 - id: john-wallis
   name: John Wallis
   born: 1616
   died: 1703
+  wikidata: Q208359
 
 - id: john-warren
   name: John Warren
   born: 1769
   died: 1830
+  wikidata: Q37933099
 
 - id: john-wesley-young
   name: John Wesley Young
   born: 1879
   died: 1932
+  wikidata: Q3956787
 
 - id: john-william-strutt-lord-rayleigh
   name: John William Strutt, Lord Rayleigh
@@ -527,6 +605,7 @@
 - id: jonathan-pila
   name: Jonathan Pila
   born: 1962
+  wikidata: Q1703280
 
 - id: jordanus-de-nemore
   name: Jordanus de Nemore
@@ -541,21 +620,25 @@
   name: José Anastácio da Cunha
   born: 1744
   died: 1787
+  wikidata: Q640940
 
 - id: jose-fernandes-pinto-alpoim
   name: José Fernandes Pinto Alpoim
   born: 1700
   died: 1765
+  wikidata: Q10309376
 
 - id: jose-ignacio-bartolache
   name: José Ignacio Bartolache
   born: 1739
   died: 1790
+  wikidata: Q17462584
 
 - id: jose-luis-massera
   name: José Luis Massera
   born: 1915
   died: 2002
+  wikidata: Q2090416
 
 - id: joseph-alfred-serret
   name: Joseph-Alfred Serret
@@ -566,35 +649,42 @@
   name: Joseph Bertrand
   born: 1822
   died: 1900
+  wikidata: Q315436
 
 - id: joseph-fourier
   name: Joseph Fourier
   born: 1768
   died: 1830
+  wikidata: Q8772
 
 - id: joseph-l-doob
   name: Joseph L. Doob
   born: 1910
   died: 2004
+  wikidata: Q1384876
 
 - id: joseph-larmor
   name: Joseph Larmor
   died: 1942
+  wikidata: Q536500
 
 - id: joseph-liouville
   name: Joseph Liouville
   born: 1809
   died: 1882
+  wikidata: Q214549
 
 - id: joseph-louis-lagrange
   name: Joseph-Louis Lagrange
   born: 1736
   died: 1813
+  wikidata: Q80222
 
 - id: joseph-ray
   name: Joseph Ray
   born: 1807
   died: 1855
+  wikidata: Q51105567
 
 - id: joseph-samuel-myers
   name: Joseph Samuel Myers
@@ -603,11 +693,13 @@
   name: Joseph Solomon Delmedigo
   born: 1591
   died: 1655
+  wikidata: Q969675
 
 - id: joseph-wedderburn
   name: Joseph Wedderburn
   born: 1882
   died: 1948
+  wikidata: Q667683
 
 - id: joshua-zahl
   name: Joshua Zahl
@@ -616,21 +708,25 @@
   name: Josiah Willard Gibbs
   born: 1839
   died: 1903
+  wikidata: Q153243
 
 - id: jost-burgi
   name: Jost Bürgi
   born: 1552
   died: 1632
+  wikidata: Q124025
 
 - id: jozef-puzyna
   name: Józef Puzyna
   born: 1856
   died: 1919
+  wikidata: Q10968730
 
 - id: jozsef-kurschak
   name: József Kürschák
   born: 1864
   died: 1933
+  wikidata: Q182967
 
 - id: juan-de-belveder
   name: Juan de Belveder
@@ -641,6 +737,7 @@
   born: 1480
   died: 1568
   years: c. 1480 to c. 1568
+  wikidata: Q3187835
 
 - id: juan-diez-freyle
   name: Juan Díez Freyle
@@ -651,6 +748,7 @@
   born: 1512
   died: 1596
   years: c. 1512 to 1596
+  wikidata: Q5952112
 
 - id: judah-ben-moses-ha-cohen
   name: Judah ben Moses ha-Cohen
@@ -677,16 +775,19 @@
   name: Julio Rey Pastor
   born: 1888
   died: 1962
+  wikidata: Q503376
 
 - id: julius-petersen
   name: Julius Petersen
   born: 1839
   died: 1910
+  wikidata: Q455001
 
 - id: julius-plucker
   name: Julius Plücker
   born: 1801
   died: 1868
+  wikidata: Q57561
 
 - id: juliusz-schauder
   name: Juliusz Schauder
@@ -697,9 +798,11 @@
   name: Jürgen Moser
   born: 1928
   died: 1999
+  wikidata: Q65209
 
 - id: jyesthadeva
   name: Jyesthadeva
   born: 1500
   died: 1575
   years: c. 1500 to 1575
+  wikidata: Q3595755

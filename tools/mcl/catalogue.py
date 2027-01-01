@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import csv
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -63,6 +64,7 @@ class Catalogue:
     works: dict[str, dict[str, Any]] = field(default_factory=dict)
     area: dict[str, str] = field(default_factory=dict)
     people: dict[str, dict[str, Any]] = field(default_factory=dict)
+    elsewhere: dict[str, tuple[list[int], list[int]]] = field(default_factory=dict)  # the years of birth and death in Wikidata
     faults: list[str] = field(default_factory=list)
 
 
@@ -101,7 +103,24 @@ def load(root: Path) -> Catalogue:
             if key[0] != path.stem:
                 cat.faults.append(f"{path.name}: {key}: the person belongs in {key[0]}.yaml")
             cat.people[key] = person
+    _read_wikidata(root / "people" / "wikidata.csv", cat)
     return cat
+
+
+def _read_wikidata(path: Path, cat: Catalogue) -> None:
+    """The copy of the years in Wikidata. It must have the same identifiers as the records of the people."""
+    if not path.exists():
+        return
+    owner: dict[str, str] = {}
+    with path.open(encoding="utf-8", newline="") as file:
+        for row in csv.DictReader(file):
+            key, item = row["id"], row["wikidata"]
+            if cat.people.get(key, {}).get("wikidata") != item:
+                cat.faults.append(f"{path.name}: {key}: the record of the person does not have {item}")
+            if item in owner:
+                cat.faults.append(f"{path.name}: {key}: {owner[item]} has the same identifier {item}")
+            owner[item] = key
+            cat.elsewhere[key] = ([int(y) for y in row["born"].split()], [int(y) for y in row["died"].split()])
 
 
 def _types(item: dict[str, Any], form: dict[str, type]) -> list[str]:

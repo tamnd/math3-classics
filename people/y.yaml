@@ -4,6 +4,7 @@
   name: Yakov Perelman
   born: 1882
   died: 1942
+  wikidata: Q559531
 
 - id: yamamoto-gazen
   name: Yamamoto Gazen
@@ -13,6 +14,7 @@
   name: Yanagawa Shunsan
   born: 1832
   died: 1870
+  wikidata: Q17222076
 
 - id: yang-hui
   name: Yang Hui
@@ -29,6 +31,7 @@
   name: Yegor Zolotarev
   born: 1847
   died: 1878
+  wikidata: Q181710
 
 - id: yi-sang-hyeok
   name: Yi Sang-hyeok
@@ -39,26 +42,31 @@
   name: Yi Sang-seol
   born: 1870
   died: 1917
+  wikidata: Q12611648
 
 - id: yi-sun-ji
   name: Yi Sun-ji
   born: 1406
   died: 1465
+  wikidata: Q12611875
 
 - id: yi-xing
   name: Yi Xing
   born: 683
   died: 727
+  wikidata: Q710705
 
 - id: yitang-zhang
   name: Yitang Zhang
   native: 张益唐
   born: 1955
+  wikidata: Q13360454
 
 - id: yoshida-mitsuyoshi
   name: Yoshida Mitsuyoshi
   born: 1598
   died: 1672
+  wikidata: Q1527039
 
 - id: yu-deng
   name: Yu Deng
@@ -74,12 +82,15 @@
 - id: yuri-matiyasevich
   name: Yuri Matiyasevich
   born: 1947
+  wikidata: Q707119
 
 - id: yusuf-al-mutaman-ibn-hud
   name: Yusuf al-Mu'taman ibn Hud
   died: 1085
+  wikidata: Q2231534
 
 - id: yvonne-choquet-bruhat
   name: Yvonne Choquet-Bruhat
   born: 1923
   died: 2025
+  wikidata: Q461112

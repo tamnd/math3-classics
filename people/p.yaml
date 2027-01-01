@@ -7,6 +7,7 @@
 - id: p-h-fuss
   name: P. H. Fuss
   died: 1855
+  wikidata: Q4493568
 
 - id: p-luckey
   name: P. Luckey
@@ -27,6 +28,7 @@
   name: Pafnuty Chebyshev
   born: 1821
   died: 1894
+  wikidata: Q206012
 
 - id: pak-yul
   name: Pak Yul
@@ -37,6 +39,7 @@
   name: Paolo Ruffini
   born: 1765
   died: 1822
+  wikidata: Q318057
 
 - id: pappus-of-alexandria
   name: Pappus of Alexandria
@@ -52,39 +55,47 @@
   name: Paul Erdős
   born: 1913
   died: 1996
+  wikidata: Q173746
 
 - id: paul-gordan
   name: Paul Gordan
   born: 1837
   died: 1912
+  wikidata: Q61801
 
 - id: paul-j-cohen
   name: Paul J. Cohen
   born: 1934
   died: 2007
+  wikidata: Q216809
 
 - id: paul-koebe
   name: Paul Koebe
   born: 1882
   died: 1945
+  wikidata: Q72117
 
 - id: paul-levy
   name: Paul Lévy
   born: 1886
   died: 1971
+  wikidata: Q441127
 
 - id: paul-montel
   name: Paul Montel
   born: 1876
   died: 1975
+  wikidata: Q726753
 
 - id: paul-stackel
   name: Paul Stäckel
   died: 1919
+  wikidata: Q72972
 
 - id: paul-tannery
   name: Paul Tannery
   died: 1904
+  wikidata: Q177139
 
 - id: pavel-alexandroff
   name: Pavel Alexandroff
@@ -95,6 +106,7 @@
   name: Pavel Urysohn
   born: 1898
   died: 1924
+  wikidata: Q451716
 
 - id: pavuluri-mallana
   name: Pavuluri Mallana
@@ -103,10 +115,12 @@
   name: Pedro Nunes
   born: 1502
   died: 1578
+  wikidata: Q435718
 
 - id: per-martin-lof
   name: Per Martin-Löf
   born: 1942
+  wikidata: Q2067227
 
 - id: percy-a-macmahon
   name: Percy A. MacMahon
@@ -117,35 +131,42 @@
   name: Percy John Heawood
   born: 1861
   died: 1955
+  wikidata: Q1384937
 
 - id: percy-ludgate
   name: Percy Ludgate
   born: 1883
   died: 1922
+  wikidata: Q3112961
 
 - id: peter-gustav-lejeune-dirichlet
   name: Peter Gustav Lejeune Dirichlet
   born: 1805
   died: 1859
+  wikidata: Q29193
 
 - id: peter-guthrie-tait
   name: Peter Guthrie Tait
   born: 1831
   died: 1901
+  wikidata: Q742536
 
 - id: peter-scholze
   name: Peter Scholze
   born: 1987
+  wikidata: Q98034
 
 - id: peter-swinnerton-dyer
   name: Peter Swinnerton-Dyer
   born: 1927
   died: 2018
+  wikidata: Q1357003
 
 - id: peter-treutlein
   name: Peter Treutlein
   born: 1845
   died: 1912
+  wikidata: Q53961567
 
 - id: pham-gia-chuyen
   name: Phạm Gia Chuyên
@@ -175,10 +196,12 @@
 - id: philip-e-b-jourdain
   name: Philip E. B. Jourdain
   died: 1919
+  wikidata: Q1389946
 
 - id: philipp-lenard
   name: Philipp Lenard
   died: 1947
+  wikidata: Q57063
 
 - id: philo-of-byzantium
   name: Philo of Byzantium
@@ -195,35 +218,42 @@
   born: 1415
   died: 1492
   years: c. 1415 to 1492
+  wikidata: Q5822
 
 - id: pierre-de-fermat
   name: Pierre de Fermat
   born: 1607
   died: 1665
+  wikidata: Q75655
 
 - id: pierre-deligne
   name: Pierre Deligne
   born: 1944
+  wikidata: Q334045
 
 - id: pierre-fatou
   name: Pierre Fatou
   born: 1878
   died: 1929
+  wikidata: Q723574
 
 - id: pierre-francois-verhulst
   name: Pierre François Verhulst
   born: 1804
   died: 1849
+  wikidata: Q425539
 
 - id: pierre-laurent-wantzel
   name: Pierre Laurent Wantzel
   born: 1814
   died: 1848
+  wikidata: Q451176
 
 - id: pierre-simon-laplace
   name: Pierre-Simon Laplace
   born: 1749
   died: 1827
+  wikidata: Q44481
 
 - id: pieter-venema
   name: Pieter Venema
@@ -237,6 +267,7 @@
   born: -428
   died: -348
   years: c. 428 to 348 BCE
+  wikidata: Q859
 
 - id: plato-of-tivoli
   name: Plato of Tivoli
@@ -247,21 +278,25 @@
   born: 946
   died: 1003
   years: c. 946 to 1003
+  wikidata: Q172383
 
 - id: poul-heegaard
   name: Poul Heegaard
   born: 1871
   died: 1948
+  wikidata: Q982561
 
 - id: prasanta-chandra-mahalanobis
   name: Prasanta Chandra Mahalanobis
   born: 1893
   died: 1972
+  wikidata: Q561478
 
 - id: proclus
   name: Proclus
   born: 412
   died: 485
+  wikidata: Q271809
 
 - id: prthudakasvamin
   name: Prthudakasvamin

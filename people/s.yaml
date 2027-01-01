@@ -32,11 +32,13 @@
   name: Sadi Carnot
   born: 1796
   died: 1832
+  wikidata: Q181685
 
 - id: sakabe-kohan
   name: Sakabe Kohan
   born: 1759
   died: 1824
+  wikidata: Q7402732
 
 - id: sakhya-group
   name: SaKHYa group
@@ -46,11 +48,13 @@
   name: Salih Zeki
   born: 1864
   died: 1921
+  wikidata: Q1155931
 
 - id: salomon-lefmann
   name: Salomon Lefmann
   born: 1843
   died: 1912
+  wikidata: Q91014
 
 - id: sam-raskin
   name: Sam Raskin
@@ -59,24 +63,31 @@
   name: Samuel Davis
   born: 1760
   died: 1819
+  wikidata: Q19325460
 
 - id: samuel-de-fermat
   name: Samuel de Fermat
   born: 1630
   died: 1690
+  wikidata: Q61475764
 
 - id: samuel-dickstein
   name: Samuel Dickstein
   born: 1851
   died: 1939
+  wikidata: Q321952
 
 - id: samuel-eilenberg
   name: Samuel Eilenberg
   born: 1913
   died: 1998
+  wikidata: Q535833
 
 - id: samuel-ratcliffe-knight
   name: Samuel Ratcliffe Knight
+  born: 1853
+  died: 1894
+  wikidata: Q83521453
 
 - id: sangharakkhita
   name: Sangharakkhita
@@ -99,6 +110,7 @@
   name: Sankara Varman
   born: 1774
   died: 1839
+  wikidata: Q7418643
 
 - id: santicandra
   name: Santicandra
@@ -114,6 +126,7 @@
   name: Saunders Mac Lane
   born: 1909
   died: 2005
+  wikidata: Q441223
 
 - id: sawaguchi-kazuyuki
   name: Sawaguchi Kazuyuki
@@ -123,6 +136,7 @@
   name: Sawai Jai Singh
   born: 1688
   died: 1743
+  wikidata: Q2392864
 
 - id: sde-srid-sangs-rgyas-rgya-mtsho
   name: sDe srid Sangs rgyas rgya mtsho
@@ -139,21 +153,25 @@
   name: Selmer M. Johnson
   born: 1916
   died: 1996
+  wikidata: Q7448758
 
 - id: sergei-bernstein
   name: Sergei Bernstein
   born: 1880
   died: 1968
+  wikidata: Q470539
 
 - id: sergei-sobolev
   name: Sergei Sobolev
   native: Сергей Соболев
   born: 1908
   died: 1989
+  wikidata: Q323337
 
 - id: severus-sebokht
   name: Severus Sebokht
   died: 667
+  wikidata: Q2275364
 
 - id: shamash-iddin
   name: Shamash-iddin
@@ -170,39 +188,46 @@
   name: Sharadchandra Shankar Shrikhande
   born: 1917
   died: 2020
+  wikidata: Q7489374
 
 - id: sharaf-al-din-al-tusi
   name: Sharaf al-Din al-Tusi
   born: 1135
   died: 1213
   years: c. 1135 to c. 1213
+  wikidata: Q2342579
 
 - id: shen-kuo
   name: Shen Kuo
   born: 1031
   died: 1095
+  wikidata: Q270085
 
 - id: shiing-shen-chern
   name: Shiing-Shen Chern
   native: 陳省身
   born: 1911
   died: 2004
+  wikidata: Q328131
 
 - id: shimura-goro
   name: Shimura Gorō
   native: 志村五郎
   born: 1930
   died: 2019
+  wikidata: Q353411
 
 - id: shing-tung-yau
   name: Shing-Tung Yau
   native: 丘成桐
   born: 1949
+  wikidata: Q334760
 
 - id: shizuki-tadao
   name: Shizuki Tadao
   born: 1760
   died: 1806
+  wikidata: Q6531390
 
 - id: siculus-flaccus
   name: Siculus Flaccus
@@ -214,11 +239,13 @@
   name: Silvanus P. Thompson
   born: 1851
   died: 1916
+  wikidata: Q706571
 
 - id: simeon-denis-poisson
   name: Siméon Denis Poisson
   born: 1781
   died: 1840
+  wikidata: Q190772
 
 - id: simhasuri
   name: Simhasuri
@@ -231,10 +258,12 @@
   name: Simon de la Loubere
   born: 1642
   died: 1729
+  wikidata: Q2402554
 
 - id: simon-donaldson
   name: Simon Donaldson
   born: 1957
+  wikidata: Q334039
 
 - id: simon-motot
   name: Simon Motot
@@ -244,11 +273,13 @@
   name: Simon Newcomb
   born: 1835
   died: 1909
+  wikidata: Q164401
 
 - id: simon-stevin
   name: Simon Stevin
   born: 1548
   died: 1620
+  wikidata: Q23696
 
 - id: simplicius
   name: Simplicius
@@ -256,26 +287,31 @@
   died: 560
   active: 6th century
   years: c. 490 to 560 CE
+  wikidata: Q351518
 
 - id: sofya-kovalevskaya
   name: Sofya Kovalevskaya
   born: 1850
   died: 1891
+  wikidata: Q184535
 
 - id: soichi-kakeya
   name: Soichi Kakeya
   born: 1886
   died: 1947
+  wikidata: Q2382771
 
 - id: solomon-kullback
   name: Solomon Kullback
   born: 1907
   died: 1994
+  wikidata: Q896641
 
 - id: solomon-lefschetz
   name: Solomon Lefschetz
   born: 1884
   died: 1972
+  wikidata: Q371942
 
 - id: somesvara
   name: Somesvara
@@ -284,16 +320,19 @@
   name: Sophie Germain
   born: 1776
   died: 1831
+  wikidata: Q7103
 
 - id: sophus-lie
   name: Sophus Lie
   born: 1842
   died: 1899
+  wikidata: Q30769
 
 - id: spiru-haret
   name: Spiru Haret
   born: 1851
   died: 1912
+  wikidata: Q2576756
 
 - id: sridhara
   name: Sridhara
@@ -302,6 +341,7 @@
   name: Srinivasa Ramanujan
   born: 1887
   died: 1920
+  wikidata: Q83163
 
 - id: sripati
   name: Sripati
@@ -310,31 +350,37 @@
   name: Stanisław Grzepski
   born: 1524
   died: 1570
+  wikidata: Q7599138
 
 - id: stanislaw-saks
   name: Stanisław Saks
   born: 1897
   died: 1942
+  wikidata: Q94014
 
 - id: stanislaw-ulam
   name: Stanisław Ulam
   born: 1909
   died: 1984
+  wikidata: Q234357
 
 - id: stefan-banach
   name: Stefan Banach
   born: 1892
   died: 1945
+  wikidata: Q180217
 
 - id: stefan-cohn-vossen
   name: Stefan Cohn-Vossen
   born: 1902
   died: 1936
+  wikidata: Q68525
 
 - id: stefan-mazurkiewicz
   name: Stefan Mazurkiewicz
   born: 1888
   died: 1945
+  wikidata: Q656642
 
 - id: stephanus-of-alexandria
   name: Stephanus of Alexandria
@@ -343,6 +389,7 @@
 - id: stephen-a-cook
   name: Stephen A. Cook
   born: 1939
+  wikidata: Q62870
 
 - id: stephen-c-kleene
   name: Stephen C. Kleene
@@ -356,6 +403,7 @@
 - id: stephen-smale
   name: Stephen Smale
   born: 1930
+  wikidata: Q315394
 
 - id: subhankara
   name: Subhankara
@@ -364,6 +412,7 @@
   name: Sudhakara Dvivedi
   born: 1855
   died: 1910
+  wikidata: Q7633752
 
 - id: sufi-kamal-tustari
   name: Sufi Kamal Tustari
@@ -385,8 +434,10 @@
   name: Syamadas Mukhopadhyaya
   born: 1866
   died: 1937
+  wikidata: Q7659452
 
 - id: sylvestre-francois-lacroix
   name: Sylvestre François Lacroix
   born: 1765
   died: 1843
+  wikidata: Q983382

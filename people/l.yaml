@@ -21,6 +21,7 @@
   name: L. E. J. Brouwer
   born: 1881
   died: 1966
+  wikidata: Q155887
 
 - id: l-leland-locke
   name: L. Leland Locke
@@ -47,16 +48,19 @@
 - id: larry-guth
   name: Larry Guth
   born: 1977
+  wikidata: Q6490439
 
 - id: lars-hormander
   name: Lars Hörmander
   born: 1931
   died: 2012
+  wikidata: Q333941
 
 - id: lars-onsager
   name: Lars Onsager
   born: 1903
   died: 1976
+  wikidata: Q107405
 
 - id: latin-of-hermann-of-carinthia
   name: Latin of Hermann of Carinthia
@@ -66,15 +70,18 @@
   name: Laurent Schwartz
   born: 1915
   died: 2002
+  wikidata: Q212081
 
 - id: lazarus-fuchs
   name: Lazarus Fuchs
   born: 1833
   died: 1902
+  wikidata: Q61758
 
 - id: le-dung-trang
   name: Lê Dũng Tráng
   born: 1947
+  wikidata: Q15694557
 
 - id: le-tu-quoc-thang
   name: Lê Tự Quốc Thắng
@@ -83,20 +90,24 @@
   name: Lê Văn Thiêm
   born: 1918
   died: 1991
+  wikidata: Q6711240
 
 - id: leon-battista-alberti
   name: Leon Battista Alberti
   born: 1404
   died: 1472
+  wikidata: Q182046
 
 - id: leon-de-rosny
   name: Léon de Rosny
   born: 1837
   died: 1914
+  wikidata: Q3028656
 
 - id: leonard-adleman
   name: Leonard Adleman
   born: 1945
+  wikidata: Q918650
 
 - id: leonard-e-dickson
   name: Leonard E. Dickson
@@ -113,46 +124,55 @@
   name: Leonardo Torres Quevedo
   born: 1852
   died: 1936
+  wikidata: Q716862
 
 - id: leonhard-euler
   name: Leonhard Euler
   born: 1707
   died: 1783
+  wikidata: Q7604
 
 - id: leonid-kantorovich
   name: Leonid Kantorovich
   native: Леонид Канторович
   born: 1912
   died: 1986
+  wikidata: Q107441
 
 - id: leonid-levin
   name: Leonid Levin
   born: 1948
+  wikidata: Q92966
 
 - id: leonida-tonelli
   name: Leonida Tonelli
   born: 1885
   died: 1946
+  wikidata: Q1819452
 
 - id: leonty-magnitsky
   name: Leonty Magnitsky
   born: 1669
   died: 1739
+  wikidata: Q2636609
 
 - id: leopold-kronecker
   name: Leopold Kronecker
   born: 1823
   died: 1891
+  wikidata: Q76410
 
 - id: leopold-lowenheim
   name: Leopold Löwenheim
   born: 1878
   died: 1957
+  wikidata: Q77504
 
 - id: leopoldo-nachbin
   name: Leopoldo Nachbin
   born: 1922
   died: 1993
+  wikidata: Q4068875
 
 - id: levi-ben-gershom-called-gersonides
   name: Levi ben Gershom, called Gersonides
@@ -163,41 +183,49 @@
   name: Lewis F. Richardson
   born: 1881
   died: 1953
+  wikidata: Q163016
 
 - id: li-chunfeng
   name: Li Chunfeng
   born: 602
   died: 670
+  wikidata: Q712581
 
 - id: li-rui
   name: Li Rui
   born: 1769
   died: 1817
+  wikidata: Q181380
 
 - id: li-shanlan
   name: Li Shanlan
   born: 1811
   died: 1882
+  wikidata: Q715748
 
 - id: li-xueqin
   name: Li Xueqin
   born: 1933
   died: 2019
+  wikidata: Q1822604
 
 - id: li-yan
   name: Li Yan
   born: 1892
   died: 1963
+  wikidata: Q1232458
 
 - id: li-ye
   name: Li Ye
   born: 1192
   died: 1279
+  wikidata: Q716964
 
 - id: li-zhizao
   name: Li Zhizao
   born: 1565
   died: 1630
+  wikidata: Q6783261
 
 - id: lin-chen
   name: Lin Chen
@@ -206,6 +234,7 @@
   name: Lipót Fejér
   born: 1880
   died: 1959
+  wikidata: Q963663
 
 - id: liu-hui
   name: Liu Hui
@@ -220,6 +249,7 @@
   name: Lodovico Ferrari
   born: 1522
   died: 1565
+  wikidata: Q310783
 
 - id: lone-dog
   name: Lone Dog
@@ -228,48 +258,57 @@
   name: Louis Bachelier
   born: 1870
   died: 1946
+  wikidata: Q560823
 
 - id: louis-charles-karpinski
   name: Louis Charles Karpinski
   born: 1878
   died: 1956
+  wikidata: Q3709967
 
 - id: louis-j-mordell
   name: Louis J. Mordell
   born: 1888
   died: 1972
+  wikidata: Q726833
 
 - id: luca-pacioli
   name: Luca Pacioli
   born: 1447
   died: 1517
   years: c. 1447 to 1517
+  wikidata: Q87620
 
 - id: lucius-volusius-maecianus
   name: Lucius Volusius Maecianus
   born: 110
   died: 175
   years: c. 110 to 175 CE
+  wikidata: Q740977
 
 - id: ludolph-van-ceulen
   name: Ludolph van Ceulen
   born: 1540
   died: 1610
+  wikidata: Q310771
 
 - id: ludwig-baur
   name: Ludwig Baur
   born: 1871
   died: 1943
+  wikidata: Q23062922
 
 - id: ludwig-bieberbach
   name: Ludwig Bieberbach
   born: 1886
   died: 1982
+  wikidata: Q65202
 
 - id: ludwig-boltzmann
   name: Ludwig Boltzmann
   born: 1844
   died: 1906
+  wikidata: Q84296
 
 - id: ludwig-nix
   name: Ludwig Nix
@@ -279,35 +318,42 @@
   name: Ludwig Schläfli
   born: 1814
   died: 1895
+  wikidata: Q669576
 
 - id: ludwig-schopen
   name: Ludwig Schopen
   died: 1867
+  wikidata: Q1286024
 
 - id: ludwig-sylow
   name: Ludwig Sylow
   born: 1832
   died: 1918
+  wikidata: Q320298
 
 - id: ludwig-wittgenstein
   name: Ludwig Wittgenstein
   born: 1889
   died: 1951
+  wikidata: Q9391
 
 - id: luigi-bianchi
   name: Luigi Bianchi
   born: 1856
   died: 1928
+  wikidata: Q726764
 
 - id: luigi-cremona
   name: Luigi Cremona
   born: 1830
   died: 1903
+  wikidata: Q548266
 
 - id: luigi-federico-menabrea
   name: Luigi Federico Menabrea
   born: 1809
   died: 1896
+  wikidata: Q548672
 
 - id: luis-a-santalo
   name: Luis A. Santaló
@@ -318,6 +364,7 @@
   name: Luo Shilin
   born: 1789
   died: 1853
+  wikidata: Q17033673
 
 - id: luong-minh-thang
   name: Lương Minh Thắng
@@ -327,3 +374,4 @@
   born: 1441
   died: 1496
   years: 1441 to c. 1496
+  wikidata: Q10788394

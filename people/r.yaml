@@ -7,6 +7,7 @@
 - id: r-h-charles
   name: R. H. Charles
   died: 1931
+  wikidata: Q924479
 
 - id: r-o-besthorn
   name: R. O. Besthorn
@@ -20,11 +21,13 @@
   name: Radhanath Sikdar
   born: 1813
   died: 1870
+  wikidata: Q983574
 
 - id: rafael-bombelli
   name: Rafael Bombelli
   born: 1526
   died: 1572
+  wikidata: Q358547
 
 - id: raffaella-franci
   name: Raffaella Franci
@@ -33,6 +36,7 @@
   name: Raj Chandra Bose
   born: 1901
   died: 1987
+  wikidata: Q737968
 
 - id: raja-jai-kishan-das
   name: Raja Jai Kishan Das
@@ -64,12 +68,14 @@
   name: Ramchundra
   born: 1821
   died: 1880
+  wikidata: Q7289302
 
 - id: ramon-llull
   name: Ramon Llull
   born: 1232
   died: 1316
   years: c. 1232 to 1316
+  wikidata: Q193660
 
 - id: ramon-picarte-mujica
   name: Ramón Picarte Mujica
@@ -85,6 +91,7 @@
   name: Raoul Bott
   born: 1923
   died: 2005
+  wikidata: Q441185
 
 - id: raymond-e-a-c-paley
   name: Raymond E. A. C. Paley
@@ -103,11 +110,13 @@
   name: René Descartes
   born: 1596
   died: 1650
+  wikidata: Q9191
 
 - id: rene-thom
   name: René Thom
   born: 1923
   died: 2002
+  wikidata: Q164428
 
 - id: richard-a-leibler
   name: Richard A. Leibler
@@ -122,47 +131,57 @@
   name: Richard Bellman
   born: 1920
   died: 1984
+  wikidata: Q441199
 
 - id: richard-brauer
   name: Richard Brauer
   born: 1901
   died: 1977
+  wikidata: Q65201
 
 - id: richard-courant
   name: Richard Courant
   born: 1888
   died: 1972
+  wikidata: Q61046
 
 - id: richard-dedekind
   name: Richard Dedekind
   born: 1831
   died: 1916
+  wikidata: Q76556
 
 - id: richard-duckworth
   name: Richard Duckworth
   died: 1706
+  wikidata: Q7325289
 
 - id: richard-hoche
   name: Richard Hoche
   died: 1906
+  wikidata: Q2149802
 
 - id: richard-lepsius
   name: Richard Lepsius
   died: 1884
+  wikidata: Q77231
 
 - id: richard-m-karp
   name: Richard M. Karp
   born: 1935
+  wikidata: Q92612
 
 - id: richard-p-feynman
   name: Richard P. Feynman
   born: 1918
   died: 1988
+  wikidata: Q39246
 
 - id: richard-price
   name: Richard Price
   born: 1723
   died: 1791
+  wikidata: Q561101
 
 - id: richard-swineshead
   name: Richard Swineshead
@@ -171,37 +190,44 @@
 - id: richard-taylor
   name: Richard Taylor
   born: 1962
+  wikidata: Q712170
 
 - id: richard-von-mises
   name: Richard von Mises
   born: 1883
   died: 1953
+  wikidata: Q84292
 
 - id: richard-w-hamming
   name: Richard W. Hamming
   born: 1915
   died: 1998
+  wikidata: Q92619
 
 - id: robert-adrain
   name: Robert Adrain
   born: 1775
   died: 1843
+  wikidata: Q3114282
 
 - id: robert-ascher
   name: Robert Ascher
   born: 1931
   died: 2014
+  wikidata: Q112371199
 
 - id: robert-fricke
   name: Robert Fricke
   born: 1861
   died: 1930
+  wikidata: Q91664
 
 - id: robert-grosseteste
   name: Robert Grosseteste
   born: 1170
   died: 1253
   years: c. 1170 to 1253
+  wikidata: Q256541
 
 - id: robert-l-mills
   name: Robert L. Mills
@@ -212,6 +238,7 @@
   name: Robert May
   born: 1788
   died: 1818
+  wikidata: Q29478751
 
 - id: robert-of-chester
   name: Robert of Chester
@@ -226,25 +253,30 @@
   born: 1512
   died: 1558
   years: c. 1512 to 1558
+  wikidata: Q318192
 
 - id: robert-smith
   name: Robert Smith
   born: 1689
   died: 1768
+  wikidata: Q1747469
 
 - id: robert-steele
   name: Robert Steele
   born: 1860
   died: 1944
+  wikidata: Q15432539
 
 - id: robert-tucker
   name: Robert Tucker
   died: 1905
+  wikidata: Q15842741
 
 - id: roger-apery
   name: Roger Apéry
   born: 1916
   died: 1994
+  wikidata: Q965545
 
 - id: roger-bagnall
   name: Roger Bagnall
@@ -253,45 +285,54 @@
   name: Roger Cotes
   born: 1682
   died: 1716
+  wikidata: Q451667
 
 - id: roland-b-dixon
   name: Roland B. Dixon
   born: 1875
   died: 1934
+  wikidata: Q1238154
 
 - id: rolf-nevanlinna
   name: Rolf Nevanlinna
   born: 1895
   died: 1980
+  wikidata: Q540981
 
 - id: ronald-a-fisher
   name: Ronald A. Fisher
   born: 1890
   died: 1962
+  wikidata: Q216723
 
 - id: ronald-l-rivest
   name: Ronald L. Rivest
   born: 1947
+  wikidata: Q578036
 
 - id: ronald-ross
   name: Ronald Ross
   born: 1857
   died: 1932
+  wikidata: Q102034
 
 - id: rozsa-peter
   name: Rózsa Péter
   born: 1905
   died: 1977
+  wikidata: Q453518
 
 - id: ruan-yuan
   name: Ruan Yuan
   born: 1764
   died: 1849
+  wikidata: Q716358
 
 - id: rudolf-e-kalman
   name: Rudolf E. Kalman
   born: 1930
   died: 2016
+  wikidata: Q384687
 
 - id: rufino-baltazar-hernandez
   name: Rufino Baltazar Hernandez

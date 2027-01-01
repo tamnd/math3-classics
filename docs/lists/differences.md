@@ -4,7 +4,7 @@ The command `mcl lists` made this file from the catalogue. The rights are those 
 
 The research gave each work a code by hand. The gate calculates the code from facts. The code of the gate counts.
 
-The codes are different for 189 of 1585 works. Most of them have the code `?`, because a fact is missing.
+The codes are different for 192 of 1585 works. Most of them have the code `?`, because a fact is missing.
 
 To correct a row, add the missing fact and its source to the record. Do not change the code `claim` to make the row go away.
 
@@ -12,12 +12,12 @@ To correct a row, add the missing fact and its source to the record. Do not chan
 | --- | --- | --- |
 | `P` | `?` | 107 |
 | `C` | `?` | 33 |
-| `?` | `C` | 15 |
+| `?` | `C` | 14 |
+| `?` | `P` | 9 |
 | `L` | `C` | 9 |
-| `?` | `P` | 6 |
 | `?` | `U` | 6 |
+| `?` | `L` | 5 |
 | `P` | `C` | 4 |
-| `?` | `L` | 4 |
 | `L` | `P` | 2 |
 | `C` | `P` | 1 |
 | `L` | `?` | 1 |
@@ -137,13 +137,15 @@ To correct a row, add the missing fact and its source to the record. Do not chan
 | `krsna-navankura` | `?` | `P` | published in 1930, free in the United States since 2026; no contributor died after 1956 |
 | `mahendra-yantraraja` | `P` | `?` | missing: the year of the edition that we read from |
 | `madhava-venvaroha` | `C` | `?` | missing: the year of the edition that we read from |
-| `putumana-karanapaddhati` | `?` | `C` | published in 1937, in copyright in the United States until the end of 2032; no year of death for K. Sambasiva Sastri |
+| `nilakantha-aryabhatiyabhasya` | `?` | `P` | published in 1931, free in the United States since 2027; no contributor died after 1956 |
+| `putumana-karanapaddhati` | `?` | `L` | published in 1937, in copyright in the United States until the end of 2032; no contributor died after 1956 |
 | `sankaravarman-sadratnamala` | `C` | `?` | missing: the year of the edition that we read from |
 | `mallana-sarasangraha-ganitamu` | `?` | `L` | published in 1952, in copyright in the United States until the end of 2047; no contributor died after 1956 |
 | `kanakkusaram-balaprabodham` | `?` | `C` | published in 1950, in copyright in the United States until the end of 2045; no year of death for the author |
 | `ganita-sastra-oriya-ms` | `P` | `?` | read from the manuscript: Lal Bahadur Shastri University; missing: the author |
 | `chandrakala-sisubodha-tarangini` | `?` | `C` | published in 1933, in copyright in the United States until the end of 2028; no year of death for Tikaram Dhananjaya; no year of death for Chandrakala Dhananjaya |
 | `kalacakra-tantra` | `C` | `?` | missing: the year of the edition that we read from |
+| `faraut-astronomie-cambodgienne` | `?` | `P` | published in 1910, free in the United States since 2006; no contributor died after 1956 |
 | `dvivedi-ganakatarangini` | `?` | `L` | published in 1933, in copyright in the United States until the end of 2028; no contributor died after 1956 |
 
 ## The Islamic world, Hebrew works, Africa
@@ -238,6 +240,7 @@ To correct a row, add the missing fact and its source to the record. Do not chan
 | Record | Research | Gate | Facts |
 | --- | --- | --- | --- |
 | `germain-fermat-manuscripts` | `?` | `P` | read from the manuscript: Bibliothèque nationale de France; no contributor died after 1956 |
+| `hall-knight-higher-algebra` | `?` | `P` | published in 1887, free in the United States since 1983; no contributor died after 1956 |
 
 ## 1900 to 1931
 
@@ -258,6 +261,6 @@ To correct a row, add the missing fact and its source to the record. Do not chan
 | `cartan-eilenberg-algebra` | `?` | `U` | published in 1956, and no renewal is in the lists for periodicals; Henri Cartan died in 2008; Samuel Eilenberg died in 1998 |
 | `saks-integral` | `?` | `C` | published in 1937, in copyright in the United States until the end of 2032; L. C. Young died in 2000 |
 | `doeblin-kolmogoroff` | `?` | `L` | published in 2000, in copyright in the United States until the end of 2095; no contributor died after 1956 |
-| `mosharafa-khwarizmi` | `?` | `C` | published in 1937, in copyright in the United States until the end of 2032; no year of death for Mohamed Morsi Ahmed |
+| `mosharafa-khwarizmi` | `?` | `C` | published in 1937, in copyright in the United States until the end of 2032; Mohamed Morsi Ahmed died in 1989 |
 | `hardy-divergent-series` | `L` | `C` | published in 1949, in copyright in the United States until the end of 2044; J. E. Littlewood died in 1977 |
 | `bourbaki-elements` | `?` | `C` | published in 1939, in copyright in the United States until the end of 2034; no year of death for Nicolas Bourbaki |

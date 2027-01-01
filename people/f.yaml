@@ -19,6 +19,7 @@
 - id: f-thureau-dangin
   name: F. Thureau-Dangin
   died: 1944
+  wikidata: Q1352388
 
 - id: f-woepcke
   name: F. Woepcke
@@ -28,55 +29,68 @@
   name: Fabian Stedman
   born: 1640
   died: 1713
+  wikidata: Q5427680
 
 - id: fang-zhongtong
   name: Fang Zhongtong
   born: 1634
   died: 1698
+  wikidata: Q15888775
 
 - id: farkas-bolyai
   name: Farkas Bolyai
   born: 1775
   died: 1856
+  wikidata: Q252311
 
 - id: federico-commandino
   name: Federico Commandino
   born: 1509
   died: 1575
+  wikidata: Q671745
 
 - id: federigo-enriques
   name: Federigo Enriques
   born: 1871
   died: 1946
+  wikidata: Q982529
 
 - id: felice-casorati
   name: Felice Casorati
   born: 1835
   died: 1890
+  wikidata: Q225208
 
 - id: felipe-guaman-poma-de-ayala
   name: Felipe Guaman Poma de Ayala
   born: 1535
   died: 1616
   years: c. 1535 to after 1616
+  wikidata: Q473217
 
 - id: felix-gaspard-faraut
   name: Felix Gaspard Faraut
+  born: 1846
+  died: 1911
+  wikidata: Q17425776
 
 - id: felix-hausdorff
   name: Felix Hausdorff
   born: 1868
   died: 1942
+  wikidata: Q75856
 
 - id: felix-klein
   name: Felix Klein
   born: 1849
   died: 1925
+  wikidata: Q76641
 
 - id: ferdinand-von-lindemann
   name: Ferdinand von Lindemann
   born: 1852
   died: 1939
+  wikidata: Q77203
 
 - id: filippo-calandri
   name: Filippo Calandri
@@ -86,21 +100,25 @@
   name: Finnur Jónsson
   born: 1858
   died: 1934
+  wikidata: Q2744392
 
 - id: fitzedward-hall
   name: Fitzedward Hall
   born: 1825
   died: 1901
+  wikidata: Q5455581
 
 - id: florence-nightingale
   name: Florence Nightingale
   born: 1820
   died: 1910
+  wikidata: Q37103
 
 - id: florian-cajori
   name: Florian Cajori
   born: 1859
   died: 1930
+  wikidata: Q122323
 
 - id: frances-pellos
   name: Francés Pellos
@@ -114,16 +132,19 @@
   name: Francesco Maurolico
   born: 1494
   died: 1575
+  wikidata: Q736315
 
 - id: francis-bashforth
   name: Francis Bashforth
   born: 1819
   died: 1912
+  wikidata: Q1441383
 
 - id: francis-galton
   name: Francis Galton
   born: 1822
   died: 1911
+  wikidata: Q191026
 
 - id: francis-j-murray
   name: Francis J. Murray
@@ -133,6 +154,7 @@
 - id: francis-llewellyn-griffith
   name: Francis Llewellyn Griffith
   died: 1934
+  wikidata: Q952574
 
 - id: francis-s-macaulay
   name: Francis S. Macaulay
@@ -143,11 +165,13 @@
   name: Francisco Díaz Covarrubias
   born: 1833
   died: 1889
+  wikidata: Q11681930
 
 - id: francisco-gomes-teixeira
   name: Francisco Gomes Teixeira
   born: 1851
   died: 1933
+  wikidata: Q3815565
 
 - id: franco-rossi
   name: Franco Rossi
@@ -156,37 +180,45 @@
   name: François Viète
   born: 1540
   died: 1603
+  wikidata: Q188623
 
 - id: frank-calegari
   name: Frank Calegari
   born: 1975
+  wikidata: Q66058234
 
 - id: frank-p-ramsey
   name: Frank P. Ramsey
   born: 1903
   died: 1930
+  wikidata: Q315387
 
 - id: frans-van-schooten
   name: Frans van Schooten
   born: 1615
   died: 1660
+  wikidata: Q767210
 
 - id: frantisek-josef-studnicka
   name: František Josef Studnička
   born: 1836
   died: 1903
+  wikidata: Q3565895
 
 - id: frantisek-prihonsky
   name: František Příhonský
   died: 1859
+  wikidata: Q55676470
 
 - id: franz-eyssenhardt
   name: Franz Eyssenhardt
   died: 1901
+  wikidata: Q114968
 
 - id: franz-xaver-kugler
   name: Franz Xaver Kugler
   died: 1929
+  wikidata: Q71313
 
 - id: freddie-manners
   name: Freddie Manners
@@ -194,43 +226,52 @@
 - id: frederic-pham
   name: Frédéric Phạm
   born: 1938
+  wikidata: Q1471608
 
 - id: friedrich-blass
   name: Friedrich Blass
   died: 1907
+  wikidata: Q77619
 
 - id: friedrich-engel
   name: Friedrich Engel
   born: 1861
   died: 1941
+  wikidata: Q70905
 
 - id: friedrich-hartogs
   name: Friedrich Hartogs
   born: 1874
   died: 1943
+  wikidata: Q68545
 
 - id: friedrich-hiller-von-gaertringen
   name: Friedrich Hiller von Gaertringen
   died: 1947
+  wikidata: Q97541
 
 - id: friedrich-hirzebruch
   name: Friedrich Hirzebruch
   born: 1927
   died: 2012
+  wikidata: Q61753
 
 - id: friedrich-hultsch
   name: Friedrich Hultsch
   died: 1906
+  wikidata: Q84406
 
 - id: frigyes-riesz
   name: Frigyes Riesz
   born: 1880
   died: 1956
+  wikidata: Q380366
 
 - id: fritz-peter
   name: Fritz Peter
   born: 1899
   died: 1949
+  wikidata: Q5504990
 
 - id: frontinus
   name: Frontinus
@@ -239,11 +280,13 @@
   name: Fujisawa Rikitaro
   born: 1861
   died: 1933
+  wikidata: Q21015011
 
 - id: fujita-sadasuke
   name: Fujita Sadasuke
   born: 1734
   died: 1807
+  wikidata: Q5507492
 
 - id: fujita-yoshitoki
   name: Fujita Yoshitoki
@@ -259,3 +302,4 @@
   name: Fukuda Riken
   born: 1815
   died: 1889
+  wikidata: Q6538457

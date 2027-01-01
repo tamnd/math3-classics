@@ -96,6 +96,8 @@ The roles are `author`, `attributed`, `editor`, `translator`, `editor and transl
 | `wikidata` | The identifier in Wikidata |
 | `doubt` | What is not sure, for example two sources with different years |
 
+The file `people/wikidata.csv` has a copy of the years that Wikidata gives for the people with an identifier. The command `mcl lists` compares them with our years and writes [the list of differences](lists/years.md). A person without an identifier is not in Wikidata, or we did not find a match that is sure.
+
 ## Where the records come from
 
 A model wrote the records in December 2026 and January 2027 from library catalogues, scans and reference works. Many years of life and some page counts come from the memory of the model, and no person checked them against a source. So treat a record as a good start and not as a proof. If you find an error, open an issue with the form "Error" or send a pull request.

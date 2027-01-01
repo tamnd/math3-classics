@@ -12,17 +12,22 @@
 
 - id: k-sambasiva-sastri
   name: K. Sambasiva Sastri
+  born: 1879
+  died: 1946
+  wikidata: Q113769548
 
 - id: k-v-sarma
   name: K. V. Sarma
   born: 1919
   died: 2005
+  wikidata: Q6324175
 
 - id: kakutani-shizuo
   name: Kakutani Shizuo
   native: 角谷静夫
   born: 1911
   died: 2004
+  wikidata: Q945209
 
 - id: kamal-al-din-al-farisi
   name: Kamal al-Din al-Farisi
@@ -34,6 +39,7 @@
   name: Kamalakara
   born: 1610
   years: b. c. 1610
+  wikidata: Q3036590
 
 - id: kangxi-emperor
   name: Kangxi emperor
@@ -43,6 +49,7 @@
 - id: karen-uhlenbeck
   name: Karen Uhlenbeck
   born: 1942
+  wikidata: Q38636
 
 - id: karinayanar
   name: Karinayanar
@@ -50,29 +57,35 @@
 - id: karl-friedrich-august-nobbe
   name: Karl Friedrich August Nobbe
   died: 1878
+  wikidata: Q106912
 
 - id: karl-georg-christian-von-staudt
   name: Karl Georg Christian von Staudt
   born: 1798
   died: 1867
+  wikidata: Q77502
 
 - id: karl-lachmann
   name: Karl Lachmann
   died: 1851
+  wikidata: Q213662
 
 - id: karl-manitius
   name: Karl Manitius
   died: 1921
+  wikidata: Q15730342
 
 - id: karl-menger
   name: Karl Menger
   born: 1902
   died: 1985
+  wikidata: Q93690
 
 - id: karl-pearson
   name: Karl Pearson
   born: 1857
   died: 1936
+  wikidata: Q310794
 
 - id: karl-prantl
   name: Karl Prantl
@@ -81,11 +94,13 @@
 - id: karl-von-jan
   name: Karl von Jan
   died: 1899
+  wikidata: Q122541
 
 - id: karl-weierstrass
   name: Karl Weierstrass
   born: 1815
   died: 1897
+  wikidata: Q57103
 
 - id: katherine-g-johnson
   name: Katherine G. Johnson
@@ -99,6 +114,7 @@
   name: Kazimierz Kuratowski
   born: 1896
   died: 1980
+  wikidata: Q161846
 
 - id: kedara
   name: Kedara
@@ -110,11 +126,13 @@
   name: Kenneth Appel
   born: 1932
   died: 2013
+  wikidata: Q224787
 
 - id: kenneth-j-arrow
   name: Kenneth J. Arrow
   born: 1921
   died: 2017
+  wikidata: Q192592
 
 - id: kevin-lin
   name: Kevin Lin
@@ -123,16 +141,19 @@
   name: Kiều Oánh Mậu
   born: 1854
   died: 1912
+  wikidata: Q10780367
 
 - id: kikuchi-dairoku
   name: Kikuchi Dairoku
   born: 1855
   died: 1917
+  wikidata: Q976582
 
 - id: kim-dam
   name: Kim Dam
   born: 1416
   died: 1464
+  wikidata: Q6408542
 
 - id: king-vakhtang-vi-of-kartli
   name: King Vakhtang VI of Kartli
@@ -150,6 +171,7 @@
   native: 小平邦彦
   born: 1915
   died: 1997
+  wikidata: Q333918
 
 - id: krsna-daivajna
   name: Krsna Daivajna
@@ -158,34 +180,41 @@
   name: Kurt Friedrichs
   born: 1901
   died: 1982
+  wikidata: Q72978
 
 - id: kurt-godel
   name: Kurt Gödel
   born: 1906
   died: 1978
+  wikidata: Q41390
 
 - id: kurt-hensel
   name: Kurt Hensel
   born: 1861
   died: 1941
+  wikidata: Q61756
 
 - id: kurt-reidemeister
   name: Kurt Reidemeister
   born: 1893
   died: 1971
+  wikidata: Q65221
 
 - id: kurt-vogel
   name: Kurt Vogel
   died: 1985
+  wikidata: Q1794191
 
 - id: kurushima-yoshihiro
   name: Kurushima Yoshihiro
   died: 1757
+  wikidata: Q3915605
 
 - id: kusaka-makoto
   name: Kusaka Makoto
   born: 1764
   died: 1839
+  wikidata: Q12952108
 
 - id: kushyar-ibn-labban
   name: Kushyar ibn Labban

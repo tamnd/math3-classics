@@ -30,6 +30,7 @@
   name: M. S. Narasimhan
   born: 1932
   died: 2021
+  wikidata: Q1880793
 
 - id: m-silberberg
   name: M. Silberberg
@@ -40,11 +41,13 @@
   born: 1340
   died: 1425
   years: c. 1340 to 1425
+  wikidata: Q115590
 
 - id: magnus-r-hestenes
   name: Magnus R. Hestenes
   born: 1906
   died: 1991
+  wikidata: Q983286
 
 - id: mahavira
   name: Mahavira
@@ -71,6 +74,7 @@
 - id: manindra-agrawal
   name: Manindra Agrawal
   born: 1966
+  wikidata: Q93029
 
 - id: manoharlal-sastri
   name: Manoharlal Sastri
@@ -79,12 +83,14 @@
   name: Manuel Amoroso Costa
   born: 1885
   died: 1928
+  wikidata: Q10323937
 
 - id: manuel-moschopoulos
   name: Manuel Moschopoulos
   born: 1265
   died: 1316
   years: c. 1265 to 1316
+  wikidata: Q650448
 
 - id: marc-cabanes
   name: Marc Cabanes
@@ -93,6 +99,7 @@
   name: Marcia Ascher
   born: 1935
   died: 2013
+  wikidata: Q59527594
 
 - id: marco-aurel
   name: Marco Aurel
@@ -101,16 +108,19 @@
 - id: marcus-meibom
   name: Marcus Meibom
   died: 1710
+  wikidata: Q3290286
 
 - id: maria-cunitz
   name: Maria Cunitz
   born: 1610
   died: 1664
+  wikidata: Q63232
 
 - id: maria-gaetana-agnesi
   name: Maria Gaetana Agnesi
   born: 1718
   died: 1799
+  wikidata: Q200392
 
 - id: marie-crous
   name: Marie Crous
@@ -124,16 +134,19 @@
   name: Mark Kac
   born: 1914
   died: 1984
+  wikidata: Q736380
 
 - id: marshall-clagett
   name: Marshall Clagett
   born: 1916
   died: 2005
+  wikidata: Q325282
 
 - id: marshall-h-stone
   name: Marshall H. Stone
   born: 1903
   died: 1989
+  wikidata: Q741198
 
 - id: marshall-n-rosenbluth
   name: Marshall N. Rosenbluth
@@ -144,6 +157,7 @@
   name: Marston Morse
   born: 1892
   died: 1977
+  wikidata: Q723627
 
 - id: martianus-capella
   name: Martianus Capella
@@ -153,49 +167,59 @@
   name: Martin Davis
   born: 1928
   died: 2023
+  wikidata: Q1239172
 
 - id: martin-e-hellman
   name: Martin E. Hellman
   born: 1945
+  wikidata: Q476466
 
 - id: mary-cartwright
   name: Mary Cartwright
   born: 1900
   died: 1998
+  wikidata: Q452158
 
 - id: mary-everest-boole
   name: Mary Everest Boole
   born: 1832
   died: 1916
+  wikidata: Q6779503
 
 - id: mary-somerville
   name: Mary Somerville
   born: 1780
   died: 1872
+  wikidata: Q268702
 
 - id: mary-tsingou
   name: Mary Tsingou
   born: 1928
+  wikidata: Q6518533
 
 - id: maryam-mirzakhani
   name: Maryam Mirzakhani
   native: مریم میرزاخانی
   born: 1977
   died: 2017
+  wikidata: Q1771279
 
 - id: maryna-viazovska
   name: Maryna Viazovska
   native: Марина Вязовська
   born: 1984
+  wikidata: Q23721911
 
 - id: maslama-al-majriti
   name: Maslama al-Majriti
   died: 1007
   years: d. c. 1007
+  wikidata: Q783253
 
 - id: matrakci-nasuh
   name: Matrakçı Nasuh
   died: 1564
+  wikidata: Q4115413
 
 - id: matsunaga-yoshisuke
   name: Matsunaga Yoshisuke
@@ -206,11 +230,13 @@
   name: Matsusaburo Fujiwara
   born: 1881
   died: 1946
+  wikidata: Q1473278
 
 - id: matteo-ricci
   name: Matteo Ricci
   born: 1552
   died: 1610
+  wikidata: Q233340
 
 - id: matthew-bolan
   name: Matthew Bolan
@@ -219,37 +245,44 @@
   name: Maurice Fréchet
   born: 1878
   died: 1973
+  wikidata: Q22662
 
 - id: mauricio-peixoto
   name: Maurício Peixoto
   born: 1921
   died: 2019
+  wikidata: Q3957076
 
 - id: max-dehn
   name: Max Dehn
   born: 1878
   died: 1952
+  wikidata: Q61732
 
 - id: maximilian-curtze
   name: Maximilian Curtze
   born: 1837
   died: 1903
+  wikidata: Q1411207
 
 - id: maximus-planudes
   name: Maximus Planudes
   born: 1260
   died: 1305
   years: c. 1260 to 1305
+  wikidata: Q218672
 
 - id: mei-juecheng
   name: Mei Juecheng
   born: 1681
   died: 1763
+  wikidata: Q11115066
 
 - id: mei-wending
   name: Mei Wending
   born: 1633
   died: 1721
+  wikidata: Q11114865
 
 - id: melanie-matchett-wood
   name: Melanie Matchett Wood
@@ -266,21 +299,25 @@
   name: Michael Atiyah
   born: 1929
   died: 2019
+  wikidata: Q208356
 
 - id: michael-d-coe
   name: Michael D. Coe
   born: 1929
   died: 2019
+  wikidata: Q1356396
 
 - id: michael-o-rabin
   name: Michael O. Rabin
   born: 1931
+  wikidata: Q357965
 
 - id: michael-stifel
   name: Michael Stifel
   born: 1487
   died: 1567
   years: c. 1487 to 1567
+  wikidata: Q77234
 
 - id: michel-a-kervaire
   name: Michel A. Kervaire
@@ -291,11 +328,13 @@
   name: Michel Chasles
   born: 1793
   died: 1880
+  wikidata: Q318067
 
 - id: mihailo-petrovic
   name: Mihailo Petrović
   born: 1868
   died: 1943
+  wikidata: Q1932828
 
 - id: mihalj-silobod-bolsic
   name: Mihalj Šilobod Bolšić
@@ -311,21 +350,25 @@
   name: Mikhael Gromov
   native: Михаил Громов
   born: 1943
+  wikidata: Q353451
 
 - id: mikhail-suslin
   name: Mikhail Suslin
   born: 1894
   died: 1919
+  wikidata: Q1273671
 
 - id: mildred-sanderson
   name: Mildred Sanderson
   born: 1889
   died: 1914
+  wikidata: Q11104429
 
 - id: milton-abramowitz
   name: Milton Abramowitz
   born: 1915
   died: 1958
+  wikidata: Q329937
 
 - id: minamoto-no-tamenori
   name: Minamoto no Tamenori
@@ -335,21 +378,27 @@
   name: Minfu Tah Hu
   born: 1891
   died: 1927
+  wikidata: Q15927103
 
 - id: minggatu
   name: Minggatu
   born: 1692
   died: 1763
   years: c. 1692 to c. 1763
+  wikidata: Q4294055
 
 - id: mohamed-morsi-ahmed
   name: Mohamed Morsi Ahmed
+  born: 1908
+  died: 1989
+  wikidata: Q12240999
 
 - id: mojzesz-presburger
   name: Mojżesz Presburger
   born: 1904
   died: 1943
   years: 1904 to about 1943
+  wikidata: Q473841
 
 - id: momokawa-jihei
   name: Momokawa Jihei
@@ -358,6 +407,7 @@
 - id: mordecai-finzi
   name: Mordecai Finzi
   died: 1475
+  wikidata: Q1703298
 
 - id: mori-shigeyoshi
   name: Mori Shigeyoshi
@@ -367,6 +417,7 @@
   name: Moritz Pasch
   born: 1843
   died: 1930
+  wikidata: Q61759
 
 - id: moses-ibn-tibbon
   name: Moses ibn Tibbon
@@ -376,12 +427,14 @@
   name: Moses Maimonides
   born: 1138
   died: 1204
+  wikidata: Q127398
 
 - id: moses-schonfinkel
   name: Moses Schönfinkel
   born: 1888
   died: 1942
   years: about 1888 to 1942
+  wikidata: Q45113
 
 - id: muhammad-ibn-ahmad-al-khwarizmi-al-katib
   name: Muhammad ibn Ahmad al-Khwarizmi al-Katib
@@ -416,3 +469,4 @@
   name: Mykhailo Kravchuk
   born: 1892
   died: 1942
+  wikidata: Q1386138

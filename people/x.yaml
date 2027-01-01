@@ -4,6 +4,7 @@
   name: Xiang Mingda
   born: 1789
   died: 1850
+  wikidata: Q17030818
 
 - id: xiao-ma
   name: Xiao Ma
@@ -13,13 +14,16 @@
   name: Xie Jin
   born: 1369
   died: 1415
+  wikidata: Q3492967
 
 - id: xu-guangqi
   name: Xu Guangqi
   born: 1562
   died: 1633
+  wikidata: Q420427
 
 - id: xu-youren
   name: Xu Youren
   born: 1800
   died: 1860
+  wikidata: Q11070726

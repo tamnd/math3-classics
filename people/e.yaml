@@ -4,14 +4,17 @@
   name: E. Hultzsch
   born: 1857
   died: 1927
+  wikidata: Q101954
 
 - id: e-m-bruins
   name: E. M. Bruins
   died: 1990
+  wikidata: Q20859115
 
 - id: e-quatremere
   name: E. Quatremère
   died: 1857
+  wikidata: Q289886
 
 - id: e-sachau
   name: E. Sachau
@@ -24,35 +27,42 @@
   name: Ebenezer Bailey
   born: 1795
   died: 1839
+  wikidata: Q55720953
 
 - id: edmond-halley
   name: Edmond Halley
   born: 1656
   died: 1742
+  wikidata: Q47434
 
 - id: edmund-landau
   name: Edmund Landau
   born: 1877
   died: 1938
+  wikidata: Q58750
 
 - id: edmund-t-whittaker
   name: Edmund T. Whittaker
   born: 1873
   died: 1956
+  wikidata: Q909884
 
 - id: edouard-lucas
   name: Édouard Lucas
   born: 1842
   died: 1891
+  wikidata: Q274377
 
 - id: eduard-heine
   name: Eduard Heine
   born: 1821
   died: 1881
+  wikidata: Q77301
 
 - id: eduard-hiller
   name: Eduard Hiller
   died: 1891
+  wikidata: Q1288731
 
 - id: eduard-lottner
   name: Eduard Lottner
@@ -62,11 +72,13 @@
   name: Eduard Stiefel
   born: 1909
   died: 1978
+  wikidata: Q122724
 
 - id: edward-cocker
   name: Edward Cocker
   born: 1631
   died: 1676
+  wikidata: Q5342343
 
 - id: edward-n-lorenz
   name: Edward N. Lorenz
@@ -77,31 +89,37 @@
   name: Edward Steere
   born: 1828
   died: 1882
+  wikidata: Q5345426
 
 - id: edward-strachey
   name: Edward Strachey
   born: 1774
   died: 1832
+  wikidata: Q19367392
 
 - id: edward-teller
   name: Edward Teller
   born: 1908
   died: 2003
+  wikidata: Q6733
 
 - id: edward-waring
   name: Edward Waring
   born: 1736
   died: 1798
   years: c. 1736 to 1798
+  wikidata: Q323028
 
 - id: edward-witten
   name: Edward Witten
   born: 1951
+  wikidata: Q201513
 
 - id: edwin-abbott-abbott
   name: Edwin Abbott Abbott
   born: 1838
   died: 1926
+  wikidata: Q531606
 
 - id: egon-s-pearson
   name: Egon S. Pearson
@@ -112,16 +130,19 @@
   name: Eiríkur Jónsson
   born: 1822
   died: 1899
+  wikidata: Q13460910
 
 - id: elias-loomis
   name: Elias Loomis
   born: 1811
   died: 1889
+  wikidata: Q917310
 
 - id: elie-cartan
   name: Élie Cartan
   born: 1869
   died: 1951
+  wikidata: Q274639
 
 - id: elijah-mizrahi
   name: Elijah Mizrahi
@@ -137,11 +158,13 @@
   name: Elwin Bruno Christoffel
   born: 1829
   died: 1900
+  wikidata: Q58795
 
 - id: emanuel-lasker
   name: Emanuel Lasker
   born: 1868
   died: 1941
+  wikidata: Q57095
 
 - id: emelyan-ignatyev
   name: Emelyan Ignatyev
@@ -152,36 +175,43 @@
   name: Emil Artin
   born: 1898
   died: 1962
+  wikidata: Q57283
 
 - id: emil-l-post
   name: Emil L. Post
   born: 1897
   died: 1954
+  wikidata: Q351366
 
 - id: emile-borel
   name: Émile Borel
   born: 1871
   died: 1956
+  wikidata: Q154356
 
 - id: emile-mathieu
   name: Émile Mathieu
   born: 1835
   died: 1890
+  wikidata: Q286161
 
 - id: emile-picard
   name: Émile Picard
   born: 1856
   died: 1941
+  wikidata: Q286375
 
 - id: emilie-du-chatelet
   name: Émilie du Châtelet
   born: 1706
   died: 1749
+  wikidata: Q7286
 
 - id: emmy-noether
   name: Emmy Noether
   born: 1882
   died: 1935
+  wikidata: Q7099
 
 - id: endo-toshisada
   name: Endo Toshisada
@@ -191,16 +221,19 @@
 - id: endre-szemeredi
   name: Endre Szemerédi
   born: 1940
+  wikidata: Q439709
 
 - id: enrico-betti
   name: Enrico Betti
   born: 1823
   died: 1892
+  wikidata: Q250920
 
 - id: enrico-fermi
   name: Enrico Fermi
   born: 1901
   died: 1954
+  wikidata: Q8753
 
 - id: enrico-giordani
   name: Enrico Giordani
@@ -209,6 +242,7 @@
   name: Enrico Persico
   born: 1900
   died: 1969
+  wikidata: Q983216
 
 - id: epaphroditus
   name: Epaphroditus
@@ -221,45 +255,54 @@
   born: -276
   died: -194
   years: c. 276 to 194 BCE
+  wikidata: Q43182
 
 - id: erhard-schmidt
   name: Erhard Schmidt
   born: 1876
   died: 1959
+  wikidata: Q61766
 
 - id: erich-hecke
   name: Erich Hecke
   born: 1887
   died: 1947
+  wikidata: Q687638
 
 - id: ermenegildo-pistelli
   name: Ermenegildo Pistelli
   died: 1927
+  wikidata: Q3369681
 
 - id: ernst-forstemann
   name: Ernst Förstemann
   born: 1822
   died: 1906
+  wikidata: Q71501
 
 - id: ernst-hellinger
   name: Ernst Hellinger
   born: 1883
   died: 1950
+  wikidata: Q91663
 
 - id: ernst-kummer
   name: Ernst Kummer
   born: 1810
   died: 1893
+  wikidata: Q57245
 
 - id: ernst-lindelof
   name: Ernst Lindelöf
   born: 1870
   died: 1946
+  wikidata: Q924443
 
 - id: ernst-mach
   name: Ernst Mach
   born: 1838
   died: 1916
+  wikidata: Q93996
 
 - id: ernst-schering
   name: Ernst Schering
@@ -269,31 +312,37 @@
   name: Ernst Schröder
   born: 1841
   died: 1902
+  wikidata: Q77297
 
 - id: ernst-steinitz
   name: Ernst Steinitz
   born: 1871
   died: 1928
+  wikidata: Q61828
 
 - id: ernst-zermelo
   name: Ernst Zermelo
   born: 1871
   died: 1953
+  wikidata: Q57248
 
 - id: erwin-schramm
   name: Erwin Schramm
   died: 1935
+  wikidata: Q94908169
 
 - id: estienne-de-la-roche
   name: Estienne de La Roche
   born: 1470
   died: 1530
   years: c. 1470 to c. 1530
+  wikidata: Q1630155
 
 - id: etienne-bezout
   name: Étienne Bézout
   born: 1730
   died: 1783
+  wikidata: Q289471
 
 - id: euclid
   name: Euclid
@@ -303,6 +352,7 @@
   name: Euclides Roxo
   born: 1890
   died: 1950
+  wikidata: Q10278099
 
 - id: eudemus
   name: Eudemus
@@ -314,32 +364,38 @@
   name: Eugen Slutsky
   born: 1880
   died: 1948
+  wikidata: Q709432
 
 - id: eugene-wigner
   name: Eugene Wigner
   born: 1902
   died: 1995
+  wikidata: Q155790
 
 - id: eugenio-beltrami
   name: Eugenio Beltrami
   born: 1835
   died: 1900
+  wikidata: Q371918
 
 - id: eutocius-of-ascalon
   name: Eutocius of Ascalon
   born: 480
   died: 540
   years: c. 480 to 540 CE
+  wikidata: Q510719
 
 - id: evangelista-torricelli
   name: Evangelista Torricelli
   born: 1608
   died: 1647
+  wikidata: Q102490
 
 - id: evariste-galois
   name: Évariste Galois
   born: 1811
   died: 1832
+  wikidata: Q7091
 
 - id: evgraf-fedorov
   name: Evgraf Fedorov
