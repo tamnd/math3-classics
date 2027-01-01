@@ -41,7 +41,7 @@ jobs:
         env:
           VERSION: ${{ inputs.version }}
       - name: Install the tools for the books
-        run: scripts/install-tools.sh pandoc tectonic epubcheck
+        run: scripts/install-tools.sh pandoc tectonic epubcheck noto_serif_tc
       - name: Cache the files of LaTeX
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
@@ -49,7 +49,7 @@ jobs:
           key: tectonic-${{ hashFiles('EDITION', 'tools/mcl/data/**') }}
           restore-keys: tectonic-
       - name: Test the builder with a small book
-        run: uv run --locked pytest tests/test_book.py
+        run: uv run --locked pytest tests/test_book.py tests/test_scripts.py
       - name: Build the web pages, the EPUB files and the PDF files
         run: |
           uv run --locked mcl build --out build --version "$VERSION"

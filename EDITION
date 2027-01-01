@@ -7,3 +7,5 @@ tectonic: "0.17.0"
 tectonic_sha256: 8533d07f9ccbd7a65824b9e0459041bca34af1eb33daba48f59215593753a3b7
 epubcheck: "5.4.0"
 epubcheck_sha256: 33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c
+noto_serif_tc: "2.003"
+noto_serif_tc_sha256: 234301038e76e7c35c43113785024700c4e4fe7bdce1d1fbbc42fca7e6683798

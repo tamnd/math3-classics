@@ -13,7 +13,7 @@ from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any
 
-from mcl import figure
+from mcl import figure, scripts
 from mcl.catalogue import Catalogue
 from mcl.text import FOOTNOTE, PARTS, Block, load_yaml, parse, sections, works
 from mcl.words import LANGUAGE, SHORT, STATE, STEP, WORDS
@@ -22,6 +22,8 @@ DATA = Path(__file__).parent / "data"
 SITE = "https://github.com/tamnd/math3-classics"
 BABEL = {"deu": "german", "lat": "latin", "fra": "french", "ita": "italian", "en": "english", "vi": "vietnamese", "eng": "english"}
 FORMATS = ("web", "epub", "pdf")
+# pandoc has no words of its own for Sanskrit and Classical Chinese. The books do not use these words.
+TRANSLATIONS = re.compile(r"\[WARNING\] (Could not load translations for \S+\s+\S+\.yaml|The term \S+ has no translation defined\.)")
 MAKERS = {"author", "attributed"}
 
 
@@ -57,6 +59,11 @@ class Book:
     def lang(self) -> str:
         code = self.record["lang"][0]
         return self.part if self.part != "orig" else SHORT.get(code, code)
+
+    @property
+    def script(self) -> str | None:
+        """The script of the text, if it is not the Latin, the Greek or the Cyrillic one."""
+        return scripts.OF_LANGUAGE.get(self.record["lang"][0]) if self.part == "orig" else None
 
     @property
     def title(self) -> str:
@@ -125,8 +132,6 @@ def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[st
         name = note["at"].split("/")[-1]
         marks[name] = marks.get(name, "") + f"[[{index}](#{prefix}n{index})]{{#{prefix}r{index} .note}}"
     out: list[str] = []
-    if heading:
-        out.append(f"# {section.head['title']} {{#{prefix}top}}")
     joined = False  # a formula and the text after it stay in the paragraph before them
     after_formula = False
     page = ""  # a page mark that stands alone goes to the start of the next paragraph, or it would make an empty line
@@ -153,9 +158,14 @@ def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[st
         joined = block.kind in ("prose", "formula") and not {"center", "right"} & set(block.classes)
     if page:
         out.append(page)
+    out = [scripts.mark("\n\n".join(out), book.script)]
+    if book.script:
+        out = [f":::::: {{.body .{book.script}{scripts.SCRIPTS[book.script].attributes}}}", *out, "::::::"]
+    if heading:
+        out.insert(0, f"# {scripts.mark(section.head['title'])} {{#{prefix}top}}")
     if here:
         items = [f"{i}.  []{{#{prefix}n{i}}}{n[book.frame]} [↩](#{prefix}r{i}){{.back}}" for i, n in enumerate(here, 1)]
-        out.append(f"::: notes\n**{WORDS[book.frame]['notes']}**\n\n" + "\n".join(items) + "\n:::")
+        out.append(f"::: {{.notes lang={book.frame}}}\n**{WORDS[book.frame]['notes']}**\n\n" + scripts.mark("\n".join(items)) + "\n:::")
     return section.head["title"], "\n\n".join(out) + "\n"
 
 
@@ -177,7 +187,7 @@ def about(book: Book) -> str:
         lines += [f"**{w['misprints']}**", w["misprints_intro"]]
         lines += [f"{w['page']} {s['page']}. {w['printed']}: {s['printed']}. {w['correct']}: {s['correct']}." for s in slips]
     lines.append(f"{w['report']} <{SITE}/issues>")
-    return f"# {w['about']} {{#about}}\n\n::: imprint\n" + "\n\n".join(lines) + "\n:::\n"
+    return f"# {w['about']} {{#about}}\n\n::: {{.imprint lang={book.frame}}}\n" + scripts.mark("\n\n".join(lines)) + "\n:::\n"
 
 
 def label(book: Book) -> str:
@@ -186,7 +196,7 @@ def label(book: Book) -> str:
 
 def whole(book: Book) -> str:
     """The Markdown of a book: the label, all sections, and the page about the text."""
-    parts = [f"::: state\n{label(book)}\n:::\n"]
+    parts = [f"::: {{.state lang={book.frame}}}\n{label(book)}\n:::\n"]
     for path in sections(book.folder, book.part):
         number = path.name.split("-")[0]
         text = section_text(book, path, f"s{number}-", heading=True)[1]
@@ -201,7 +211,7 @@ def whole(book: Book) -> str:
 def run(*command: object, cwd: Path | None = None, text: str = "") -> str:
     """Start a tool. An error stops the build, and so does a warning of pandoc."""
     done = subprocess.run([str(c) for c in command], input=text, capture_output=True, text=True, cwd=cwd, check=False)  # noqa: S603
-    if done.returncode or (str(command[0]).endswith("pandoc") and done.stderr.strip()):
+    if done.returncode or (str(command[0]).endswith("pandoc") and TRANSLATIONS.sub("", done.stderr).strip()):
         raise BuildError(f"{command[0]}: {(done.stderr or done.stdout).strip()[-2000:]}")
     return done.stdout + done.stderr
 
@@ -213,7 +223,7 @@ def pandoc(book: Book, to: str, text: str, *more: object, prefix: str = "") -> s
 
 
 def tex(text: str) -> str:
-    return re.sub(r"([&%#_{}])", r"\\\1", text)
+    return scripts.mark_latex(re.sub(r"([&%#_{}])", r"\\\1", text))
 
 
 def kind(book: Book) -> str:
@@ -229,7 +239,14 @@ def make_pdf(book: Book, out: Path, version: str) -> Path:
     for name in ("classics.sty", "LibertinusSerif-SemiboldItalic.otf"):
         shutil.copy(DATA / name, folder)
     words = WORDS[book.frame]
+    content = whole(book)
+    need = scripts.used(content + book.title + book.work["title"]["orig"] + "".join(book.people))
+    for font in scripts.font_files(need):
+        if not font.exists():
+            raise BuildError(f"{book.name}.pdf: no font {font}. Run scripts/install-tools.sh noto_serif_tc")
+        shutil.copy(font, folder)
     fields = {
+        "fonts": scripts.load(need),
         "title": tex(book.title),
         "author": tex(", ".join(book.people)),
         "subtitle": tex(book.work["title"]["orig"]) if book.part != "orig" else "",
@@ -240,7 +257,7 @@ def make_pdf(book: Book, out: Path, version: str) -> Path:
         "babel": BABEL.get(book.record["lang"][0] if book.part == "orig" else book.part, "english"),
     }
     more = [x for key, value in fields.items() if value for x in ("-V", f"{key}={value}")]
-    body = pandoc(book, "latex", whole(book), "--template", DATA / "book.tex", "--top-level-division=chapter", *more)
+    body = pandoc(book, "latex", content, "--template", DATA / "book.tex", "--top-level-division=chapter", *more)
     source = folder / f"{book.name}.tex"
     source.write_text(body, encoding="utf-8")
     log = run("tectonic", "--keep-logs", "--chatter", "minimal", source.name, cwd=folder)

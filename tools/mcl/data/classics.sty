@@ -33,12 +33,13 @@
 \RequirePackage{enumitem}
 \setlist{topsep=4pt,parsep=1pt}
 \RequirePackage{marginnote}
-\renewcommand*{\marginfont}{\normalfont\footnotesize\color{soft}}
-% ---- the marks of the text
-\newcommand\classicspage[1]{\ifmmode\else\leavevmode\textcolor{soft}{\textbar}\marginnote{#1}\fi}
-\newcommand\classicsdoubt[1]{#1\textsuperscript{\textcolor{accent}{?}}}
-\newcommand\classicssupplied[1]{⟨#1⟩}
-\newcommand\classicsnote[1]{\textsuperscript{\textcolor{accent}{\normalfont[#1]}}}
+\renewcommand*{\marginfont}{\classicsrightfalse\normalfont\footnotesize\color{soft}}
+\newif\ifclassicsright % true in a text that runs from right to left
+% ---- the marks of the text. In a line from right to left, a mark with a colour stands in \classicsleft, or the colour ends at the wrong side
+\newcommand\classicspage[1]{\ifmmode\else\leavevmode\classicsleft{\textcolor{soft}{\textbar}\marginnote{\classicsrightfalse#1}}\fi}
+\newcommand\classicsdoubt[1]{#1\textsuperscript{\classicsleft{\textcolor{accent}{?}}}}
+\newcommand\classicssupplied[1]{{\rmfamily\ifclassicsright⟩\else⟨\fi}#1{\rmfamily\ifclassicsright⟨\else⟩\fi}}
+\newcommand\classicsnote[1]{\textsuperscript{\classicsleft{\textcolor{accent}{\normalfont[#1]}}}}
 \newenvironment{classicscomm}{\begin{quote}\small}{\end{quote}}
 \newenvironment{classicscentered}{\begin{center}}{\end{center}}
 \newenvironment{classicsstate}{\par\medskip\noindent\begin{minipage}{\linewidth}\small\color{accent}\setlength{\parindent}{0pt}}{\end{minipage}\par\medskip}
@@ -46,6 +47,28 @@
 \newenvironment{classicsimprint}{\small\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}}{\par}
 \RequirePackage{tikz}
 \usetikzlibrary{babel, svg.path}
+% ---- other writing systems. The builder loads the font \arabfont, \devafont, \hanifont or \abbrfont when a book needs it
+\TeXXeTstate=1
+\newcommand\classicsleft[1]{\ifclassicsright\beginL#1\endL\else#1\fi}
+% Where a line of Chinese can break. Tectonic has no data for \XeTeXlinebreaklocale.
+% Class 1 has the characters, class 2 the opening marks and class 3 the closing marks.
+\input{load-unicode-xetex-classes}
+\newcommand\classicshanglue{\hskip0pt plus .1em minus .02em\relax}
+\XeTeXinterchartoks 1 1={\classicshanglue}
+\XeTeXinterchartoks 1 2={\classicshanglue}
+\XeTeXinterchartoks 3 1={\classicshanglue}
+\XeTeXinterchartoks 3 2={\classicshanglue}
+\newcommand\classicshanbreak{\XeTeXinterchartokenstate=1\relax}
+\DeclareRobustCommand\classicsarab[1]{\leavevmode{\arabfont\beginR#1\endR}}
+\DeclareRobustCommand\classicsdeva[1]{{\devafont#1}}
+\DeclareRobustCommand\classicshani[1]{{\hanifont\classicshanbreak#1}}
+\DeclareRobustCommand\classicsabbr[1]{{\abbrfont#1}}
+% A paragraph of an Arabic text starts on the right, and its last line ends on the left. TeX closes \beginR at the end.
+\AddToHook{para/begin}{\ifclassicsright\beginR\fi}
+\newenvironment{classicsbody}[1]{\par\csname#1font\endcsname\csname classicsbody#1\endcsname}{\par}
+\newcommand\classicsbodyarab{\classicsrighttrue\linespread{1.25}\selectfont}
+\newcommand\classicsbodydeva{\linespread{1.25}\selectfont}
+\newcommand\classicsbodyhani{\classicshanbreak\linespread{1.3}\selectfont\setlength{\parindent}{2em}}
 % ---- headings
 \setcounter{secnumdepth}{-2}
 \setcounter{tocdepth}{1}
@@ -64,3 +87,4 @@
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}}
 \RequirePackage[hidelinks,bookmarksnumbered=false]{hyperref}
 \urlstyle{same}
+\pdfstringdefDisableCommands{\let\classicsarab\@firstofone\let\classicsdeva\@firstofone\let\classicshani\@firstofone\let\classicsabbr\@firstofone}

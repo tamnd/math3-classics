@@ -6,6 +6,8 @@ import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+from mcl.scripts import mark_latex
+
 SPACE = "{http://www.w3.org/2000/svg}"
 LINE = {"stroke-width", "stroke-dasharray", "fill", "stroke"}
 ELEMENTS = {
@@ -84,7 +86,7 @@ def options(item: ET.Element) -> str:
 
 
 def escape(text: str) -> str:
-    return re.sub(r"([&%#_{}$])", r"\\\1", text)
+    return mark_latex(re.sub(r"([&%#_{}$])", r"\\\1", text))
 
 
 def latex(path: Path) -> str:

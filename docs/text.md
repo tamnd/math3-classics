@@ -75,6 +75,20 @@ The file is SVG with few parts, because a web page, an EPUB and LaTeX must all s
 | `[word]{.supplied}` | The word is not in the source. The editor or we added it |
 | `[word]{lang=lat}` | A word in a different language |
 
+## Other writing systems
+
+Write Arabic, Sanskrit, Chinese and the letters of old abbreviations as they are, in all languages and in the notes. You need no mark for them. The builder finds these words and gives them a font, the language and the direction. An original in Arabic runs from right to left, and its notes do not.
+
+| Script | Font |
+| --- | --- |
+| Latin, Greek, Cyrillic, Hebrew | Libertinus |
+| Arabic | Amiri |
+| Devanagari | Shobhika |
+| Chinese | Noto Serif CJK TC |
+| Letters of abbreviations, for example ꝑ and ꝓ | Junicode |
+
+A letter without a font stops the build. Then add a font to `tools/mcl/scripts.py`.
+
 ## Rules for the original
 
 - Keep the spelling, the signs and the misprints of the source. Put each misprint into `errata.yaml` with the block, the printed form, the correct form and the reason.

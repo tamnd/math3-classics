@@ -22,3 +22,6 @@ th,td{padding:.2em .6em;border-bottom:1px solid #ccc}
 
 figure { margin: 1em 0; text-align: center; }
 figure svg { max-width: 100%; height: auto; }
+[dir="rtl"] { text-align: right; }
+.arab { font-size: 1.15em; line-height: 1.8; }
+.arab .arab, h1 .arab { font-size: 1em; }
