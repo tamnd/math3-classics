@@ -7,7 +7,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from mcl import book, catalogue, docs, export, gate, lists, text
+from mcl import book, catalogue, docs, export, gate, lists, plant, text
 
 
 def report(name: str, faults: list[str]) -> int:
@@ -77,6 +77,26 @@ def build_books(args: argparse.Namespace) -> int:
     return 0
 
 
+def plant_errors(args: argparse.Namespace) -> int:
+    folders = [f for f in text.works(args.root) if f.name == args.work]
+    if not folders:
+        return report("plant", [f"no text {args.work}"])
+    copy, key = plant.write(folders[0], args.part, args.count, args.seed, args.out)
+    made = len(text.load_yaml(key)["errors"])
+    print(f"{made} errors in {copy}. The key is {key}")
+    return report("plant", [f"only {made} of {args.count} errors have a place"] if made < args.count else [])
+
+
+def score_report(args: argparse.Namespace) -> int:
+    result = plant.score(args.out / "copy", args.out / "key" / "key.yaml", args.report)
+    for error in result["missed"]:
+        print(f"missed: {error['at']}, {error['kind']}: {error['was']!r} became {error['now']!r}")
+    for kind, (found, planted) in sorted(result["kinds"].items()):
+        print(f"{kind}: {found} of {planted}")
+    print(f"found {result['found']} of {result['planted']} planted errors, and {len(result['other'])} other places")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="mcl", description="The tools of Math 3.0 Classics.")
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="the folder of the repository")
@@ -111,6 +131,18 @@ def main(argv: list[str] | None = None) -> int:
     command.add_argument("--version", default="draft", help="the version that is printed in the books")
     command.add_argument("--formats", default=",".join(book.FORMATS), help="some of web, epub and pdf, with commas between them")
     command.set_defaults(run=build_books)
+
+    command = commands.add_parser("plant", help="write a copy of a text with known errors, to test a reader")
+    command.add_argument("work")
+    command.add_argument("--part", choices=text.PARTS, default="orig")
+    command.add_argument("--count", type=int, default=20, help="how many errors")
+    command.add_argument("--seed", type=int, default=1, help="the same number gives the same errors")
+    command.add_argument("--out", type=Path, default=Path("build/plant"), help="the folder for the copy and the key")
+    command.set_defaults(run=plant_errors)
+    command = commands.add_parser("score", help="count the planted errors that are in the report of a reader")
+    command.add_argument("report", type=Path, help="a YAML list with `at` and `text`")
+    command.add_argument("--out", type=Path, default=Path("build/plant"), help="the folder of mcl plant")
+    command.set_defaults(run=score_report)
 
     args = parser.parse_args(argv)
     return args.run(args)
