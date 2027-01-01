@@ -12,11 +12,13 @@
   name: C. K. Ogden
   born: 1889
   died: 1957
+  wikidata: Q503276
 
 - id: c-p-ramanujam
   name: C. P. Ramanujam
   born: 1938
   died: 1974
+  wikidata: Q5006756
 
 - id: c-s-seshadri
   name: C. S. Seshadri
@@ -31,6 +33,7 @@
   name: Cahit Arf
   born: 1910
   died: 1997
+  wikidata: Q664549
 
 - id: calcidius
   name: Calcidius
@@ -45,17 +48,20 @@
   name: Calyampudi Radhakrishna Rao
   born: 1920
   died: 2023
+  wikidata: Q711237
 
 - id: camille-jordan
   name: Camille Jordan
   born: 1838
   died: 1922
+  wikidata: Q310755
 
 - id: campanus-of-novara
   name: Campanus of Novara
   born: 1220
   died: 1296
   years: c. 1220 to 1296
+  wikidata: Q560868
 
 - id: candrasekhara-samanta
   name: Candrasekhara Samanta
@@ -71,31 +77,37 @@
 - id: carl-frank
   name: Carl Frank
   died: 1945
+  wikidata: Q92571821
 
 - id: carl-friedrich-gauss
   name: Carl Friedrich Gauss
   born: 1777
   died: 1855
+  wikidata: Q6722
 
 - id: carl-gustav-jacob-jacobi
   name: Carl Gustav Jacob Jacobi
   born: 1804
   died: 1851
+  wikidata: Q76564
 
 - id: carl-hierholzer
   name: Carl Hierholzer
   born: 1840
   died: 1871
+  wikidata: Q72985
 
 - id: carl-ludwig-siegel
   name: Carl Ludwig Siegel
   born: 1896
   died: 1981
+  wikidata: Q61721
 
 - id: carl-runge
   name: Carl Runge
   born: 1856
   died: 1927
+  wikidata: Q57564
 
 - id: carl-schoch
   name: Carl Schoch
@@ -104,16 +116,19 @@
 - id: carl-thulin
   name: Carl Thulin
   died: 1921
+  wikidata: Q18603019
 
 - id: carlos-de-siguenza-y-gongora
   name: Carlos de Sigüenza y Góngora
   born: 1645
   died: 1700
+  wikidata: Q2734753
 
 - id: caroline-furness-jayne
   name: Caroline Furness Jayne
   born: 1873
   died: 1909
+  wikidata: Q5045075
 
 - id: carroll-visvanatha-pillai
   name: Carroll Visvanatha Pillai
@@ -124,16 +139,19 @@
   name: Caspar Wessel
   born: 1745
   died: 1818
+  wikidata: Q372017
 
 - id: catharine-esther-beecher
   name: Catharine Esther Beecher
   born: 1800
   died: 1878
+  wikidata: Q462169
 
 - id: cesare-burali-forti
   name: Cesare Burali-Forti
   born: 1861
   died: 1931
+  wikidata: Q779798
 
 - id: chaim-goodman-strauss
   name: Chaim Goodman-Strauss
@@ -148,16 +166,19 @@
   name: Charles-Ange Laisant
   born: 1841
   died: 1920
+  wikidata: Q25318
 
 - id: charles-babbage
   name: Charles Babbage
   born: 1791
   died: 1871
+  wikidata: Q46633
 
 - id: charles-chidume
   name: Charles Chidume
   born: 1947
   died: 2021
+  wikidata: Q12888834
 
 - id: charles-etienne-brasseur-de-bourbourg
   name: Charles-Étienne Brasseur de Bourbourg
@@ -173,41 +194,49 @@
   name: Charles Hermite
   born: 1822
   died: 1901
+  wikidata: Q168401
 
 - id: charles-hutton
   name: Charles Hutton
   born: 1737
   died: 1823
+  wikidata: Q726736
 
 - id: charles-jean-de-la-vallee-poussin
   name: Charles-Jean de la Vallée Poussin
   born: 1866
   died: 1962
+  wikidata: Q982518
 
 - id: charles-matthew-whish
   name: Charles Matthew Whish
   died: 1833
+  wikidata: Q5006697
 
 - id: charles-sanders-peirce
   name: Charles Sanders Peirce
   born: 1839
   died: 1914
+  wikidata: Q187520
 
 - id: charlotte-angas-scott
   name: Charlotte Angas Scott
   born: 1858
   died: 1931
+  wikidata: Q452086
 
 - id: chen-houyao
   name: Chen Houyao
   born: 1648
   died: 1722
+  wikidata: Q15919171
 
 - id: chen-jingrun
   name: Chen Jingrun
   native: 陈景润
   born: 1933
   died: 1996
+  wikidata: Q715284
 
 - id: chen-jixin
   name: Chen Jixin
@@ -218,11 +247,13 @@
   native: 楊振寧
   born: 1922
   died: 2025
+  wikidata: Q181369
 
 - id: cheng-dawei
   name: Cheng Dawei
   born: 1533
   died: 1606
+  wikidata: Q5363752
 
 - id: chiba-momoto
   name: Chiba Momoto
@@ -232,6 +263,7 @@
   name: Chiba Tanehide
   born: 1775
   died: 1849
+  wikidata: Q56349729
 
 - id: chiba-tose
   name: Chiba Tose
@@ -240,63 +272,75 @@
   name: Choe Seok-jeong
   born: 1646
   died: 1715
+  wikidata: Q12619596
 
 - id: christiaan-huygens
   name: Christiaan Huygens
   born: 1629
   died: 1695
+  wikidata: Q39599
 
 - id: christian-goldbach
   name: Christian Goldbach
   born: 1690
   died: 1764
+  wikidata: Q207325
 
 - id: christian-of-prachatice
   name: Christian of Prachatice
   born: 1360
   died: 1439
   years: c. 1360 to 1439
+  wikidata: Q326797
 
 - id: christian-wiener
   name: Christian Wiener
   died: 1896
+  wikidata: Q91065
 
 - id: christian-wolff
   name: Christian Wolff
   born: 1679
   died: 1754
+  wikidata: Q76510
 
 - id: christine-ladd-franklin
   name: Christine Ladd-Franklin
   born: 1847
   died: 1930
+  wikidata: Q441382
 
 - id: christoff-rudolff
   name: Christoff Rudolff
   born: 1500
   died: 1542
   years: c. 1500 to before 1543
+  wikidata: Q27337
 
 - id: christoph-clavius
   name: Christoph Clavius
   born: 1538
   died: 1612
+  wikidata: Q76728
 
 - id: chrysippus
   name: Chrysippus
   born: -279
   died: -206
   years: c. 279 to 206 BCE
+  wikidata: Q211411
 
 - id: claude-chevalley
   name: Claude Chevalley
   born: 1909
   died: 1984
+  wikidata: Q634850
 
 - id: claude-e-shannon
   name: Claude E. Shannon
   born: 1916
   died: 2001
+  wikidata: Q92760
 
 - id: claude-gaspard-bachet-de-meziriac
   name: Claude-Gaspard Bachet de Méziriac
@@ -307,12 +351,14 @@
   name: Claude-Louis Navier
   born: 1785
   died: 1836
+  wikidata: Q313512
 
 - id: claudius-ptolemy
   name: Claudius Ptolemy
   born: 100
   died: 170
   years: c. 100 to 170 CE
+  wikidata: Q34943
 
 - id: cleomedes
   name: Cleomedes
@@ -325,11 +371,13 @@
   name: Colin Maclaurin
   born: 1698
   died: 1746
+  wikidata: Q8755
 
 - id: constantin-caratheodory
   name: Constantin Carathéodory
   born: 1873
   died: 1950
+  wikidata: Q65332
 
 - id: constantin-winterberg
   name: Constantin Winterberg
@@ -338,16 +386,19 @@
   name: Cornelius Lanczos
   born: 1893
   died: 1974
+  wikidata: Q1068631
 
 - id: corrado-segre
   name: Corrado Segre
   born: 1863
   died: 1924
+  wikidata: Q1135252
 
 - id: cosimo-bartoli
   name: Cosimo Bartoli
   born: 1503
   died: 1572
+  wikidata: Q1136048
 
 - id: craig-s-kaplan
   name: Craig S. Kaplan

@@ -9,15 +9,18 @@
   born: 245
   died: 325
   years: c. 245 to 325 CE
+  wikidata: Q310916
 
 - id: ibn-al-banna-al-marrakushi
   name: Ibn al-Banna' al-Marrakushi
   born: 1256
   died: 1321
+  wikidata: Q293608
 
 - id: ibn-al-yasamin
   name: Ibn al-Yasamin
   died: 1204
+  wikidata: Q5984322
 
 - id: ibn-badr
   name: Ibn Badr
@@ -44,6 +47,7 @@
   name: Ibrahim ibn Sinan
   born: 908
   died: 946
+  wikidata: Q2975510
 
 - id: ikhwan-al-safa
   name: Ikhwan al-Safa'
@@ -52,6 +56,7 @@
 - id: imamura-tomoaki
   name: Imamura Tomoaki
   died: 1668
+  wikidata: Q6538413
 
 - id: immanuel-bonfils-of-tarascon
   name: Immanuel Bonfils of Tarascon
@@ -63,21 +68,25 @@
 - id: ingrid-daubechies
   name: Ingrid Daubechies
   born: 1954
+  wikidata: Q275604
 
 - id: irene-a-stegun
   name: Irene A. Stegun
   born: 1919
   died: 2008
+  wikidata: Q274848
 
 - id: irenee-jules-bienayme
   name: Irénée-Jules Bienaymé
   born: 1796
   died: 1878
+  wikidata: Q738295
 
 - id: isaac-barrow
   name: Isaac Barrow
   born: 1630
   died: 1677
+  wikidata: Q207718
 
 - id: isaac-ben-sid
   name: Isaac ben Sid
@@ -87,6 +96,7 @@
   born: 1350
   died: 1430
   years: c. 1350 to c. 1430
+  wikidata: Q25492636
 
 - id: isaac-israeli-of-toledo
   name: Isaac Israeli of Toledo
@@ -96,16 +106,19 @@
   name: Isaac Newton
   born: 1642
   died: 1727
+  wikidata: Q935
 
 - id: isaac-todhunter
   name: Isaac Todhunter
   born: 1820
   died: 1884
+  wikidata: Q1398945
 
 - id: isadore-singer
   name: Isadore Singer
   born: 1924
   died: 2021
+  wikidata: Q353407
 
 - id: isawi-zahran
   name: '''Isawi Zahran'
@@ -121,32 +134,38 @@
   name: Ismaël Boulliau
   born: 1605
   died: 1694
+  wikidata: Q711273
 
 - id: isomura-yoshinori
   name: Isomura Yoshinori
   died: 1710
+  wikidata: Q6538408
 
 - id: israel-gelfand
   name: Israel Gelfand
   native: Израиль Гельфанд
   born: 1913
   died: 2009
+  wikidata: Q315414
 
 - id: issai-schur
   name: Issai Schur
   born: 1875
   died: 1941
+  wikidata: Q72599
 
 - id: ito-kiyosi
   name: Itō Kiyosi
   native: 伊藤清
   born: 1915
   died: 2008
+  wikidata: Q455616
 
 - id: ivar-fredholm
   name: Ivar Fredholm
   born: 1866
   died: 1927
+  wikidata: Q453594
 
 - id: iwai-shigeto
   name: Iwai Shigeto

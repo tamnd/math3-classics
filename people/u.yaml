@@ -4,6 +4,7 @@
   name: Uchida Itsumi
   born: 1805
   died: 1882
+  wikidata: Q6538425
 
 - id: uchida-kyumei
   name: Uchida Kyumei
@@ -21,16 +22,19 @@
   name: Ulisse Dini
   born: 1845
   died: 1918
+  wikidata: Q707148
 
 - id: ulrich-wagner
   name: Ulrich Wagner
   died: 1490
   years: d. 1489 or 1490
+  wikidata: Q2476881
 
 - id: ulugh-beg
   name: Ulugh Beg
   born: 1394
   died: 1449
+  wikidata: Q486088
 
 - id: umar-al-khayyam
   name: '''Umar al-Khayyam'
@@ -45,3 +49,4 @@
   name: Urbain Le Verrier
   born: 1811
   died: 1877
+  wikidata: Q104154

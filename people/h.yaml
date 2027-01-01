@@ -7,6 +7,7 @@
 - id: h-f-baker
   name: H. F. Baker
   died: 1956
+  wikidata: Q1389320
 
 - id: h-h-dhruva
   name: H. H. Dhruva
@@ -55,38 +56,48 @@
   name: Hans Hahn
   born: 1879
   died: 1934
+  wikidata: Q84552
 
 - id: hans-lewy
   name: Hans Lewy
   born: 1904
   died: 1988
+  wikidata: Q68505
 
 - id: hans-schack-schackenburg
   name: Hans Schack-Schackenburg
+  born: 1852
+  died: 1905
+  wikidata: Q49266526
 
 - id: hans-von-arnim
   name: Hans von Arnim
   died: 1931
+  wikidata: Q100896
 
 - id: harald-bohr
   name: Harald Bohr
   born: 1887
   died: 1951
+  wikidata: Q310009
 
 - id: harish-chandra
   name: Harish-Chandra
   born: 1923
   died: 1983
+  wikidata: Q1585395
 
 - id: harold-hotelling
   name: Harold Hotelling
   born: 1895
   died: 1973
+  wikidata: Q711742
 
 - id: hasegawa-hiroshi
   name: Hasegawa Hiroshi
   born: 1782
   died: 1838
+  wikidata: Q6538444
 
 - id: hasegawa-hiroshi-the-younger
   name: Hasegawa Hiroshi the younger
@@ -97,10 +108,12 @@
   name: Hassler Whitney
   born: 1907
   died: 1989
+  wikidata: Q742072
 
 - id: haukr-erlendsson
   name: Haukr Erlendsson
   died: 1334
+  wikidata: Q1589313
 
 - id: hayyim-selig-slonimski
   name: Ḥayyim Selig Slonimski
@@ -110,6 +123,7 @@
 - id: he-guozong
   name: He Guozong
   died: 1766
+  wikidata: Q16921247
 
 - id: he-he
   name: He He
@@ -118,21 +132,25 @@
   name: Heinrich Behmann
   born: 1891
   died: 1970
+  wikidata: Q78092
 
 - id: heinrich-hertz
   name: Heinrich Hertz
   born: 1857
   died: 1894
+  wikidata: Q41257
 
 - id: heinrich-liebmann
   name: Heinrich Liebmann
   born: 1874
   died: 1939
+  wikidata: Q104487
 
 - id: heinrich-menge
   name: Heinrich Menge
   died: 1956
-  years: d. before 1957
+  years: b. 1838, d. before 1957
+  wikidata: Q15906761
 
 - id: heinrich-schreyber-called-grammateus
   name: Heinrich Schreyber, called Grammateus
@@ -144,21 +162,25 @@
   name: Heinrich Weber
   born: 1842
   died: 1913
+  wikidata: Q77512
 
 - id: heinz-hopf
   name: Heinz Hopf
   born: 1894
   died: 1971
+  wikidata: Q78448
 
 - id: helge-von-koch
   name: Helge von Koch
   born: 1870
   died: 1924
+  wikidata: Q313872
 
 - id: helmut-hasse
   name: Helmut Hasse
   born: 1898
   died: 1979
+  wikidata: Q61768
 
 - id: hemacandra
   name: Hemacandra
@@ -170,22 +192,26 @@
   born: 1830
   died: 1864
   years: c. 1830 to 1864
+  wikidata: Q5713051
 
 - id: hendrik-kern
   name: Hendrik Kern
   born: 1833
   died: 1917
+  wikidata: Q571426
 
 - id: hendrik-van-heuraet
   name: Hendrik van Heuraet
   born: 1634
   died: 1660
   years: 1634 to c. 1660
+  wikidata: Q2564575
 
 - id: henri-cartan
   name: Henri Cartan
   born: 1904
   died: 2008
+  wikidata: Q164405
 
 - id: henri-hogbe-nlend
   name: Henri Hogbe-Nlend
@@ -195,20 +221,24 @@
   name: Henri Lebesgue
   born: 1875
   died: 1941
+  wikidata: Q206005
 
 - id: henri-poincare
   name: Henri Poincaré
   born: 1854
   died: 1912
+  wikidata: Q81082
 
 - id: henry-billingsley
   name: Henry Billingsley
   died: 1606
+  wikidata: Q12729940
 
 - id: henry-briggs
   name: Henry Briggs
   born: 1561
   died: 1630
+  wikidata: Q335086
 
 - id: henry-e-dudeney
   name: Henry E. Dudeney
@@ -219,66 +249,80 @@
   name: Henry John Stephen Smith
   born: 1826
   died: 1883
+  wikidata: Q742431
 
 - id: henry-s-macran
   name: Henry S. Macran
   died: 1937
+  wikidata: Q59630890
 
 - id: henry-sinclair-hall
   name: Henry Sinclair Hall
   born: 1848
   died: 1934
+  wikidata: Q64778574
 
 - id: henry-thomas-colebrooke
   name: Henry Thomas Colebrooke
   born: 1765
   died: 1837
+  wikidata: Q237271
 
 - id: henry-thuillier
   name: Henry Thuillier
   born: 1813
   died: 1906
+  wikidata: Q18528730
 
 - id: herbert-hunger
   name: Herbert Hunger
   died: 2000
+  wikidata: Q94733
 
 - id: herbert-robbins
   name: Herbert Robbins
   born: 1915
   died: 2001
+  wikidata: Q951395
 
 - id: hermann-amandus-schwarz
   name: Hermann Amandus Schwarz
   born: 1843
   died: 1921
+  wikidata: Q61223
 
 - id: hermann-diels
   name: Hermann Diels
   died: 1922
+  wikidata: Q61889
 
 - id: hermann-grassmann
   name: Hermann Grassmann
   born: 1809
   died: 1877
+  wikidata: Q77219
 
 - id: hermann-minkowski
   name: Hermann Minkowski
   born: 1864
   died: 1909
+  wikidata: Q57246
 
 - id: hermann-schone
   name: Hermann Schöne
   died: 1941
+  wikidata: Q1612716
 
 - id: hermann-schubert
   name: Hermann Schubert
   born: 1848
   died: 1911
+  wikidata: Q68670
 
 - id: hermann-usener
   name: Hermann Usener
   died: 1905
+  wikidata: Q63078
 
 - id: hermann-v-hilprecht
   name: Hermann V. Hilprecht
@@ -288,11 +332,13 @@
   name: Hermann von Helmholtz
   born: 1821
   died: 1894
+  wikidata: Q60024
 
 - id: hermann-weyl
   name: Hermann Weyl
   born: 1885
   died: 1955
+  wikidata: Q71029
 
 - id: hermann-ziegler
   name: Hermann Ziegler
@@ -307,12 +353,14 @@
   name: Hilary Putnam
   born: 1926
   died: 2016
+  wikidata: Q221697
 
 - id: hipparchus-of-nicaea
   name: Hipparchus of Nicaea
   born: -190
   died: -120
   years: c. 190 to 120 BCE
+  wikidata: Q159905
 
 - id: hippocrates-of-chios
   name: Hippocrates of Chios
@@ -326,6 +374,7 @@
   name: Hironaka Heisuke
   native: 広中平祐
   born: 1931
+  wikidata: Q183373
 
 - id: hoang-phong-du
   name: Hoàng Phong Dụ
@@ -335,11 +384,13 @@
   name: Hoàng Tụy
   born: 1927
   died: 2019
+  wikidata: Q3141673
 
 - id: hoang-xuan-han
   name: Hoàng Xuân Hãn
   born: 1908
   died: 1996
+  wikidata: Q4722490
 
 - id: hodoji-zen
   name: Hodoji Zen
@@ -350,6 +401,7 @@
   name: Hong Dae-yong
   born: 1731
   died: 1783
+  wikidata: Q5894051
 
 - id: hong-gil-ju
   name: Hong Gil-ju
@@ -360,11 +412,13 @@
   name: Hong Jeong-ha
   born: 1684
   years: 1684 to ?
+  wikidata: Q19941510
 
 - id: hong-wang
   name: Hong Wang
   native: 王虹
   born: 1991
+  wikidata: Q132968784
 
 - id: hori
   name: Hori
@@ -378,6 +432,7 @@
   born: 935
   died: 1000
   years: c. 935 to c. 1000
+  wikidata: Q170248
 
 - id: hu-minfu
   name: Hu Minfu
@@ -386,12 +441,14 @@
   name: Hua Hengfang
   born: 1833
   died: 1902
+  wikidata: Q10905903
 
 - id: hua-luogeng
   name: Hua Luogeng
   native: 華羅庚
   born: 1910
   died: 1985
+  wikidata: Q590111
 
 - id: huang-zongxian
   name: Huang Zongxian
@@ -405,6 +462,7 @@
   name: Hugo Steinhaus
   born: 1887
   died: 1972
+  wikidata: Q226072
 
 - id: huinh-tinh-paulus-cua
   name: Huình Tịnh Paulus Của
@@ -419,6 +477,7 @@
   name: Hüseyin Tevfik Pasha
   born: 1832
   died: 1901
+  wikidata: Q6099076
 
 - id: hyginus
   name: Hyginus
@@ -426,6 +485,7 @@
 - id: hypatia
   name: Hypatia
   died: 415
+  wikidata: Q11903
 
 - id: hypsicles-of-alexandria
   name: Hypsicles of Alexandria

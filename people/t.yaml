@@ -4,11 +4,13 @@
   name: T. Eric Peet
   born: 1882
   died: 1934
+  wikidata: Q2269194
 
 - id: t-ganapati-sastri
   name: T. Ganapati Sastri
   born: 1860
   died: 1926
+  wikidata: Q1378522
 
 - id: t-h-skopinski
   name: T. H. Skopinski
@@ -24,16 +26,19 @@
   name: Takebe Kataaki
   born: 1661
   died: 1716
+  wikidata: Q130923106
 
 - id: takebe-katahiro
   name: Takebe Katahiro
   born: 1664
   died: 1739
+  wikidata: Q662447
 
 - id: tan-sitong
   name: Tan Sitong
   born: 1865
   died: 1898
+  wikidata: Q1191225
 
 - id: tanaka-yoshizane
   name: Tanaka Yoshizane
@@ -45,6 +50,7 @@
   native: 谷山豊
   born: 1927
   died: 1958
+  wikidata: Q351405
 
 - id: taqi-al-din-ibn-maruf
   name: Taqi al-Din ibn Ma'ruf
@@ -55,16 +61,19 @@
   name: Teiji Takagi
   born: 1875
   died: 1960
+  wikidata: Q476959
 
 - id: terence-tao
   name: Terence Tao
   native: 陶哲軒
   born: 1975
+  wikidata: Q295981
 
 - id: thabit-ibn-qurra
   name: Thabit ibn Qurra
   born: 836
   died: 901
+  wikidata: Q250568
 
 - id: thakkura-pheru
   name: Thakkura Pheru
@@ -82,12 +91,14 @@
 - id: theodor-waitz
   name: Theodor Waitz
   died: 1864
+  wikidata: Q7781630
 
 - id: theodore-meliteniotes
   name: Theodore Meliteniotes
   born: 1320
   died: 1393
   years: c. 1320 to 1393
+  wikidata: Q3526471
 
 - id: theodoro-ramos
   name: Theodoro Ramos
@@ -111,12 +122,14 @@
   born: 1701
   died: 1761
   years: c. 1701 to 1761
+  wikidata: Q208452
 
 - id: thomas-bradwardine
   name: Thomas Bradwardine
   born: 1300
   died: 1349
   years: c. 1300 to 1349
+  wikidata: Q461116
 
 - id: thomas-f-bloom
   name: Thomas F. Bloom
@@ -126,11 +139,13 @@
   born: 1710
   died: 1790
   years: c. 1710 to 1790
+  wikidata: Q7789846
 
 - id: thomas-galloway
   name: Thomas Galloway
   born: 1796
   died: 1851
+  wikidata: Q7789909
 
 - id: thomas-hales
   name: Thomas Hales
@@ -141,6 +156,7 @@
   born: 1560
   died: 1621
   years: c. 1560 to 1621
+  wikidata: Q315402
 
 - id: thomas-hubert
   name: Thomas Hubert
@@ -149,30 +165,36 @@
   name: Thomas Joannes Stieltjes
   born: 1856
   died: 1894
+  wikidata: Q510916
 
 - id: thomas-l-heath
   name: Thomas L. Heath
   died: 1940
+  wikidata: Q925037
 
 - id: thomas-leybourn
   name: Thomas Leybourn
   born: 1770
   died: 1840
+  wikidata: Q18593538
 
 - id: thomas-penyngton-kirkman
   name: Thomas Penyngton Kirkman
   born: 1806
   died: 1895
+  wikidata: Q943561
 
 - id: thoralf-skolem
   name: Thoralf Skolem
   born: 1887
   died: 1963
+  wikidata: Q548080
 
 - id: thorvald-nicolai-thiele
   name: Thorvald Nicolai Thiele
   born: 1838
   died: 1910
+  wikidata: Q1242983
 
 - id: tikaram-dhananjaya
   name: Tikaram Dhananjaya
@@ -181,10 +203,12 @@
   name: Tobias Dantzig
   born: 1884
   died: 1956
+  wikidata: Q3290663
 
 - id: toby-gee
   name: Toby Gee
   born: 1980
+  wikidata: Q57422447
 
 - id: todaramala
   name: Todaramala
@@ -200,11 +224,13 @@
   name: Traian Lalescu
   born: 1882
   died: 1929
+  wikidata: Q3290853
 
 - id: tran-trong-kim
   name: Trần Trọng Kim
   born: 1883
   died: 1953
+  wikidata: Q665382
 
 - id: trinh-hoang-trieu
   name: Trịnh Hoàng Triều
@@ -218,6 +244,7 @@
   name: Tullio Levi-Civita
   born: 1873
   died: 1941
+  wikidata: Q353438
 
 - id: tupaia-of-raiatea
   name: Tupaia of Raiatea

@@ -23,6 +23,7 @@
 - id: b-p-grenfell
   name: B. P. Grenfell
   died: 1926
+  wikidata: Q822668
 
 - id: babuaji-misra
   name: Babuaji Misra
@@ -48,11 +49,13 @@
   name: Baldassarre Boncompagni
   born: 1821
   died: 1894
+  wikidata: Q680832
 
 - id: bapudeva-sastri
   name: Bapudeva Sastri
   born: 1821
   died: 1890
+  wikidata: Q4857748
 
 - id: barbara-j-williams
   name: Barbara J. Williams
@@ -67,10 +70,12 @@
   born: 1290
   died: 1348
   years: c. 1290 to 1348
+  wikidata: Q384263
 
 - id: battiscombe-gunn
   name: Battiscombe Gunn
   died: 1950
+  wikidata: Q2891759
 
 - id: baudhayana
   name: Baudhayana
@@ -80,6 +85,7 @@
   born: 673
   died: 735
   years: c. 673 to 735
+  wikidata: Q154938
 
 - id: bei-lin
   name: Bei Lin
@@ -88,36 +94,43 @@
 - id: ben-green
   name: Ben Green
   born: 1977
+  wikidata: Q792628
 
 - id: benjamin-banneker
   name: Benjamin Banneker
   born: 1731
   died: 1806
+  wikidata: Q557600
 
 - id: benjamin-gompertz
   name: Benjamin Gompertz
   born: 1779
   died: 1865
+  wikidata: Q686232
 
 - id: benjamin-peirce
   name: Benjamin Peirce
   born: 1809
   died: 1880
+  wikidata: Q467611
 
 - id: benjamin-rush
   name: Benjamin Rush
   born: 1746
   died: 1813
+  wikidata: Q656478
 
 - id: benoit-mandelbrot
   name: Benoit Mandelbrot
   born: 1924
   died: 2010
+  wikidata: Q101740
 
 - id: bernard-bolzano
   name: Bernard Bolzano
   born: 1781
   died: 1848
+  wikidata: Q184735
 
 - id: bernard-o-koopman
   name: Bernard O. Koopman
@@ -128,11 +141,13 @@
   name: Bernhard Riemann
   born: 1826
   died: 1866
+  wikidata: Q42299
 
 - id: bertrand-russell
   name: Bertrand Russell
   born: 1872
   died: 1970
+  wikidata: Q33760
 
 - id: bhaskara-i
   name: Bhaskara I
@@ -142,11 +157,13 @@
   born: 1114
   died: 1185
   years: 1114 to c. 1185
+  wikidata: Q213385
 
 - id: bibhutibhushan-datta
   name: Bibhutibhushan Datta
   born: 1888
   died: 1958
+  wikidata: Q16887932
 
 - id: biswanath-banerjee
   name: Biswanath Banerjee
@@ -155,23 +172,27 @@
   name: Blaise Pascal
   born: 1623
   died: 1662
+  wikidata: Q1290
 
 - id: boethius
   name: Boethius
   born: 480
   died: 524
   years: c. 480 to 524 CE
+  wikidata: Q102851
 
 - id: bonaventura-cavalieri
   name: Bonaventura Cavalieri
   born: 1598
   died: 1647
+  wikidata: Q214544
 
 - id: brahmagupta
   name: Brahmagupta
   born: 598
   died: 665
   years: 598 to after 665
+  wikidata: Q202943
 
 - id: brahmamohan-mallik
   name: Brahmamohan Mallik
@@ -183,20 +204,24 @@
   name: Brook Taylor
   born: 1685
   died: 1731
+  wikidata: Q212085
 
 - id: bruno-de-finetti
   name: Bruno de Finetti
   born: 1906
   died: 1985
+  wikidata: Q728322
 
 - id: bryan-birch
   name: Bryan Birch
   born: 1931
+  wikidata: Q950911
 
 - id: buenaventura-suarez
   name: Buenaventura Suárez
   born: 1679
   died: 1750
+  wikidata: Q6398836
 
 - id: bui-huy-hue
   name: Bùi Huy Huệ
@@ -205,3 +230,4 @@
   name: Butrus al-Bustani
   born: 1819
   died: 1883
+  wikidata: Q710866

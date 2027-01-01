@@ -11,6 +11,7 @@
   name: G. H. Hardy
   born: 1877
   died: 1947
+  wikidata: Q184337
 
 - id: g-j-toomer
   name: G. J. Toomer
@@ -27,6 +28,7 @@
   name: G. R. Kaye
   born: 1866
   died: 1929
+  wikidata: Q15940857
 
 - id: g-van-vloten
   name: G. van Vloten
@@ -36,21 +38,25 @@
   name: Gábor Szegő
   born: 1895
   died: 1985
+  wikidata: Q215974
 
 - id: gabriel-cramer
   name: Gabriel Cramer
   born: 1704
   died: 1752
+  wikidata: Q122331
 
 - id: gabriel-lame
   name: Gabriel Lamé
   born: 1795
   died: 1870
+  wikidata: Q353442
 
 - id: galileo-galilei
   name: Galileo Galilei
   born: 1564
   died: 1642
+  wikidata: Q307
 
 - id: galust-ter-mkrtchean
   name: Galust Ter-Mkrtchean
@@ -64,16 +70,19 @@
   name: Ganesh Prasad
   born: 1876
   died: 1935
+  wikidata: Q5520849
 
 - id: garrett-birkhoff
   name: Garrett Birkhoff
   born: 1911
   died: 1996
+  wikidata: Q538846
 
 - id: garrick-mallery
   name: Garrick Mallery
   born: 1831
   died: 1894
+  wikidata: Q5523983
 
 - id: gary-urton
   name: Gary Urton
@@ -86,16 +95,19 @@
   name: Gaspard Monge
   born: 1746
   died: 1818
+  wikidata: Q206832
 
 - id: gaston-darboux
   name: Gaston Darboux
   born: 1842
   died: 1917
+  wikidata: Q164784
 
 - id: gaston-julia
   name: Gaston Julia
   born: 1893
   died: 1978
+  wikidata: Q323238
 
 - id: gaudentius
   name: Gaudentius
@@ -112,17 +124,20 @@
   name: Gemma Frisius
   born: 1508
   died: 1555
+  wikidata: Q455406
 
 - id: geoffrey-chaucer
   name: Geoffrey Chaucer
   born: 1343
   died: 1400
   years: c. 1343 to 1400
+  wikidata: Q5683
 
 - id: georg-cantor
   name: Georg Cantor
   born: 1845
   died: 1918
+  wikidata: Q76420
 
 - id: georg-frobenius
   name: Georg Frobenius
@@ -133,26 +148,31 @@
   name: Georg Joachim Rheticus
   born: 1514
   died: 1574
+  wikidata: Q93588
 
 - id: georg-von-peuerbach
   name: Georg von Peuerbach
   born: 1423
   died: 1461
+  wikidata: Q84289
 
 - id: george-b-dantzig
   name: George B. Dantzig
   born: 1914
   died: 2005
+  wikidata: Q337040
 
 - id: george-berkeley
   name: George Berkeley
   born: 1685
   died: 1753
+  wikidata: Q82049
 
 - id: george-boole
   name: George Boole
   born: 1815
   died: 1864
+  wikidata: Q134661
 
 - id: george-boxer
   name: George Boxer
@@ -165,57 +185,68 @@
   name: George Coedes
   born: 1886
   died: 1969
+  wikidata: Q663757
 
 - id: george-david-birkhoff
   name: George David Birkhoff
   born: 1884
   died: 1944
+  wikidata: Q327301
 
 - id: george-gabriel-stokes
   name: George Gabriel Stokes
   born: 1819
   died: 1903
+  wikidata: Q155907
 
 - id: george-green
   name: George Green
   born: 1793
   died: 1841
+  wikidata: Q323294
 
 - id: george-pachymeres
   name: George Pachymeres
   born: 1242
   died: 1310
   years: 1242 to c. 1310
+  wikidata: Q318365
 
 - id: george-polya
   name: George Pólya
   born: 1887
   died: 1985
+  wikidata: Q296259
 
 - id: george-ritso-jervis
   name: George Ritso Jervis
   born: 1794
   died: 1851
+  wikidata: Q63159395
 
 - id: george-salmon
   name: George Salmon
   born: 1819
   died: 1904
+  wikidata: Q983374
 
 - id: george-thibaut
   name: George Thibaut
   born: 1848
   died: 1914
+  wikidata: Q5545130
 
 - id: george-udny-yule
   name: George Udny Yule
   born: 1871
   died: 1951
+  wikidata: Q991476
 
 - id: george-william-hill
   name: George William Hill
   born: 1838
   died: 1914
+  wikidata: Q370136
 
 - id: georges-daressy
   name: Georges Daressy
@@ -225,20 +256,24 @@
   name: Georges de Rham
   born: 1903
   died: 1990
+  wikidata: Q116966
 
 - id: georges-gonthier
   name: Georges Gonthier
   born: 1962
+  wikidata: Q5546810
 
 - id: georges-henri-halphen
   name: Georges Henri Halphen
   born: 1844
   died: 1889
+  wikidata: Q476562
 
 - id: georges-louis-leclerc-de-buffon
   name: Georges-Louis Leclerc de Buffon
   born: 1707
   died: 1788
+  wikidata: Q229264
 
 - id: georgy-voronoi
   name: Georgy Voronoi
@@ -248,12 +283,14 @@
 - id: gerard-laumon
   name: Gérard Laumon
   born: 1952
+  wikidata: Q1482970
 
 - id: gerard-of-cremona
   name: Gerard of Cremona
   born: 1114
   died: 1187
   years: c. 1114 to 1187
+  wikidata: Q367240
 
 - id: gerardus-de-lisa
   name: Gerardus de Lisa
@@ -265,11 +302,13 @@
 - id: gerd-faltings
   name: Gerd Faltings
   born: 1954
+  wikidata: Q77137
 
 - id: gerhard-gentzen
   name: Gerhard Gentzen
   born: 1909
   died: 1945
+  wikidata: Q60502
 
 - id: ghulam-husain-jaunpuri
   name: Ghulam Husain Jaunpuri
@@ -280,30 +319,36 @@
   name: Giacomo Rho
   born: 1593
   died: 1638
+  wikidata: Q994515
 
 - id: gilberto-govi
   name: Gilberto Govi
   died: 1889
+  wikidata: Q3764232
 
 - id: gilles-personne-de-roberval
   name: Gilles Personne de Roberval
   born: 1602
   died: 1675
+  wikidata: Q382016
 
 - id: giovanni-ceva
   name: Giovanni Ceva
   born: 1647
   died: 1734
+  wikidata: Q451293
 
 - id: giovanni-girolamo-saccheri
   name: Giovanni Girolamo Saccheri
   born: 1667
   died: 1733
+  wikidata: Q289517
 
 - id: girard-desargues
   name: Girard Desargues
   born: 1591
   died: 1661
+  wikidata: Q152817
 
 - id: girolamo-cardano
   name: Girolamo Cardano
@@ -314,16 +359,19 @@
   name: Girolamo Mancini
   born: 1832
   died: 1924
+  wikidata: Q33008663
 
 - id: giulio-aleni
   name: Giulio Aleni
   born: 1582
   died: 1649
+  wikidata: Q2707504
 
 - id: giulio-ascoli
   name: Giulio Ascoli
   born: 1843
   died: 1896
+  wikidata: Q1456853
 
 - id: giulio-carlo-fagnano
   name: Giulio Carlo Fagnano
@@ -334,21 +382,25 @@
   name: Giuseppe Castiglione
   born: 1688
   died: 1766
+  wikidata: Q458671
 
 - id: giuseppe-peano
   name: Giuseppe Peano
   born: 1858
   died: 1932
+  wikidata: Q191029
 
 - id: giuseppe-veronese
   name: Giuseppe Veronese
   born: 1854
   died: 1917
+  wikidata: Q785984
 
 - id: giuseppe-vitali
   name: Giuseppe Vitali
   born: 1875
   died: 1932
+  wikidata: Q739969
 
 - id: gopal-pande
   name: Gopal Pande
@@ -364,34 +416,41 @@
   name: Gopinath Kaviraj
   born: 1887
   died: 1976
+  wikidata: Q3630297
 
 - id: gosta-mittag-leffler
   name: Gösta Mittag-Leffler
   born: 1846
   died: 1927
+  wikidata: Q357154
 
 - id: gottfried-bernhardy
   name: Gottfried Bernhardy
   died: 1875
+  wikidata: Q75982
 
 - id: gottfried-friedlein
   name: Gottfried Friedlein
   died: 1875
+  wikidata: Q19214063
 
 - id: gottfried-wilhelm-leibniz
   name: Gottfried Wilhelm Leibniz
   born: 1646
   died: 1716
+  wikidata: Q9047
 
 - id: gotthold-eisenstein
   name: Gotthold Eisenstein
   born: 1823
   died: 1852
+  wikidata: Q61047
 
 - id: gottlob-frege
   name: Gottlob Frege
   born: 1848
   died: 1925
+  wikidata: Q60028
 
 - id: govindasvamin
   name: Govindasvamin
@@ -401,46 +460,55 @@
   name: Grace Chisholm Young
   born: 1868
   died: 1944
+  wikidata: Q452074
 
 - id: grace-murray-hopper
   name: Grace Murray Hopper
   born: 1906
   died: 1992
+  wikidata: Q11641
 
 - id: gregoire-de-saint-vincent
   name: Grégoire de Saint-Vincent
   born: 1584
   died: 1667
+  wikidata: Q1394819
 
 - id: gregorio-ricci-curbastro
   name: Gregorio Ricci-Curbastro
   born: 1853
   died: 1925
+  wikidata: Q548184
 
 - id: grete-hermann
   name: Grete Hermann
   born: 1901
   died: 1984
+  wikidata: Q68550
 
 - id: grigori-perelman
   name: Grigori Perelman
   native: Григорий Перельман
   born: 1966
+  wikidata: Q117346
 
 - id: grigory-margulis
   name: Grigory Margulis
   native: Григорий Маргулис
   born: 1946
+  wikidata: Q325705
 
 - id: guglielmo-libri
   name: Guglielmo Libri
   born: 1803
   died: 1869
+  wikidata: Q1251586
 
 - id: guido-castelnuovo
   name: Guido Castelnuovo
   born: 1865
   died: 1952
+  wikidata: Q726811
 
 - id: guillaume-de-lhopital
   name: Guillaume de L'Hôpital
@@ -451,11 +519,13 @@
   name: Guillaume Le Gentil
   born: 1725
   died: 1792
+  wikidata: Q445076
 
 - id: guo-shoujing
   name: Guo Shoujing
   born: 1231
   died: 1316
+  wikidata: Q733082
 
 - id: guozhen-wang
   name: Guozhen Wang
@@ -465,11 +535,13 @@
   name: Gustav A. Hedlund
   born: 1904
   died: 1993
+  wikidata: Q1555939
 
 - id: gustav-de-vries
   name: Gustav de Vries
   born: 1866
   died: 1934
+  wikidata: Q1354164
 
 - id: gyeong-seon-jing
   name: Gyeong Seon-jing
@@ -480,3 +552,4 @@
   name: György Maróthi
   born: 1715
   died: 1744
+  wikidata: Q1558619

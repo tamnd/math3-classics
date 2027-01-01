@@ -4,10 +4,12 @@
   name: W. Caland
   born: 1859
   died: 1932
+  wikidata: Q2066707
 
 - id: w-r-paton
   name: W. R. Paton
   died: 1921
+  wikidata: Q8017733
 
 - id: w-t-gowers
   name: W. T. Gowers
@@ -25,45 +27,54 @@
   name: Wacław Sierpiński
   born: 1882
   died: 1969
+  wikidata: Q297206
 
 - id: wada-yasushi
   name: Wada Yasushi
   born: 1787
   died: 1840
+  wikidata: Q1394237
 
 - id: walter-feit
   name: Walter Feit
   born: 1930
   died: 2004
+  wikidata: Q949521
 
 - id: walter-pitts
   name: Walter Pitts
   born: 1923
   died: 1969
+  wikidata: Q705010
 
 - id: walter-warner
   name: Walter Warner
   died: 1643
+  wikidata: Q3565913
 
 - id: walter-william-skeat
   name: Walter William Skeat
   born: 1835
   died: 1912
+  wikidata: Q322106
 
 - id: walther-dyck
   name: Walther Dyck
   born: 1856
   died: 1934
+  wikidata: Q65180
 
 - id: walther-ritz
   name: Walther Ritz
   born: 1878
   died: 1909
+  wikidata: Q124079
 
 - id: wang-lai
   name: Wang Lai
   born: 1768
   died: 1813
+  wikidata: Q11137131
 
 - id: wang-wensu
   name: Wang Wensu
@@ -78,16 +89,19 @@
   name: Wang Xun
   born: 1235
   died: 1281
+  wikidata: Q11573072
 
 - id: wang-zhenyi
   name: Wang Zhenyi
   born: 1768
   died: 1797
+  wikidata: Q3138460
 
 - id: warren-colburn
   name: Warren Colburn
   born: 1793
   died: 1833
+  wikidata: Q7970115
 
 - id: warren-s-mcculloch
   name: Warren S. McCulloch
@@ -99,27 +113,31 @@
   native: 林伟南
 
 - id: wheeler
-  name: Wheeler
+  name: Anna Pell Wheeler
   born: 1883
   died: 1966
 
 - id: whitfield-diffie
   name: Whitfield Diffie
   born: 1944
+  wikidata: Q462089
 
 - id: wilhelm-ackermann
   name: Wilhelm Ackermann
   born: 1896
   died: 1962
+  wikidata: Q61037
 
 - id: wilhelm-killing
   name: Wilhelm Killing
   born: 1847
   died: 1923
+  wikidata: Q77304
 
 - id: wilhelm-kroll
   name: Wilhelm Kroll
   died: 1939
+  wikidata: Q73314
 
 - id: wilhelm-kutta
   name: Wilhelm Kutta
@@ -130,6 +148,7 @@
   name: Wilhelm Lexis
   born: 1837
   died: 1914
+  wikidata: Q64383
 
 - id: wilhelm-schmidt
   name: Wilhelm Schmidt
@@ -145,31 +164,37 @@
   name: William Burnside
   born: 1852
   died: 1927
+  wikidata: Q442983
 
 - id: william-farr
   name: William Farr
   born: 1807
   died: 1883
+  wikidata: Q3043711
 
 - id: william-henry-young
   name: William Henry Young
   born: 1863
   died: 1942
+  wikidata: Q869557
 
 - id: william-jones
   name: William Jones
   born: 1675
   died: 1749
+  wikidata: Q371877
 
 - id: william-kingdon-clifford
   name: William Kingdon Clifford
   born: 1845
   died: 1879
+  wikidata: Q323228
 
 - id: william-mariner
   name: William Mariner
   born: 1791
   died: 1853
+  wikidata: Q8015116
 
 - id: william-o-kermack
   name: William O. Kermack
@@ -180,11 +205,13 @@
   name: William P. Thurston
   born: 1946
   died: 2012
+  wikidata: Q333927
 
 - id: william-rowan-hamilton
   name: William Rowan Hamilton
   born: 1805
   died: 1865
+  wikidata: Q11887
 
 - id: william-s-gosset
   name: William S. Gosset
@@ -200,21 +227,25 @@
   name: William Wallace
   born: 1768
   died: 1843
+  wikidata: Q921869
 
 - id: william-whiston
   name: William Whiston
   born: 1667
   died: 1752
+  wikidata: Q452091
 
 - id: wolfgang-doeblin
   name: Wolfgang Doeblin
   born: 1915
   died: 1940
+  wikidata: Q95821
 
 - id: wolfgang-haken
   name: Wolfgang Haken
   born: 1928
   died: 2022
+  wikidata: Q65082
 
 - id: wu-jing
   name: Wu Jing
@@ -225,3 +256,4 @@
   native: 吴文俊
   born: 1919
   died: 2017
+  wikidata: Q926125

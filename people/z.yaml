@@ -35,6 +35,7 @@
   name: Zhu Zaiyu
   born: 1536
   died: 1611
+  wikidata: Q198136
 
 - id: zou-liwen
   name: Zou Liwen
@@ -44,8 +45,10 @@
   name: Zu Chongzhi
   born: 429
   died: 500
+  wikidata: Q227444
 
 - id: zygmunt-janiszewski
   name: Zygmunt Janiszewski
   born: 1888
   died: 1920
+  wikidata: Q245335

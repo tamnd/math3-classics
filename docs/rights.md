@@ -42,11 +42,12 @@ If a fact is missing, the answer is `?`, and the gate says which fact. The comma
 
 A text goes into the branch `main` only if the gate gives `P` or `O` and the research gave `P` or `O` too. If the two do not agree, somebody must find the reason first.
 
-Each January the gate uses the new year. The command `mcl lists` writes three lists:
+Each January the gate uses the new year. The command `mcl lists` writes these lists:
 
 - [free works of tier A](lists/free-tier-a.md);
 - [works where the research and the gate do not agree](lists/differences.md);
-- [works that get a different code next January](lists/january.md).
+- [works that get a different code next January](lists/january.md);
+- [people whose years are not the same in Wikidata](lists/years.md).
 
 ## Knowledge that belongs to a community
 

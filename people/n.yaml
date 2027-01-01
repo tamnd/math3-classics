@@ -13,6 +13,7 @@
   name: Nam Byeong-gil
   born: 1820
   died: 1869
+  wikidata: Q16184789
 
 - id: narayana
   name: Narayana
@@ -28,11 +29,13 @@
   name: Nasir al-Din al-Tusi
   born: 1201
   died: 1274
+  wikidata: Q302835
 
 - id: nathaniel-bowditch
   name: Nathaniel Bowditch
   born: 1773
   died: 1838
+  wikidata: Q1356911
 
 - id: navili-perumal
   name: Navili Perumal
@@ -47,15 +50,18 @@
 - id: ngo-bao-chau
   name: Ngô Bảo Châu
   born: 1972
+  wikidata: Q216350
 
 - id: ngo-the-vinh
   name: Ngô Thế Vinh
   born: 1802
   died: 1856
+  wikidata: Q10800400
 
 - id: ngo-viet-trung
   name: Ngô Việt Trung
   born: 1953
+  wikidata: Q10800418
 
 - id: nguyen-can
   name: Nguyễn Cẩn
@@ -65,6 +71,7 @@
   name: Nguyễn Công Tiễu
   born: 1892
   died: 1976
+  wikidata: Q10799022
 
 - id: nguyen-dinh-tan
   name: Nguyễn Đình Tân
@@ -73,6 +80,7 @@
   name: Nguyễn Hữu Thận
   born: 1756
   died: 1831
+  wikidata: Q10799182
 
 - id: nguyen-huu-viet-hung
   name: Nguyễn Hữu Việt Hưng
@@ -84,28 +92,33 @@
   name: Nguyễn Văn Ngọc
   born: 1890
   died: 1942
+  wikidata: Q10799952
 
 - id: nian-xiyao
   name: Nian Xiyao
   born: 1671
   died: 1738
+  wikidata: Q17499753
 
 - id: niccolo-tartaglia
   name: Niccolò Tartaglia
   born: 1499
   died: 1557
   years: c. 1499 to 1557
+  wikidata: Q201543
 
 - id: nicephorus-gregoras
   name: Nicephorus Gregoras
   born: 1295
   died: 1360
   years: c. 1295 to 1360
+  wikidata: Q372109
 
 - id: nicholas-metropolis
   name: Nicholas Metropolis
   born: 1915
   died: 1999
+  wikidata: Q92928
 
 - id: nicholas-rhabdas
   name: Nicholas Rhabdas
@@ -118,6 +131,7 @@
   name: Nicola Festa
   died: 1940
   years: d. c. 1940
+  wikidata: Q3876208
 
 - id: nicolas-bourbaki
   name: Nicolas Bourbaki
@@ -127,11 +141,13 @@
   born: 1445
   died: 1488
   years: c. 1445 to 1488
+  wikidata: Q1986557
 
 - id: nicolas-de-condorcet
   name: Nicolas de Condorcet
   born: 1743
   died: 1794
+  wikidata: Q201477
 
 - id: nicolas-halma
   name: Nicolas Halma
@@ -141,44 +157,52 @@
   name: Nicolas Pike
   born: 1743
   died: 1819
+  wikidata: Q137291903
 
 - id: nicolaus-bernoulli
   name: Nicolaus Bernoulli
   born: 1687
   died: 1759
+  wikidata: Q123992
 
 - id: nicolaus-copernicus
   name: Nicolaus Copernicus
   born: 1473
   died: 1543
+  wikidata: Q619
 
 - id: nicole-oresme
   name: Nicole Oresme
   born: 1320
   died: 1382
   years: c. 1320 to 1382
+  wikidata: Q310777
 
 - id: nicomachus-of-gerasa
   name: Nicomachus of Gerasa
   born: 60
   died: 120
   years: c. 60 to 120 CE
+  wikidata: Q360366
 
 - id: niels-henrik-abel
   name: Niels Henrik Abel
   born: 1802
   died: 1829
+  wikidata: Q124115
 
 - id: nikephoros-theotokis
   name: Nikephoros Theotokis
   born: 1731
   died: 1800
+  wikidata: Q218230
 
 - id: nikolai-bubnov
   name: Nikolai Bubnov
   born: 1858
   died: 1943
   years: d. c. 1943
+  wikidata: Q4097649
 
 - id: nikolai-chebotarev
   name: Nikolai Chebotarev
@@ -189,11 +213,13 @@
   name: Nikolai Lobachevsky
   born: 1792
   died: 1856
+  wikidata: Q129199
 
 - id: nikolai-luzin
   name: Nikolai Luzin
   born: 1883
   died: 1950
+  wikidata: Q374024
 
 - id: nikolai-sonin
   name: Nikolai Sonin
@@ -204,11 +230,13 @@
   born: 1444
   died: 1544
   years: 1444 to after 1544
+  wikidata: Q2548030
 
 - id: nina-bari
   name: Nina Bari
   born: 1901
   died: 1961
+  wikidata: Q32399
 
 - id: nipsus
   name: Nipsus
@@ -216,12 +244,15 @@
 - id: nitin-saxena
   name: Nitin Saxena
   born: 1981
+  wikidata: Q3634379
 
 - id: noga-alon
   name: Noga Alon
   born: 1956
+  wikidata: Q92927
 
 - id: norbert-wiener
   name: Norbert Wiener
   born: 1894
   died: 1964
+  wikidata: Q178577

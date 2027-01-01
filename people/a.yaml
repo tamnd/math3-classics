@@ -23,6 +23,7 @@
 - id: a-i-sabra
   name: A. I. Sabra
   died: 2013
+  wikidata: Q307891
 
 - id: a-m-b-irwin
   name: A. M. B. Irwin
@@ -39,6 +40,7 @@
 - id: a-s-hunt
   name: A. S. Hunt
   died: 1934
+  wikidata: Q573778
 
 - id: a-s-saidan
   name: A. S. Saidan
@@ -80,22 +82,26 @@
   name: Abraham de Moivre
   born: 1667
   died: 1754
+  wikidata: Q200397
 
 - id: abraham-fraenkel
   name: Abraham Fraenkel
   born: 1891
   died: 1965
+  wikidata: Q61043
 
 - id: abraham-ibn-ezra
   name: Abraham ibn Ezra
   born: 1089
   died: 1167
   years: 1089 to c. 1167
+  wikidata: Q270670
 
 - id: abraham-wald
   name: Abraham Wald
   born: 1902
   died: 1950
+  wikidata: Q240772
 
 - id: abraham-zacut
   name: Abraham Zacut
@@ -122,6 +128,7 @@
   born: 973
   died: 1050
   years: 973 to c. 1050
+  wikidata: Q11826
 
 - id: abu-al-wafa-al-buzjani
   name: Abu al-Wafa' al-Buzjani
@@ -155,6 +162,7 @@
   born: 872
   died: 950
   years: c. 872 to 950
+  wikidata: Q160460
 
 - id: abu-nasr-ibn-iraq
   name: Abu Nasr ibn 'Iraq
@@ -183,36 +191,43 @@
   name: Ada Lovelace
   born: 1815
   died: 1852
+  wikidata: Q7259
 
 - id: adam-ries
   name: Adam Ries
   born: 1492
   died: 1559
+  wikidata: Q61740
 
 - id: adam-schall
   name: Adam Schall
   born: 1592
   died: 1666
+  wikidata: Q76732
 
 - id: adelard-of-bath
   name: Adelard of Bath
   born: 1080
   died: 1152
   years: c. 1080 to c. 1152
+  wikidata: Q312372
 
 - id: adi-shamir
   name: Adi Shamir
   born: 1952
+  wikidata: Q320624
 
 - id: adolf-hurwitz
   name: Adolf Hurwitz
   born: 1859
   died: 1919
+  wikidata: Q58809
 
 - id: adolphe-quetelet
   name: Adolphe Quetelet
   born: 1796
   died: 1874
+  wikidata: Q20012
 
 - id: adolphus-mann
   name: Adolphus Mann
@@ -222,6 +237,7 @@
   name: Adrien-Marie Legendre
   born: 1752
   died: 1833
+  wikidata: Q191021
 
 - id: agner-k-erlang
   name: Agner K. Erlang
@@ -249,11 +265,13 @@
 - id: aise-johan-de-jong
   name: Aise Johan de Jong
   born: 1966
+  wikidata: Q371475
 
 - id: ajima-naonobu
   name: Ajima Naonobu
   born: 1732
   died: 1798
+  wikidata: Q412791
 
 - id: akita-giichi
   name: Akita Giichi
@@ -284,16 +302,19 @@
   name: Alan Turing
   born: 1912
   died: 1954
+  wikidata: Q7251
 
 - id: albert-einstein
   name: Albert Einstein
   born: 1879
   died: 1955
+  wikidata: Q937
 
 - id: albert-girard
   name: Albert Girard
   born: 1595
   died: 1632
+  wikidata: Q548301
 
 - id: alberto-p-calderon
   name: Alberto P. Calderón
@@ -304,32 +325,38 @@
   name: Albrecht Dürer
   born: 1471
   died: 1528
+  wikidata: Q5580
 
 - id: aleksandr-khinchin
   name: Aleksandr Khinchin
   born: 1894
   died: 1959
+  wikidata: Q723638
 
 - id: aleksandr-korkin
   name: Aleksandr Korkin
   born: 1837
   died: 1908
+  wikidata: Q619900
 
 - id: aleksandr-lyapunov
   name: Aleksandr Lyapunov
   born: 1857
   died: 1918
+  wikidata: Q310788
 
 - id: alexander-de-villa-dei
   name: Alexander de Villa Dei
   born: 1170
   died: 1250
   years: c. 1170 to c. 1250
+  wikidata: Q692413
 
 - id: alexander-grothendieck
   name: Alexander Grothendieck
   born: 1928
   died: 2014
+  wikidata: Q77141
 
 - id: alexander-jones
   name: Alexander Jones
@@ -338,16 +365,19 @@
   name: Alexander Wylie
   born: 1815
   died: 1887
+  wikidata: Q2603327
 
 - id: alexandre-theophile-vandermonde
   name: Alexandre-Théophile Vandermonde
   born: 1735
   died: 1796
+  wikidata: Q441167
 
 - id: alexis-claude-clairaut
   name: Alexis Claude Clairaut
   born: 1713
   died: 1765
+  wikidata: Q28937
 
 - id: alfonso-x-of-castile
   name: Alfonso X of Castile
@@ -358,35 +388,42 @@
   name: Alfred Bray Kempe
   born: 1849
   died: 1922
+  wikidata: Q370037
 
 - id: alfred-clebsch
   name: Alfred Clebsch
   died: 1872
+  wikidata: Q61737
 
 - id: alfred-haar
   name: Alfréd Haar
   born: 1885
   died: 1933
+  wikidata: Q551909
 
 - id: alfred-j-lotka
   name: Alfred J. Lotka
   born: 1880
   died: 1949
+  wikidata: Q470674
 
 - id: alfred-l-kroeber
   name: Alfred L. Kroeber
   born: 1876
   died: 1960
+  wikidata: Q311538
 
 - id: alfred-north-whitehead
   name: Alfred North Whitehead
   born: 1861
   died: 1947
+  wikidata: Q183372
 
 - id: alfred-tarski
   name: Alfred Tarski
   born: 1901
   died: 1983
+  wikidata: Q207534
 
 - id: alfred-wangerin
   name: Alfred Wangerin
@@ -396,11 +433,13 @@
   name: Alfred William Howitt
   born: 1830
   died: 1908
+  wikidata: Q368705
 
 - id: alfred-wright
   name: Alfred Wright
   born: 1788
   died: 1853
+  wikidata: Q60785757
 
 - id: ali-moustafa-mosharrafa
   name: Ali Moustafa Mosharrafa
@@ -422,11 +461,13 @@
   name: Alicia Boole Stott
   born: 1860
   died: 1940
+  wikidata: Q441991
 
 - id: alonzo-church
   name: Alonzo Church
   born: 1903
   died: 1995
+  wikidata: Q92741
 
 - id: alypius
   name: Alypius
@@ -435,6 +476,7 @@
   name: Amal Kumar Raychaudhuri
   born: 1923
   died: 2005
+  wikidata: Q3351003
 
 - id: amaraja
   name: Amaraja
@@ -448,6 +490,7 @@
   born: 610
   died: 685
   years: c. 610 to c. 685
+  wikidata: Q471769
 
 - id: ananth-n-shankar
   name: Ananth N. Shankar
@@ -461,16 +504,19 @@
   name: André-Marie Ampère
   born: 1775
   died: 1836
+  wikidata: Q675
 
 - id: andre-weil
   name: André Weil
   born: 1906
   died: 1998
+  wikidata: Q323232
 
 - id: andrea-razmadze
   name: Andrea Razmadze
   born: 1889
   died: 1929
+  wikidata: Q4388634
 
 - id: andrei-kiselev
   name: Andrei Kiselev
@@ -481,15 +527,18 @@
   name: Andrei Markov
   born: 1856
   died: 1922
+  wikidata: Q176659
 
 - id: andrew-wiles
   name: Andrew Wiles
   born: 1953
+  wikidata: Q184433
 
 - id: andrey-kolmogorov
   name: Andrey Kolmogorov
   born: 1903
   died: 1987
+  wikidata: Q153224
 
 - id: andrey-tychonoff
   name: Andrey Tychonoff
@@ -500,6 +549,7 @@
   name: Angelo Genocchi
   born: 1817
   died: 1889
+  wikidata: Q536624
 
 - id: anko
   name: Anko
@@ -511,6 +561,7 @@
   name: Anthemius of Tralles
   died: 534
   years: d. c. 534
+  wikidata: Q298226
 
 - id: anthony-f-aveni
   name: Anthony F. Aveni
@@ -523,16 +574,19 @@
 - id: anton-deimel
   name: Anton Deimel
   died: 1954
+  wikidata: Q109052
 
 - id: antoni-zygmund
   name: Antoni Zygmund
   born: 1900
   died: 1992
+  wikidata: Q598132
 
 - id: antonio-de-leon-y-gama
   name: Antonio de León y Gama
   born: 1735
   died: 1802
+  wikidata: Q2857511
 
 - id: anu-aba-uter
   name: Anu-aba-uter
@@ -548,6 +602,7 @@
   born: -240
   died: -190
   years: c. 240 to 190 BCE
+  wikidata: Q180109
 
 - id: araki-murahide
   name: Araki Murahide
@@ -559,6 +614,7 @@
   born: -287
   died: -212
   years: c. 287 to 212 BCE
+  wikidata: Q8739
 
 - id: archytas
   name: Archytas
@@ -567,22 +623,26 @@
   name: Arianna W. Rosenbluth
   born: 1927
   died: 2020
+  wikidata: Q17395359
 
 - id: arima-yoriyuki
   name: Arima Yoriyuki
   born: 1714
   died: 1783
+  wikidata: Q3135437
 
 - id: aristarchus-of-samos
   name: Aristarchus of Samos
   born: -310
   died: -230
   years: c. 310 to 230 BCE
+  wikidata: Q140188
 
 - id: aristide-marre
   name: Aristide Marre
   born: 1823
   died: 1918
+  wikidata: Q2861369
 
 - id: aristides-quintilianus
   name: Aristides Quintilianus
@@ -591,31 +651,37 @@
   name: Aristotle
   born: -384
   died: -322
+  wikidata: Q868
 
 - id: aristoxenus-of-tarentum
   name: Aristoxenus of Tarentum
   born: -375
   died: -300
   years: c. 375 to 300 BCE
+  wikidata: Q335156
 
 - id: arnaud-denjoy
   name: Arnaud Denjoy
   born: 1884
   died: 1974
+  wikidata: Q691340
 
 - id: artemas-bishop
   name: Artemas Bishop
   born: 1795
   died: 1872
+  wikidata: Q61722005
 
 - id: arthur-cayley
   name: Arthur Cayley
   born: 1821
   died: 1895
+  wikidata: Q159430
 
 - id: artur-avila
   name: Artur Avila
   born: 1979
+  wikidata: Q715043
 
 - id: arul-shankar
   name: Arul Shankar
@@ -633,6 +699,7 @@
   name: Asher Anshel Worms
   born: 1695
   died: 1759
+  wikidata: Q39920671
 
 - id: asutosh-mukhopadhyay
   name: Asutosh Mukhopadhyay
@@ -646,6 +713,7 @@
   name: Atle Selberg
   born: 1917
   died: 2007
+  wikidata: Q211041
 
 - id: attributed-to-alcuin-of-york
   name: Attributed to Alcuin of York
@@ -662,26 +730,31 @@
   name: August Ferdinand Möbius
   born: 1790
   died: 1868
+  wikidata: Q57335
 
 - id: augusta-h-teller
   name: Augusta H. Teller
   born: 1909
   died: 2000
+  wikidata: Q17395387
 
 - id: augustin-louis-cauchy
   name: Augustin-Louis Cauchy
   born: 1789
   died: 1857
+  wikidata: Q8814
 
 - id: augustine-of-hippo
   name: Augustine of Hippo
   born: 354
   died: 430
+  wikidata: Q8018
 
 - id: augustus-de-morgan
   name: Augustus De Morgan
   born: 1806
   died: 1871
+  wikidata: Q208448
 
 - id: autolycus-of-pitane
   name: Autolycus of Pitane
@@ -691,8 +764,10 @@
   name: Avadhesh Narayan Singh
   born: 1901
   died: 1954
+  wikidata: Q29180923
 
 - id: axel-thue
   name: Axel Thue
   born: 1863
   died: 1922
+  wikidata: Q372010
