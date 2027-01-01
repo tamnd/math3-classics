@@ -8,9 +8,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-import yaml
-
-from mcl.catalogue import Catalogue
+from mcl.catalogue import Catalogue, read_yaml
 
 PARTS = ("orig", "en", "vi")
 STATES = ("none", "draft", "checked", "signed", "read")
@@ -86,7 +84,7 @@ def split_head(text: str) -> tuple[dict[str, Any], str, int]:
     match = re.match(r"---\n(.*?)\n---\n", text, re.S)
     if not match:
         return {}, text, 1
-    return yaml.safe_load(match[1]) or {}, text[match.end() :], match[0].count("\n") + 1
+    return read_yaml(match[1]) or {}, text[match.end() :], match[0].count("\n") + 1
 
 
 def chunks(body: str, start: int) -> list[tuple[int, str]]:
@@ -273,7 +271,7 @@ def check_translation(orig: Section, other: Section, where: str) -> list[str]:
 
 
 def load_yaml(path: Path) -> Any:
-    return yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else None
+    return read_yaml(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
 def check_log(log: list[dict[str, Any]], state: dict[str, str], where: str) -> list[str]:

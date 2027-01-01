@@ -1,0 +1,345 @@
+"""Build the books: web pages, an EPUB and a PDF for each work and language, with the state of the text at the top."""
+
+from __future__ import annotations
+
+import html
+import json
+import re
+import shutil
+import subprocess
+import zipfile
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass, field, replace
+from pathlib import Path
+from typing import Any
+
+from mcl.catalogue import Catalogue
+from mcl.text import FOOTNOTE, PARTS, Block, load_yaml, parse, sections, works
+from mcl.words import LANGUAGE, SHORT, STATE, STEP, WORDS
+
+DATA = Path(__file__).parent / "data"
+SITE = "https://github.com/tamnd/math3-classics"
+BABEL = {"deu": "german", "lat": "latin", "fra": "french", "ita": "italian", "en": "english", "vi": "vietnamese", "eng": "english"}
+FORMATS = ("web", "epub", "pdf")
+MAKERS = {"author", "attributed"}
+
+
+class BuildError(Exception):
+    """A tool failed, or it printed a warning that a reader would see in the book."""
+
+
+@dataclass
+class Book:
+    """One work in one language."""
+
+    folder: Path
+    part: str
+    work: dict[str, Any]
+    record: dict[str, Any]
+    people: list[str]
+    notes: list[dict[str, Any]] = field(default_factory=list)
+
+    @property
+    def id(self) -> str:
+        return self.folder.name
+
+    @property
+    def name(self) -> str:
+        return f"{self.id}-{self.part}"
+
+    @property
+    def frame(self) -> str:
+        """The language of the words around the text. An original has English ones."""
+        return "vi" if self.part == "vi" else "en"
+
+    @property
+    def lang(self) -> str:
+        code = self.record["lang"][0]
+        return self.part if self.part != "orig" else SHORT.get(code, code)
+
+    @property
+    def title(self) -> str:
+        return self.work["title"][self.part]
+
+    @property
+    def state(self) -> str:
+        return self.work["state"].get(self.part, "none")
+
+
+def books(root: Path, cat: Catalogue, only: str | None = None) -> list[Book]:
+    """All books that have a text."""
+    found = []
+    for folder in works(root):
+        if only and folder.name != only:
+            continue
+        work, record = load_yaml(folder / "work.yaml"), cat.works[folder.name]
+        people = [cat.people[e["who"]]["name"] for e in record.get("people", []) if e["role"] in MAKERS]
+        notes = load_yaml(folder / "notes.yaml") or []
+        found += [
+            Book(folder, part, work, record, people, notes)
+            for part in PARTS
+            if work["state"].get(part, "none") != "none" and sections(folder, part)
+        ]
+    return found
+
+
+def block_text(block: Block, prefix: str, marks: str) -> str:
+    """A block as Markdown for pandoc, with the numbers of our notes at its end."""
+    anchor = f"[]{{#{prefix}{block.name}}}" if block.name else ""
+    text = FOOTNOTE.sub(rf"[^{prefix}\1]", block.text)
+    if block.kind == "formula":
+        return f"[$${block.text}$$]{{#{prefix}{block.name}}}{marks}"
+    if block.kind == "heading":
+        return f"{'#' * block.level} {text}{marks} {{#{prefix}{block.name}}}"
+    if block.kind == "footnote":
+        return f"[^{prefix}{block.name}]: {text}"
+    if block.kind == "verse":
+        lines = [f"| {line}" for line in text.split("\n")]
+        return "\n".join([f"| {anchor}{lines[0][2:]}", *lines[1:]]) + marks
+    if block.kind == "table":
+        return f"{anchor}{marks}\n\n{text}"
+    if block.kind == "open":
+        return f"::: {{{block.attributes}}}"
+    if block.kind == "close":
+        return ":::"
+    for name in ("center", "right"):
+        if name in block.classes:
+            return f"::: centered\n{anchor}{text}{marks}\n:::"
+    return f"{anchor}{text}{marks}"
+
+
+def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[str, str]:
+    """The title and the Markdown of one section, with our notes at its end."""
+    section = parse(path, path.name)
+    if section.faults:
+        raise BuildError(section.faults[0])
+    alone = len(sections(book.folder, book.part)) == 1
+    number = path.name.split("-")[0]
+    here = [n for n in book.notes if (n["at"] if alone else n["at"].removeprefix(f"{number}/")) in {b.name for b in section.blocks}]
+    here = here if alone else [n for n in here if n["at"].startswith(f"{number}/")]
+    order = {b.name: i for i, b in enumerate(section.blocks)}
+    here.sort(key=lambda n: order[n["at"].split("/")[-1]])
+    marks: dict[str, str] = {}
+    for index, note in enumerate(here, 1):
+        name = note["at"].split("/")[-1]
+        marks[name] = marks.get(name, "") + f"[[{index}](#{prefix}n{index})]{{#{prefix}r{index} .note}}"
+    out: list[str] = []
+    if heading:
+        out.append(f"# {section.head['title']} {{#{prefix}top}}")
+    joined = False  # a formula and the text after it stay in the paragraph before them
+    after_formula = False
+    page = ""  # a page mark that stands alone goes to the start of the next paragraph, or it would make an empty line
+    for block in section.blocks:
+        if block.kind == "page":
+            page += block.text
+            continue
+        mark = marks.get(block.name, "")
+        if block.kind == "formula":
+            # The number of a note stands before the formula, in the line that leads to it. After it, it would start a line.
+            text, page = f"{mark}{page}{block_text(block, prefix, '')}", ""
+        else:
+            if page and block.kind == "prose":
+                block, page = replace(block, text=page + block.text), ""
+            text = block_text(block, prefix, mark)
+        if joined and out and (block.kind == "formula" or "cont" in block.classes):
+            # No space after a formula, because LaTeX would start the next line with it.
+            out[-1] += text if after_formula or mark else f"\n{text}"
+        else:
+            out.append(text)
+        after_formula = block.kind == "formula"
+        joined = block.kind in ("prose", "formula") and not {"center", "right"} & set(block.classes)
+    if page:
+        out.append(page)
+    if here:
+        items = [f"{i}.  []{{#{prefix}n{i}}}{n[book.frame]} [↩](#{prefix}r{i}){{.back}}" for i, n in enumerate(here, 1)]
+        out.append(f"::: notes\n**{WORDS[book.frame]['notes']}**\n\n" + "\n".join(items) + "\n:::")
+    return section.head["title"], "\n\n".join(out) + "\n"
+
+
+def about(book: Book) -> str:
+    """The page that says where the text comes from and who or what made it."""
+    w, work = WORDS[book.frame], book.work
+    edition = work["edition"]
+    lines = [f"{w['source']}: {edition.get('vi', edition['what']) if book.frame == 'vi' else edition['what']}"]
+    if edition.get("url"):
+        lines.append(f"{w['scan']}: <{edition['url']}>")
+    lines += [f"{w['licence']}: {work['licence']}", w["marks"], f"**{w['steps']}**"]
+    for entry in load_yaml(book.folder / "log.yaml") or []:
+        if entry["part"] in (book.part, "orig", "notes"):
+            what = f". {entry['what']}" if book.frame == "en" else "."
+            part = {"orig": w["original"], "notes": w["notes"]}.get(entry["part"], w["translation"])
+            lines.append(f"{entry['date']}. {part}: {STEP[book.frame][entry['step']]}, {w['made_by']} {entry['by']}{what}")
+    slips = load_yaml(book.folder / "errata.yaml") or []
+    if slips:
+        lines += [f"**{w['misprints']}**", w["misprints_intro"]]
+        lines += [f"{w['page']} {s['page']}. {w['printed']}: {s['printed']}. {w['correct']}: {s['correct']}." for s in slips]
+    lines.append(f"{w['report']} <{SITE}/issues>")
+    return f"# {w['about']} {{#about}}\n\n::: imprint\n" + "\n\n".join(lines) + "\n:::\n"
+
+
+def label(book: Book) -> str:
+    return STATE[book.frame][book.state]
+
+
+def whole(book: Book) -> str:
+    """The Markdown of a book: the label, all sections, and the page about the text."""
+    parts = [f"::: state\n{label(book)}\n:::\n"]
+    for path in sections(book.folder, book.part):
+        number = path.name.split("-")[0]
+        text = section_text(book, path, f"s{number}-", heading=True)[1]
+        if len(parts) == 1:
+            # The label stands under the first heading, so that it is a part of the first chapter.
+            head, rest = text.split("\n", 1)
+            text, parts = f"{head}\n\n{parts[0]}{rest}", []
+        parts.append(text)
+    return "\n".join([*parts, about(book)])
+
+
+def run(*command: object, cwd: Path | None = None, text: str = "") -> str:
+    """Start a tool. An error stops the build, and so does a warning of pandoc."""
+    done = subprocess.run([str(c) for c in command], input=text, capture_output=True, text=True, cwd=cwd, check=False)  # noqa: S603
+    if done.returncode or (str(command[0]).endswith("pandoc") and done.stderr.strip()):
+        raise BuildError(f"{command[0]}: {(done.stderr or done.stdout).strip()[-2000:]}")
+    return done.stdout + done.stderr
+
+
+def pandoc(book: Book, to: str, text: str, *more: object, prefix: str = "") -> str:
+    source = "markdown-implicit_figures-auto_identifiers"
+    words = ["-M", f"page_word={WORDS[book.frame]['page']}", "-M", f"id_prefix={prefix}", "-M", f"lang={book.lang}"]
+    return run("pandoc", "--from", source, "--to", to, "--lua-filter", DATA / "blocks.lua", *words, *more, text=text)
+
+
+def tex(text: str) -> str:
+    return re.sub(r"([&%#_{}])", r"\\\1", text)
+
+
+def kind(book: Book) -> str:
+    words = WORDS[book.frame]
+    if book.part != "orig":
+        return words["translation"]
+    return f"{words['original']}, {LANGUAGE[book.frame].get(book.record['lang'][0], '')}".rstrip(", ")
+
+
+def make_pdf(book: Book, out: Path, version: str) -> Path:
+    folder = out / "tex" / book.name
+    folder.mkdir(parents=True, exist_ok=True)
+    for name in ("classics.sty", "LibertinusSerif-SemiboldItalic.otf"):
+        shutil.copy(DATA / name, folder)
+    words = WORDS[book.frame]
+    fields = {
+        "title": tex(book.title),
+        "author": tex(", ".join(book.people)),
+        "subtitle": tex(book.work["title"]["orig"]) if book.part != "orig" else "",
+        "head": tex(book.title),
+        "kind": tex(kind(book)),
+        "library": words["library"],
+        "version": f"{words['version']} {version}",
+        "babel": BABEL.get(book.record["lang"][0] if book.part == "orig" else book.part, "english"),
+    }
+    more = [x for key, value in fields.items() if value for x in ("-V", f"{key}={value}")]
+    body = pandoc(book, "latex", whole(book), "--template", DATA / "book.tex", "--top-level-division=chapter", *more)
+    source = folder / f"{book.name}.tex"
+    source.write_text(body, encoding="utf-8")
+    log = run("tectonic", "--keep-logs", "--chatter", "minimal", source.name, cwd=folder)
+    log += (folder / f"{book.name}.log").read_text(encoding="utf-8", errors="replace")
+    lost = sorted(set(re.findall(r"Missing character: .*|could not represent character .*", log)))
+    if lost:
+        raise BuildError(f"{book.name}.pdf: {'; '.join(lost[:5])}")
+    wide = [float(x) for x in re.findall(r"Overfull \\hbox \(([\d.]+)pt too wide\)", log)]
+    if wide and max(wide) > 12:
+        raise BuildError(f"{book.name}.pdf: a line is {max(wide)} pt too wide")
+    target = out / f"{book.name}.pdf"
+    shutil.copy(folder / f"{book.name}.pdf", target)
+    return target
+
+
+def make_epub(book: Book, out: Path, version: str) -> Path:
+    target = out / f"{book.name}.epub"
+    words = WORDS[book.frame]
+    meta = [f"title={book.title}", f"publisher={words['library']}", "rights=" + book.work["licence"], f"identifier={SITE}/{book.name}"]
+    meta += [f"author={name}" for name in book.people]
+    flags = [x for item in meta for x in ("-M", item)]
+    pandoc(book, "epub3", whole(book), "--math-method=mathml", "--css", DATA / "epub.css", "--toc", "--split-level=1", *flags, "-o", target)
+    return target
+
+
+def make_web(book: Book, out: Path) -> dict[str, Any]:
+    """One piece of HTML for each section, with the formulas as TeX. The website makes a page from it."""
+    folder = out / "web" / book.id / book.part
+    folder.mkdir(parents=True, exist_ok=True)
+    pages = []
+    for path in sections(book.folder, book.part):
+        number = path.name.split("-")[0]
+        title, text = section_text(book, path, "", heading=False)
+        (folder / f"{number}.html").write_text(pandoc(book, "html5", text, "--math-method=katex"), encoding="utf-8")
+        pages.append({"number": number, "title": title})
+    (folder / "about.html").write_text(pandoc(book, "html5", about(book), "--math-method=katex"), encoding="utf-8")
+    return {
+        "title": book.title,
+        "lang": book.lang,
+        "state": book.state,
+        "label": {lang: STATE[lang][book.state] for lang in STATE},
+        "files": {"pdf": f"{book.name}.pdf", "epub": f"{book.name}.epub"},
+        "sections": pages,
+    }
+
+
+def write_index(found: list[tuple[Book, dict[str, Any]]], out: Path, version: str) -> Path:
+    """`works.json` and the zip file for the website."""
+    index: dict[str, dict[str, Any]] = {}
+    for book, page in found:
+        record = book.record
+        entry = index.setdefault(
+            book.id,
+            {
+                "area": book.folder.parent.name,
+                "date": record["date"],
+                "years": record["years"],
+                "authors": book.people,
+                "title": book.work["title"],
+                "why": book.work.get("why", {}),
+                "edition": book.work["edition"]["what"],
+                "url": book.work["edition"].get("url", ""),
+                "licence": book.work["licence"],
+                "parts": {},
+            },
+        )
+        entry["parts"][book.part] = page
+    content = {"version": version, "works": index}
+    (out / "web").mkdir(parents=True, exist_ok=True)
+    (out / "web" / "works.json").write_text(json.dumps(content, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    target = out / "math3-classics-web.zip"
+    with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as pack:
+        for path in sorted((out / "web").rglob("*")):
+            if path.is_file():
+                pack.writestr(zipfile.ZipInfo(path.relative_to(out / "web").as_posix()), path.read_bytes(), zipfile.ZIP_DEFLATED)
+    return target
+
+
+def build(root: Path, cat: Catalogue, out: Path, version: str, only: str | None = None, formats: tuple[str, ...] = FORMATS) -> list[Path]:
+    """All books in all formats. The books are independent, so some are built at the same time."""
+    found = books(root, cat, only)
+    out.mkdir(parents=True, exist_ok=True)
+    made: list[Path] = []
+    pages: list[tuple[Book, dict[str, Any]]] = []
+
+    def one(book: Book) -> tuple[list[Path], dict[str, Any]]:
+        files = []
+        if "epub" in formats:
+            files.append(make_epub(book, out, version))
+        if "pdf" in formats:
+            files.append(make_pdf(book, out, version))
+        return files, make_web(book, out) if "web" in formats else {}
+
+    with ThreadPoolExecutor(4) as pool:
+        for book, (files, page) in zip(found, pool.map(one, found), strict=True):
+            made += files
+            pages.append((book, page))
+    if "web" in formats and pages:
+        made.append(write_index(pages, out, version))
+    return made
+
+
+def plain(text: str) -> str:
+    """The words of a piece of HTML, for tests."""
+    return html.unescape(re.sub(r"<[^>]+>", "", text))

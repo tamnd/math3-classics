@@ -16,9 +16,14 @@ The workflow finds the next version, builds the files, writes the checksums, sig
 | `math3-classics-<version>.zip` | The repository at this version |
 | `math3-classics-catalogue-<version>.json` | All works and people, with the rights code of each work and the facts behind it |
 | `math3-classics-catalogue-<version>.csv` | The works as a table for a spreadsheet program |
+| `<work>-orig.pdf`, `<work>-en.pdf`, `<work>-vi.pdf` | Each work as a PDF: the original, the English translation and the Vietnamese translation |
+| `<work>-orig.epub`, `<work>-en.epub`, `<work>-vi.epub` | The same texts for a reading device |
+| `math3-classics-web.zip` | The texts as pieces of HTML, and the list `works.json`. The website uses this file |
 | `SHA256SUMS` | The checksums of the other files |
 
-PDF and EPUB files come with the first texts.
+The names of the PDF and EPUB files have no version, so a link to the latest release always works, for example `https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-en.pdf`. The version is printed in the book. Each book shows the state of its text on the first page and has a last chapter that says where the text comes from and who or what made it.
+
+Each pull request builds all books too. The build stops if a letter is not in the font, if a line is too wide, or if epubcheck finds a fault in an EPUB file.
 
 ## Check a file
 

@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 30
     permissions:
       contents: read
+    env:
+      TECTONIC_CACHE_DIR: /home/runner/.cache/classics-tectonic
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -38,9 +40,35 @@ jobs:
         run: uv run --locked mcl export --out dist --version "$VERSION"
         env:
           VERSION: ${{ inputs.version }}
+      - name: Install the tools for the books
+        run: scripts/install-tools.sh pandoc tectonic epubcheck
+      - name: Cache the files of LaTeX
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/classics-tectonic
+          key: tectonic-${{ hashFiles('EDITION', 'tools/mcl/data/**') }}
+          restore-keys: tectonic-
+      - name: Test the builder with a small book
+        run: uv run --locked pytest tests/test_book.py
+      - name: Build the web pages, the EPUB files and the PDF files
+        run: |
+          uv run --locked mcl build --out build --version "$VERSION"
+          find build -maxdepth 1 -type f -exec cp {} dist/ \;
+        env:
+          VERSION: ${{ inputs.version }}
+      - name: Check the EPUB files
+        run: find dist -name '*.epub' -print0 | xargs -0 -r -n 1 -P "$(nproc)" java -jar /usr/local/lib/epubcheck/epubcheck.jar --quiet --failonwarnings
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: files
           path: dist
           if-no-files-found: error
           retention-days: 14
+      - name: Keep the LaTeX files of a failed build
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: tex
+          path: build/tex
+          if-no-files-found: ignore
+          retention-days: 3
