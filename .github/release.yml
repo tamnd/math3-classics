@@ -1,0 +1,21 @@
+# The groups of the list of changes in a release.
+changelog:
+  exclude:
+    labels: [skip-notes]
+  categories:
+    - title: Texts
+      labels: [kind/text]
+    - title: Translations
+      labels: [kind/translation]
+    - title: Catalogue and rights
+      labels: [kind/catalogue, kind/rights]
+    - title: Books and web pages
+      labels: [kind/book]
+    - title: Corrections
+      labels: [kind/fix]
+    - title: Documents
+      labels: [kind/docs]
+    - title: Tools
+      labels: [kind/tool, kind/ci]
+    - title: Other changes
+      labels: ["*"]

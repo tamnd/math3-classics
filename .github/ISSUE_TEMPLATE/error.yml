@@ -1,0 +1,37 @@
+name: Error
+description: Report an error in a text, a translation, a note or a figure.
+title: "Error: <work and place>"
+labels: ["kind/fix"]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The work, the language, and the page or the name of the block, as "riemann-primzahlen, Vietnamese, page 672".
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error
+      description: Quote the text and say what is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Correct text
+      description: The correct text, if you know it. Give the page of the source or a link to the scan.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of error
+      options:
+        - Letter, sign or formula
+        - Meaning of a translation
+        - Style of a translation
+        - History in a note
+        - Figure
+        - File or layout
+    validations:
+      required: true
