@@ -19,6 +19,9 @@ step "rights"
 uv run --locked mcl gate
 uv run --locked mcl status
 
+step "texts"
+uv run --locked mcl check
+
 step "documents"
 uv run --locked mcl docs check
 
