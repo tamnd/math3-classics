@@ -33,6 +33,11 @@ jobs:
           git archive --format=zip --prefix="math3-classics-$VERSION/" -o "dist/math3-classics-$VERSION.zip" HEAD
         env:
           VERSION: ${{ inputs.version }}
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Write the catalogue as JSON and CSV
+        run: uv run --locked mcl export --out dist --version "$VERSION"
+        env:
+          VERSION: ${{ inputs.version }}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: files

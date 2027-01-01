@@ -7,7 +7,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from mcl import catalogue, docs, gate, lists
+from mcl import catalogue, docs, export, gate, lists
 
 
 def report(name: str, faults: list[str]) -> int:
@@ -47,6 +47,12 @@ def write_lists(args: argparse.Namespace) -> int:
     return 0
 
 
+def write_export(args: argparse.Namespace) -> int:
+    for path in export.write(args.root, catalogue.load(args.root), args.out, args.year, args.version):
+        print(path)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="mcl", description="The tools of Math 3.0 Classics.")
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="the folder of the repository")
@@ -65,6 +71,11 @@ def main(argv: list[str] | None = None) -> int:
     command.set_defaults(run=show_gate)
     commands.add_parser("status", parents=[year], help="count the works").set_defaults(run=show_status)
     commands.add_parser("lists", parents=[year], help="write the lists in docs/lists").set_defaults(run=write_lists)
+
+    command = commands.add_parser("export", parents=[year], help="write the catalogue as JSON and CSV")
+    command.add_argument("--out", type=Path, default=Path("dist"), help="the folder for the files")
+    command.add_argument("--version", default="draft", help="the version in the names of the files")
+    command.set_defaults(run=write_export)
 
     args = parser.parse_args(argv)
     return args.run(args)
