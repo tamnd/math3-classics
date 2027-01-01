@@ -1953,6 +1953,8 @@
   sources:
     - name: Euler Archive E53
       url: https://scholarlycommons.pacific.edu/euler-works/53/
+    - name: Internet Archive, Commentarii volume 8
+      url: https://archive.org/details/commentariiacade08impe
   group: Euler
 
 - id: euler-e054-fermat-little-theorem
