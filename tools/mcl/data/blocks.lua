@@ -26,9 +26,9 @@ local function span(el)
     if latex then return el.content end
     return pandoc.Span(el.content, pandoc.Attr('', { 'ab' }, { title = el.attributes.o }))
   end
-  if el.classes:includes('gap') and #el.content == 0 then return pandoc.Str('[...]') end
+  if el.classes:includes('gap') then return pandoc.Str('[...]') end
   if latex then
-    for class, command in pairs({ sc = 'textsc', doubt = 'classicsdoubt', supplied = 'classicssupplied', note = 'classicsnote' }) do
+    for class, command in pairs({ sc = 'textsc', doubt = 'classicsdoubt', supplied = 'classicssupplied', note = 'classicsnote', marks = 'classicsmarks' }) do
       if el.classes:includes(class) then return wrap(command, el.content) end
     end
     for _, script in ipairs(scripts) do

@@ -9,7 +9,7 @@ import yaml
 from test_text import FIGURE, LOG, ORIG, RECORD, WORK, english
 
 from mcl import book, catalogue
-from mcl.text import source_hash, split_head
+from mcl.text import Block, source_hash, split_head
 
 SECOND = ORIG.replace("section: 1", "section: 2")
 NOTES = [{"at": "b1", "en": "The product of Euler, $x^2$.", "vi": "Tích Euler, $x^2$."}, {"at": "f1", "en": "Two.", "vi": "Hai."}]
@@ -83,6 +83,27 @@ def test_the_page_about_the_text_names_the_source_and_the_maker(library):
         assert "Monatsberichte, 1859" in text
         assert words in text
         assert "$m$" in text
+
+
+def test_the_place_of_an_error_is_a_page_or_a_sign():
+    assert book.place("674", "Page") == "Page 674"
+    assert book.place("xiv", "Page") == "Page xiv"
+    assert book.place("I 2", "Page") == "I 2"
+
+
+def test_the_notes_of_a_table_are_in_its_head():
+    table = Block("table", "t1", "| a | b |\n| --- | --- |\n| 1 | 2 |", 1)
+    assert book.block_text(table, "s01-", "[N]").split("\n")[0] == "|[]{#s01-t1} a | b[[N]]{.marks} |"
+
+
+def test_a_build_shows_all_its_faults(library, tmp_path, monkeypatch):
+    def fail(one, out, version):
+        raise book.BuildError(f"{one.name}: no")
+
+    monkeypatch.setattr(book, "make_epub", fail)
+    root, cat = library
+    with pytest.raises(book.BuildError, match=r"(?s)riemann-test-en: no.*riemann-test-orig: no"):
+        book.build(root, cat, tmp_path / "out", "v0.0.1", formats=("epub",))
 
 
 def test_the_hash_of_the_sample_is_right():

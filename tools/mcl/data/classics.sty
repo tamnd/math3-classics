@@ -40,6 +40,8 @@
 \newcommand\classicsdoubt[1]{#1\textsuperscript{\classicsleft{\textcolor{accent}{?}}}}
 \newcommand\classicssupplied[1]{{\rmfamily\ifclassicsright⟩\else⟨\fi}#1{\rmfamily\ifclassicsright⟨\else⟩\fi}}
 \newcommand\classicsnote[1]{\textsuperscript{\classicsleft{\textcolor{accent}{\normalfont[#1]}}}}
+% The note numbers of a table are in a cell, and a cell has no line break. More than three numbers go below each other.
+\newcommand\classicsmarks[1]{\sbox0{#1}\ifdim\wd0>3.6em{\let\classicsonenote\classicsnote\renewcommand\classicsnote[1]{\classicsonenote{##1}\penalty0\relax}\parbox[b]{3.6em}{\raggedright#1}}\else#1\fi}
 \newenvironment{classicscomm}{\begin{quote}\small}{\end{quote}}
 \newenvironment{classicscentered}{\begin{center}}{\end{center}}
 \newenvironment{classicsstate}{\par\medskip\noindent\begin{minipage}{\linewidth}\small\color{accent}\setlength{\parindent}{0pt}}{\end{minipage}\par\medskip}
