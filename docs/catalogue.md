@@ -64,6 +64,7 @@ The works are in `catalogue/<area>.yaml`. The people are in `people/<letter>.yam
 | `claim` | yes | The rights code that the research gave. The gate calculates the code again from facts, and the calculation is what counts. See [rights.md](rights.md) |
 | `licence` | with `O` | The open licence, as an SPDX name when there is one |
 | `basis` | no | `not_renewed` or `us_government`: why a work after 1931 can be free in the United States |
+| `title_search` | no | For `not_renewed`: who searched the records of renewals for this title, where, and on which date. The text cannot go into the library without it |
 | `edition` | no | The edition that we read from, if it is not the first print. It has `year` for a print or `manuscript` for a manuscript that we read directly, and it can have `country` and `note` |
 | `printed` | no | `false` if the work was not printed at its date and we do not know yet which print we use. The gate then asks for the edition |
 | `sources` | no | Places with a copy. Each one has `name` and `url`, and `kind: text` if it is a typed text and not a scan |
