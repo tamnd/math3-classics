@@ -9,6 +9,10 @@
   name: W. R. Paton
   died: 1921
 
+- id: w-t-gowers
+  name: W. T. Gowers
+  born: 1963
+
 - id: w-thomson
   name: W. Thomson
   active: '1930'
@@ -17,10 +21,44 @@
   name: W. W. Struve
   died: 1965
 
+- id: waclaw-sierpinski
+  name: Wacław Sierpiński
+  born: 1882
+  died: 1969
+
 - id: wada-yasushi
   name: Wada Yasushi
   born: 1787
   died: 1840
+
+- id: walter-feit
+  name: Walter Feit
+  born: 1930
+  died: 2004
+
+- id: walter-pitts
+  name: Walter Pitts
+  born: 1923
+  died: 1969
+
+- id: walter-warner
+  name: Walter Warner
+  died: 1643
+
+- id: walter-william-skeat
+  name: Walter William Skeat
+  born: 1835
+  died: 1912
+
+- id: walther-dyck
+  name: Walther Dyck
+  born: 1856
+  died: 1934
+
+- id: walther-ritz
+  name: Walther Ritz
+  born: 1878
+  died: 1909
 
 - id: wang-lai
   name: Wang Lai
@@ -46,24 +84,144 @@
   born: 1768
   died: 1797
 
+- id: warren-colburn
+  name: Warren Colburn
+  born: 1793
+  died: 1833
+
+- id: warren-s-mcculloch
+  name: Warren S. McCulloch
+  born: 1898
+  died: 1969
+
+- id: weinan-lin
+  name: Weinan Lin
+  native: 林伟南
+
+- id: wheeler
+  name: Wheeler
+  born: 1883
+  died: 1966
+
+- id: whitfield-diffie
+  name: Whitfield Diffie
+  born: 1944
+
+- id: wilhelm-ackermann
+  name: Wilhelm Ackermann
+  born: 1896
+  died: 1962
+
+- id: wilhelm-killing
+  name: Wilhelm Killing
+  born: 1847
+  died: 1923
+
 - id: wilhelm-kroll
   name: Wilhelm Kroll
   died: 1939
 
+- id: wilhelm-kutta
+  name: Wilhelm Kutta
+  born: 1867
+  died: 1944
+
+- id: wilhelm-lexis
+  name: Wilhelm Lexis
+  born: 1837
+  died: 1914
+
 - id: wilhelm-schmidt
   name: Wilhelm Schmidt
   died: 1905
+
+- id: will-sawin
+  name: Will Sawin
+
+- id: william-a-saturno
+  name: William A. Saturno
+
+- id: william-burnside
+  name: William Burnside
+  born: 1852
+  died: 1927
+
+- id: william-farr
+  name: William Farr
+  born: 1807
+  died: 1883
 
 - id: william-henry-young
   name: William Henry Young
   born: 1863
   died: 1942
 
+- id: william-jones
+  name: William Jones
+  born: 1675
+  died: 1749
+
+- id: william-kingdon-clifford
+  name: William Kingdon Clifford
+  born: 1845
+  died: 1879
+
+- id: william-mariner
+  name: William Mariner
+  born: 1791
+  died: 1853
+
+- id: william-o-kermack
+  name: William O. Kermack
+  born: 1898
+  died: 1970
+
+- id: william-p-thurston
+  name: William P. Thurston
+  born: 1946
+  died: 2012
+
+- id: william-rowan-hamilton
+  name: William Rowan Hamilton
+  born: 1805
+  died: 1865
+
+- id: william-s-gosset
+  name: William S. Gosset
+  born: 1876
+  died: 1937
+
+- id: william-thomson-lord-kelvin
+  name: William Thomson, Lord Kelvin
+  born: 1824
+  died: 1907
+
 - id: william-wallace
   name: William Wallace
   born: 1768
   died: 1843
 
+- id: william-whiston
+  name: William Whiston
+  born: 1667
+  died: 1752
+
+- id: wolfgang-doeblin
+  name: Wolfgang Doeblin
+  born: 1915
+  died: 1940
+
+- id: wolfgang-haken
+  name: Wolfgang Haken
+  born: 1928
+  died: 2022
+
 - id: wu-jing
   name: Wu Jing
   active: '1450'
+
+- id: wu-wenjun
+  name: Wu Wenjun
+  native: 吴文俊
+  born: 1919
+  died: 2017

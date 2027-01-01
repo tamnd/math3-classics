@@ -1,0 +1,4975 @@
+# The catalogue, area mod. The format is in docs/catalogue.md.
+
+- id: church-unsolvable-problem
+  tier: A
+  title:
+    orig: An Unsolvable Problem of Elementary Number Theory
+  date: '1936'
+  years: [1936, 1936]
+  author: Alonzo Church (1903 to 1995)
+  people:
+    - {who: alonzo-church, role: author}
+  lang: [eng]
+  why: It defines effective calculability and gives the first proof that a problem has no algorithm.
+  size: 19p
+  pages: 19
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-journal-of-mathematics_1936-04_58_2
+    - name: DOI
+      url: https://doi.org/10.2307/2371045
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: church-entscheidungsproblem
+  tier: A
+  title:
+    orig: A Note on the Entscheidungsproblem
+  date: '1936'
+  years: [1936, 1936]
+  author: Alonzo Church (1903 to 1995)
+  people:
+    - {who: alonzo-church, role: author}
+  lang: [eng]
+  why: With its *Correction*. It shows that first order logic has no decision procedure, some weeks before Turing.
+  size: 4p
+  pages: 4
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/2269326
+    - name: DOI
+      url: https://doi.org/10.2307/2269030
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: rosser-extensions-godel
+  tier: B
+  title:
+    orig: Extensions of Some Theorems of Gödel and Church
+  date: '1936'
+  years: [1936, 1936]
+  author: J. Barkley Rosser (1907 to 1989)
+  people:
+    - {who: j-barkley-rosser, role: author}
+  lang: [eng]
+  why: It gives incompleteness in the form that is now taught, from plain consistency.
+  size: 5p
+  pages: 5
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/2269028
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: post-finite-processes
+  tier: A
+  title:
+    orig: Finite Combinatory Processes. Formulation 1
+  date: '1936'
+  years: [1936, 1936]
+  author: Emil L. Post (1897 to 1954)
+  people:
+    - {who: emil-l-post, role: author}
+  lang: [eng]
+  why: Post describes the same machine as Turing, without knowing his work.
+  size: 3p
+  pages: 3
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/2269031
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: post-formal-reductions
+  tier: B
+  title:
+    orig: Formal Reductions of the General Combinatorial Decision Problem
+  date: '1943'
+  years: [1943, 1943]
+  author: Emil L. Post (1897 to 1954)
+  people:
+    - {who: emil-l-post, role: author}
+  lang: [eng]
+  why: Its production systems became the grammars of linguistics and of programming languages.
+  size: 19p
+  pages: 19
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-journal-of-mathematics_1943-04_65_2
+    - name: DOI
+      url: https://doi.org/10.2307/2371809
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: post-recursively-enumerable
+  tier: A
+  title:
+    orig: Recursively Enumerable Sets of Positive Integers and Their Decision Problems
+  date: '1944'
+  years: [1944, 1944]
+  author: Emil L. Post (1897 to 1954)
+  people:
+    - {who: emil-l-post, role: author}
+  lang: [eng]
+  why: It opens degree theory and poses the question now called Post's problem.
+  size: 33p
+  pages: 33
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9904-1944-08111-1
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: kleene-general-recursive
+  tier: B
+  title:
+    orig: General Recursive Functions of Natural Numbers
+  date: '1936'
+  years: [1936, 1936]
+  author: Stephen C. Kleene (1909 to 1994)
+  people:
+    - {who: stephen-c-kleene, role: author}
+  lang: [eng]
+  why: It proves the normal form theorem for computable functions.
+  size: 16p
+  pages: 16
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf01565439
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: kleene-predicates-quantifiers
+  tier: B
+  title:
+    orig: Recursive Predicates and Quantifiers
+  date: '1943'
+  years: [1943, 1943]
+  author: Stephen C. Kleene (1909 to 1994)
+  people:
+    - {who: stephen-c-kleene, role: author}
+  lang: [eng]
+  why: It builds the arithmetical hierarchy and states Church's thesis under that name.
+  size: 33p
+  pages: 33
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9947-1943-0007371-8
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: kleene-metamathematics
+  tier: B
+  title:
+    orig: Introduction to Metamathematics
+  date: '1952'
+  years: [1952, 1952]
+  author: Stephen C. Kleene (1909 to 1994)
+  people:
+    - {who: stephen-c-kleene, role: author}
+  lang: [eng]
+  why: Two generations of logicians in many countries learned the subject from it.
+  size: ~550p
+  pages: 550
+  claim: '?'
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/introductiontome0000step
+  source_note: archive.org (loan only)
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: godel-consistency-1938
+  tier: A
+  title:
+    orig: The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis
+  date: 1938 to 1939
+  years: [1938, 1939]
+  author: Kurt Gödel (1906 to 1978)
+  people:
+    - {who: kurt-godel, role: author}
+  lang: [eng]
+  why: With *Consistency-Proof for the Generalized Continuum-Hypothesis*. These two notes announce and sketch the constructible universe; the book of 1940 is in copyright, the notes are not.
+  size: 7p
+  pages: 7
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1077160/
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1077751/
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: godel-what-is-cantor
+  tier: A
+  title:
+    orig: What Is Cantor's Continuum Problem?
+  date: '1947'
+  years: [1947, 1947]
+  author: Kurt Gödel (1906 to 1978)
+  people:
+    - {who: kurt-godel, role: author}
+  lang: [eng]
+  why: Gödel explains to all mathematicians why new axioms may be needed.
+  size: 11p
+  pages: 11
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-mathematical-monthly_1947-11_54_9
+    - name: DOI
+      url: https://doi.org/10.1080/00029890.1947.11991877
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: cohen-independence-1963
+  tier: A
+  title:
+    orig: The Independence of the Continuum Hypothesis
+  date: '1963'
+  years: [1963, 1963]
+  author: Paul J. Cohen (1934 to 2007)
+  people:
+    - {who: paul-j-cohen, role: author}
+  lang: [eng]
+  why: It introduces forcing and closes the first problem of Hilbert; Part II of 1964 is in copyright.
+  size: 6p
+  pages: 6
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC221287/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.50.6.1143
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: tarski-decision-method
+  tier: A
+  title:
+    orig: A Decision Method for Elementary Algebra and Geometry
+  date: '1948'
+  years: [1948, 1948]
+  author: Alfred Tarski (1901 to 1983), prepared by J. C. C. McKinsey (1908 to 1953)
+  people:
+    - {who: alfred-tarski, role: author}
+    - {who: j-c-c-mckinsey, role: copyist}
+  lang: [eng]
+  why: It shows that elementary geometry is decidable, and every solver for real algebra goes back to it.
+  size: ~60p
+  pages: 60
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/adecisionmethodforelementaryalgebraandgeometry
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: tarski-fixpoint
+  tier: B
+  title:
+    orig: A Lattice-Theoretical Fixpoint Theorem and Its Applications
+  date: '1955'
+  years: [1955, 1955]
+  author: Alfred Tarski (1901 to 1983)
+  people:
+    - {who: alfred-tarski, role: author}
+  lang: [eng]
+  why: Program semantics rests on this theorem.
+  size: 25p
+  pages: 25
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: msp.org
+      url: https://msp.org/pjm/1955/5-2/p11.xhtml
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: davis-putnam-robinson
+  tier: A
+  title:
+    orig: The Decision Problem for Exponential Diophantine Equations
+  date: '1961'
+  years: [1961, 1961]
+  author: Martin Davis (1928 to 2023), Hilary Putnam (1926 to 2016), Julia Robinson (1919 to 1985)
+  people:
+    - {who: martin-davis, role: author}
+    - {who: hilary-putnam, role: author}
+    - {who: julia-robinson, role: author}
+  lang: [eng]
+  why: It takes the main step to the negative answer to Hilbert's tenth problem.
+  size: 12p
+  pages: 12
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1970289
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: mcculloch-pitts-nervous
+  tier: B
+  title:
+    orig: A Logical Calculus of the Ideas Immanent in Nervous Activity
+  date: '1943'
+  years: [1943, 1943]
+  author: Warren S. McCulloch (1898 to 1969), Walter Pitts (1923 to 1969)
+  people:
+    - {who: warren-s-mcculloch, role: author}
+    - {who: walter-pitts, role: author}
+  lang: [eng]
+  why: It is the first mathematical model of a neural network.
+  size: 19p
+  pages: 19
+  claim: '?'
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf02478259
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: shannon-communication
+  tier: A
+  title:
+    orig: A Mathematical Theory of Communication
+  date: '1948'
+  years: [1948, 1948]
+  author: Claude E. Shannon (1916 to 2001)
+  people:
+    - {who: claude-e-shannon, role: author}
+  lang: [eng]
+  why: It creates information theory; the book of 1949 was renewed, the two journal parts were not.
+  size: 79p
+  pages: 79
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bstj27-3-379
+    - name: DOI
+      url: https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
+    - name: DOI
+      url: https://doi.org/10.1002/j.1538-7305.1948.tb00917.x
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: shannon-secrecy
+  tier: A
+  title:
+    orig: Communication Theory of Secrecy Systems
+  date: '1949'
+  years: [1949, 1949]
+  author: Claude E. Shannon (1916 to 2001)
+  people:
+    - {who: claude-e-shannon, role: author}
+  lang: [eng]
+  why: It makes cryptography a part of mathematics and proves that the one time pad is safe.
+  size: 60p
+  pages: 60
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bstj28-4-656
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: hamming-error-codes
+  tier: A
+  title:
+    orig: Error Detecting and Error Correcting Codes
+  date: '1950'
+  years: [1950, 1950]
+  author: Richard W. Hamming (1915 to 1998)
+  people:
+    - {who: richard-w-hamming, role: author}
+  lang: [eng]
+  why: It gives the first family of codes and the distance named after Hamming.
+  size: 14p
+  pages: 14
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bstj29-2-147
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: hopper-education-computer
+  tier: B
+  title:
+    orig: The Education of a Computer
+  date: '1952'
+  years: [1952, 1952]
+  author: Grace Murray Hopper (1906 to 1992)
+  people:
+    - {who: grace-murray-hopper, role: author}
+  lang: [eng]
+  why: Hopper explains the compiler, a program that writes programs.
+  size: 7p
+  pages: 7
+  claim: '?'
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1145/609784.609818
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: rabin-scott-automata
+  tier: B
+  title:
+    orig: Finite Automata and Their Decision Problems
+  date: '1959'
+  years: [1959, 1959]
+  author: Michael O. Rabin (born 1931), Dana Scott (born 1932)
+  people:
+    - {who: michael-o-rabin, role: author}
+    - {who: dana-scott, role: author}
+  lang: [eng]
+  why: It brings nondeterministic machines into the theory of computing.
+  size: 12p
+  pages: 12
+  claim: '?'
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1147/rd.32.0114
+  group: Logic and computing, free in the USA because nobody renewed
+
+- id: haar-massbegriff
+  tier: A
+  title:
+    orig: Der Massbegriff in der Theorie der kontinuierlichen Gruppen
+    en: The Concept of Measure in the Theory of Continuous Groups
+  date: '1933'
+  years: [1933, 1933]
+  author: Alfréd Haar (1885 to 1933)
+  people:
+    - {who: alfred-haar, role: author}
+  lang: [deu]
+  why: Haar measure, the base of analysis on groups.
+  size: 23p
+  pages: 23
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematics_1933_34
+    - name: DOI
+      url: https://doi.org/10.2307/1968346
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: whitney-linear-dependence
+  tier: B
+  title:
+    orig: On the Abstract Properties of Linear Dependence
+  date: '1935'
+  years: [1935, 1935]
+  author: Hassler Whitney (1907 to 1989)
+  people:
+    - {who: hassler-whitney, role: author}
+  lang: [eng]
+  why: It founds the theory of matroids.
+  size: 25p
+  pages: 25
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-journal-of-mathematics_1935-07_57_3
+    - name: DOI
+      url: https://doi.org/10.2307/2371182
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: whitney-differentiable-manifolds
+  tier: A
+  title:
+    orig: Differentiable Manifolds
+  date: '1936'
+  years: [1936, 1936]
+  author: Hassler Whitney (1907 to 1989)
+  people:
+    - {who: hassler-whitney, role: author}
+  lang: [eng]
+  why: It gives the modern definition of a manifold and the embedding theorem.
+  size: 36p
+  pages: 36
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1968482
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: stone-boolean-algebras
+  tier: A
+  title:
+    orig: The Theory of Representations for Boolean Algebras
+  date: 1936 to 1937
+  years: [1936, 1937]
+  author: Marshall H. Stone (1903 to 1989)
+  people:
+    - {who: marshall-h-stone, role: author}
+  lang: [eng]
+  why: With *Applications of the Theory of Boolean Rings to General Topology*. Stone duality links logic, algebra and topology.
+  size: 182p
+  pages: 182
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9947-1936-1501865-8
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9947-1937-1501905-7
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: zariski-resolution
+  tier: B
+  title:
+    orig: The Reduction of the Singularities of an Algebraic Surface
+  date: 1939 to 1944
+  years: [1939, 1944]
+  author: Oscar Zariski (1899 to 1986)
+  people:
+    - {who: oscar-zariski, role: author}
+  lang: [eng]
+  why: With *Reduction of the Singularities of Algebraic Three Dimensional Varieties*. They rebuild Italian geometry on commutative algebra.
+  size: 122p
+  pages: 122
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1968949
+    - name: DOI
+      url: https://doi.org/10.2307/1969189
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: chevalley-class-field
+  tier: B
+  title:
+    orig: La théorie du corps de classes
+    en: Class Field Theory
+  date: '1940'
+  years: [1940, 1940]
+  author: Claude Chevalley (1909 to 1984)
+  people:
+    - {who: claude-chevalley, role: author}
+  lang: [fra]
+  why: It frees class field theory from analysis and uses ideles.
+  size: 25p
+  pages: 25
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematics_1940-04_41_2
+    - name: DOI
+      url: https://doi.org/10.2307/1969013
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: eilenberg-maclane-natural
+  tier: A
+  title:
+    orig: Natural Isomorphisms in Group Theory
+  date: '1942'
+  years: [1942, 1942]
+  author: Samuel Eilenberg (1913 to 1998), Saunders Mac Lane (1909 to 2005)
+  people:
+    - {who: samuel-eilenberg, role: author}
+    - {who: saunders-mac-lane, role: author}
+  lang: [eng]
+  why: The words functor and natural appear here first, three years before the long paper, which is in copyright.
+  size: 7p
+  pages: 7
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1078535/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.28.12.537
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: eilenberg-maclane-extensions
+  tier: B
+  title:
+    orig: Group Extensions and Homology
+  date: '1942'
+  years: [1942, 1942]
+  author: Samuel Eilenberg (1913 to 1998), Saunders Mac Lane (1909 to 2005)
+  people:
+    - {who: samuel-eilenberg, role: author}
+    - {who: saunders-mac-lane, role: author}
+  lang: [eng]
+  why: It is the source of the universal coefficient theorem and of homological algebra.
+  size: 75p
+  pages: 75
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematics_1942-10_43_4
+    - name: DOI
+      url: https://doi.org/10.2307/1968966
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: siegel-symplectic
+  tier: B
+  title:
+    orig: Symplectic Geometry
+  date: '1943'
+  years: [1943, 1943]
+  author: Carl Ludwig Siegel (1896 to 1981)
+  people:
+    - {who: carl-ludwig-siegel, role: author}
+  lang: [eng]
+  why: It builds the upper half space on which modular forms of several variables live.
+  size: 86p
+  pages: 86
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-journal-of-mathematics_1943-01_65_1
+    - name: DOI
+      url: https://doi.org/10.2307/2371774
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: chern-gauss-bonnet
+  tier: A
+  title:
+    orig: A Simple Intrinsic Proof of the Gauss-Bonnet Formula for Closed Riemannian Manifolds
+  date: '1944'
+  years: [1944, 1944]
+  author: Shiing-Shen Chern (陳省身) (1911 to 2004)
+  people:
+    - {who: shiing-shen-chern, role: author}
+  lang: [eng]
+  why: Six pages that set the style of global differential geometry.
+  size: 6p
+  pages: 6
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematics_1944-10_45_4
+    - name: DOI
+      url: https://doi.org/10.2307/1969302
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: hua-matrix-variable
+  tier: B
+  title:
+    orig: On the Theory of Automorphic Functions of a Matrix Variable I
+  date: '1944'
+  years: [1944, 1944]
+  author: Hua Luogeng (華羅庚) (1910 to 1985)
+  people:
+    - {who: hua-luogeng, role: author}
+  lang: [eng]
+  why: Hua wrote it in China in the war years, and it stands beside the work of Siegel.
+  size: 19p
+  pages: 19
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-journal-of-mathematics_1944-07_66_3
+    - name: DOI
+      url: https://doi.org/10.2307/2371910
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: erdos-prime-number-theorem
+  tier: A
+  title:
+    orig: On a New Method in Elementary Number Theory Which Leads to an Elementary Proof of the Prime Number Theorem
+  date: '1949'
+  years: [1949, 1949]
+  author: Paul Erdős (1913 to 1996)
+  people:
+    - {who: paul-erdos, role: author}
+  lang: [eng]
+  why: It is one half of the elementary proof; the paper of Selberg is in copyright.
+  size: 11p
+  pages: 11
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1063042/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.35.7.374
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: taussky-recurring-theorem
+  tier: B
+  title:
+    orig: A Recurring Theorem on Determinants
+  date: '1949'
+  years: [1949, 1949]
+  author: Olga Taussky-Todd (1906 to 1995)
+  people:
+    - {who: olga-taussky-todd, role: author}
+  lang: [eng]
+  why: It tells how one theorem on matrices was found again and again, and brought it to engineers.
+  size: 5p
+  pages: 5
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-mathematical-monthly_1949-12_56_10
+    - name: DOI
+      url: https://doi.org/10.2307/2305561
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: adem-steenrod-squares
+  tier: B
+  title:
+    orig: The Iteration of the Steenrod Squares in Algebraic Topology
+  date: '1952'
+  years: [1952, 1952]
+  author: José Adem (1921 to 1991)
+  people:
+    - {who: jose-adem, role: author}
+  lang: [eng]
+  why: The Adem relations, by the first topologist of Mexico with a world name.
+  size: 7p
+  pages: 7
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1063640/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.38.8.720
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: hirzebruch-riemann-roch
+  tier: A
+  title:
+    orig: Arithmetic Genera and the Theorem of Riemann-Roch for Algebraic Varieties
+  date: '1954'
+  years: [1954, 1954]
+  author: Friedrich Hirzebruch (1927 to 2012)
+  people:
+    - {who: friedrich-hirzebruch, role: author}
+  lang: [eng]
+  why: It announces the theorem that led to Grothendieck and to the index theorem.
+  size: 5p
+  pages: 5
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC527949/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.40.2.110
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: kodaira-restricted-type
+  tier: B
+  title:
+    orig: On Kähler Varieties of Restricted Type
+  date: '1954'
+  years: [1954, 1954]
+  author: Kodaira Kunihiko (小平邦彦) (1915 to 1997)
+  people:
+    - {who: kodaira-kunihiko, role: author}
+  lang: [eng]
+  why: It announces the embedding theorem; the full proof in the Annals was renewed.
+  size: 4p
+  pages: 4
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC534129/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.40.5.313
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: harish-chandra-reps-vi
+  tier: B
+  title:
+    orig: Representations of Semisimple Lie Groups VI
+  date: '1956'
+  years: [1956, 1956]
+  author: Harish-Chandra (1923 to 1983)
+  people:
+    - {who: harish-chandra, role: author}
+  lang: [eng]
+  why: It studies the discrete series; the parts in the Transactions were renewed.
+  size: 65p
+  pages: 65
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-journal-of-mathematics_1956-07_78_3
+    - name: DOI
+      url: https://doi.org/10.2307/2372674
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: bott-periodicity
+  tier: A
+  title:
+    orig: The Stable Homotopy of the Classical Groups
+  date: 1957 to 1959
+  years: [1957, 1959]
+  author: Raoul Bott (1923 to 2005)
+  people:
+    - {who: raoul-bott, role: author}
+  lang: [eng]
+  why: The note and the full paper prove Bott periodicity, on which K-theory rests.
+  size: 28p
+  pages: 28
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC528555/
+    - name: DOI
+      url: https://doi.org/10.2307/1970106
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: kodaira-spencer-deformations
+  tier: B
+  title:
+    orig: On Deformations of Complex Analytic Structures, I, II
+  date: '1958'
+  years: [1958, 1958]
+  author: Kodaira Kunihiko (小平邦彦) (1915 to 1997), Donald C. Spencer (1912 to 2001)
+  people:
+    - {who: kodaira-kunihiko, role: author}
+    - {who: donald-c-spencer, role: author}
+  lang: [eng]
+  why: It starts deformation theory.
+  size: ~140p
+  pages: 140
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1970009
+    - name: DOI
+      url: https://doi.org/10.2307/1969867
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: bose-shrikhande-euler
+  tier: A
+  title:
+    orig: On the Falsity of Euler's Conjecture about the Non-Existence of Two Orthogonal Latin Squares of Order 4t+2
+  date: '1959'
+  years: [1959, 1959]
+  author: Raj Chandra Bose (1901 to 1987), Sharadchandra Shankar Shrikhande (1917 to 2020)
+  people:
+    - {who: raj-chandra-bose, role: author}
+    - {who: sharadchandra-shankar-shrikhande, role: author}
+  lang: [eng]
+  why: Two Indian mathematicians refute a claim of Euler after 177 years.
+  size: 4p
+  pages: 4
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC222625/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.45.5.734
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: smale-poincare
+  tier: A
+  title:
+    orig: Generalized Poincaré's Conjecture in Dimensions Greater Than Four
+  date: '1961'
+  years: [1961, 1961]
+  author: Stephen Smale (born 1930)
+  people:
+    - {who: stephen-smale, role: author}
+  lang: [eng]
+  why: It proves the conjecture in high dimensions.
+  size: 16p
+  pages: 16
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1970239
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: feit-thompson-odd-order
+  tier: A
+  title:
+    orig: Solvability of Groups of Odd Order
+  date: '1963'
+  years: [1963, 1963]
+  author: Walter Feit (1930 to 2004), John G. Thompson (born 1932)
+  people:
+    - {who: walter-feit, role: author}
+    - {who: john-g-thompson, role: author}
+  lang: [eng]
+  why: A proof of 255 pages that began the classification of finite simple groups.
+  size: 255p
+  pages: 255
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: msp.org
+      url: https://msp.org/pjm/1963/13-3/p01.xhtml
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: kervaire-milnor-spheres
+  tier: A
+  title:
+    orig: 'Groups of Homotopy Spheres: I'
+  date: '1963'
+  years: [1963, 1963]
+  author: Michel A. Kervaire (1927 to 2007), John W. Milnor (born 1931)
+  people:
+    - {who: michel-a-kervaire, role: author}
+    - {who: john-w-milnor, role: author}
+  lang: [eng]
+  why: It counts the exotic spheres; the paper of 1956 that found them is in copyright.
+  size: 34p
+  pages: 34
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1970128
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: weil-foundations
+  tier: B
+  title:
+    orig: Foundations of Algebraic Geometry
+  date: '1946'
+  years: [1946, 1946]
+  author: André Weil (1906 to 1998)
+  people:
+    - {who: andre-weil, role: author}
+  lang: [eng]
+  why: It gives algebraic geometry over any field a base of its own.
+  size: ~290p
+  pages: 290
+  claim: '?'
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/foundationsofalg0029weil
+  source_note: archive.org (loan only, edition of 1962)
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: cartan-eilenberg-algebra
+  tier: A
+  title:
+    orig: Homological Algebra
+  date: '1956'
+  years: [1956, 1956]
+  author: Henri Cartan (1904 to 2008), Samuel Eilenberg (1913 to 1998)
+  people:
+    - {who: henri-cartan, role: author}
+    - {who: samuel-eilenberg, role: author}
+  lang: [eng]
+  why: The book that made the subject and named it.
+  size: 390p
+  pages: 390
+  claim: '?'
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1515/9781400883844
+  group: Algebra, number theory, topology and geometry, free in the USA because nobody renewed
+
+- id: wiener-tauberian
+  tier: A
+  title:
+    orig: Tauberian Theorems
+  date: '1932'
+  years: [1932, 1932]
+  author: Norbert Wiener (1894 to 1964)
+  people:
+    - {who: norbert-wiener, role: author}
+  lang: [eng]
+  why: It turns a bag of tricks into a theory and gives a new proof of the prime number theorem.
+  size: 100p
+  pages: 100
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematics_1932_33
+    - name: DOI
+      url: https://doi.org/10.2307/1968102
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: neumann-ergodic
+  tier: A
+  title:
+    orig: Proof of the Quasi-Ergodic Hypothesis
+  date: '1932'
+  years: [1932, 1932]
+  author: John von Neumann (1903 to 1957)
+  people:
+    - {who: john-von-neumann, role: author}
+  lang: [eng]
+  why: The mean ergodic theorem.
+  size: 13p
+  pages: 13
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1076162/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.18.1.70
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: paley-orthogonal-matrices
+  tier: C
+  title:
+    orig: On Orthogonal Matrices
+  date: '1933'
+  years: [1933, 1933]
+  author: Raymond E. A. C. Paley (1907 to 1933)
+  people:
+    - {who: raymond-e-a-c-paley, role: author}
+  lang: [eng]
+  why: It builds Hadamard matrices from finite fields, still in use in codes and experiments.
+  size: 10p
+  pages: 10
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1002/sapm1933121311
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: murray-neumann-rings
+  tier: A
+  title:
+    orig: On Rings of Operators
+  date: 1936 to 1937
+  years: [1936, 1937]
+  author: Francis J. Murray (1911 to 1996), John von Neumann (1903 to 1957)
+  people:
+    - {who: francis-j-murray, role: author}
+    - {who: john-von-neumann, role: author}
+  lang: [eng]
+  why: Parts I and II. The start of von Neumann algebras.
+  size: 155p
+  pages: 155
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematics_1936-01_37_1
+    - name: DOI
+      url: https://doi.org/10.2307/1968693
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9947-1937-1501899-4
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: birkhoff-neumann-quantum
+  tier: B
+  title:
+    orig: The Logic of Quantum Mechanics
+  date: '1936'
+  years: [1936, 1936]
+  author: Garrett Birkhoff (1911 to 1996), John von Neumann (1903 to 1957)
+  people:
+    - {who: garrett-birkhoff, role: author}
+    - {who: john-von-neumann, role: author}
+  lang: [eng]
+  why: It asks whether physics needs another logic.
+  size: 21p
+  pages: 21
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematics_1936-10_37_4
+    - name: DOI
+      url: https://doi.org/10.2307/1968621
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: hardy-ramanujan-lecture
+  tier: A
+  title:
+    orig: The Indian Mathematician Ramanujan
+  date: '1937'
+  years: [1937, 1937]
+  author: G. H. Hardy (1877 to 1947)
+  people:
+    - {who: g-h-hardy, role: author}
+  lang: [eng]
+  why: The best short account of Ramanujan by the man who worked with him.
+  size: 19p
+  pages: 19
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-mathematical-monthly_1937_44
+    - name: DOI
+      url: https://doi.org/10.1080/00029890.1937.11987940
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: morse-hedlund-symbolic
+  tier: B
+  title:
+    orig: Symbolic Dynamics
+  date: '1938'
+  years: [1938, 1938]
+  author: Marston Morse (1892 to 1977), Gustav A. Hedlund (1904 to 1993)
+  people:
+    - {who: marston-morse, role: author}
+    - {who: gustav-a-hedlund, role: author}
+  lang: [eng]
+  why: It names the subject and studies motion as infinite words.
+  size: 52p
+  pages: 52
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-journal-of-mathematics_1938-10_60_4
+    - name: DOI
+      url: https://doi.org/10.2307/2371264
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: wigner-lorentz-group
+  tier: A
+  title:
+    orig: On Unitary Representations of the Inhomogeneous Lorentz Group
+  date: '1939'
+  years: [1939, 1939]
+  author: Eugene Wigner (1902 to 1995)
+  people:
+    - {who: eugene-wigner, role: author}
+  lang: [eng]
+  why: It classifies particles by group representations.
+  size: 56p
+  pages: 56
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematics_1939-01_40_1
+    - name: DOI
+      url: https://doi.org/10.2307/1968551
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: wald-statistical-estimation
+  tier: B
+  title:
+    orig: Contributions to the Theory of Statistical Estimation and Testing Hypotheses
+  date: '1939'
+  years: [1939, 1939]
+  author: Abraham Wald (1902 to 1950)
+  people:
+    - {who: abraham-wald, role: author}
+  lang: [eng]
+  why: The first paper of decision theory.
+  size: 28p
+  pages: 28
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematical-statistics_1939-12_10_4
+    - name: DOI
+      url: https://doi.org/10.1214/aoms/1177732144
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: riesz-operations-lineaires
+  tier: B
+  title:
+    orig: Sur quelques notions fondamentales dans la théorie générale des opérations linéaires
+    en: On Some Basic Notions in the General Theory of Linear Operations
+  date: '1940'
+  years: [1940, 1940]
+  author: Frigyes Riesz (1880 to 1956)
+  people:
+    - {who: frigyes-riesz, role: author}
+  lang: [fra]
+  why: It founds the theory of ordered vector spaces; Riesz died in 1956, so the paper is free from today.
+  size: 33p
+  pages: 33
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematics_1940-01_41_1
+    - name: DOI
+      url: https://doi.org/10.2307/1968825
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: weyl-orthogonal-projection
+  tier: B
+  title:
+    orig: The Method of Orthogonal Projection in Potential Theory
+  date: '1940'
+  years: [1940, 1940]
+  author: Hermann Weyl (1885 to 1955)
+  people:
+    - {who: hermann-weyl, role: author}
+  lang: [eng]
+  why: It holds Weyl's lemma, the first step of modern regularity theory.
+  size: 34p
+  pages: 34
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_duke-mathematical-journal_1940_7_0
+    - name: DOI
+      url: https://doi.org/10.1215/s0012-7094-40-00725-6
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: erdos-kac
+  tier: B
+  title:
+    orig: The Gaussian Law of Errors in the Theory of Additive Number Theoretic Functions
+  date: '1940'
+  years: [1940, 1940]
+  author: Paul Erdős (1913 to 1996), Mark Kac (1914 to 1984)
+  people:
+    - {who: paul-erdos, role: author}
+    - {who: mark-kac, role: author}
+  lang: [eng]
+  why: Chance enters the theory of numbers.
+  size: 5p
+  pages: 5
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-journal-of-mathematics_1940_62
+    - name: DOI
+      url: https://doi.org/10.2307/2371483
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: kakutani-fixed-point
+  tier: A
+  title:
+    orig: A Generalization of Brouwer's Fixed Point Theorem
+  date: '1941'
+  years: [1941, 1941]
+  author: Kakutani Shizuo (角谷静夫) (1911 to 2004)
+  people:
+    - {who: kakutani-shizuo, role: author}
+  lang: [eng]
+  why: Three pages on which the theory of games and of markets stands.
+  size: 3p
+  pages: 3
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_duke-mathematical-journal_1941_8_0
+    - name: DOI
+      url: https://doi.org/10.1215/s0012-7094-41-00838-4
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: onsager-ising
+  tier: B
+  title:
+    orig: Crystal Statistics. I
+  date: '1944'
+  years: [1944, 1944]
+  author: Lars Onsager (1903 to 1976)
+  people:
+    - {who: lars-onsager, role: author}
+  lang: [eng]
+  why: The exact solution of the Ising model in the plane.
+  size: 33p
+  pages: 33
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1103/physrev.65.117
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: wald-sequential-tests
+  tier: A
+  title:
+    orig: Sequential Tests of Statistical Hypotheses
+  date: '1945'
+  years: [1945, 1945]
+  author: Abraham Wald (1902 to 1950)
+  people:
+    - {who: abraham-wald, role: author}
+  lang: [eng]
+  why: It was secret in the war and teaches how to stop a test as early as possible.
+  size: 70p
+  pages: 70
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematical-statistics_1945-06_16_2
+    - name: DOI
+      url: https://doi.org/10.1214/aoms/1177731118
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: wald-decision-functions
+  tier: A
+  title:
+    orig: Statistical Decision Functions
+  date: '1949'
+  years: [1949, 1949]
+  author: Abraham Wald (1902 to 1950)
+  people:
+    - {who: abraham-wald, role: author}
+  lang: [eng]
+  why: It makes statistics a game against nature.
+  size: 41p
+  pages: 41
+  claim: P
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematical-statistics_1949-06_20_2
+    - name: DOI
+      url: https://doi.org/10.1214/aoms/1177730030
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: blackwell-conditional
+  tier: A
+  title:
+    orig: Conditional Expectation and Unbiased Sequential Estimation
+  date: '1947'
+  years: [1947, 1947]
+  author: David Blackwell (1919 to 2010)
+  people:
+    - {who: david-blackwell, role: author}
+  lang: [eng]
+  why: The Rao-Blackwell theorem, by the first African American in the National Academy of Sciences.
+  size: 6p
+  pages: 6
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematical-statistics_1947-03_18_1
+    - name: DOI
+      url: https://doi.org/10.1214/aoms/1177730497
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: feynman-space-time
+  tier: A
+  title:
+    orig: Space-Time Approach to Non-Relativistic Quantum Mechanics
+  date: '1948'
+  years: [1948, 1948]
+  author: Richard P. Feynman (1918 to 1988)
+  people:
+    - {who: richard-p-feynman, role: author}
+  lang: [eng]
+  why: The path integral, which mathematicians still try to make exact.
+  size: 21p
+  pages: 21
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1103/revmodphys.20.367
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: metropolis-ulam-monte-carlo
+  tier: A
+  title:
+    orig: The Monte Carlo Method
+  date: '1949'
+  years: [1949, 1949]
+  author: Nicholas Metropolis (1915 to 1999), Stanisław Ulam (1909 to 1984)
+  people:
+    - {who: nicholas-metropolis, role: author}
+    - {who: stanislaw-ulam, role: author}
+  lang: [eng]
+  why: It names and explains computing by chance.
+  size: 7p
+  pages: 7
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_journal-of-the-american-statistical-association_1949-09_44_247
+    - name: DOI
+      url: https://doi.org/10.1080/01621459.1949.10483310
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: nash-equilibrium
+  tier: A
+  title:
+    orig: Equilibrium Points in N-Person Games
+  date: '1950'
+  years: [1950, 1950]
+  author: John F. Nash Jr. (1928 to 2015)
+  people:
+    - {who: john-f-nash-jr, role: author}
+  lang: [eng]
+  why: Two pages that changed economics; the longer paper of 1951 was renewed.
+  size: 2p
+  pages: 2
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1063129/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.36.1.48
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: arrow-social-welfare
+  tier: B
+  title:
+    orig: A Difficulty in the Concept of Social Welfare
+  date: '1950'
+  years: [1950, 1950]
+  author: Kenneth J. Arrow (1921 to 2017)
+  people:
+    - {who: kenneth-j-arrow, role: author}
+  lang: [eng]
+  why: No fair way of voting meets all simple demands.
+  size: 19p
+  pages: 19
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1086/256963
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: kullback-leibler
+  tier: B
+  title:
+    orig: On Information and Sufficiency
+  date: '1951'
+  years: [1951, 1951]
+  author: Solomon Kullback (1907 to 1994), Richard A. Leibler (1914 to 2003)
+  people:
+    - {who: solomon-kullback, role: author}
+    - {who: richard-a-leibler, role: author}
+  lang: [eng]
+  why: It defines the divergence that statistics and machine learning use each day.
+  size: 8p
+  pages: 8
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematical-statistics_1951-03_22_1
+    - name: DOI
+      url: https://doi.org/10.1214/aoms/1177729694
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: robbins-monro
+  tier: A
+  title:
+    orig: A Stochastic Approximation Method
+  date: '1951'
+  years: [1951, 1951]
+  author: Herbert Robbins (1915 to 2001), Sutton Monro
+  people:
+    - {who: herbert-robbins, role: author}
+    - {who: sutton-monro, role: author}
+  lang: [eng]
+  why: The ancestor of the method that trains neural networks.
+  size: 8p
+  pages: 8
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_annals-of-mathematical-statistics_1951-09_22_3
+    - name: DOI
+      url: https://doi.org/10.1214/aoms/1177729586
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: bellman-dynamic-programming
+  tier: B
+  title:
+    orig: On the Theory of Dynamic Programming
+  date: '1952'
+  years: [1952, 1952]
+  author: Richard Bellman (1920 to 1984)
+  people:
+    - {who: richard-bellman, role: author}
+  lang: [eng]
+  why: It states the principle of optimality.
+  size: 4p
+  pages: 4
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1063639/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.38.8.716
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: metropolis-equation-of-state
+  tier: A
+  title:
+    orig: Equation of State Calculations by Fast Computing Machines
+  date: '1953'
+  years: [1953, 1953]
+  author: Nicholas Metropolis (1915 to 1999), Arianna W. Rosenbluth (1927 to 2020), Marshall N. Rosenbluth (1927 to 2003), Augusta H. Teller (1909 to 2000), Edward Teller (1908 to 2003)
+  people:
+    - {who: nicholas-metropolis, role: author}
+    - {who: arianna-w-rosenbluth, role: author}
+    - {who: marshall-n-rosenbluth, role: author}
+    - {who: augusta-h-teller, role: author}
+    - {who: edward-teller, role: author}
+  lang: [eng]
+  why: The first Markov chain Monte Carlo; Arianna Rosenbluth wrote the program.
+  size: 6p
+  pages: 6
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1063/1.1699114
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: yang-mills
+  tier: A
+  title:
+    orig: Conservation of Isotopic Spin and Isotopic Gauge Invariance
+  date: '1954'
+  years: [1954, 1954]
+  author: Chen Ning Yang (楊振寧) (1922 to 2025), Robert L. Mills (1927 to 1999)
+  people:
+    - {who: chen-ning-yang, role: author}
+    - {who: robert-l-mills, role: author}
+  lang: [eng]
+  why: Gauge theory, later a main tool of geometry in four dimensions.
+  size: 5p
+  pages: 5
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1103/physrev.96.191
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: dantzig-fulkerson-johnson
+  tier: B
+  title:
+    orig: Solution of a Large-Scale Traveling-Salesman Problem
+  date: '1954'
+  years: [1954, 1954]
+  author: George B. Dantzig (1914 to 2005), D. R. Fulkerson (1924 to 1976), Selmer M. Johnson (1916 to 1996)
+  people:
+    - {who: george-b-dantzig, role: author}
+    - {who: d-r-fulkerson, role: author}
+    - {who: selmer-m-johnson, role: author}
+  lang: [eng]
+  why: It solves a tour of 49 cities and invents cutting planes.
+  size: 18p
+  pages: 18
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1287/opre.2.4.393
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: raychaudhuri-equation
+  tier: B
+  title:
+    orig: Relativistic Cosmology. I
+  date: '1955'
+  years: [1955, 1955]
+  author: Amal Kumar Raychaudhuri (1923 to 2005)
+  people:
+    - {who: amal-kumar-raychaudhuri, role: author}
+  lang: [eng]
+  why: The equation behind the singularity theorems, by a college teacher in Calcutta.
+  size: 4p
+  pages: 4
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1103/physrev.98.1123
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: ford-fulkerson-flow
+  tier: B
+  title:
+    orig: Maximal Flow through a Network
+  date: '1956'
+  years: [1956, 1956]
+  author: L. R. Ford Jr. (1927 to 2017), D. R. Fulkerson (1924 to 1976)
+  people:
+    - {who: l-r-ford-jr, role: author}
+    - {who: d-r-fulkerson, role: author}
+  lang: [eng]
+  why: The max-flow min-cut theorem.
+  size: 6p
+  pages: 6
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_canadian-journal-of-mathematics_1956_8_3
+    - name: DOI
+      url: https://doi.org/10.4153/cjm-1956-045-5
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: nash-parabolic-elliptic
+  tier: B
+  title:
+    orig: Continuity of Solutions of Parabolic and Elliptic Equations
+  date: '1958'
+  years: [1958, 1958]
+  author: John F. Nash Jr. (1928 to 2015)
+  people:
+    - {who: john-f-nash-jr, role: author}
+  lang: [eng]
+  why: With De Giorgi it solves the problem 19 of Hilbert.
+  size: 24p
+  pages: 24
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-journal-of-mathematics_1958-10_80_4
+    - name: DOI
+      url: https://doi.org/10.2307/2372841
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: kalman-filter
+  tier: A
+  title:
+    orig: A New Approach to Linear Filtering and Prediction Problems
+  date: '1960'
+  years: [1960, 1960]
+  author: Rudolf E. Kalman (1930 to 2016)
+  people:
+    - {who: rudolf-e-kalman, role: author}
+  lang: [eng]
+  why: Every aircraft and telephone uses this filter.
+  size: 11p
+  pages: 11
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_journal-of-basic-engineering_1960-03_82_1
+    - name: DOI
+      url: https://doi.org/10.1115/1.3662552
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: moser-new-technique
+  tier: B
+  title:
+    orig: A New Technique for the Construction of Solutions of Nonlinear Differential Equations
+  date: '1961'
+  years: [1961, 1961]
+  author: Jürgen Moser (1928 to 1999)
+  people:
+    - {who: jurgen-moser, role: author}
+  lang: [eng]
+  why: It announces the Nash-Moser method, the M in KAM theory.
+  size: 8p
+  pages: 8
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC223219/
+    - name: DOI
+      url: https://doi.org/10.1073/pnas.47.11.1824
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: gale-shapley
+  tier: A
+  title:
+    orig: College Admissions and the Stability of Marriage
+  date: '1962'
+  years: [1962, 1962]
+  author: David Gale (1921 to 2008), Lloyd S. Shapley (1923 to 2016)
+  people:
+    - {who: david-gale, role: author}
+    - {who: lloyd-s-shapley, role: author}
+  lang: [eng]
+  why: A theorem without formulas that now runs school and kidney exchanges.
+  size: 7p
+  pages: 7
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1080/00029890.1962.11989827
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: lorenz-nonperiodic-flow
+  tier: A
+  title:
+    orig: Deterministic Nonperiodic Flow
+  date: '1963'
+  years: [1963, 1963]
+  author: Edward N. Lorenz (1917 to 2008)
+  people:
+    - {who: edward-n-lorenz, role: author}
+  lang: [eng]
+  why: The first strange attractor; Ellen Fetter did the computing and Lorenz thanks her.
+  size: 12p
+  pages: 12
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1175/1520-0469%281963%29020%3C0130:DNF%3E2.0.CO;2
+  group: Analysis, probability, physics and optimisation, free in the USA because nobody renewed
+
+- id: neumann-edvac
+  tier: A
+  title:
+    orig: First Draft of a Report on the EDVAC
+  date: '1945'
+  years: [1945, 1945]
+  author: John von Neumann (1903 to 1957)
+  people:
+    - {who: john-von-neumann, role: author}
+  lang: [eng]
+  why: The stored program computer, in a typescript passed from hand to hand without a copyright notice under an army contract.
+  size: ~101p
+  pages: 101
+  claim: U
+  basis: not_renewed
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/firstdraftofrepo00vonn
+  group: Works of the US federal government
+
+- id: lanczos-iteration
+  tier: B
+  title:
+    orig: An Iteration Method for the Solution of the Eigenvalue Problem of Linear Differential and Integral Operators
+  date: '1950'
+  years: [1950, 1950]
+  author: Cornelius Lanczos (1893 to 1974)
+  people:
+    - {who: cornelius-lanczos, role: author}
+  lang: [eng]
+  why: The Lanczos method, for eigenvalues of large matrices.
+  size: 28p
+  pages: 28
+  claim: U
+  basis: us_government
+  sources:
+    - name: nist.gov
+      url: https://nvlpubs.nist.gov/nistpubs/jres/045/4/V45.N04.A01.pdf
+  group: Works of the US federal government
+
+- id: hestenes-stiefel-gradients
+  tier: A
+  title:
+    orig: Methods of Conjugate Gradients for Solving Linear Systems
+  date: '1952'
+  years: [1952, 1952]
+  author: Magnus R. Hestenes (1906 to 1991), Eduard Stiefel (1909 to 1978)
+  people:
+    - {who: magnus-r-hestenes, role: author}
+    - {who: eduard-stiefel, role: author}
+  lang: [eng]
+  why: The standard way to solve large systems.
+  size: 28p
+  pages: 28
+  claim: U
+  basis: us_government
+  sources:
+    - name: nist.gov
+      url: https://nvlpubs.nist.gov/nistpubs/jres/049/jresv49n6p409_A1b.pdf
+  group: Works of the US federal government
+
+- id: fermi-pasta-ulam-tsingou
+  tier: A
+  title:
+    orig: Studies of Nonlinear Problems. I
+  date: '1955'
+  years: [1955, 1955]
+  author: Enrico Fermi (1901 to 1954), John Pasta (1918 to 1981), Stanisław Ulam (1909 to 1984), computing by Mary Tsingou (born 1928)
+  people:
+    - {who: enrico-fermi, role: author}
+    - {who: john-pasta, role: author}
+    - {who: stanislaw-ulam, role: author}
+    - {who: mary-tsingou, role: copyist}
+  lang: [eng]
+  why: Report LA-1940. The first computer experiment in mathematics, and the start of soliton theory.
+  size: ~20p
+  pages: 20
+  claim: U
+  basis: us_government
+  sources:
+    - name: osti.gov
+      url: https://www.osti.gov/biblio/4376203
+  group: Works of the US federal government
+
+- id: johnson-skopinski-azimuth
+  tier: B
+  title:
+    orig: Determination of Azimuth Angle at Burnout for Placing a Satellite over a Selected Earth Position
+  date: '1960'
+  years: [1960, 1960]
+  author: T. H. Skopinski, Katherine G. Johnson (1918 to 2020)
+  people:
+    - {who: t-h-skopinski, role: author}
+    - {who: katherine-g-johnson, role: author}
+  lang: [eng]
+  why: NASA TN D-233. The first report of her division with a woman as author; its method served the flights of Project Mercury.
+  size: ~35p
+  pages: 35
+  claim: U
+  basis: us_government
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/NASA_NTRS_Archive_19980227091
+  group: Works of the US federal government
+
+- id: abramowitz-stegun
+  tier: A
+  title:
+    orig: Handbook of Mathematical Functions
+  date: '1964'
+  years: [1964, 1964]
+  author: ed. Milton Abramowitz (1915 to 1958) and Irene A. Stegun (1919 to 2008)
+  people:
+    - {who: milton-abramowitz, role: editor}
+    - {who: irene-a-stegun, role: editor}
+  lang: [eng]
+  why: The most used mathematical book of the century; its graphs and tables need separate work.
+  size: 1046p
+  pages: 1046
+  claim: U
+  basis: us_government
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/handbookofmathem1964abra
+  group: Works of the US federal government
+
+- id: edmonds-maximum-matching
+  tier: B
+  title:
+    orig: Maximum Matching and a Polyhedron with 0,1-Vertices
+  date: '1965'
+  years: [1965, 1965]
+  author: Jack Edmonds (born 1934)
+  people:
+    - {who: jack-edmonds, role: author}
+  lang: [eng]
+  why: It joins combinatorics to polyhedra, from the time when polynomial time became the measure of a good algorithm.
+  size: 6p
+  pages: 6
+  claim: U
+  basis: us_government
+  sources:
+    - name: DOI
+      url: https://doi.org/10.6028/jres.069b.013
+  group: Works of the US federal government
+
+- id: wiener-cybernetics
+  tier: A
+  title:
+    orig: 'Cybernetics: or Control and Communication in the Animal and the Machine'
+  date: '1948'
+  years: [1948, 1948]
+  author: Norbert Wiener (1894 to 1964); foreword of the 2019 edition by Doug Hill and Sanjoy K. Mitter
+  people:
+    - {who: norbert-wiener, role: author}
+    - {who: doug-hill, role: commentator}
+    - {who: sanjoy-k-mitter, role: commentator}
+  lang: [eng]
+  why: It spread feedback and statistics of messages through all sciences.
+  size: ~350p
+  pages: 350
+  claim: O
+  licence: CC-BY-NC-ND-4.0
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/mit_press_book_9780262355902
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: calderon-inverse-problem
+  tier: A
+  title:
+    orig: On an Inverse Boundary Value Problem
+  date: '1980'
+  years: [1980, 1980]
+  author: Alberto P. Calderón (1920 to 1998)
+  people:
+    - {who: alberto-p-calderon, role: author}
+  lang: [eng]
+  why: Medical imaging by electric current starts from this talk of an Argentine analyst in Rio de Janeiro.
+  size: 6p
+  pages: 6
+  claim: O
+  licence: CC-BY-NC-4.0
+  sources:
+    - name: SciELO
+      url: https://www.scielo.br/j/cam/a/fr8pXpGLSmDt8JyZyxvfwbv/?lang=en
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: stacks-project
+  tier: A
+  title:
+    orig: The Stacks Project
+  date: 2005 to today
+  years: [2005, 2005]
+  author: ed. Aise Johan de Jong (born 1966), with some hundreds of authors
+  people:
+    - {who: aise-johan-de-jong, role: editor}
+  lang: [eng]
+  why: An open book on algebraic geometry that replaces a good part of EGA as a reference.
+  size: ~7000p
+  pages: 7000
+  claim: O
+  licence: GFDL-1.2
+  sources:
+    - name: GitHub
+      url: https://github.com/stacks/stacks-project
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: scholze-padic-hodge
+  tier: B
+  title:
+    orig: p-adic Hodge Theory for Rigid-Analytic Varieties
+  date: '2013'
+  years: [2013, 2013]
+  author: Peter Scholze (born 1987)
+  people:
+    - {who: peter-scholze, role: author}
+  lang: [eng]
+  why: The one large early paper of Scholze with an open licence.
+  size: 77p
+  pages: 77
+  claim: O
+  licence: CC-BY-3.0
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1017/fmp.2013.1
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: hott-book
+  tier: A
+  title:
+    orig: 'Homotopy Type Theory: Univalent Foundations of Mathematics'
+  date: '2013'
+  years: [2013, 2013]
+  author: The Univalent Foundations Program, with Vladimir Voevodsky (1966 to 2017)
+  people:
+    - {who: the-univalent-foundations-program, role: author}
+    - {who: vladimir-voevodsky, role: author}
+  lang: [eng]
+  why: The public statement of a new foundation, written by some forty people in one year.
+  size: ~465p
+  pages: 465
+  claim: O
+  licence: CC-BY-SA-3.0
+  sources:
+    - name: site
+      url: https://homotopytypetheory.org/book/
+    - name: GitHub
+      url: https://github.com/HoTT/book
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: polymath-bounded-gaps
+  tier: B
+  title:
+    orig: Variants of the Selberg Sieve, and Bounded Intervals Containing Many Primes
+  date: '2014'
+  years: [2014, 2014]
+  author: D. H. J. Polymath, pen name of an open group
+  people:
+    - {who: d-h-j-polymath, role: author}
+  lang: [eng]
+  why: Prime gaps of at most 246, and the best witness of mathematics done in public on the web.
+  size: 83p
+  pages: 83
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1186/s40687-014-0012-7
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: tao-erdos-discrepancy
+  tier: B
+  title:
+    orig: The Erdős Discrepancy Problem
+  date: '2016'
+  years: [2016, 2016]
+  author: Terence Tao (陶哲軒) (born 1975)
+  people:
+    - {who: terence-tao, role: author}
+  lang: [eng]
+  why: It solves a problem of 1932, in a journal that is free for authors and readers.
+  size: 29p
+  pages: 29
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/1509.05363
+    - name: journal
+      url: https://discreteanalysisjournal.com/article/609-the-erdos-discrepancy-problem
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: hales-kepler-formal
+  tier: A
+  title:
+    orig: A Formal Proof of the Kepler Conjecture
+  date: '2017'
+  years: [2017, 2017]
+  author: Thomas Hales (born 1958) and 21 others, among them Hoàng Lê Trường, Nguyễn Tất Thắng, Nguyễn Quang Trường, Tạ Thị Hoài An, Trần Nam Trung, Triệu Thị Diệp and Vũ Khắc Kỷ
+  people:
+    - {who: thomas-hales, role: author}
+  lang: [eng]
+  why: The first famous theorem whose truth rests on a machine check, done in part by a team in Hanoi.
+  size: 29p
+  pages: 29
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1017/fmp.2017.1
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: tao-collatz
+  tier: B
+  title:
+    orig: Almost All Orbits of the Collatz Map Attain Almost Bounded Values
+  date: '2022'
+  years: [2022, 2022]
+  author: Terence Tao (陶哲軒) (born 1975)
+  people:
+    - {who: terence-tao, role: author}
+  lang: [eng]
+  why: The strongest result on the 3x+1 question.
+  size: 56p
+  pages: 56
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1017/fmp.2022.8
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: bloom-unit-fractions
+  tier: B
+  title:
+    orig: On a Density Conjecture about Unit Fractions
+  date: '2021'
+  years: [2021, 2021]
+  author: Thomas F. Bloom
+  people:
+    - {who: thomas-f-bloom, role: author}
+  lang: [eng]
+  why: It answers Erdős and Graham on a question as old as the Egyptian fractions; a Lean proof followed soon.
+  size: 18p
+  pages: 18
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2112.03726
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: pila-shankar-tsimerman
+  tier: B
+  title:
+    orig: Canonical Heights on Shimura Varieties and the André-Oort Conjecture
+  date: '2021'
+  years: [2021, 2021]
+  author: Jonathan Pila (born 1962), Ananth N. Shankar, Jacob Tsimerman (born 1988)
+  people:
+    - {who: jonathan-pila, role: author}
+    - {who: ananth-n-shankar, role: author}
+    - {who: jacob-tsimerman, role: author}
+  lang: [eng]
+  why: It ends the proof of the conjecture, where logic meets number theory; Tsimerman won a Fields Medal in 2026.
+  size: ~60p
+  pages: 60
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2109.08788
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: park-pham-kahn-kalai
+  tier: A
+  title:
+    orig: A Proof of the Kahn-Kalai Conjecture
+  date: '2022'
+  years: [2022, 2022]
+  author: Jinyoung Park (박진영), Phạm Tuấn Huy
+  people:
+    - {who: jinyoung-park, role: author}
+    - {who: pham-tuan-huy, role: author}
+  lang: [eng]
+  why: Six pages by a former school teacher from Korea and a Vietnamese student solve the main question on thresholds.
+  size: ~6p
+  pages: 6
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2203.17207
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: smith-monotile
+  tier: A
+  title:
+    orig: An Aperiodic Monotile
+  date: '2023'
+  years: [2023, 2023]
+  author: David Smith (born 1958), Joseph Samuel Myers, Craig S. Kaplan, Chaim Goodman-Strauss
+  people:
+    - {who: david-smith, role: author}
+    - {who: joseph-samuel-myers, role: author}
+    - {who: craig-s-kaplan, role: author}
+    - {who: chaim-goodman-strauss, role: author}
+  lang: [eng]
+  why: An amateur finds one tile that covers the plane and never repeats.
+  size: 91p
+  pages: 91
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: DOI
+      url: https://doi.org/10.5070/c64163843
+    - name: DOI
+      url: https://doi.org/10.5070/c64264241
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: gowers-green-manners-tao
+  tier: A
+  title:
+    orig: On a Conjecture of Marton
+  date: '2023'
+  years: [2023, 2023]
+  author: W. T. Gowers (born 1963), Ben Green (born 1977), Freddie Manners, Terence Tao (born 1975)
+  people:
+    - {who: w-t-gowers, role: author}
+    - {who: ben-green, role: author}
+    - {who: freddie-manners, role: author}
+    - {who: terence-tao, role: author}
+  lang: [eng]
+  why: It settles a main question of additive combinatorics, and volunteers checked it in Lean in three weeks.
+  size: 33p
+  pages: 33
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2311.05762
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: trinh-alphageometry
+  tier: A
+  title:
+    orig: Solving Olympiad Geometry without Human Demonstrations
+  date: '2024'
+  years: [2024, 2024]
+  author: Trịnh Hoàng Triều, Yuhuai Wu, Quoc V. Le (Lê Viết Quốc), He He, Lương Minh Thắng
+  people:
+    - {who: trinh-hoang-trieu, role: author}
+    - {who: yuhuai-wu, role: author}
+    - {who: quoc-v-le, role: author}
+    - {who: he-he, role: author}
+    - {who: luong-minh-thang, role: author}
+  lang: [eng]
+  why: A program proves school geometry near the level of a gold medal; three of the five authors are Vietnamese.
+  size: 7p
+  pages: 7
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1038/s41586-023-06747-5
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: guth-maynard-dirichlet
+  tier: B
+  title:
+    orig: New Large Value Estimates for Dirichlet Polynomials
+  date: '2024'
+  years: [2024, 2024]
+  author: Larry Guth (born 1977), James Maynard (born 1987)
+  people:
+    - {who: larry-guth, role: author}
+    - {who: james-maynard, role: author}
+  lang: [eng]
+  why: The first better bound on zeros of the zeta function in this range since 1940.
+  size: 48p
+  pages: 48
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2405.20552
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: gaitsgory-raskin-langlands
+  tier: A
+  title:
+    orig: Proof of the Geometric Langlands Conjecture, I to V
+  date: '2024'
+  years: [2024, 2024]
+  author: Dennis Gaitsgory (born 1973), Sam Raskin, with Dima Arinkin, Dario Beraldo, Lin Chen, Joakim Færgeman, Kevin Lin, Nick Rozenblyum
+  people:
+    - {who: dennis-gaitsgory, role: author}
+    - {who: sam-raskin, role: author}
+    - {who: dima-arinkin, role: author}
+    - {who: dario-beraldo, role: author}
+    - {who: lin-chen, role: author}
+    - {who: joakim-faergeman, role: author}
+    - {who: kevin-lin, role: author}
+    - {who: nick-rozenblyum, role: author}
+  lang: [eng]
+  why: A programme of thirty years ends in five papers.
+  size: ~900p
+  pages: 900
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2405.03599
+    - name: arXiv
+      url: https://arxiv.org/abs/2405.03648
+    - name: arXiv
+      url: https://arxiv.org/abs/2409.07051
+    - name: arXiv
+      url: https://arxiv.org/abs/2409.08670
+    - name: arXiv
+      url: https://arxiv.org/abs/2409.09856
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: calegari-dimitrov-tang
+  tier: B
+  title:
+    orig: The Linear Independence of 1, ζ(2), and L(2,χ₋₃)
+  date: '2024'
+  years: [2024, 2024]
+  author: Frank Calegari (born 1975), Vesselin Dimitrov, Yunqing Tang (唐云清)
+  people:
+    - {who: frank-calegari, role: author}
+    - {who: vesselin-dimitrov, role: author}
+    - {who: yunqing-tang, role: author}
+  lang: [eng]
+  why: The first new number of this kind shown irrational since Apéry.
+  size: 218p
+  pages: 218
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2408.15403
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: cabanes-spath-mckay
+  tier: B
+  title:
+    orig: The McKay Conjecture on Character Degrees
+  date: '2024'
+  years: [2024, 2024]
+  author: Marc Cabanes, Britta Späth
+  people:
+    - {who: marc-cabanes, role: author}
+    - {who: britta-spath, role: author}
+  lang: [eng]
+  why: It ends a question of 1971 on finite groups.
+  size: 68p
+  pages: 68
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2410.20392
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: lin-wang-xu-kervaire
+  tier: B
+  title:
+    orig: On the Last Kervaire Invariant Problem
+  date: '2024'
+  years: [2024, 2024]
+  author: Weinan Lin (林伟南), Guozhen Wang (王国祯), Zhouli Xu (徐宙利)
+  people:
+    - {who: weinan-lin, role: author}
+    - {who: guozhen-wang, role: author}
+    - {who: zhouli-xu, role: author}
+  lang: [eng]
+  why: It closes the question that Kervaire and Milnor left open in dimension 126, with much help from a computer.
+  size: 66p
+  pages: 66
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2412.10879
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: tao-equational-theories
+  tier: B
+  title:
+    orig: The Equational Theories Project
+  date: '2025'
+  years: [2025, 2025]
+  author: Matthew Bolan, Terence Tao (born 1975) and a large group of volunteers
+  people:
+    - {who: matthew-bolan, role: author}
+    - {who: terence-tao, role: author}
+  lang: [eng]
+  why: It settles 22 million small questions of algebra with Lean, and shows a new way to work together.
+  size: 74p
+  pages: 74
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2512.07087
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: wang-zahl-kakeya
+  tier: A
+  title:
+    orig: Volume Estimates for Unions of Convex Sets, and the Kakeya Set Conjecture in Three Dimensions
+  date: '2025'
+  years: [2025, 2025]
+  author: Hong Wang (王虹) (born 1991), Joshua Zahl
+  people:
+    - {who: hong-wang, role: author}
+    - {who: joshua-zahl, role: author}
+  lang: [eng]
+  why: It proves the Kakeya conjecture in space; Hong Wang won a Fields Medal in 2026.
+  size: 127p
+  pages: 127
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2502.17655
+    - name: arXiv
+      url: https://arxiv.org/abs/2210.09581
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: deng-hani-ma-hilbert
+  tier: A
+  title:
+    orig: 'Hilbert''s Sixth Problem: Derivation of Fluid Equations via Boltzmann''s Kinetic Theory'
+  date: '2025'
+  years: [2025, 2025]
+  author: Yu Deng (邓煜), Zaher Hani, Xiao Ma (马骁)
+  people:
+    - {who: yu-deng, role: author}
+    - {who: zaher-hani, role: author}
+    - {who: xiao-ma, role: author}
+  lang: [eng]
+  why: It goes from Newton to the equations of fluids; Yu Deng won a Fields Medal in 2026.
+  size: 48p
+  pages: 48
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2503.01800
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: boxer-modularity-surfaces
+  tier: B
+  title:
+    orig: Modularity Theorems for Abelian Surfaces
+  date: '2025'
+  years: [2025, 2025]
+  author: George Boxer, Frank Calegari (born 1975), Toby Gee (born 1980), Vincent Pilloni
+  people:
+    - {who: george-boxer, role: author}
+    - {who: frank-calegari, role: author}
+    - {who: toby-gee, role: author}
+    - {who: vincent-pilloni, role: author}
+  lang: [eng]
+  why: It carries the method of Wiles from curves to surfaces.
+  size: 230p
+  pages: 230
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2502.20645
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: bbchallenge-busy-beaver
+  tier: B
+  title:
+    orig: Determination of the Fifth Busy Beaver Value
+  date: '2025'
+  years: [2025, 2025]
+  author: The bbchallenge Collaboration
+  lang: [eng]
+  why: Amateurs from many countries find the value, and a proof in Coq checks it.
+  size: 48p
+  pages: 48
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2509.12337
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: hubert-alphaproof
+  tier: B
+  title:
+    orig: Olympiad-Level Formal Mathematical Reasoning with Reinforcement Learning
+  date: '2025'
+  years: [2025, 2025]
+  author: Thomas Hubert and others
+  people:
+    - {who: thomas-hubert, role: author}
+  lang: [eng]
+  why: A program writes Lean proofs for olympiad problems.
+  size: 7p
+  pages: 7
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1038/s41586-025-09833-y
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: alon-unit-distance-remarks
+  tier: B
+  title:
+    orig: Remarks on the Disproof of the Unit Distance Conjecture
+  date: '2026'
+  years: [2026, 2026]
+  author: Noga Alon (born 1956), Thomas F. Bloom, W. T. Gowers (born 1963), Daniel Litt, Will Sawin, Arul Shankar, Jacob Tsimerman, Victor Wang, Melanie Matchett Wood
+  people:
+    - {who: noga-alon, role: author}
+    - {who: thomas-f-bloom, role: author}
+    - {who: w-t-gowers, role: author}
+    - {who: daniel-litt, role: author}
+    - {who: will-sawin, role: author}
+    - {who: arul-shankar, role: author}
+    - {who: jacob-tsimerman, role: author}
+    - {who: victor-wang, role: author}
+    - {who: melanie-matchett-wood, role: author}
+  lang: [eng]
+  why: Nine mathematicians explain a counterexample that an AI system found to a conjecture of Erdős of 1946.
+  size: 19p
+  pages: 19
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2605.20695
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: hariharan-sphere-packing
+  tier: C
+  title:
+    orig: Progress in Formalizing Sphere Packing in Dimension 8
+  date: '2026'
+  years: [2026, 2026]
+  author: Sidharth Hariharan and others
+  people:
+    - {who: sidharth-hariharan, role: author}
+  lang: [eng]
+  why: A report on the machine check of the theorem of Viazovska.
+  size: 8p
+  pages: 8
+  claim: O
+  licence: CC-BY-4.0
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/2604.23468
+  group: 'Open licence: proofs and books that can be set and translated today'
+
+- id: banach-operations-lineaires
+  tier: A
+  title:
+    orig: Théorie des opérations linéaires
+    en: Theory of Linear Operations
+  date: '1932'
+  years: [1932, 1932]
+  author: Stefan Banach (1892 to 1945)
+  people:
+    - {who: stefan-banach, role: author}
+  lang: [fra]
+  why: The book that made functional analysis a subject.
+  size: ~254p
+  pages: 254
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/in.ernet.dli.2015.492985
+  group: Free in life plus 70, not in the USA
+
+- id: hilbert-cohn-vossen
+  tier: A
+  title:
+    orig: Anschauliche Geometrie
+    en: Intuitive Geometry, known as Geometry and the Imagination
+  date: '1932'
+  years: [1932, 1932]
+  author: David Hilbert (1862 to 1943), Stefan Cohn-Vossen (1902 to 1936)
+  people:
+    - {who: david-hilbert, role: author}
+    - {who: stefan-cohn-vossen, role: author}
+  lang: [deu]
+  why: The best book of geometry by pictures.
+  size: ~310p
+  pages: 310
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/978-3-662-36685-1
+  group: Free in life plus 70, not in the USA
+
+- id: noether-nichtkommutative
+  tier: A
+  title:
+    orig: Nichtkommutative Algebra
+    en: Noncommutative Algebra
+  date: '1933'
+  years: [1933, 1933]
+  author: Emmy Noether (1882 to 1935)
+  people:
+    - {who: emmy-noether, role: author}
+  lang: [deu]
+  why: With *Der Hauptgeschlechtssatz für relativ-galoissche Zahlkörper*. Her last large papers before the exile.
+  size: 37p
+  pages: 37
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf01474591
+    - name: DOI
+      url: https://doi.org/10.1007/bf01452845
+  group: Free in life plus 70, not in the USA
+
+- id: schauder-elliptische
+  tier: B
+  title:
+    orig: Über lineare elliptische Differentialgleichungen zweiter Ordnung
+    en: On Linear Elliptic Differential Equations of Second Order
+  date: '1934'
+  years: [1934, 1934]
+  author: Juliusz Schauder (1899 to 1943)
+  people:
+    - {who: juliusz-schauder, role: author}
+  lang: [deu]
+  why: The Schauder estimates.
+  size: 26p
+  pages: 26
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf01170635
+  group: Free in life plus 70, not in the USA
+
+- id: gentzen-logisches-schliessen
+  tier: A
+  title:
+    orig: Untersuchungen über das logische Schließen
+    en: Investigations into Logical Deduction
+  date: '1935'
+  years: [1935, 1935]
+  author: Gerhard Gentzen (1909 to 1945)
+  people:
+    - {who: gerhard-gentzen, role: author}
+  lang: [deu]
+  why: Natural deduction and the sequent calculus, on which proof assistants stand.
+  size: 62p
+  pages: 62
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf01201353
+    - name: DOI
+      url: https://doi.org/10.1007/bf01201363
+  group: Free in life plus 70, not in the USA
+
+- id: gentzen-widerspruchsfreiheit
+  tier: A
+  title:
+    orig: Die Widerspruchsfreiheit der reinen Zahlentheorie
+    en: The Consistency of Pure Number Theory
+  date: '1936'
+  years: [1936, 1936]
+  author: Gerhard Gentzen (1909 to 1945)
+  people:
+    - {who: gerhard-gentzen, role: author}
+  lang: [deu]
+  why: It proves arithmetic consistent by induction up to an infinite ordinal.
+  size: 73p
+  pages: 73
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf01565428
+  group: Free in life plus 70, not in the USA
+
+- id: konig-graphen
+  tier: A
+  title:
+    orig: Theorie der endlichen und unendlichen Graphen
+    en: Theory of Finite and Infinite Graphs
+  date: '1936'
+  years: [1936, 1936]
+  author: Dénes Kőnig (1884 to 1944)
+  people:
+    - {who: denes-konig, role: author}
+  lang: [deu]
+  why: The first book on graph theory.
+  size: ~258p
+  pages: 258
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/theoriederendlic0000dene
+  source_note: archive.org (loan only, reprint of 1950)
+  group: Free in life plus 70, not in the USA
+
+- id: turing-computable-numbers
+  tier: A
+  title:
+    orig: On Computable Numbers, with an Application to the Entscheidungsproblem
+  date: '1936'
+  years: [1936, 1936]
+  author: Alan Turing (1912 to 1954)
+  people:
+    - {who: alan-turing, role: author}
+  lang: [eng]
+  why: The universal machine.
+  size: 36p
+  pages: 36
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1112/plms/s2-42.1.230
+  group: Free in life plus 70, not in the USA
+
+- id: hecke-dirichletsche-reihen
+  tier: A
+  title:
+    orig: Über die Bestimmung Dirichletscher Reihen durch ihre Funktionalgleichung
+    en: On the determination of Dirichlet series by their functional equation
+  date: 1936 to 1937
+  years: [1936, 1937]
+  author: Erich Hecke (1887 to 1947)
+  people:
+    - {who: erich-hecke, role: author}
+  lang: [deu]
+  why: With *Über Modulfunktionen und die Dirichletschen Reihen mit Eulerscher Produktentwicklung, I, II* (On Dirichlet Series and Modular Functions). Hecke operators, the root of the Langlands programme.
+  size: 100p
+  pages: 100
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf01565437
+    - name: DOI
+      url: https://doi.org/10.1007/bf01594160
+    - name: DOI
+      url: https://doi.org/10.1007/bf01594180
+  group: Free in life plus 70, not in the USA
+
+- id: pillai-waring
+  tier: B
+  title:
+    orig: On Waring's Problem
+  date: '1937'
+  years: [1937, 1937]
+  author: S. Sivasankaranarayana Pillai (1901 to 1950)
+  people:
+    - {who: s-sivasankaranarayana-pillai, role: author}
+  lang: [eng]
+  why: Pillai solves most cases of the problem from a small college post in South India.
+  size: 29p
+  pages: 29
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.18311/jims/1937/17320
+  group: Free in life plus 70, not in the USA
+
+- id: saks-integral
+  tier: B
+  title:
+    orig: Theory of the Integral
+  date: '1937'
+  years: [1937, 1937]
+  author: Stanisław Saks (1897 to 1942), translated by L. C. Young (1905 to 2000), with notes by Stefan Banach
+  people:
+    - {who: stanislaw-saks, role: author}
+    - {who: l-c-young, role: translator}
+    - {who: stefan-banach, role: commentator}
+  lang: [eng]
+  why: The main Polish book on measure and integration.
+  size: 347p
+  pages: 347
+  claim: '?'
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/in.ernet.dli.2015.205216
+  group: Free in life plus 70, not in the USA
+
+- id: dehn-abbildungsklassen
+  tier: B
+  title:
+    orig: Die Gruppe der Abbildungsklassen
+    en: The Group of Mapping Classes
+  date: '1938'
+  years: [1938, 1938]
+  author: Max Dehn (1878 to 1952)
+  people:
+    - {who: max-dehn, role: author}
+  lang: [deu]
+  why: Dehn twists, later the tool of Thurston.
+  size: 72p
+  pages: 72
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf02547712
+  group: Free in life plus 70, not in the USA
+
+- id: turing-ordinal-logics
+  tier: B
+  title:
+    orig: Systems of Logic Based on Ordinals
+  date: '1939'
+  years: [1939, 1939]
+  author: Alan Turing (1912 to 1954)
+  people:
+    - {who: alan-turing, role: author}
+  lang: [eng]
+  why: It brings in the oracle machine.
+  size: 68p
+  pages: 68
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1112/plms/s2-45.1.161
+  group: Free in life plus 70, not in the USA
+
+- id: weyl-classical-groups
+  tier: A
+  title:
+    orig: 'The Classical Groups: Their Invariants and Representations'
+  date: '1939'
+  years: [1939, 1939]
+  author: Hermann Weyl (1885 to 1955)
+  people:
+    - {who: hermann-weyl, role: author}
+  lang: [eng]
+  why: Invariant theory and representations in one book; the publisher renewed it.
+  size: ~320p
+  pages: 320
+  claim: L
+  group: Free in life plus 70, not in the USA
+
+- id: hardy-apology
+  tier: A
+  title:
+    orig: A Mathematician's Apology
+  date: '1940'
+  years: [1940, 1940]
+  author: G. H. Hardy (1877 to 1947)
+  people:
+    - {who: g-h-hardy, role: author}
+  lang: [eng]
+  why: The most read account of why people do mathematics; the later foreword by C. P. Snow is not free.
+  size: ~100p
+  pages: 100
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/a-mathematicians-apology
+  group: Free in life plus 70, not in the USA
+
+- id: doeblin-kolmogoroff
+  tier: A
+  title:
+    orig: Sur l'équation de Kolmogoroff
+    en: On the Equation of Kolmogorov
+  date: 1940, opened in 2000
+  years: [1940, 2000]
+  author: Wolfgang Doeblin (1915 to 1940)
+  people:
+    - {who: wolfgang-doeblin, role: author}
+  lang: [fra]
+  why: A soldier's sealed letter that holds stochastic calculus before Itô.
+  size: 44p
+  pages: 44
+  claim: '?'
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1016/s0764-4442%2801%2901847-x
+  group: Free in life plus 70, not in the USA
+
+- id: cartan-espaces-riemann
+  tier: B
+  title:
+    orig: Leçons sur la géométrie des espaces de Riemann
+    en: Lessons on the Geometry of Riemannian Spaces
+  date: '1946'
+  years: [1946, 1946]
+  author: Élie Cartan (1869 to 1951)
+  people:
+    - {who: elie-cartan, role: author}
+  lang: [fra]
+  why: Second edition. The moving frame, taught by its maker.
+  size: ~380p
+  pages: 380
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/geometriedesespa0002ecar
+  source_note: archive.org (loan only)
+  group: Free in life plus 70, not in the USA
+
+- id: mosharafa-khwarizmi
+  tier: B
+  title:
+    orig: كتاب الجبر والمقابلة
+    roman: Kitāb al-jabr wa-l-muqābala
+    en: The Book of Algebra
+  date: '1937'
+  years: [1937, 1937]
+  author: Muḥammad ibn Mūsā al-Khwārizmī (c. 780 to c. 850), ed. Ali Moustafa Mosharrafa (1898 to 1950) and Mohamed Morsi Ahmed
+  people:
+    - {who: muhammad-ibn-musa-al-khwarizmi, role: author}
+    - {who: ali-moustafa-mosharrafa, role: editor}
+    - {who: mohamed-morsi-ahmed, role: editor}
+  lang: [ara]
+  why: The first printed edition of the book by Arab scholars.
+  size: ~110p
+  pages: 110
+  claim: '?'
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAlexandrina-139996
+  group: Free in life plus 70, not in the USA
+
+- id: hardy-divergent-series
+  tier: B
+  title:
+    orig: Divergent Series
+  date: '1949'
+  years: [1949, 1949]
+  author: G. H. Hardy (1877 to 1947), preface by J. E. Littlewood (1885 to 1977)
+  people:
+    - {who: g-h-hardy, role: author}
+    - {who: j-e-littlewood, role: commentator}
+  lang: [eng]
+  why: His last book, and still the reference.
+  size: 396p
+  pages: 396
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/dli.ernet.285939
+  group: Free in life plus 70, not in the USA
+
+- id: turing-computing-machinery
+  tier: A
+  title:
+    orig: Computing Machinery and Intelligence
+  date: '1950'
+  years: [1950, 1950]
+  author: Alan Turing (1912 to 1954)
+  people:
+    - {who: alan-turing, role: author}
+  lang: [eng]
+  why: Can machines think?
+  size: 28p
+  pages: 28
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_mind_1950-10_59_236
+    - name: DOI
+      url: https://doi.org/10.1093/mind/lix.236.433
+  group: Free in life plus 70, not in the USA
+
+- id: lukasiewicz-syllogistic
+  tier: B
+  title:
+    orig: Aristotle's Syllogistic from the Standpoint of Modern Formal Logic
+  date: '1951'
+  years: [1951, 1951]
+  author: Jan Łukasiewicz (1878 to 1956)
+  people:
+    - {who: jan-lukasiewicz, role: author}
+  lang: [eng]
+  why: Old logic read by a maker of the new one; free in Europe from today.
+  size: ~140p
+  pages: 140
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/aristotlessyllog0000janl
+  source_note: archive.org (loan only)
+  group: Free in life plus 70, not in the USA
+
+- id: turing-morphogenesis
+  tier: A
+  title:
+    orig: The Chemical Basis of Morphogenesis
+  date: '1952'
+  years: [1952, 1952]
+  author: Alan Turing (1912 to 1954)
+  people:
+    - {who: alan-turing, role: author}
+  lang: [eng]
+  why: Equations that make spots and stripes.
+  size: 36p
+  pages: 36
+  claim: L
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1098/rstb.1952.0012
+  group: Free in life plus 70, not in the USA
+
+- id: weyl-symmetry
+  tier: B
+  title:
+    orig: Symmetry
+  date: '1952'
+  years: [1952, 1952]
+  author: Hermann Weyl (1885 to 1955)
+  people:
+    - {who: hermann-weyl, role: author}
+  lang: [eng]
+  why: Four lectures that bring group theory to all readers.
+  size: ~168p
+  pages: 168
+  claim: L
+  group: Free in life plus 70, not in the USA
+
+- id: teichmuller-abbildungen
+  tier: B
+  title:
+    orig: Extremale quasikonforme Abbildungen und quadratische Differentiale
+    en: Extremal Quasiconformal Maps and Quadratic Differentials
+  date: '1939'
+  years: [1939, 1939]
+  author: Oswald Teichmüller (1913 to 1943)
+  people:
+    - {who: oswald-teichmuller, role: author}
+  lang: [deu]
+  why: It founds Teichmüller theory; the author was an active Nazi, and the edition must say so.
+  size: ~197p
+  pages: 197
+  claim: L
+  group: Free in life plus 70, not in the USA
+
+- id: tarski-wahrheitsbegriff
+  tier: A
+  title:
+    orig: Pojęcie prawdy w językach nauk dedukcyjnych
+    en: The concept of truth in the languages of the deductive sciences
+  date: 1933 to 1935
+  years: [1933, 1935]
+  author: Alfred Tarski (1901 to 1983)
+  people:
+    - {who: alfred-tarski, role: author}
+  lang: [pol, deu]
+  why: In German *Der Wahrheitsbegriff in den formalisierten Sprachen* (The Concept of Truth in Formalized Languages). The definition of truth.
+  size: ~145p
+  pages: 145
+  claim: C
+  group: 'In copyright: logic, foundations and computing'
+
+- id: peter-rekursion
+  tier: B
+  title:
+    orig: Über die mehrfache Rekursion
+    en: On Multiple Recursion
+  date: '1937'
+  years: [1937, 1937]
+  author: Rózsa Péter (1905 to 1977)
+  people:
+    - {who: rozsa-peter, role: author}
+  lang: [deu]
+  why: She made recursive functions a subject of their own.
+  size: 39p
+  pages: 39
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf01571648
+  group: 'In copyright: logic, foundations and computing'
+
+- id: godel-consistency-book
+  tier: A
+  title:
+    orig: The Consistency of the Axiom of Choice and of the Generalized Continuum Hypothesis with the Axioms of Set Theory
+  date: '1940'
+  years: [1940, 1940]
+  author: Kurt Gödel (1906 to 1978)
+  people:
+    - {who: kurt-godel, role: author}
+  lang: [eng]
+  why: The full proof; renewed, so protected in the USA to the end of 2035.
+  size: ~66p
+  pages: 66
+  claim: C
+  group: 'In copyright: logic, foundations and computing'
+
+- id: robinson-existential
+  tier: B
+  title:
+    orig: Existential Definability in Arithmetic
+  date: '1952'
+  years: [1952, 1952]
+  author: Julia Robinson (1919 to 1985)
+  people:
+    - {who: julia-robinson, role: author}
+  lang: [eng]
+  why: Her first step to Hilbert's tenth problem; renewed.
+  size: 13p
+  pages: 13
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9947-1952-0048374-2
+  group: 'In copyright: logic, foundations and computing'
+
+- id: kolmogorov-information
+  tier: A
+  title:
+    orig: Три подхода к определению понятия «количество информации»
+    en: Three Approaches to the Definition of the Quantity of Information
+  date: '1965'
+  years: [1965, 1965]
+  author: Andrey Kolmogorov (1903 to 1987)
+  people:
+    - {who: andrey-kolmogorov, role: author}
+  lang: [rus]
+  why: Algorithmic complexity.
+  size: ~9p
+  pages: 9
+  claim: C
+  sources:
+    - name: mathnet.ru
+      url: https://www.mathnet.ru/eng/ppi68
+  group: 'In copyright: logic, foundations and computing'
+
+- id: matiyasevich-diophantine
+  tier: A
+  title:
+    orig: Диофантовость перечислимых множеств
+    en: Enumerable Sets Are Diophantine
+  date: '1970'
+  years: [1970, 1970]
+  author: Yuri Matiyasevich (born 1947)
+  people:
+    - {who: yuri-matiyasevich, role: author}
+  lang: [rus]
+  why: The end of Hilbert's tenth problem.
+  size: 4p
+  pages: 4
+  claim: C
+  sources:
+    - name: mathnet.ru
+      url: https://www.mathnet.ru/eng/dan35274
+  group: 'In copyright: logic, foundations and computing'
+
+- id: cook-karp-np
+  tier: A
+  title:
+    orig: The Complexity of Theorem-Proving Procedures; Reducibility among Combinatorial Problems
+  date: 1971 to 1972
+  years: [1971, 1972]
+  author: Stephen A. Cook (born 1939); Richard M. Karp (born 1935)
+  people:
+    - {who: stephen-a-cook, role: author}
+    - {who: richard-m-karp, role: author}
+  lang: [eng]
+  why: They state P and NP and show that 21 known problems are one problem.
+  size: 27p
+  pages: 27
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1145/800157.805047
+    - name: DOI
+      url: https://doi.org/10.1007/978-1-4684-2001-2_9
+  group: 'In copyright: logic, foundations and computing'
+
+- id: levin-universal-problems
+  tier: A
+  title:
+    orig: Универсальные задачи перебора
+    en: Universal Search Problems
+  date: '1973'
+  years: [1973, 1973]
+  author: Leonid Levin (born 1948)
+  people:
+    - {who: leonid-levin, role: author}
+  lang: [rus]
+  why: The same discovery, made in Moscow on its own.
+  size: 2p
+  pages: 2
+  claim: C
+  sources:
+    - name: mathnet.ru
+      url: https://www.mathnet.ru/eng/ppi914
+  group: 'In copyright: logic, foundations and computing'
+
+- id: martin-lof-types
+  tier: A
+  title:
+    orig: 'An Intuitionistic Theory of Types: Predicative Part'
+  date: '1975'
+  years: [1975, 1975]
+  author: Per Martin-Löf (born 1942)
+  people:
+    - {who: per-martin-lof, role: author}
+  lang: [eng]
+  why: The theory below Coq, Agda and Lean.
+  size: 46p
+  pages: 46
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1016/s0049-237x%2808%2971945-1
+  group: 'In copyright: logic, foundations and computing'
+
+- id: diffie-hellman-rsa
+  tier: A
+  title:
+    orig: New Directions in Cryptography; A Method for Obtaining Digital Signatures and Public-Key Cryptosystems
+  date: 1976 to 1978
+  years: [1976, 1978]
+  author: Whitfield Diffie (born 1944), Martin E. Hellman (born 1945); Ronald L. Rivest (born 1947), Adi Shamir (born 1952), Leonard Adleman (born 1945)
+  people:
+    - {who: whitfield-diffie, role: author}
+    - {who: martin-e-hellman, role: author}
+    - {who: ronald-l-rivest, role: author}
+    - {who: adi-shamir, role: author}
+    - {who: leonard-adleman, role: author}
+  lang: [eng]
+  why: Number theory guards the network.
+  size: 18p
+  pages: 18
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1109/tit.1976.1055638
+    - name: DOI
+      url: https://doi.org/10.1145/359340.359342
+  group: 'In copyright: logic, foundations and computing'
+
+- id: agrawal-kayal-saxena
+  tier: A
+  title:
+    orig: PRIMES Is in P
+  date: '2004'
+  years: [2004, 2004]
+  author: Manindra Agrawal (born 1966), Neeraj Kayal (born 1979), Nitin Saxena (born 1981)
+  people:
+    - {who: manindra-agrawal, role: author}
+    - {who: neeraj-kayal, role: author}
+    - {who: nitin-saxena, role: author}
+  lang: [eng]
+  why: A teacher and two students in Kanpur give a fast test that never errs.
+  size: 13p
+  pages: 13
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.4007/annals.2004.160.781
+  group: 'In copyright: logic, foundations and computing'
+
+- id: voevodsky-motivic
+  tier: B
+  title:
+    orig: Motivic Cohomology with Z/2-Coefficients
+  date: '2003'
+  years: [2003, 2003]
+  author: Vladimir Voevodsky (1966 to 2017)
+  people:
+    - {who: vladimir-voevodsky, role: author}
+  lang: [eng]
+  why: The Milnor conjecture; his later doubts about proofs led to univalent foundations.
+  size: 46p
+  pages: 46
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/s10240-003-0010-6
+  group: 'In copyright: logic, foundations and computing'
+
+- id: gonthier-odd-order
+  tier: A
+  title:
+    orig: A Machine-Checked Proof of the Odd Order Theorem
+  date: '2013'
+  years: [2013, 2013]
+  author: Georges Gonthier (born 1962) and 14 others
+  people:
+    - {who: georges-gonthier, role: author}
+  lang: [eng]
+  why: The paper of Feit and Thompson, checked line by line.
+  size: 17p
+  pages: 17
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/978-3-642-39634-2_14
+  group: 'In copyright: logic, foundations and computing'
+
+- id: brauer-hasse-noether
+  tier: B
+  title:
+    orig: Beweis eines Hauptsatzes in der Theorie der Algebren
+    en: Proof of a Main Theorem in the Theory of Algebras
+  date: '1932'
+  years: [1932, 1932]
+  author: Richard Brauer (1901 to 1977), Helmut Hasse (1898 to 1979), Emmy Noether (1882 to 1935)
+  people:
+    - {who: richard-brauer, role: author}
+    - {who: helmut-hasse, role: author}
+    - {who: emmy-noether, role: author}
+  lang: [deu]
+  why: Local and global algebras over number fields.
+  size: 6p
+  pages: 6
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1515/crll.1932.167.399
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: bourbaki-elements
+  tier: A
+  title:
+    orig: Éléments de mathématique
+    en: Elements of Mathematics
+  date: 1939 to today
+  years: [1939, 1939]
+  author: Nicolas Bourbaki, pen name of a group
+  people:
+    - {who: nicolas-bourbaki, role: author}
+  lang: [fra]
+  why: It set the language of modern mathematics.
+  size: ~7000p
+  pages: 7000
+  claim: '?'
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: eilenberg-maclane-equivalences
+  tier: A
+  title:
+    orig: General Theory of Natural Equivalences
+  date: '1945'
+  years: [1945, 1945]
+  author: Samuel Eilenberg (1913 to 1998), Saunders Mac Lane (1909 to 2005)
+  people:
+    - {who: samuel-eilenberg, role: author}
+    - {who: saunders-mac-lane, role: author}
+  lang: [eng]
+  why: Category theory; renewed.
+  size: 64p
+  pages: 64
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9947-1945-0013131-6
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: chevalley-lie-groups
+  tier: B
+  title:
+    orig: Theory of Lie Groups I
+  date: '1946'
+  years: [1946, 1946]
+  author: Claude Chevalley (1909 to 1984)
+  people:
+    - {who: claude-chevalley, role: author}
+  lang: [eng]
+  why: The first book that treats Lie groups as whole spaces; renewed.
+  size: ~217p
+  pages: 217
+  claim: C
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: weil-solutions-equations
+  tier: A
+  title:
+    orig: Numbers of Solutions of Equations in Finite Fields
+  date: '1949'
+  years: [1949, 1949]
+  author: André Weil (1906 to 1998)
+  people:
+    - {who: andre-weil, role: author}
+  lang: [eng]
+  why: The Weil conjectures; renewed.
+  size: 12p
+  pages: 12
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9904-1949-09219-4
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: selberg-prime-number-theorem
+  tier: A
+  title:
+    orig: An Elementary Proof of the Prime-Number Theorem
+  date: '1949'
+  years: [1949, 1949]
+  author: Atle Selberg (1917 to 2007)
+  people:
+    - {who: atle-selberg, role: author}
+  lang: [eng]
+  why: The other half of the elementary proof; renewed.
+  size: 9p
+  pages: 9
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1969455
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: serre-fac
+  tier: A
+  title:
+    orig: Faisceaux algébriques cohérents
+    en: Coherent Algebraic Sheaves
+  date: '1955'
+  years: [1955, 1955]
+  author: Jean-Pierre Serre (born 1926)
+  people:
+    - {who: jean-pierre-serre, role: author}
+  lang: [fra]
+  why: Followed in 1956 by *Géométrie algébrique et géométrie analytique*. Sheaves enter algebraic geometry.
+  size: 124p
+  pages: 124
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1969915
+    - name: Numdam
+      url: https://www.numdam.org/item/AIF_1956__6__1_0/
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: selberg-trace-formula
+  tier: A
+  title:
+    orig: Harmonic Analysis and Discontinuous Groups in Weakly Symmetric Riemannian Spaces with Applications to Dirichlet Series
+  date: '1956'
+  years: [1956, 1956]
+  author: Atle Selberg (1917 to 2007)
+  people:
+    - {who: atle-selberg, role: author}
+  lang: [eng]
+  why: The trace formula, printed in India.
+  size: 41p
+  pages: 41
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.18311/jims/1956/16985
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: grothendieck-tohoku
+  tier: A
+  title:
+    orig: Sur quelques points d'algèbre homologique
+    en: On Some Points of Homological Algebra
+  date: '1957'
+  years: [1957, 1957]
+  author: Alexander Grothendieck (1928 to 2014)
+  people:
+    - {who: alexander-grothendieck, role: author}
+  lang: [fra]
+  why: Abelian categories, from a stay in São Paulo and Kansas to a journal in Japan.
+  size: 103p
+  pages: 103
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2748/tmj/1178244839
+    - name: DOI
+      url: https://doi.org/10.2748/tmj/1178244774
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: grothendieck-ega
+  tier: A
+  title:
+    orig: Éléments de géométrie algébrique
+    en: Elements of Algebraic Geometry
+  date: 1960 to 1967
+  years: [1960, 1967]
+  author: Alexander Grothendieck (1928 to 2014), with Jean Dieudonné (1906 to 1992)
+  people:
+    - {who: alexander-grothendieck, role: author}
+    - {who: jean-dieudonne, role: author}
+  lang: [fra]
+  why: Schemes, in eight parts.
+  size: ~1800p
+  pages: 1800
+  claim: C
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/PMIHES_1960__4__5_0/
+  source_note: Numdam (first part)
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: grothendieck-sga
+  tier: A
+  title:
+    orig: Séminaire de géométrie algébrique du Bois-Marie
+    en: Seminar of Algebraic Geometry of Bois-Marie
+  date: 1960 to 1969
+  years: [1960, 1969]
+  author: Alexander Grothendieck (1928 to 2014) and his school
+  people:
+    - {who: alexander-grothendieck, role: author}
+  lang: [fra]
+  why: The new settings of SGA 1 and SGA 2 on the arXiv have no open licence.
+  size: ~5000p
+  pages: 5000
+  claim: C
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/math/0206203
+    - name: arXiv
+      url: https://arxiv.org/abs/math/0511279
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: grothendieck-esquisse
+  tier: B
+  title:
+    orig: Esquisse d'un programme
+    en: Sketch of a Programme
+  date: '1984'
+  years: [1984, 1984]
+  author: Alexander Grothendieck (1928 to 2014)
+  people:
+    - {who: alexander-grothendieck, role: author}
+  lang: [fra]
+  why: Children's drawings and a plan for a new topology.
+  size: ~55p
+  pages: 55
+  claim: C
+  sources:
+    - name: Grothendieck circle
+      url: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/EsquisseFr.pdf
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: grothendieck-archive
+  tier: B
+  title:
+    orig: Fonds Grothendieck
+    en: Grothendieck Archive
+  date: 1949 to 1991
+  years: [1949, 1991]
+  author: Alexander Grothendieck (1928 to 2014)
+  people:
+    - {who: alexander-grothendieck, role: author}
+  lang: [fra]
+  why: About 18000 of 28000 pages of notes can be read on the web.
+  size: ~28000p
+  pages: 28000
+  claim: C
+  sources:
+    - name: Montpellier
+      url: https://grothendieck.umontpellier.fr/
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: hironaka-resolution
+  tier: A
+  title:
+    orig: Resolution of Singularities of an Algebraic Variety over a Field of Characteristic Zero
+  date: '1964'
+  years: [1964, 1964]
+  author: Hironaka Heisuke (広中平祐) (born 1931)
+  people:
+    - {who: hironaka-heisuke, role: author}
+  lang: [eng]
+  why: 218 pages that ended an old question.
+  size: 218p
+  pages: 218
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1970486
+    - name: DOI
+      url: https://doi.org/10.2307/1970547
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: birch-swinnerton-dyer
+  tier: A
+  title:
+    orig: Notes on Elliptic Curves. II
+  date: '1965'
+  years: [1965, 1965]
+  author: Bryan Birch (born 1931), Peter Swinnerton-Dyer (1927 to 2018)
+  people:
+    - {who: bryan-birch, role: author}
+    - {who: peter-swinnerton-dyer, role: author}
+  lang: [eng]
+  why: A conjecture that came out of a computer in Cambridge.
+  size: 30p
+  pages: 30
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1515/crll.1965.218.79
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: harish-chandra-discrete-ii
+  tier: A
+  title:
+    orig: Discrete Series for Semisimple Lie Groups II
+  date: '1966'
+  years: [1966, 1966]
+  author: Harish-Chandra (1923 to 1983)
+  people:
+    - {who: harish-chandra, role: author}
+  lang: [eng]
+  why: The main work of the greatest Indian mathematician after Ramanujan.
+  size: 111p
+  pages: 111
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf02392813
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: langlands-letter-weil
+  tier: A
+  title:
+    orig: Letter to André Weil
+  date: '1967'
+  years: [1967, 1967]
+  author: Robert P. Langlands (born 1936)
+  people:
+    - {who: robert-p-langlands, role: author}
+  lang: [eng]
+  why: Seventeen handwritten pages that start the Langlands programme; the page says that whoever wants to print it again must write to Bill Casselman or to Langlands.
+  size: 17p
+  pages: 17
+  claim: C
+  sources:
+    - name: UBC
+      url: https://sunsite.ubc.ca/DigitalMathArchive/Langlands/functoriality.html
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: shimura-taniyama
+  tier: A
+  title:
+    orig: On Elliptic Curves with Complex Multiplication as Factors of the Jacobians of Modular Function Fields
+  date: 1955 to 1971
+  years: [1955, 1971]
+  author: Taniyama Yutaka (谷山豊) (1927 to 1958), Shimura Gorō (志村五郎) (1930 to 2019)
+  people:
+    - {who: taniyama-yutaka, role: author}
+    - {who: shimura-goro, role: author}
+  lang: [eng, jpn]
+  why: For the conjecture that Taniyama put as a problem in Tokyo in 1955. We did not find a scan of the problem sheet of 1955.
+  size: 10p
+  pages: 10
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1017/s0027763000014471
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: deligne-weil
+  tier: A
+  title:
+    orig: La conjecture de Weil, I, II
+    en: The Weil Conjecture
+  date: 1974 to 1980
+  years: [1974, 1980]
+  author: Pierre Deligne (born 1944)
+  people:
+    - {who: pierre-deligne, role: author}
+  lang: [fra]
+  why: The Riemann hypothesis over finite fields.
+  size: 151p
+  pages: 151
+  claim: C
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/PMIHES_1974__43__273_0/
+    - name: DOI
+      url: https://doi.org/10.1007/bf02684780
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: szemeredi-progressions
+  tier: B
+  title:
+    orig: On Sets of Integers Containing No k Elements in Arithmetic Progression
+  date: '1975'
+  years: [1975, 1975]
+  author: Endre Szemerédi (born 1940)
+  people:
+    - {who: endre-szemeredi, role: author}
+  lang: [eng]
+  why: A theorem that four fields have proved again.
+  size: 47p
+  pages: 47
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.4064/aa-27-1-199-245
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: apery-zeta
+  tier: B
+  title:
+    orig: Irrationalité de ζ(2) et ζ(3)
+    en: Irrationality of ζ(2) and ζ(3)
+  date: '1979'
+  years: [1979, 1979]
+  author: Roger Apéry (1916 to 1994)
+  people:
+    - {who: roger-apery, role: author}
+  lang: [fra]
+  why: Three pages that nobody believed at first.
+  size: 3p
+  pages: 3
+  claim: C
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/AST_1979__61__11_0/
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: faltings-endlichkeit
+  tier: A
+  title:
+    orig: Endlichkeitssätze für abelsche Varietäten über Zahlkörpern
+    en: Finiteness Theorems for Abelian Varieties over Number Fields
+  date: '1983'
+  years: [1983, 1983]
+  author: Gerd Faltings (born 1954)
+  people:
+    - {who: gerd-faltings, role: author}
+  lang: [deu]
+  why: The Mordell conjecture.
+  size: 18p
+  pages: 18
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf01388432
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: wiles-fermat
+  tier: A
+  title:
+    orig: Modular Elliptic Curves and Fermat's Last Theorem
+  date: '1995'
+  years: [1995, 1995]
+  author: Andrew Wiles (born 1953), with Richard Taylor (born 1962)
+  people:
+    - {who: andrew-wiles, role: author}
+    - {who: richard-taylor, role: author}
+  lang: [eng]
+  why: With *Ring-Theoretic Properties of Certain Hecke Algebras*. The proof of the Last Theorem.
+  size: 129p
+  pages: 129
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/2118559
+    - name: DOI
+      url: https://doi.org/10.2307/2118560
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: green-tao-primes
+  tier: A
+  title:
+    orig: The Primes Contain Arbitrarily Long Arithmetic Progressions
+  date: '2008'
+  years: [2008, 2008]
+  author: Ben Green (born 1977), Terence Tao (陶哲軒) (born 1975)
+  people:
+    - {who: ben-green, role: author}
+    - {who: terence-tao, role: author}
+  lang: [eng]
+  why: Free to read on the arXiv, without an open licence.
+  size: 67p
+  pages: 67
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.4007/annals.2008.167.481
+    - name: arXiv
+      url: https://arxiv.org/abs/math/0404188
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: zhang-bounded-gaps
+  tier: B
+  title:
+    orig: Bounded Gaps between Primes
+  date: '2014'
+  years: [2014, 2014]
+  author: Yitang Zhang (张益唐) (born 1955)
+  people:
+    - {who: yitang-zhang, role: author}
+  lang: [eng]
+  why: A lecturer without fame proves that prime gaps stay bounded again and again.
+  size: 54p
+  pages: 54
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.4007/annals.2014.179.3.7
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: viazovska-sphere-packing
+  tier: A
+  title:
+    orig: The Sphere Packing Problem in Dimension 8
+  date: '2017'
+  years: [2017, 2017]
+  author: Maryna Viazovska (Марина Вязовська) (born 1984)
+  people:
+    - {who: maryna-viazovska, role: author}
+  lang: [eng]
+  why: Modular forms solve a packing problem.
+  size: 25p
+  pages: 25
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.4007/annals.2017.185.3.7
+    - name: arXiv
+      url: https://arxiv.org/abs/1603.04246
+  group: 'In copyright: number theory, algebra and algebraic geometry'
+
+- id: milnor-exotic-spheres
+  tier: A
+  title:
+    orig: On Manifolds Homeomorphic to the 7-Sphere
+  date: '1956'
+  years: [1956, 1956]
+  author: John W. Milnor (born 1931)
+  people:
+    - {who: john-w-milnor, role: author}
+  lang: [eng]
+  why: One space with more than one calculus; renewed.
+  size: 7p
+  pages: 7
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1969983
+  group: 'In copyright: topology and geometry'
+
+- id: thom-varietes
+  tier: A
+  title:
+    orig: Quelques propriétés globales des variétés différentiables
+    en: Some Global Properties of Differentiable Manifolds
+  date: '1954'
+  years: [1954, 1954]
+  author: René Thom (1923 to 2002)
+  people:
+    - {who: rene-thom, role: author}
+  lang: [fra]
+  why: Cobordism.
+  size: 70p
+  pages: 70
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf02566923
+  group: 'In copyright: topology and geometry'
+
+- id: chern-hermitian
+  tier: A
+  title:
+    orig: Characteristic Classes of Hermitian Manifolds
+  date: '1946'
+  years: [1946, 1946]
+  author: Shiing-Shen Chern (陳省身) (1911 to 2004)
+  people:
+    - {who: shiing-shen-chern, role: author}
+  lang: [eng]
+  why: Chern classes; this issue of the Annals was renewed.
+  size: 37p
+  pages: 37
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1969037
+  group: 'In copyright: topology and geometry'
+
+- id: serre-homologie-fibres
+  tier: A
+  title:
+    orig: Homologie singulière des espaces fibrés
+    en: Singular Homology of Fibre Spaces
+  date: '1951'
+  years: [1951, 1951]
+  author: Jean-Pierre Serre (born 1926)
+  people:
+    - {who: jean-pierre-serre, role: author}
+  lang: [fra]
+  why: Leray's spectral sequence opens the homotopy of spheres; renewed.
+  size: 81p
+  pages: 81
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1969485
+  group: 'In copyright: topology and geometry'
+
+- id: nash-imbedding
+  tier: A
+  title:
+    orig: The Imbedding Problem for Riemannian Manifolds
+  date: '1956'
+  years: [1956, 1956]
+  author: John F. Nash Jr. (1928 to 2015)
+  people:
+    - {who: john-f-nash-jr, role: author}
+  lang: [eng]
+  why: Every curved space sits in a flat one; renewed.
+  size: 44p
+  pages: 44
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1969989
+  group: 'In copyright: topology and geometry'
+
+- id: atiyah-singer-index
+  tier: A
+  title:
+    orig: The Index of Elliptic Operators on Compact Manifolds
+  date: 1963 to 1968
+  years: [1963, 1968]
+  author: Michael Atiyah (1929 to 2019), Isadore Singer (1924 to 2021)
+  people:
+    - {who: michael-atiyah, role: author}
+    - {who: isadore-singer, role: author}
+  lang: [eng]
+  why: 'Then *The Index of Elliptic Operators: I*. Analysis and topology count the same thing.'
+  size: 67p
+  pages: 67
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9904-1963-10957-x
+    - name: DOI
+      url: https://doi.org/10.2307/1970715
+  group: 'In copyright: topology and geometry'
+
+- id: uhlenbeck-connections
+  tier: A
+  title:
+    orig: Connections with Lᵖ Bounds on Curvature
+  date: '1982'
+  years: [1982, 1982]
+  author: Karen Uhlenbeck (born 1942)
+  people:
+    - {who: karen-uhlenbeck, role: author}
+  lang: [eng]
+  why: The analysis below gauge theory, by the first woman with the Abel Prize.
+  size: 12p
+  pages: 12
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf01947069
+  group: 'In copyright: topology and geometry'
+
+- id: thurston-three-manifolds
+  tier: A
+  title:
+    orig: Three Dimensional Manifolds, Kleinian Groups and Hyperbolic Geometry
+  date: '1982'
+  years: [1982, 1982]
+  author: William P. Thurston (1946 to 2012)
+  people:
+    - {who: william-p-thurston, role: author}
+  lang: [eng]
+  why: The geometrization conjecture; the famous notes of 1980 are free to read.
+  size: 25p
+  pages: 25
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0273-0979-1982-15003-0
+    - name: notes
+      url: https://library.slmath.org/books/gt3m/
+  group: 'In copyright: topology and geometry'
+
+- id: donaldson-four-dimensional
+  tier: A
+  title:
+    orig: An Application of Gauge Theory to Four-Dimensional Topology
+  date: '1983'
+  years: [1983, 1983]
+  author: Simon Donaldson (born 1957)
+  people:
+    - {who: simon-donaldson, role: author}
+  lang: [eng]
+  why: Together with the work of Freedman of 1982 it shows that space of four dimensions is unlike all others.
+  size: 37p
+  pages: 37
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.4310/jdg/1214437665
+  group: 'In copyright: topology and geometry'
+
+- id: yau-calabi
+  tier: A
+  title:
+    orig: On the Ricci Curvature of a Compact Kähler Manifold and the Complex Monge-Ampère Equation, I
+  date: '1978'
+  years: [1978, 1978]
+  author: Shing-Tung Yau (丘成桐) (born 1949)
+  people:
+    - {who: shing-tung-yau, role: author}
+  lang: [eng]
+  why: The Calabi conjecture.
+  size: 73p
+  pages: 73
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1002/cpa.3160310304
+  group: 'In copyright: topology and geometry'
+
+- id: gromov-polynomial-growth
+  tier: A
+  title:
+    orig: Groups of Polynomial Growth and Expanding Maps
+  date: 1981 to 1987
+  years: [1981, 1987]
+  author: Mikhael Gromov (Михаил Громов) (born 1943)
+  people:
+    - {who: mikhael-gromov, role: author}
+  lang: [eng]
+  why: With *Pseudo Holomorphic Curves in Symplectic Manifolds* and *Hyperbolic Groups*. Geometry of groups and of symplectic spaces.
+  size: 256p
+  pages: 256
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf02698687
+    - name: DOI
+      url: https://doi.org/10.1007/bf01388806
+    - name: DOI
+      url: https://doi.org/10.1007/978-1-4613-9586-7_3
+  group: 'In copyright: topology and geometry'
+
+- id: jones-knot-polynomial
+  tier: A
+  title:
+    orig: A Polynomial Invariant for Knots via von Neumann Algebras
+  date: '1985'
+  years: [1985, 1985]
+  author: Vaughan F. R. Jones (1952 to 2020)
+  people:
+    - {who: vaughan-f-r-jones, role: author}
+  lang: [eng]
+  why: A New Zealander finds a knot invariant inside operator algebra.
+  size: 9p
+  pages: 9
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0273-0979-1985-15304-2
+  group: 'In copyright: topology and geometry'
+
+- id: witten-jones-polynomial
+  tier: A
+  title:
+    orig: Quantum Field Theory and the Jones Polynomial
+  date: '1989'
+  years: [1989, 1989]
+  author: Edward Witten (born 1951)
+  people:
+    - {who: edward-witten, role: author}
+  lang: [eng]
+  why: Physics gives theorems to topology.
+  size: 49p
+  pages: 49
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf01217730
+  group: 'In copyright: topology and geometry'
+
+- id: perelman-ricci-flow
+  tier: A
+  title:
+    orig: The Entropy Formula for the Ricci Flow and Its Geometric Applications
+  date: 2002 to 2003
+  years: [2002, 2003]
+  author: Grigori Perelman (Григорий Перельман) (born 1966)
+  people:
+    - {who: grigori-perelman, role: author}
+  lang: [eng]
+  why: With two more preprints. The proof of the Poincaré conjecture.
+  size: 68p
+  pages: 68
+  claim: C
+  sources:
+    - name: arXiv
+      url: https://arxiv.org/abs/math/0211159
+    - name: arXiv
+      url: https://arxiv.org/abs/math/0303109
+    - name: arXiv
+      url: https://arxiv.org/abs/math/0307245
+  group: 'In copyright: topology and geometry'
+
+- id: mirzakhani-geodesics
+  tier: A
+  title:
+    orig: Simple Geodesics and Weil-Petersson Volumes of Moduli Spaces of Bordered Riemann Surfaces
+  date: 2007 to 2008
+  years: [2007, 2008]
+  author: Maryam Mirzakhani (مریم میرزاخانی) (1977 to 2017)
+  people:
+    - {who: maryam-mirzakhani, role: author}
+  lang: [eng]
+  why: With *Growth of the Number of Simple Closed Geodesics on Hyperbolic Surfaces*. The first woman with a Fields Medal counts curves.
+  size: 73p
+  pages: 73
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/s00222-006-0013-2
+    - name: DOI
+      url: https://doi.org/10.4007/annals.2008.168.97
+  group: 'In copyright: topology and geometry'
+
+- id: kolmogorov-grundbegriffe
+  tier: A
+  title:
+    orig: Grundbegriffe der Wahrscheinlichkeitsrechnung
+    en: Foundations of the Theory of Probability
+  date: '1933'
+  years: [1933, 1933]
+  author: Andrey Kolmogorov (1903 to 1987)
+  people:
+    - {who: andrey-kolmogorov, role: author}
+  lang: [deu]
+  why: Probability gets its axioms.
+  size: 62p
+  pages: 62
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/978-3-642-49888-6
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: leray-mouvement
+  tier: A
+  title:
+    orig: Sur le mouvement d'un liquide visqueux emplissant l'espace
+    en: On the Motion of a Viscous Liquid Filling Space
+  date: '1934'
+  years: [1934, 1934]
+  author: Jean Leray (1906 to 1998)
+  people:
+    - {who: jean-leray, role: author}
+  lang: [fra]
+  why: Weak solutions of Navier-Stokes.
+  size: 56p
+  pages: 56
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf02547354
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: sobolev-functional-analysis
+  tier: A
+  title:
+    orig: Об одной теореме функционального анализа
+    en: On a Theorem of Functional Analysis
+  date: '1938'
+  years: [1938, 1938]
+  author: Sergei Sobolev (Сергей Соболев) (1908 to 1989)
+  people:
+    - {who: sergei-sobolev, role: author}
+  lang: [rus]
+  why: The embedding theorem for Sobolev spaces.
+  size: 27p
+  pages: 27
+  claim: C
+  sources:
+    - name: mathnet.ru
+      url: https://www.mathnet.ru/eng/sm5759
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: kantorovich-production
+  tier: A
+  title:
+    orig: Математические методы организации и планирования производства
+    en: Mathematical Methods of Organizing and Planning Production
+  date: '1939'
+  years: [1939, 1939]
+  author: Leonid Kantorovich (Леонид Канторович) (1912 to 1986)
+  people:
+    - {who: leonid-kantorovich, role: author}
+  lang: [rus]
+  why: Linear programming, eight years before Dantzig.
+  size: ~68p
+  pages: 68
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1287/mnsc.6.4.366
+  source_note: to find; DOI (English, 1960)
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: gelfand-normierte-ringe
+  tier: A
+  title:
+    orig: Normierte Ringe
+    en: Normed Rings
+  date: '1941'
+  years: [1941, 1941]
+  author: Israel Gelfand (Израиль Гельфанд) (1913 to 2009)
+  people:
+    - {who: israel-gelfand, role: author}
+  lang: [deu]
+  why: Algebra proves a theorem of Wiener in a few lines.
+  size: 22p
+  pages: 22
+  claim: C
+  sources:
+    - name: mathnet.ru
+      url: https://www.mathnet.ru/eng/sm6046
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: neumann-morgenstern-games
+  tier: A
+  title:
+    orig: Theory of Games and Economic Behavior
+  date: '1944'
+  years: [1944, 1944]
+  author: John von Neumann (1903 to 1957), Oskar Morgenstern (1902 to 1977)
+  people:
+    - {who: john-von-neumann, role: author}
+    - {who: oskar-morgenstern, role: author}
+  lang: [eng]
+  why: Renewed, so protected in the USA to the end of 2039.
+  size: ~625p
+  pages: 625
+  claim: C
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: cartwright-littlewood
+  tier: A
+  title:
+    orig: 'On Non-Linear Differential Equations of the Second Order: I'
+  date: '1945'
+  years: [1945, 1945]
+  author: Mary Cartwright (1900 to 1998), J. E. Littlewood (1885 to 1977)
+  people:
+    - {who: mary-cartwright, role: author}
+    - {who: j-e-littlewood, role: author}
+  lang: [eng]
+  why: Radio engineers ask, and chaos shows itself.
+  size: 10p
+  pages: 10
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1112/jlms/s1-20.3.180
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: schwartz-distributions
+  tier: A
+  title:
+    orig: Généralisation de la notion de fonction, de dérivation, de transformation de Fourier et applications mathématiques et physiques
+    en: Generalization of the Notion of Function, of Derivation, of Fourier Transform
+  date: '1945'
+  years: [1945, 1945]
+  author: Laurent Schwartz (1915 to 2002)
+  people:
+    - {who: laurent-schwartz, role: author}
+  lang: [fra]
+  why: The first paper on distributions.
+  size: 18p
+  pages: 18
+  claim: C
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/AUG_1945__21__57_0/
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: ito-stochastic-integral
+  tier: A
+  title:
+    orig: Stochastic Integral
+  date: '1944'
+  years: [1944, 1944]
+  author: Itō Kiyosi (伊藤清) (1915 to 2008)
+  people:
+    - {who: ito-kiyosi, role: author}
+  lang: [eng]
+  why: Six pages printed in Tokyo in the war, now used in physics and in every bank.
+  size: 6p
+  pages: 6
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.3792/pia/1195572786
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: choquet-bruhat-einstein
+  tier: A
+  title:
+    orig: Théorème d'existence pour certains systèmes d'équations aux dérivées partielles non linéaires
+    en: Existence Theorem for Certain Nonlinear Systems
+  date: '1952'
+  years: [1952, 1952]
+  author: Yvonne Choquet-Bruhat (1923 to 2025)
+  people:
+    - {who: yvonne-choquet-bruhat, role: author}
+  lang: [fra]
+  why: Einstein's equations have solutions.
+  size: 85p
+  pages: 85
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf02392131
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: kolmogorov-hamiltonian
+  tier: A
+  title:
+    orig: О сохранении условно-периодических движений при малом изменении функции Гамильтона
+    en: On the Conservation of Conditionally Periodic Motions under a Small Change of the Hamiltonian
+  date: '1954'
+  years: [1954, 1954]
+  author: Andrey Kolmogorov (1903 to 1987)
+  people:
+    - {who: andrey-kolmogorov, role: author}
+  lang: [rus]
+  why: Four pages that start KAM theory.
+  size: 4p
+  pages: 4
+  claim: C
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: doob-stochastic-processes
+  tier: B
+  title:
+    orig: Stochastic Processes
+  date: '1953'
+  years: [1953, 1953]
+  author: Joseph L. Doob (1910 to 2004)
+  people:
+    - {who: joseph-l-doob, role: author}
+  lang: [eng]
+  why: Martingales become a main tool; renewed.
+  size: ~654p
+  pages: 654
+  claim: C
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: arnold-kam
+  tier: A
+  title:
+    orig: Доказательство теоремы А. Н. Колмогорова
+    en: Proof of a Theorem of A. N. Kolmogorov
+  date: '1963'
+  years: [1963, 1963]
+  author: Vladimir Arnold (Владимир Арнольд) (1937 to 2010)
+  people:
+    - {who: vladimir-arnold, role: author}
+  lang: [rus]
+  why: With the long paper on small denominators in the same year. KAM theory with full proofs.
+  size: ~110p
+  pages: 110
+  claim: C
+  sources:
+    - name: mathnet.ru
+      url: https://www.mathnet.ru/eng/rm6404
+    - name: DOI
+      url: https://doi.org/10.1070/rm1963v018n06abeh001143
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: cooley-tukey-fft
+  tier: A
+  title:
+    orig: An Algorithm for the Machine Calculation of Complex Fourier Series
+  date: '1965'
+  years: [1965, 1965]
+  author: James W. Cooley (1926 to 2016), John W. Tukey (1915 to 2000)
+  people:
+    - {who: james-w-cooley, role: author}
+    - {who: john-w-tukey, role: author}
+  lang: [eng]
+  why: The fast Fourier transform.
+  size: 5p
+  pages: 5
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0025-5718-1965-0178586-1
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: mandelbrot-coast
+  tier: A
+  title:
+    orig: How Long Is the Coast of Britain?
+  date: '1967'
+  years: [1967, 1967]
+  author: Benoit Mandelbrot (1924 to 2010)
+  people:
+    - {who: benoit-mandelbrot, role: author}
+  lang: [eng]
+  why: Fractals for all readers.
+  size: 3p
+  pages: 3
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1126/science.156.3775.636
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: hormander-hypoelliptic
+  tier: B
+  title:
+    orig: Hypoelliptic Second Order Differential Equations
+  date: '1967'
+  years: [1967, 1967]
+  author: Lars Hörmander (1931 to 2012)
+  people:
+    - {who: lars-hormander, role: author}
+  lang: [eng]
+  why: One condition on brackets makes solutions smooth.
+  size: 25p
+  pages: 25
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf02392081
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: appel-haken-four-colour
+  tier: A
+  title:
+    orig: Every Planar Map Is Four Colorable. Part I
+  date: '1977'
+  years: [1977, 1977]
+  author: Kenneth Appel (1932 to 2013), Wolfgang Haken (1928 to 2022)
+  people:
+    - {who: kenneth-appel, role: author}
+    - {who: wolfgang-haken, role: author}
+  lang: [eng]
+  why: The first main theorem that needed a computer.
+  size: 62p
+  pages: 62
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1215/ijm/1256049011
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: margulis-lattices
+  tier: B
+  title:
+    orig: Дискретные группы движений многообразий неположительной кривизны
+    en: Discrete Groups of Motions of Manifolds of Nonpositive Curvature
+  date: '1975'
+  years: [1975, 1975]
+  author: Grigory Margulis (Григорий Маргулис) (born 1946)
+  people:
+    - {who: grigory-margulis, role: author}
+  lang: [rus]
+  why: Superrigidity and arithmeticity of lattices.
+  size: ~14p
+  pages: 14
+  claim: C
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: daubechies-wavelets
+  tier: A
+  title:
+    orig: Orthonormal Bases of Compactly Supported Wavelets
+  date: '1988'
+  years: [1988, 1988]
+  author: Ingrid Daubechies (born 1954)
+  people:
+    - {who: ingrid-daubechies, role: author}
+  lang: [eng]
+  why: Wavelets that a machine can use.
+  size: 88p
+  pages: 88
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1002/cpa.3160410705
+  group: 'In copyright: analysis, dynamics, probability and applied mathematics'
+
+- id: le-van-thiem-umkehrproblem
+  tier: A
+  title:
+    orig: Über das Umkehrproblem der Wertverteilungslehre
+    en: On the Inverse Problem of Value Distribution Theory
+  date: '1949'
+  years: [1949, 1949]
+  author: Lê Văn Thiêm (1918 to 1991)
+  people:
+    - {who: le-van-thiem, role: author}
+  lang: [deu]
+  why: The first paper of a Vietnamese mathematician in a main journal; he then walked back to the war zone to teach.
+  size: 24p
+  pages: 24
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf02565590
+  group: Vietnam
+
+- id: hoang-tuy-concave
+  tier: A
+  title:
+    orig: Вогнутое программирование при линейных ограничениях
+    en: Concave Programming under Linear Constraints
+  date: '1964'
+  years: [1964, 1964]
+  author: Hoàng Tụy (1927 to 2019)
+  people:
+    - {who: hoang-tuy, role: author}
+  lang: [rus]
+  why: The Tuy cut, and the first paper of global optimisation.
+  size: 4p
+  pages: 4
+  claim: C
+  group: Vietnam
+
+- id: pham-picard-lefschetz
+  tier: B
+  title:
+    orig: Formules de Picard-Lefschetz généralisées et ramification des intégrales
+    en: Generalized Picard-Lefschetz Formulas and Ramification of Integrals
+  date: '1965'
+  years: [1965, 1965]
+  author: Frédéric Phạm (born 1938)
+  people:
+    - {who: frederic-pham, role: author}
+  lang: [fra]
+  why: The Pham-Brieskorn singularities, by a mathematician of Vietnamese origin.
+  size: 35p
+  pages: 35
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.24033/bsmf.1628
+  group: Vietnam
+
+- id: le-dung-trang-milnor-number
+  tier: B
+  title:
+    orig: The Invariance of Milnor's Number Implies the Invariance of the Topological Type
+  date: '1976'
+  years: [1976, 1976]
+  author: Lê Dũng Tráng (born 1947), C. P. Ramanujam (1938 to 1974)
+  people:
+    - {who: le-dung-trang, role: author}
+    - {who: c-p-ramanujam, role: author}
+  lang: [eng]
+  why: A Vietnamese and an Indian settle a question on singularities.
+  size: 12p
+  pages: 12
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/2373614
+  group: Vietnam
+
+- id: ngo-viet-trung-reduction
+  tier: C
+  title:
+    orig: Reduction Exponent and Degree Bound for the Defining Equations of Graded Rings
+  date: '1987'
+  years: [1987, 1987]
+  author: Ngô Việt Trung (born 1953)
+  people:
+    - {who: ngo-viet-trung, role: author}
+  lang: [eng]
+  why: Commutative algebra from the Institute of Mathematics in Hanoi.
+  size: 8p
+  pages: 8
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9939-1987-0902533-1
+  group: Vietnam
+
+- id: horst-tuy-global-optimization
+  tier: B
+  title:
+    orig: 'Global Optimization: Deterministic Approaches'
+  date: '1990'
+  years: [1990, 1990]
+  author: Reiner Horst, Hoàng Tụy (1927 to 2019)
+  people:
+    - {who: reiner-horst, role: author}
+    - {who: hoang-tuy, role: author}
+  lang: [eng]
+  why: The standard book of the field that he began.
+  size: ~690p
+  pages: 690
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/978-3-662-02598-7
+  group: Vietnam
+
+- id: le-murakami-ohtsuki
+  tier: B
+  title:
+    orig: On a Universal Perturbative Invariant of 3-Manifolds
+  date: '1998'
+  years: [1998, 1998]
+  author: Lê Tự Quốc Thắng, Murakami Jun (村上順), Ohtsuki Tomotada (大槻知忠)
+  people:
+    - {who: le-tu-quoc-thang, role: author}
+    - {who: murakami-jun, role: author}
+    - {who: ohtsuki-tomotada, role: author}
+  lang: [eng]
+  why: The LMO invariant.
+  size: 36p
+  pages: 36
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1016/s0040-9383%2897%2900035-9
+  group: Vietnam
+
+- id: nguyen-huu-viet-hung-steenrod
+  tier: C
+  title:
+    orig: The Cohomology of the Steenrod Algebra and Representations of the General Linear Groups
+  date: '2005'
+  years: [2005, 2005]
+  author: Nguyễn Hữu Việt Hưng
+  people:
+    - {who: nguyen-huu-viet-hung, role: author}
+  lang: [eng]
+  why: A school of algebraic topology in Hanoi.
+  size: 25p
+  pages: 25
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9947-05-03889-4
+  group: Vietnam
+
+- id: laumon-ngo-unitary
+  tier: B
+  title:
+    orig: Le lemme fondamental pour les groupes unitaires
+    en: The Fundamental Lemma for Unitary Groups
+  date: '2008'
+  years: [2008, 2008]
+  author: Gérard Laumon (born 1952), Ngô Bảo Châu (born 1972)
+  people:
+    - {who: gerard-laumon, role: author}
+    - {who: ngo-bao-chau, role: author}
+  lang: [fra]
+  why: The first large case.
+  size: 97p
+  pages: 97
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.4007/annals.2008.168.477
+  group: Vietnam
+
+- id: ngo-bao-chau-fundamental-lemma
+  tier: A
+  title:
+    orig: Le lemme fondamental pour les algèbres de Lie
+    en: The Fundamental Lemma for Lie Algebras
+  date: '2010'
+  years: [2010, 2010]
+  author: Ngô Bảo Châu (born 1972)
+  people:
+    - {who: ngo-bao-chau, role: author}
+  lang: [fra]
+  why: It removes the main obstacle in the Langlands programme and won the Fields Medal; the arXiv copy has no open licence.
+  size: 169p
+  pages: 169
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/s10240-010-0026-7
+    - name: arXiv
+      url: https://arxiv.org/abs/0801.0446
+  group: Vietnam
+
+- id: tao-vu-universality
+  tier: B
+  title:
+    orig: 'Random Matrices: Universality of Local Eigenvalue Statistics'
+  date: '2011'
+  years: [2011, 2011]
+  author: Terence Tao (born 1975), Vũ Hà Văn (born 1970)
+  people:
+    - {who: terence-tao, role: author}
+    - {who: vu-ha-van, role: author}
+  lang: [eng]
+  why: Large random matrices forget how they were made.
+  size: 78p
+  pages: 78
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/s11511-011-0061-3
+  group: Vietnam
+
+- id: mahalanobis-distance
+  tier: A
+  title:
+    orig: On the Generalised Distance in Statistics
+  date: '1936'
+  years: [1936, 1936]
+  author: Prasanta Chandra Mahalanobis (1893 to 1972)
+  people:
+    - {who: prasanta-chandra-mahalanobis, role: author}
+  lang: [eng]
+  why: The distance named after him, from the founder of the Indian Statistical Institute.
+  size: ~7p
+  pages: 7
+  claim: C
+  group: Asia, Africa and Latin America
+
+- id: kosambi-function-space
+  tier: B
+  title:
+    orig: Statistics in Function Space
+  date: '1943'
+  years: [1943, 1943]
+  author: Damodar Dharmananda Kosambi (1907 to 1966)
+  people:
+    - {who: damodar-dharmananda-kosambi, role: author}
+  lang: [eng]
+  why: It finds the expansion later named after Karhunen and Loève; free in India from today, where the term is life plus 60.
+  size: 13p
+  pages: 13
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.18311/jims/1943/17156
+  group: Asia, Africa and Latin America
+
+- id: arf-quadratische-formen
+  tier: B
+  title:
+    orig: Untersuchungen über quadratische Formen in Körpern der Charakteristik 2
+    en: Investigations on Quadratic Forms over Fields of Characteristic 2
+  date: '1941'
+  years: [1941, 1941]
+  author: Cahit Arf (1910 to 1997)
+  people:
+    - {who: cahit-arf, role: author}
+  lang: [deu]
+  why: The Arf invariant, by the mathematician on the Turkish banknote.
+  size: 20p
+  pages: 20
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1515/crll.1941.183.148
+  group: Asia, Africa and Latin America
+
+- id: santalo-integral-geometry
+  tier: B
+  title:
+    orig: Integral Geometry on Surfaces of Constant Negative Curvature
+  date: '1943'
+  years: [1943, 1943]
+  author: Luis A. Santaló (1911 to 2001)
+  people:
+    - {who: luis-a-santalo, role: author}
+  lang: [eng]
+  why: A Spanish exile carries integral geometry to Argentina; renewed.
+  size: 18p
+  pages: 18
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1215/s0012-7094-43-01064-6
+  group: Asia, Africa and Latin America
+
+- id: rao-information-accuracy
+  tier: A
+  title:
+    orig: Information and the Accuracy Attainable in the Estimation of Statistical Parameters
+  date: '1945'
+  years: [1945, 1945]
+  author: Calyampudi Radhakrishna Rao (1920 to 2023)
+  people:
+    - {who: calyampudi-radhakrishna-rao, role: author}
+  lang: [eng]
+  why: The Cramér-Rao bound and the start of information geometry; the link goes to a reprint.
+  size: 13p
+  pages: 13
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/978-1-4612-0919-5_16
+  group: Asia, Africa and Latin America
+
+- id: oka-fonctions-analytiques
+  tier: A
+  title:
+    orig: Sur les fonctions analytiques de plusieurs variables. VII
+    en: On Analytic Functions of Several Variables
+  date: '1950'
+  years: [1950, 1950]
+  author: Oka Kiyoshi (岡潔) (1901 to 1978)
+  people:
+    - {who: oka-kiyoshi, role: author}
+  lang: [fra]
+  why: Coherence, found far from all centres.
+  size: 27p
+  pages: 27
+  claim: C
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/BSMF_1950__78__1_0/
+  group: Asia, Africa and Latin America
+
+- id: nachbin-hahn-banach
+  tier: B
+  title:
+    orig: A Theorem of the Hahn-Banach Type for Linear Transformations
+  date: '1950'
+  years: [1950, 1950]
+  author: Leopoldo Nachbin (1922 to 1993)
+  people:
+    - {who: leopoldo-nachbin, role: author}
+  lang: [eng]
+  why: The first Brazilian theorem known by name everywhere; renewed.
+  size: 19p
+  pages: 19
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/s0002-9947-1950-0032932-3
+  group: Asia, Africa and Latin America
+
+- id: calderon-zygmund
+  tier: A
+  title:
+    orig: On the Existence of Certain Singular Integrals
+  date: '1952'
+  years: [1952, 1952]
+  author: Alberto P. Calderón (1920 to 1998), Antoni Zygmund (1900 to 1992)
+  people:
+    - {who: alberto-p-calderon, role: author}
+    - {who: antoni-zygmund, role: author}
+  lang: [eng]
+  why: Harmonic analysis between Buenos Aires and Chicago.
+  size: 55p
+  pages: 55
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bf02392130
+  group: Asia, Africa and Latin America
+
+- id: massera-stability
+  tier: B
+  title:
+    orig: Contributions to Stability Theory
+  date: '1956'
+  years: [1956, 1956]
+  author: José Luis Massera (1915 to 2002)
+  people:
+    - {who: jose-luis-massera, role: author}
+  lang: [eng]
+  why: The main Uruguayan analyst, later nine years in prison for his politics; renewed.
+  size: 25p
+  pages: 25
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1969955
+  group: Asia, Africa and Latin America
+
+- id: ezeilo-third-order
+  tier: B
+  title:
+    orig: On the Stability of Solutions of Certain Differential Equations of the Third Order
+  date: '1960'
+  years: [1960, 1960]
+  author: James O. C. Ezeilo (1930 to 2013)
+  people:
+    - {who: james-o-c-ezeilo, role: author}
+  lang: [eng]
+  why: An early research paper of modern Nigeria.
+  size: 6p
+  pages: 6
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1093/qmath/11.1.64
+  group: Asia, Africa and Latin America
+
+- id: peixoto-structural-stability
+  tier: A
+  title:
+    orig: Structural Stability on Two-Dimensional Manifolds
+  date: '1962'
+  years: [1962, 1962]
+  author: Maurício Peixoto (1921 to 2019)
+  people:
+    - {who: mauricio-peixoto, role: author}
+  lang: [eng]
+  why: Brazil enters dynamics.
+  size: 20p
+  pages: 20
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1016/0040-9383%2865%2990018-2
+  group: Asia, Africa and Latin America
+
+- id: narasimhan-seshadri
+  tier: A
+  title:
+    orig: Stable and Unitary Vector Bundles on a Compact Riemann Surface
+  date: '1965'
+  years: [1965, 1965]
+  author: M. S. Narasimhan (1932 to 2021), C. S. Seshadri (1932 to 2020)
+  people:
+    - {who: m-s-narasimhan, role: author}
+    - {who: c-s-seshadri, role: author}
+  lang: [eng]
+  why: The Tata Institute joins geometry and representations.
+  size: 28p
+  pages: 28
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.2307/1970710
+  group: Asia, Africa and Latin America
+
+- id: hogbe-nlend-bornologies
+  tier: C
+  title:
+    orig: Théorie des bornologies et applications
+    en: Theory of Bornologies and Applications
+  date: '1971'
+  years: [1971, 1971]
+  author: Henri Hogbe-Nlend (born 1939)
+  people:
+    - {who: henri-hogbe-nlend, role: author}
+  lang: [fra]
+  why: By the Cameroonian first president of the African Mathematical Union.
+  size: ~168p
+  pages: 168
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/bfb0069424
+  source_note: DOI (one chapter)
+  group: Asia, Africa and Latin America
+
+- id: chen-jingrun-goldbach
+  tier: A
+  title:
+    orig: 大偶数表为一个素数及一个不超过二个素数的乘积之和
+    roman: Dà ǒushù biǎo wéi yī gè sùshù jí yī gè bù chāoguò èr gè sùshù de chéngjī zhī hé
+    en: Every Large Even Number Is the Sum of a Prime and a Product of at Most Two Primes
+  date: '1973'
+  years: [1973, 1973]
+  author: Chen Jingrun (陈景润) (1933 to 1996)
+  people:
+    - {who: chen-jingrun, role: author}
+  lang: [zho]
+  why: The best result on Goldbach, done in a small room in the Cultural Revolution.
+  size: ~20p
+  pages: 20
+  claim: C
+  group: Asia, Africa and Latin America
+
+- id: wu-geometry-theorems
+  tier: A
+  title:
+    orig: On the Decision Problem and the Mechanization of Theorem-Proving in Elementary Geometry
+  date: 1978 to 1984
+  years: [1978, 1984]
+  author: Wu Wenjun (吴文俊) (1919 to 2017)
+  people:
+    - {who: wu-wenjun, role: author}
+  lang: [eng]
+  why: Wu reads old Chinese algebra and builds a method that proves geometry by machine.
+  size: 22p
+  pages: 22
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1090/conm/029/12
+  group: Asia, Africa and Latin America
+
+- id: avila-schrodinger
+  tier: B
+  title:
+    orig: Global Theory of One-Frequency Schrödinger Operators
+  date: '2015'
+  years: [2015, 2015]
+  author: Artur Avila (born 1979)
+  people:
+    - {who: artur-avila, role: author}
+  lang: [eng]
+  why: From the first Fields Medallist trained in Latin America.
+  size: 54p
+  pages: 54
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/s11511-015-0128-7
+  group: Asia, Africa and Latin America
+
+- id: chidume-iterations
+  tier: C
+  title:
+    orig: Geometric Properties of Banach Spaces and Nonlinear Iterations
+  date: '2009'
+  years: [2009, 2009]
+  author: Charles Chidume (1947 to 2021)
+  people:
+    - {who: charles-chidume, role: author}
+  lang: [eng]
+  why: The book of a school of analysis in Nigeria.
+  size: ~326p
+  pages: 326
+  claim: C
+  sources:
+    - name: DOI
+      url: https://doi.org/10.1007/978-1-84882-190-3
+  group: Asia, Africa and Latin America

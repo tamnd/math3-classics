@@ -1,5 +1,8 @@
 # People, letter z. The format is in docs/catalogue.md.
 
+- id: zaher-hani
+  name: Zaher Hani
+
 - id: zakaullah-dehlavi
   name: Zakaullah Dehlavi
   born: 1832
@@ -20,6 +23,10 @@
   name: Zhen Luan
   active: '570'
 
+- id: zhouli-xu
+  name: Zhouli Xu
+  native: 徐宙利
+
 - id: zhu-shijie
   name: Zhu Shijie
   active: 1299 to 1303
@@ -37,3 +44,8 @@
   name: Zu Chongzhi
   born: 429
   died: 500
+
+- id: zygmunt-janiszewski
+  name: Zygmunt Janiszewski
+  born: 1888
+  died: 1920

@@ -4,6 +4,10 @@
   name: P. Apian
   died: 1552
 
+- id: p-h-fuss
+  name: P. H. Fuss
+  died: 1855
+
 - id: p-luckey
   name: P. Luckey
   died: 1949
@@ -12,13 +16,27 @@
   name: P. Mordell
   died: 1934
 
+- id: p-v-seshu-aiyar
+  name: P. V. Seshu Aiyar
+  died: 1935
+
 - id: padmakara-dvivedi
   name: Padmakara Dvivedi
+
+- id: pafnuty-chebyshev
+  name: Pafnuty Chebyshev
+  born: 1821
+  died: 1894
 
 - id: pak-yul
   name: Pak Yul
   born: 1621
   died: 1668
+
+- id: paolo-ruffini
+  name: Paolo Ruffini
+  born: 1765
+  died: 1822
 
 - id: pappus-of-alexandria
   name: Pappus of Alexandria
@@ -30,12 +48,104 @@
   died: 1460
   years: c. 1380 to 1460
 
+- id: paul-erdos
+  name: Paul Erdős
+  born: 1913
+  died: 1996
+
+- id: paul-gordan
+  name: Paul Gordan
+  born: 1837
+  died: 1912
+
+- id: paul-j-cohen
+  name: Paul J. Cohen
+  born: 1934
+  died: 2007
+
+- id: paul-koebe
+  name: Paul Koebe
+  born: 1882
+  died: 1945
+
+- id: paul-levy
+  name: Paul Lévy
+  born: 1886
+  died: 1971
+
+- id: paul-montel
+  name: Paul Montel
+  born: 1876
+  died: 1975
+
+- id: paul-stackel
+  name: Paul Stäckel
+  died: 1919
+
 - id: paul-tannery
   name: Paul Tannery
   died: 1904
 
+- id: pavel-alexandroff
+  name: Pavel Alexandroff
+  born: 1896
+  died: 1982
+
+- id: pavel-urysohn
+  name: Pavel Urysohn
+  born: 1898
+  died: 1924
+
 - id: pavuluri-mallana
   name: Pavuluri Mallana
+
+- id: pedro-nunes
+  name: Pedro Nunes
+  born: 1502
+  died: 1578
+
+- id: per-martin-lof
+  name: Per Martin-Löf
+  born: 1942
+
+- id: percy-a-macmahon
+  name: Percy A. MacMahon
+  born: 1854
+  died: 1929
+
+- id: percy-john-heawood
+  name: Percy John Heawood
+  born: 1861
+  died: 1955
+
+- id: percy-ludgate
+  name: Percy Ludgate
+  born: 1883
+  died: 1922
+
+- id: peter-gustav-lejeune-dirichlet
+  name: Peter Gustav Lejeune Dirichlet
+  born: 1805
+  died: 1859
+
+- id: peter-guthrie-tait
+  name: Peter Guthrie Tait
+  born: 1831
+  died: 1901
+
+- id: peter-scholze
+  name: Peter Scholze
+  born: 1987
+
+- id: peter-swinnerton-dyer
+  name: Peter Swinnerton-Dyer
+  born: 1927
+  died: 2018
+
+- id: peter-treutlein
+  name: Peter Treutlein
+  born: 1845
+  died: 1912
 
 - id: pham-gia-chuyen
   name: Phạm Gia Chuyên
@@ -55,9 +165,20 @@
 - id: pham-ta
   name: Phạm Tá
 
+- id: pham-tuan-huy
+  name: Phạm Tuấn Huy
+
 - id: phan-huy-khuong
   name: Phan Huy Khuông
   active: '1820'
+
+- id: philip-e-b-jourdain
+  name: Philip E. B. Jourdain
+  died: 1919
+
+- id: philipp-lenard
+  name: Philipp Lenard
+  died: 1947
 
 - id: philo-of-byzantium
   name: Philo of Byzantium
@@ -69,10 +190,44 @@
 - id: phug-pa-lhun-grub-rgya-mtsho
   name: Phug pa Lhun grub rgya mtsho
 
+- id: piero-della-francesca
+  name: Piero della Francesca
+  born: 1415
+  died: 1492
+  years: c. 1415 to 1492
+
 - id: pierre-de-fermat
   name: Pierre de Fermat
   born: 1607
   died: 1665
+
+- id: pierre-deligne
+  name: Pierre Deligne
+  born: 1944
+
+- id: pierre-fatou
+  name: Pierre Fatou
+  born: 1878
+  died: 1929
+
+- id: pierre-francois-verhulst
+  name: Pierre François Verhulst
+  born: 1804
+  died: 1849
+
+- id: pierre-laurent-wantzel
+  name: Pierre Laurent Wantzel
+  born: 1814
+  died: 1848
+
+- id: pierre-simon-laplace
+  name: Pierre-Simon Laplace
+  born: 1749
+  died: 1827
+
+- id: pieter-venema
+  name: Pieter Venema
+  active: 1714 to 1748
 
 - id: pingala
   name: Pingala
@@ -86,6 +241,22 @@
 - id: plato-of-tivoli
   name: Plato of Tivoli
   active: 12th century
+
+- id: pope-sylvester-ii
+  name: Pope Sylvester II
+  born: 946
+  died: 1003
+  years: c. 946 to 1003
+
+- id: poul-heegaard
+  name: Poul Heegaard
+  born: 1871
+  died: 1948
+
+- id: prasanta-chandra-mahalanobis
+  name: Prasanta Chandra Mahalanobis
+  born: 1893
+  died: 1972
 
 - id: proclus
   name: Proclus

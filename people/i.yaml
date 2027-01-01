@@ -60,6 +60,28 @@
 - id: inaqibit-anu
   name: Inaqibit-Anu
 
+- id: ingrid-daubechies
+  name: Ingrid Daubechies
+  born: 1954
+
+- id: irene-a-stegun
+  name: Irene A. Stegun
+  born: 1919
+  died: 2008
+
+- id: irenee-jules-bienayme
+  name: Irénée-Jules Bienaymé
+  born: 1796
+  died: 1878
+
+- id: isaac-barrow
+  name: Isaac Barrow
+  born: 1630
+  died: 1677
+
+- id: isaac-ben-sid
+  name: Isaac ben Sid
+
 - id: isaac-ibn-al-ahdab
   name: Isaac ibn al-Ahdab
   born: 1350
@@ -69,6 +91,21 @@
 - id: isaac-israeli-of-toledo
   name: Isaac Israeli of Toledo
   active: '1310'
+
+- id: isaac-newton
+  name: Isaac Newton
+  born: 1642
+  died: 1727
+
+- id: isaac-todhunter
+  name: Isaac Todhunter
+  born: 1820
+  died: 1884
+
+- id: isadore-singer
+  name: Isadore Singer
+  born: 1924
+  died: 2021
 
 - id: isawi-zahran
   name: '''Isawi Zahran'
@@ -88,6 +125,28 @@
 - id: isomura-yoshinori
   name: Isomura Yoshinori
   died: 1710
+
+- id: israel-gelfand
+  name: Israel Gelfand
+  native: Израиль Гельфанд
+  born: 1913
+  died: 2009
+
+- id: issai-schur
+  name: Issai Schur
+  born: 1875
+  died: 1941
+
+- id: ito-kiyosi
+  name: Itō Kiyosi
+  native: 伊藤清
+  born: 1915
+  died: 2008
+
+- id: ivar-fredholm
+  name: Ivar Fredholm
+  born: 1866
+  died: 1927
 
 - id: iwai-shigeto
   name: Iwai Shigeto

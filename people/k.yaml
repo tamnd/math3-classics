@@ -18,6 +18,12 @@
   born: 1919
   died: 2005
 
+- id: kakutani-shizuo
+  name: Kakutani Shizuo
+  native: 角谷静夫
+  born: 1911
+  died: 2004
+
 - id: kamal-al-din-al-farisi
   name: Kamal al-Din al-Farisi
   born: 1267
@@ -34,12 +40,21 @@
   born: 1654
   died: 1722
 
+- id: karen-uhlenbeck
+  name: Karen Uhlenbeck
+  born: 1942
+
 - id: karinayanar
   name: Karinayanar
 
 - id: karl-friedrich-august-nobbe
   name: Karl Friedrich August Nobbe
   died: 1878
+
+- id: karl-georg-christian-von-staudt
+  name: Karl Georg Christian von Staudt
+  born: 1798
+  died: 1867
 
 - id: karl-lachmann
   name: Karl Lachmann
@@ -49,6 +64,16 @@
   name: Karl Manitius
   died: 1921
 
+- id: karl-menger
+  name: Karl Menger
+  born: 1902
+  died: 1985
+
+- id: karl-pearson
+  name: Karl Pearson
+  born: 1857
+  died: 1936
+
 - id: karl-prantl
   name: Karl Prantl
   died: 1888
@@ -57,14 +82,42 @@
   name: Karl von Jan
   died: 1899
 
+- id: karl-weierstrass
+  name: Karl Weierstrass
+  born: 1815
+  died: 1897
+
+- id: katherine-g-johnson
+  name: Katherine G. Johnson
+  born: 1918
+  died: 2020
+
 - id: katyayana
   name: Katyayana
+
+- id: kazimierz-kuratowski
+  name: Kazimierz Kuratowski
+  born: 1896
+  died: 1980
 
 - id: kedara
   name: Kedara
 
 - id: kedara-bhatta
   name: Kedara Bhatta
+
+- id: kenneth-appel
+  name: Kenneth Appel
+  born: 1932
+  died: 2013
+
+- id: kenneth-j-arrow
+  name: Kenneth J. Arrow
+  born: 1921
+  died: 2017
+
+- id: kevin-lin
+  name: Kevin Lin
 
 - id: kieu-oanh-mau
   name: Kiều Oánh Mậu
@@ -86,8 +139,40 @@
   born: 1675
   died: 1737
 
+- id: kirik-of-novgorod
+  name: Kirik of Novgorod
+  born: 1110
+  died: 1136
+  years: 1110 to after 1136
+
+- id: kodaira-kunihiko
+  name: Kodaira Kunihiko
+  native: 小平邦彦
+  born: 1915
+  died: 1997
+
 - id: krsna-daivajna
   name: Krsna Daivajna
+
+- id: kurt-friedrichs
+  name: Kurt Friedrichs
+  born: 1901
+  died: 1982
+
+- id: kurt-godel
+  name: Kurt Gödel
+  born: 1906
+  died: 1978
+
+- id: kurt-hensel
+  name: Kurt Hensel
+  born: 1861
+  died: 1941
+
+- id: kurt-reidemeister
+  name: Kurt Reidemeister
+  born: 1893
+  died: 1971
 
 - id: kurt-vogel
   name: Kurt Vogel

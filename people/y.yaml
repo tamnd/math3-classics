@@ -1,5 +1,10 @@
 # People, letter y. The format is in docs/catalogue.md.
 
+- id: yakov-perelman
+  name: Yakov Perelman
+  born: 1882
+  died: 1942
+
 - id: yamamoto-gazen
   name: Yamamoto Gazen
   active: '1841'
@@ -13,8 +18,17 @@
   name: Yang Hui
   active: 1261 to 1275
 
+- id: yanktonai-dakota
+  name: Yanktonai Dakota
+  active: 19th century
+
 - id: yativrsabha
   name: Yativrsabha
+
+- id: yegor-zolotarev
+  name: Yegor Zolotarev
+  born: 1847
+  died: 1878
 
 - id: yi-sang-hyeok
   name: Yi Sang-hyeok
@@ -36,11 +50,36 @@
   born: 683
   died: 727
 
+- id: yitang-zhang
+  name: Yitang Zhang
+  native: 张益唐
+  born: 1955
+
 - id: yoshida-mitsuyoshi
   name: Yoshida Mitsuyoshi
   born: 1598
   died: 1672
 
+- id: yu-deng
+  name: Yu Deng
+  native: 邓煜
+
+- id: yuhuai-wu
+  name: Yuhuai Wu
+
+- id: yunqing-tang
+  name: Yunqing Tang
+  native: 唐云清
+
+- id: yuri-matiyasevich
+  name: Yuri Matiyasevich
+  born: 1947
+
 - id: yusuf-al-mutaman-ibn-hud
   name: Yusuf al-Mu'taman ibn Hud
   died: 1085
+
+- id: yvonne-choquet-bruhat
+  name: Yvonne Choquet-Bruhat
+  born: 1923
+  died: 2025

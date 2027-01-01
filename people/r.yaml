@@ -21,6 +21,19 @@
   born: 1813
   died: 1870
 
+- id: rafael-bombelli
+  name: Rafael Bombelli
+  born: 1526
+  died: 1572
+
+- id: raffaella-franci
+  name: Raffaella Franci
+
+- id: raj-chandra-bose
+  name: Raj Chandra Bose
+  born: 1901
+  died: 1987
+
 - id: raja-jai-kishan-das
   name: Raja Jai Kishan Das
   born: 1832
@@ -36,6 +49,11 @@
 - id: ralph-smyth
   name: Ralph Smyth
 
+- id: ralph-v-l-hartley
+  name: Ralph V. L. Hartley
+  born: 1888
+  died: 1970
+
 - id: rama-varma-maru-thampuran
   name: Rama Varma Maru Thampuran
 
@@ -47,13 +65,82 @@
   born: 1821
   died: 1880
 
+- id: ramon-llull
+  name: Ramon Llull
+  born: 1232
+  died: 1316
+  years: c. 1232 to 1316
+
+- id: ramon-picarte-mujica
+  name: Ramón Picarte Mujica
+  born: 1830
+  died: 1884
+  years: 1830 to about 1884
+
 - id: ranganatha
   name: Ranganatha
   active: '1603'
 
+- id: raoul-bott
+  name: Raoul Bott
+  born: 1923
+  died: 2005
+
+- id: raymond-e-a-c-paley
+  name: Raymond E. A. C. Paley
+  born: 1907
+  died: 1933
+
+- id: reiner-horst
+  name: Reiner Horst
+
+- id: rene-baire
+  name: René Baire
+  born: 1874
+  died: 1932
+
+- id: rene-descartes
+  name: René Descartes
+  born: 1596
+  died: 1650
+
+- id: rene-thom
+  name: René Thom
+  born: 1923
+  died: 2002
+
+- id: richard-a-leibler
+  name: Richard A. Leibler
+  born: 1914
+  died: 2003
+
 - id: richard-a-parker
   name: Richard A. Parker
   died: 1993
+
+- id: richard-bellman
+  name: Richard Bellman
+  born: 1920
+  died: 1984
+
+- id: richard-brauer
+  name: Richard Brauer
+  born: 1901
+  died: 1977
+
+- id: richard-courant
+  name: Richard Courant
+  born: 1888
+  died: 1972
+
+- id: richard-dedekind
+  name: Richard Dedekind
+  born: 1831
+  died: 1916
+
+- id: richard-duckworth
+  name: Richard Duckworth
+  died: 1706
 
 - id: richard-hoche
   name: Richard Hoche
@@ -63,18 +150,148 @@
   name: Richard Lepsius
   died: 1884
 
+- id: richard-m-karp
+  name: Richard M. Karp
+  born: 1935
+
+- id: richard-p-feynman
+  name: Richard P. Feynman
+  born: 1918
+  died: 1988
+
+- id: richard-price
+  name: Richard Price
+  born: 1723
+  died: 1791
+
+- id: richard-swineshead
+  name: Richard Swineshead
+  active: 1340 to 1354
+
+- id: richard-taylor
+  name: Richard Taylor
+  born: 1962
+
+- id: richard-von-mises
+  name: Richard von Mises
+  born: 1883
+  died: 1953
+
+- id: richard-w-hamming
+  name: Richard W. Hamming
+  born: 1915
+  died: 1998
+
+- id: robert-adrain
+  name: Robert Adrain
+  born: 1775
+  died: 1843
+
+- id: robert-ascher
+  name: Robert Ascher
+  born: 1931
+  died: 2014
+
+- id: robert-fricke
+  name: Robert Fricke
+  born: 1861
+  died: 1930
+
+- id: robert-grosseteste
+  name: Robert Grosseteste
+  born: 1170
+  died: 1253
+  years: c. 1170 to 1253
+
+- id: robert-l-mills
+  name: Robert L. Mills
+  born: 1927
+  died: 1999
+
 - id: robert-may
   name: Robert May
   born: 1788
   died: 1818
 
+- id: robert-of-chester
+  name: Robert of Chester
+  active: 1141 to 1150
+
+- id: robert-p-langlands
+  name: Robert P. Langlands
+  born: 1936
+
+- id: robert-recorde
+  name: Robert Recorde
+  born: 1512
+  died: 1558
+  years: c. 1512 to 1558
+
+- id: robert-smith
+  name: Robert Smith
+  born: 1689
+  died: 1768
+
+- id: robert-steele
+  name: Robert Steele
+  born: 1860
+  died: 1944
+
+- id: robert-tucker
+  name: Robert Tucker
+  died: 1905
+
+- id: roger-apery
+  name: Roger Apéry
+  born: 1916
+  died: 1994
+
 - id: roger-bagnall
   name: Roger Bagnall
+
+- id: roger-cotes
+  name: Roger Cotes
+  born: 1682
+  died: 1716
+
+- id: roland-b-dixon
+  name: Roland B. Dixon
+  born: 1875
+  died: 1934
+
+- id: rolf-nevanlinna
+  name: Rolf Nevanlinna
+  born: 1895
+  died: 1980
+
+- id: ronald-a-fisher
+  name: Ronald A. Fisher
+  born: 1890
+  died: 1962
+
+- id: ronald-l-rivest
+  name: Ronald L. Rivest
+  born: 1947
+
+- id: ronald-ross
+  name: Ronald Ross
+  born: 1857
+  died: 1932
+
+- id: rozsa-peter
+  name: Rózsa Péter
+  born: 1905
+  died: 1977
 
 - id: ruan-yuan
   name: Ruan Yuan
   born: 1764
   died: 1849
+
+- id: rudolf-e-kalman
+  name: Rudolf E. Kalman
+  born: 1930
+  died: 2016
 
 - id: rufino-baltazar-hernandez
   name: Rufino Baltazar Hernandez

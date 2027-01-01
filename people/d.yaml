@@ -1,8 +1,16 @@
 # People, letter d. The format is in docs/catalogue.md.
 
+- id: d-h-j-polymath
+  name: D. H. J. Polymath
+
 - id: d-lamrabet
   name: D. Lamrabet
   active: '2005'
+
+- id: d-r-fulkerson
+  name: D. R. Fulkerson
+  born: 1924
+  died: 1976
 
 - id: d-srinivasachar
   name: D. Srinivasachar
@@ -22,20 +30,86 @@
   born: 1724
   died: 1777
 
+- id: damodar-dharmananda-kosambi
+  name: Damodar Dharmananda Kosambi
+  born: 1907
+  died: 1966
+
+- id: dana-scott
+  name: Dana Scott
+  born: 1932
+
 - id: dang-dinh-phuc
   name: Đặng Đình Phúc
 
 - id: dang-van-my
   name: Đặng Văn Mỹ
 
+- id: daniel-augusto-da-silva
+  name: Daniel Augusto da Silva
+  born: 1814
+  died: 1878
+
+- id: daniel-bernoulli
+  name: Daniel Bernoulli
+  born: 1700
+  died: 1782
+
+- id: daniel-litt
+  name: Daniel Litt
+
+- id: darcy-wentworth-thompson
+  name: D'Arcy Wentworth Thompson
+  born: 1860
+  died: 1948
+
 - id: dardi-of-pisa
   name: Dardi of Pisa
   active: 14th century
+
+- id: dario-beraldo
+  name: Dario Beraldo
+
+- id: david-bierens-de-haan
+  name: David Bierens de Haan
+  born: 1822
+  died: 1895
+
+- id: david-blackwell
+  name: David Blackwell
+  born: 1919
+  died: 2010
 
 - id: david-eugene-smith
   name: David Eugene Smith
   born: 1860
   died: 1944
+
+- id: david-gale
+  name: David Gale
+  born: 1921
+  died: 2008
+
+- id: david-hilbert
+  name: David Hilbert
+  born: 1862
+  died: 1943
+
+- id: david-smith
+  name: David Smith
+  born: 1958
+
+- id: david-stuart
+  name: David Stuart
+
+- id: denes-konig
+  name: Dénes Kőnig
+  born: 1884
+  died: 1944
+
+- id: dennis-gaitsgory
+  name: Dennis Gaitsgory
+  born: 1973
 
 - id: devaraja
   name: Devaraja
@@ -45,6 +119,19 @@
 
 - id: didymus
   name: Didymus
+
+- id: diederik-korteweg
+  name: Diederik Korteweg
+  born: 1848
+  died: 1941
+
+- id: diego-rodriguez
+  name: Diego Rodríguez
+  born: 1596
+  died: 1668
+
+- id: dima-arinkin
+  name: Dima Arinkin
 
 - id: diocles
   name: Diocles
@@ -63,3 +150,20 @@
 
 - id: do-than
   name: Đỗ Thận
+
+- id: dohasan
+  name: Dohasan
+  died: 1866
+
+- id: donald-c-spencer
+  name: Donald C. Spencer
+  born: 1912
+  died: 2001
+
+- id: dorothea-klumpke
+  name: Dorothea Klumpke
+  born: 1861
+  died: 1942
+
+- id: doug-hill
+  name: Doug Hill

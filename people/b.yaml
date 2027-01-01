@@ -11,6 +11,15 @@
 - id: b-d-apte
   name: B. D. Apte
 
+- id: b-l-van-der-waerden
+  name: B. L. van der Waerden
+  born: 1903
+  died: 1996
+
+- id: b-m-wilson
+  name: B. M. Wilson
+  died: 1935
+
 - id: b-p-grenfell
   name: B. P. Grenfell
   died: 1926
@@ -37,12 +46,16 @@
 
 - id: baldassarre-boncompagni
   name: Baldassarre Boncompagni
+  born: 1821
   died: 1894
 
 - id: bapudeva-sastri
   name: Bapudeva Sastri
   born: 1821
   died: 1890
+
+- id: barbara-j-williams
+  name: Barbara J. Williams
 
 - id: barhebraeus
   name: Barhebraeus
@@ -62,9 +75,64 @@
 - id: baudhayana
   name: Baudhayana
 
+- id: bede
+  name: Bede
+  born: 673
+  died: 735
+  years: c. 673 to 735
+
 - id: bei-lin
   name: Bei Lin
   active: 15th century
+
+- id: ben-green
+  name: Ben Green
+  born: 1977
+
+- id: benjamin-banneker
+  name: Benjamin Banneker
+  born: 1731
+  died: 1806
+
+- id: benjamin-gompertz
+  name: Benjamin Gompertz
+  born: 1779
+  died: 1865
+
+- id: benjamin-peirce
+  name: Benjamin Peirce
+  born: 1809
+  died: 1880
+
+- id: benjamin-rush
+  name: Benjamin Rush
+  born: 1746
+  died: 1813
+
+- id: benoit-mandelbrot
+  name: Benoit Mandelbrot
+  born: 1924
+  died: 2010
+
+- id: bernard-bolzano
+  name: Bernard Bolzano
+  born: 1781
+  died: 1848
+
+- id: bernard-o-koopman
+  name: Bernard O. Koopman
+  born: 1900
+  died: 1981
+
+- id: bernhard-riemann
+  name: Bernhard Riemann
+  born: 1826
+  died: 1866
+
+- id: bertrand-russell
+  name: Bertrand Russell
+  born: 1872
+  died: 1970
 
 - id: bhaskara-i
   name: Bhaskara I
@@ -83,11 +151,21 @@
 - id: biswanath-banerjee
   name: Biswanath Banerjee
 
+- id: blaise-pascal
+  name: Blaise Pascal
+  born: 1623
+  died: 1662
+
 - id: boethius
   name: Boethius
   born: 480
   died: 524
   years: c. 480 to 524 CE
+
+- id: bonaventura-cavalieri
+  name: Bonaventura Cavalieri
+  born: 1598
+  died: 1647
 
 - id: brahmagupta
   name: Brahmagupta
@@ -97,6 +175,28 @@
 
 - id: brahmamohan-mallik
   name: Brahmamohan Mallik
+
+- id: britta-spath
+  name: Britta Späth
+
+- id: brook-taylor
+  name: Brook Taylor
+  born: 1685
+  died: 1731
+
+- id: bruno-de-finetti
+  name: Bruno de Finetti
+  born: 1906
+  died: 1985
+
+- id: bryan-birch
+  name: Bryan Birch
+  born: 1931
+
+- id: buenaventura-suarez
+  name: Buenaventura Suárez
+  born: 1679
+  died: 1750
 
 - id: bui-huy-hue
   name: Bùi Huy Huệ

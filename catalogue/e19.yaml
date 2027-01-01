@@ -1,0 +1,5357 @@
+# The catalogue, area e19. The format is in docs/catalogue.md.
+
+- id: gauss-disquisitiones
+  tier: A
+  title:
+    orig: Disquisitiones arithmeticae
+    en: Arithmetical investigations
+  date: '1801'
+  years: [1801, 1801]
+  author: Carl Friedrich Gauss (1777 to 1855)
+  people:
+    - {who: carl-friedrich-gauss, role: author}
+  lang: [lat]
+  why: 'It founds modern number theory: congruences, quadratic reciprocity, binary forms, and the division of the circle.'
+  size: ~714p
+  pages: 714
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/disquisitionesa00gaus
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: gauss-biquadratic-residues
+  tier: B
+  title:
+    orig: Theoria residuorum biquadraticorum
+    en: Theory of biquadratic residues
+  date: 1828 to 1832
+  years: [1828, 1832]
+  author: Carl Friedrich Gauss (1777 to 1855)
+  people:
+    - {who: carl-friedrich-gauss, role: author}
+  lang: [lat]
+  why: I and II (Theory of biquadratic residues). The second paper brings in the whole complex numbers and proves that they factor in one way only.
+  size: ~90p
+  pages: 90
+  claim: P
+  sources:
+    - name: GDZ, Werke II
+      url: https://gdz.sub.uni-goettingen.de/id/PPN23599524X
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: gauss-diary
+  tier: B
+  title:
+    orig: Mathematisches Tagebuch
+    en: Mathematical diary
+  date: 1796 to 1814, printed 1903
+  years: [1796, 1903]
+  author: Carl Friedrich Gauss (1777 to 1855), ed. Felix Klein (d. 1925)
+  people:
+    - {who: carl-friedrich-gauss, role: author}
+    - {who: felix-klein, role: editor}
+  lang: [lat]
+  why: In 146 short entries Gauss dates his discoveries, many of which he never printed.
+  size: ~34p
+  pages: 34
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0057/LOG_0009.pdf
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: germain-letters-to-gauss
+  tier: B
+  title:
+    orig: Cinq lettres de Sophie Germain à Charles-Frédéric Gauss
+    en: Five letters to Gauss
+  date: 1804 to 1809, printed 1880
+  years: [1804, 1880]
+  author: Sophie Germain (1776 to 1831), ed. Baldassarre Boncompagni (d. 1894)
+  people:
+    - {who: sophie-germain, role: author}
+    - {who: baldassarre-boncompagni, role: editor}
+  lang: [fra]
+  why: A woman shut out of the schools writes as "Monsieur Le Blanc" and sends Gauss new proofs.
+  size: ~24p
+  pages: 24
+  claim: P
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: germain-fermat-manuscripts
+  tier: B
+  title:
+    orig: Manuscripts on Fermat's last theorem, Bibliothèque nationale de France
+  date: about 1819
+  years: [1819, 1819]
+  author: Sophie Germain (1776 to 1831)
+  people:
+    - {who: sophie-germain, role: author}
+  lang: [fra]
+  why: They show a full plan of attack on the theorem, far beyond the one result that bears her name.
+  size: ~60p
+  pages: 60
+  claim: '?'
+  edition: {manuscript: Bibliothèque nationale de France}
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: legendre-germain-theorem
+  tier: B
+  title:
+    orig: Théorie des nombres, second supplément
+    en: Theory of numbers, second supplement
+  date: '1825'
+  years: [1825, 1825]
+  author: Adrien-Marie Legendre (1752 to 1833)
+  people:
+    - {who: adrien-marie-legendre, role: author}
+  lang: [fra]
+  why: It proves the case n = 5 of Fermat and prints Sophie Germain's theorem, with her name, in a footnote.
+  size: ~41p
+  pages: 41
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_zHMs_R2SATYC
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: dirichlet-primes-in-progressions
+  tier: A
+  title:
+    orig: Beweis des Satzes, dass jede unbegrenzte arithmetische Progression ... unendlich viele Primzahlen enthält
+    en: Proof that every arithmetical progression without common factor holds infinitely many primes
+  date: '1837'
+  years: [1837, 1837]
+  author: Peter Gustav Lejeune Dirichlet (1805 to 1859)
+  people:
+    - {who: peter-gustav-lejeune-dirichlet, role: author}
+  lang: [deu]
+  why: It brings characters and L-series into number theory; the scan is volume I of the *Werke*, 1889.
+  size: ~30p
+  pages: 30
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/glejeunedirichl01dirigoog
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: dirichlet-class-number
+  tier: B
+  title:
+    orig: Recherches sur diverses applications de l'analyse infinitésimale à la théorie des nombres
+    en: Researches on various applications of infinitesimal analysis to number theory
+  date: 1839 to 1840
+  years: [1839, 1840]
+  author: Peter Gustav Lejeune Dirichlet (1805 to 1859)
+  people:
+    - {who: peter-gustav-lejeune-dirichlet, role: author}
+  lang: [fra]
+  why: It gives the class number formula for binary quadratic forms, in three parts.
+  size: 80p
+  pages: 80
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0019/LOG_0023.pdf
+    - name: '2'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0021/LOG_0004.pdf
+    - name: '3'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0021/LOG_0013.pdf
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: dirichlet-vorlesungen
+  tier: A
+  title:
+    orig: Vorlesungen über Zahlentheorie
+    en: Lectures on number theory
+  date: '1863'
+  years: [1863, 1863]
+  author: Peter Gustav Lejeune Dirichlet (1805 to 1859), ed. Richard Dedekind (1831 to 1916)
+  people:
+    - {who: peter-gustav-lejeune-dirichlet, role: author}
+    - {who: richard-dedekind, role: editor}
+  lang: [deu]
+  why: The book that taught Gauss to Europe; Dedekind first published ideals as a supplement to its later editions.
+  size: ~439p
+  pages: 439
+  claim: P
+  sources:
+    - name: archive.org, 1863
+      url: https://archive.org/details/10081672bsb
+    - name: '1894'
+      url: https://archive.org/details/vorlesungenber00lejeuoft
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: eisenstein-reciprocity
+  tier: B
+  title:
+    orig: Beweis des Reciprocitätssatzes für die cubischen Reste
+    en: Proof of the reciprocity law for cubic residues
+  date: '1844'
+  years: [1844, 1844]
+  author: Gotthold Eisenstein (1823 to 1852)
+  people:
+    - {who: gotthold-eisenstein, role: author}
+  lang: [deu]
+  why: And two papers that follow (Proof of the reciprocity law for cubic residues). The first printed proofs of cubic and biquadratic reciprocity, with his lattice point proof of the quadratic law.
+  size: 48p
+  pages: 48
+  claim: P
+  sources:
+    - name: GDZ, cubic
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0027/LOG_0030.pdf
+    - name: quadratic
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0028/LOG_0027.pdf
+    - name: biquadratic
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0028/LOG_0026.pdf
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: kummer-ideal-numbers
+  tier: A
+  title:
+    orig: Zur Theorie der complexen Zahlen; Über die Zerlegung der aus Wurzeln der Einheit gebildeten complexen Zahlen in ihre Primfactoren
+    en: On the theory of complex numbers; On the factorisation of complex numbers made from roots of unity
+  date: '1847'
+  years: [1847, 1847]
+  author: Ernst Kummer (1810 to 1893)
+  people:
+    - {who: ernst-kummer, role: author}
+  lang: [deu]
+  why: Ideal numbers save unique factorisation.
+  size: 49p
+  pages: 49
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0035/LOG_0025.pdf
+    - name: '2'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0035/LOG_0026.pdf
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: kummer-fermat-regular-primes
+  tier: A
+  title:
+    orig: Allgemeiner Beweis des Fermatschen Satzes ...
+    en: General proof of Fermat's theorem
+  date: '1850'
+  years: [1850, 1850]
+  author: Ernst Kummer (1810 to 1893)
+  people:
+    - {who: ernst-kummer, role: author}
+  lang: [deu]
+  why: With the two papers on the class number that support it (General proof of Fermat's theorem for regular primes). One proof settles Fermat for a whole class of exponents.
+  size: 46p
+  pages: 46
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0040/LOG_0011.pdf
+    - name: '2'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0040/LOG_0012.pdf
+    - name: '3'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0040/LOG_0013.pdf
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: liouville-transcendental-numbers
+  tier: A
+  title:
+    orig: Sur des classes très-étendues de quantités dont la valeur n'est ni algébrique, ni même réductible à des irrationnelles algébriques
+    en: On very wide classes of quantities that are not algebraic
+  date: '1851'
+  years: [1851, 1851]
+  author: Joseph Liouville (1809 to 1882)
+  people:
+    - {who: joseph-liouville, role: author}
+  lang: [fra]
+  why: The first numbers ever shown to be transcendental.
+  size: ~10p
+  pages: 10
+  claim: P
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/JMPA_1851_1_16__133_0/
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: chebyshev-prime-numbers
+  tier: A
+  title:
+    orig: Sur la fonction qui détermine la totalité des nombres premiers; Mémoire sur les nombres premiers
+    en: On the function that counts the primes; Memoir on prime numbers
+  date: '1852'
+  years: [1852, 1852]
+  author: Pafnuty Chebyshev (1821 to 1894)
+  people:
+    - {who: pafnuty-chebyshev, role: author}
+  lang: [fra]
+  why: The first firm bounds on the count of primes and the proof of Bertrand's postulate.
+  size: 50p
+  pages: 50
+  claim: P
+  sources:
+    - name: Numdam 1
+      url: https://www.numdam.org/item/JMPA_1852_1_17__341_0/
+    - name: '2'
+      url: https://www.numdam.org/item/JMPA_1852_1_17__366_0/
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: riemann-primes
+  tier: A
+  title:
+    orig: Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse
+    en: On the number of primes below a given size
+  date: '1859'
+  years: [1859, 1859]
+  author: Bernhard Riemann (1826 to 1866)
+  people:
+    - {who: bernhard-riemann, role: author}
+  lang: [deu]
+  why: Ten pages that tie the primes to the zeros of the zeta function and state the Riemann hypothesis; the scan is the *Werke* of 1876.
+  size: ~10p
+  pages: 10
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bernardrgesamm00riemrich
+    - name: EMIS, TeX
+      url: https://www.emis.de/classics/Riemann/
+      kind: text
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: smith-report-numbers
+  tier: B
+  title:
+    orig: Report on the theory of numbers
+  date: 1859 to 1865
+  years: [1859, 1865]
+  author: Henry John Stephen Smith (1826 to 1883), ed. J. W. L. Glaisher (d. 1928)
+  people:
+    - {who: henry-john-stephen-smith, role: author}
+    - {who: j-w-l-glaisher, role: editor}
+  lang: [eng]
+  why: In six parts. The clearest account of number theory from Gauss to Kummer in English; the scan is volume I of the *Collected papers*, 1894.
+  size: ~330p
+  pages: 330
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/collectedmathema01smituoft
+  edition: {year: 1894}
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: korkin-zolotarev-forms
+  tier: B
+  title:
+    orig: Sur les formes quadratiques
+    en: On quadratic forms
+  date: '1873'
+  years: [1873, 1873]
+  author: Aleksandr Korkin (1837 to 1908) and Yegor Zolotarev (1847 to 1878)
+  people:
+    - {who: aleksandr-korkin, role: author}
+    - {who: yegor-zolotarev, role: author}
+  lang: [fra]
+  why: A new reduction of forms in n variables, still used in lattice algorithms.
+  size: 24p
+  pages: 24
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0006/LOG_0035.pdf
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: dedekind-entiers-algebriques
+  tier: A
+  title:
+    orig: Sur la théorie des nombres entiers algébriques
+    en: On the theory of algebraic integers
+  date: 1876 to 1877
+  years: [1876, 1877]
+  author: Richard Dedekind (1831 to 1916)
+  people:
+    - {who: richard-dedekind, role: author}
+  lang: [fra]
+  why: Dedekind's own introduction to ideals, in French, written for readers who did not follow the supplement to Dirichlet.
+  size: ~120p
+  pages: 120
+  claim: P
+  sources:
+    - name: Numdam 1
+      url: https://www.numdam.org/item/BSMA_1876__11__278_0/
+    - name: '2'
+      url: https://www.numdam.org/item/BSMA_1877_2_1_1_17_1/
+    - name: '3'
+      url: https://www.numdam.org/item/BSMA_1877_2_1_1_69_0/
+    - name: '4'
+      url: https://www.numdam.org/item/BSMA_1877_2_1_1_144_1/
+    - name: '5'
+      url: https://www.numdam.org/item/BSMA_1877_2_1_1_207_1/
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: lucas-periodic-functions
+  tier: B
+  title:
+    orig: Théorie des fonctions numériques simplement périodiques
+    en: Theory of simply periodic numerical functions
+  date: '1878'
+  years: [1878, 1878]
+  author: Édouard Lucas (1842 to 1891)
+  people:
+    - {who: edouard-lucas, role: author}
+  lang: [fra]
+  why: The theory of Fibonacci and Lucas sequences, and the primality tests that still find the largest known primes.
+  size: ~91p
+  pages: 91
+  claim: P
+  sources:
+    - name: archive.org 1
+      url: https://archive.org/details/jstor-2369308
+    - name: '2'
+      url: https://archive.org/details/jstor-2369311
+    - name: '3'
+      url: https://archive.org/details/jstor-2369373
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: dedekind-weber-algebraic-functions
+  tier: A
+  title:
+    orig: Theorie der algebraischen Functionen einer Veränderlichen
+    en: Theory of algebraic functions of one variable
+  date: '1882'
+  years: [1882, 1882]
+  author: Richard Dedekind (1831 to 1916) and Heinrich Weber (1842 to 1913)
+  people:
+    - {who: richard-dedekind, role: author}
+    - {who: heinrich-weber, role: author}
+  lang: [deu]
+  why: Ideals rebuild the theory of Riemann surfaces, and number fields and curves become one subject.
+  size: 110p
+  pages: 110
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0092/LOG_0009.pdf
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: kronecker-grundzuge
+  tier: A
+  title:
+    orig: Grundzüge einer arithmetischen Theorie der algebraischen Grössen
+    en: Foundations of an arithmetical theory of algebraic quantities
+  date: '1882'
+  years: [1882, 1882]
+  author: Leopold Kronecker (1823 to 1891)
+  people:
+    - {who: leopold-kronecker, role: author}
+  lang: [deu]
+  why: 'The rival of Dedekind''s ideals: divisors, forms and a programme of finite construction.'
+  size: 122p
+  pages: 122
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0092/LOG_0004.pdf
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: minkowski-geometrie-der-zahlen
+  tier: A
+  title:
+    orig: Geometrie der Zahlen
+    en: Geometry of numbers
+  date: 1896 to 1910
+  years: [1896, 1910]
+  author: Hermann Minkowski (1864 to 1909)
+  people:
+    - {who: hermann-minkowski, role: author}
+  lang: [deu]
+  why: Convex bodies give theorems about whole numbers; part one came out in 1896 and the scan is the full edition of 1910.
+  size: ~278p
+  pages: 278
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/geometriederzahl00minkuoft
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: voronoi-continued-fractions
+  tier: B
+  title:
+    orig: Объ одномъ обобщеніи алгориѳма непрерывныхъ дробей
+    en: Ob odnom obobshchenii algorifma nepreryvnykh drobei, On a generalisation of the algorithm of continued fractions
+  date: '1896'
+  years: [1896, 1896]
+  author: Georgy Voronoi (1868 to 1908)
+  people:
+    - {who: georgy-voronoi, role: author}
+  lang: [rus]
+  why: A doctoral thesis, printed in Warsaw, that computes units in cubic fields.
+  size: ~237p
+  pages: 237
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/obodnomobobshch00vorogoog
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: hadamard-zeta-zeros
+  tier: A
+  title:
+    orig: Sur la distribution des zéros de la fonction ζ(s) et ses conséquences arithmétiques
+    en: On the distribution of the zeros of ζ(s) and its arithmetical consequences
+  date: '1896'
+  years: [1896, 1896]
+  author: Jacques Hadamard (1865 to 1963)
+  people:
+    - {who: jacques-hadamard, role: author}
+  lang: [fra]
+  why: One of the two first proofs of the prime number theorem.
+  size: 22p
+  pages: 22
+  claim: U
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/10.24033/bsmf.545/
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: vallee-poussin-primes
+  tier: A
+  title:
+    orig: Recherches analytiques sur la théorie des nombres premiers
+    en: Analytical researches on the theory of prime numbers
+  date: 1896 to 1897
+  years: [1896, 1897]
+  author: Charles-Jean de la Vallée Poussin (1866 to 1962)
+  people:
+    - {who: charles-jean-de-la-vallee-poussin, role: author}
+  lang: [fra]
+  why: The other first proof, found in the same year, with primes in progressions and forms.
+  size: ~190p
+  pages: 190
+  claim: U
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: hensel-p-adic-numbers
+  tier: A
+  title:
+    orig: Über eine neue Begründung der Theorie der algebraischen Zahlen
+    en: On a new foundation of the theory of algebraic numbers
+  date: '1897'
+  years: [1897, 1897]
+  author: Kurt Hensel (1861 to 1941)
+  people:
+    - {who: kurt-hensel, role: author}
+  lang: [deu]
+  why: Six pages that introduce the p-adic numbers.
+  size: 6p
+  pages: 6
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN37721857X_0006/LOG_0018.pdf
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: hilbert-zahlbericht
+  tier: A
+  title:
+    orig: Die Theorie der algebraischen Zahlkörper
+    en: The theory of algebraic number fields
+  date: '1897'
+  years: [1897, 1897]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: The *Zahlbericht* set the order and the words of algebraic number theory for fifty years.
+  size: 379p
+  pages: 379
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN37721857X_0004/LOG_0066.pdf
+    - name: Wikisource
+      url: https://de.wikisource.org/wiki/David_Hilbert_Gesammelte_Abhandlungen_Erster_Band_%E2%80%93_Zahlentheorie
+      kind: text
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: hilbert-class-fields
+  tier: B
+  title:
+    orig: Ueber die Theorie der relativ-Abel'schen Zahlkörper
+    en: On the theory of relatively Abelian number fields
+  date: '1898'
+  years: [1898, 1898]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: The conjectures from which class field theory grew.
+  size: 30p
+  pages: 30
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN252457811_1898/LOG_0045.pdf
+  group: Number theory, from the *Disquisitiones* to the prime number theorem
+
+- id: gauss-fundamental-theorem-algebra
+  tier: B
+  title:
+    orig: Demonstratio nova theorematis omnem functionem algebraicam ... in factores reales primi vel secundi gradus resolvi posse
+    en: New proof that every polynomial splits into real factors of the first or second degree
+  date: '1799'
+  years: [1799, 1799]
+  author: Carl Friedrich Gauss (1777 to 1855)
+  people:
+    - {who: carl-friedrich-gauss, role: author}
+  lang: [lat]
+  why: His doctoral thesis, which also finds the gaps in earlier proofs; the scan is *Werke* III, 1866.
+  size: ~30p
+  pages: 30
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_guYGAAAAYAAJ
+  group: Equations, substitutions and groups
+
+- id: cauchy-substitutions
+  tier: B
+  title:
+    orig: Mémoire sur le nombre des valeurs qu'une fonction peut acquérir ...
+    en: Memoir on the number of values that a function can take
+  date: '1815'
+  years: [1815, 1815]
+  author: Augustin-Louis Cauchy (1789 to 1857)
+  people:
+    - {who: augustin-louis-cauchy, role: author}
+  lang: [fra]
+  why: And the memoir on alternating functions that follows it (Memoir on the number of values that a function can take). Substitutions and determinants become objects of study.
+  size: ~112p
+  pages: 112
+  claim: P
+  group: Equations, substitutions and groups
+
+- id: abel-quintic
+  tier: A
+  title:
+    orig: Beweis der Unmöglichkeit, algebraische Gleichungen von höheren Graden als dem vierten allgemein aufzulösen
+    en: Proof that equations of degree above four cannot be solved in general by radicals
+  date: '1826'
+  years: [1826, 1826]
+  author: Niels Henrik Abel (1802 to 1829)
+  people:
+    - {who: niels-henrik-abel, role: author}
+  lang: [deu]
+  why: The end of a search of three hundred years.
+  size: 20p
+  pages: 20
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0001/LOG_0012.pdf
+  group: Equations, substitutions and groups
+
+- id: abel-classe-particuliere
+  tier: B
+  title:
+    orig: Mémoire sur une classe particulière d'équations résolubles algébriquement
+    en: Memoir on a special class of equations that can be solved algebraically
+  date: '1829'
+  years: [1829, 1829]
+  author: Niels Henrik Abel (1802 to 1829)
+  people:
+    - {who: niels-henrik-abel, role: author}
+  lang: [fra]
+  why: The reason why commutative groups are called Abelian.
+  size: 26p
+  pages: 26
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0004/LOG_0012.pdf
+  group: Equations, substitutions and groups
+
+- id: sturm-theorem
+  tier: B
+  title:
+    orig: Mémoire sur la résolution des équations numériques
+    en: Memoir on the solution of numerical equations
+  date: 1829, printed 1835
+  years: [1829, 1835]
+  author: Jacques Charles François Sturm (1803 to 1855)
+  people:
+    - {who: jacques-charles-francois-sturm, role: author}
+  lang: [fra]
+  why: Sturm's theorem counts the real roots of a polynomial in any interval, and every algebra book after him taught it.
+  size: ~48p
+  pages: 48
+  claim: P
+  group: Equations, substitutions and groups
+
+- id: wantzel-ruler-compass
+  tier: A
+  title:
+    orig: Recherches sur les moyens de reconnaître si un problème de Géométrie peut se résoudre avec la règle et le compas
+    en: How to tell if a problem can be solved with ruler and compass
+  date: '1837'
+  years: [1837, 1837]
+  author: Pierre Laurent Wantzel (1814 to 1848)
+  people:
+    - {who: pierre-laurent-wantzel, role: author}
+  lang: [fra]
+  why: 'Seven pages that settle two Greek problems: the cube cannot be doubled and the angle cannot be trisected.'
+  size: 7p
+  pages: 7
+  claim: P
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/JMPA_1837_1_2__366_0/
+  group: Equations, substitutions and groups
+
+- id: galois-oeuvres
+  tier: A
+  title:
+    orig: Œuvres mathématiques
+    en: Mathematical works
+  date: 1829 to 1832, printed 1846
+  years: [1829, 1846]
+  author: Évariste Galois (1811 to 1832), ed. Joseph Liouville (1809 to 1882)
+  people:
+    - {who: evariste-galois, role: author}
+    - {who: joseph-liouville, role: editor}
+  lang: [fra]
+  why: 'All that the world knew of Galois for sixty years: the memoir on solution by radicals, the finite fields, and the letter written the night before the duel.'
+  size: ~64p
+  pages: 64
+  claim: P
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/JMPA_1846_1_11__381_0/
+    - name: Gutenberg
+      url: https://www.gutenberg.org/ebooks/40213
+      kind: text
+  group: Equations, substitutions and groups
+
+- id: serret-algebre-superieure
+  tier: B
+  title:
+    orig: Cours d'algèbre supérieure
+    en: Course of higher algebra
+  date: '1849'
+  years: [1849, 1849]
+  author: Joseph-Alfred Serret (1819 to 1885)
+  people:
+    - {who: joseph-alfred-serret, role: author}
+  lang: [fra]
+  why: The first textbook that taught Galois theory, in its third edition of 1866; the scan here is the first edition.
+  size: ~422p
+  pages: 422
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_W6xvhhOq-AYC
+  group: Equations, substitutions and groups
+
+- id: cayley-theory-of-groups
+  tier: A
+  title:
+    orig: On the theory of groups, as depending on the symbolic equation θ^n = 1
+  date: '1854'
+  years: [1854, 1854]
+  author: Arthur Cayley (1821 to 1895)
+  people:
+    - {who: arthur-cayley, role: author}
+  lang: [eng]
+  why: The first definition of an abstract group, with multiplication tables; the scan is from the *Collected papers*, volume II.
+  size: ~8p
+  pages: 8
+  claim: P
+  sources:
+    - name: archive.org 1
+      url: https://archive.org/details/rcin.org.pl.WA35_149156_12807-2_Art25_122066
+    - name: '2'
+      url: https://archive.org/details/rcin.org.pl.WA35_149159_12807-2_Art26_122067
+  group: Equations, substitutions and groups
+
+- id: mathieu-groups
+  tier: B
+  title:
+    orig: Mémoire sur l'étude des fonctions de plusieurs quantités; Sur la fonction cinq fois transitive de 24 quantités
+    en: On functions of several quantities; On the five times transitive function of 24 quantities
+  date: 1861 to 1873
+  years: [1861, 1873]
+  author: Émile Mathieu (1835 to 1890)
+  people:
+    - {who: emile-mathieu, role: author}
+  lang: [fra]
+  why: The first sporadic simple groups.
+  size: ~106p
+  pages: 106
+  claim: P
+  sources:
+    - name: Numdam 1
+      url: https://www.numdam.org/item/JMPA_1861_2_6__241_0/
+    - name: '2'
+      url: https://www.numdam.org/item/JMPA_1873_2_18__25_0/
+  group: Equations, substitutions and groups
+
+- id: jordan-traite-des-substitutions
+  tier: A
+  title:
+    orig: Traité des substitutions et des équations algébriques
+    en: Treatise on substitutions and algebraic equations
+  date: '1870'
+  years: [1870, 1870]
+  author: Camille Jordan (1838 to 1922)
+  people:
+    - {who: camille-jordan, role: author}
+  lang: [fra]
+  why: The first book on groups; it made Galois theory a general tool and brought in the linear groups over finite fields.
+  size: ~704p
+  pages: 704
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/traitdessubsti00jorduoft
+  group: Equations, substitutions and groups
+
+- id: sylow-theorems
+  tier: A
+  title:
+    orig: Théorèmes sur les groupes de substitutions
+    en: Theorems on groups of substitutions
+  date: '1872'
+  years: [1872, 1872]
+  author: Ludwig Sylow (1832 to 1918)
+  people:
+    - {who: ludwig-sylow, role: author}
+  lang: [fra]
+  why: Eleven pages from a Norwegian school teacher on which the study of finite groups still rests.
+  size: 11p
+  pages: 11
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0005/LOG_0050.pdf
+  group: Equations, substitutions and groups
+
+- id: dyck-group-theory
+  tier: B
+  title:
+    orig: Gruppentheoretische Studien
+    en: Studies in group theory
+  date: '1882'
+  years: [1882, 1882]
+  author: Walther Dyck (1856 to 1934)
+  people:
+    - {who: walther-dyck, role: author}
+  lang: [deu]
+  why: Groups given by generators and relations.
+  size: 83p
+  pages: 83
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0020/LOG_0007.pdf
+    - name: '2'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0022/LOG_0008.pdf
+  group: Equations, substitutions and groups
+
+- id: klein-ikosaeder
+  tier: A
+  title:
+    orig: Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom fünften Grade
+    en: Lectures on the icosahedron and the solution of equations of the fifth degree
+  date: '1884'
+  years: [1884, 1884]
+  author: Felix Klein (1849 to 1925)
+  people:
+    - {who: felix-klein, role: author}
+  lang: [deu]
+  why: The symmetry of one solid joins groups, geometry, equations and functions.
+  size: ~282p
+  pages: 282
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/vorlesungenber00klei
+  group: Equations, substitutions and groups
+
+- id: holder-factor-groups
+  tier: B
+  title:
+    orig: Zurückführung einer beliebigen algebraischen Gleichung auf eine Kette von Gleichungen
+    en: Reduction of any algebraic equation to a chain of equations
+  date: '1889'
+  years: [1889, 1889]
+  author: Otto Hölder (1859 to 1937)
+  people:
+    - {who: otto-holder, role: author}
+  lang: [deu]
+  why: The factor group, and the theorem of Jordan and Hölder.
+  size: 31p
+  pages: 31
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0034/LOG_0008.pdf
+  group: Equations, substitutions and groups
+
+- id: weber-lehrbuch-der-algebra
+  tier: B
+  title:
+    orig: Lehrbuch der Algebra
+    en: Textbook of algebra
+  date: 1895 to 1896
+  years: [1895, 1896]
+  author: Heinrich Weber (1842 to 1913)
+  people:
+    - {who: heinrich-weber, role: author}
+  lang: [deu]
+  why: The standard algebra book until 1930, in two volumes, with a third in 1908.
+  size: ~1522p
+  pages: 1522
+  claim: P
+  sources:
+    - name: archive.org I
+      url: https://archive.org/details/lehrbuchderalgeb01weberich
+    - name: II
+      url: https://archive.org/details/lehrbuchderalgeb02weberich
+  group: Equations, substitutions and groups
+
+- id: frobenius-characters
+  tier: A
+  title:
+    orig: Über Gruppencharaktere
+    en: On group characters
+  date: '1896'
+  years: [1896, 1896]
+  author: Georg Frobenius (1849 to 1917)
+  people:
+    - {who: georg-frobenius, role: author}
+  lang: [deu]
+  why: Characters of groups that do not commute, the start of representation theory.
+  size: ~37p
+  pages: 37
+  claim: P
+  sources:
+    - name: e-rara
+      url: https://doi.org/10.3931/e-rara-18877
+  group: Equations, substitutions and groups
+
+- id: frobenius-group-determinant
+  tier: B
+  title:
+    orig: Über die Primfactoren der Gruppendeterminante
+    en: On the prime factors of the group determinant
+  date: '1896'
+  years: [1896, 1896]
+  author: Georg Frobenius (1849 to 1917)
+  people:
+    - {who: georg-frobenius, role: author}
+  lang: [deu]
+  why: The question from Dedekind that led Frobenius to representations.
+  size: ~40p
+  pages: 40
+  claim: P
+  group: Equations, substitutions and groups
+
+- id: burnside-theory-of-groups
+  tier: A
+  title:
+    orig: Theory of groups of finite order
+  date: '1897'
+  years: [1897, 1897]
+  author: William Burnside (1852 to 1927)
+  people:
+    - {who: william-burnside, role: author}
+  lang: [eng]
+  why: The first English book on finite groups, and the base of most later ones.
+  size: ~418p
+  pages: 418
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/cu31924086163726
+    - name: Gutenberg
+      url: https://www.gutenberg.org/ebooks/40395
+      kind: text
+  group: Equations, substitutions and groups
+
+- id: argand-complex-numbers
+  tier: B
+  title:
+    orig: Essai sur une manière de représenter les quantités imaginaires dans les constructions géométriques
+    en: Essay on a way to show imaginary quantities in geometrical constructions
+  date: 1806 to 1814
+  years: [1806, 1814]
+  author: Jean-Robert Argand (1768 to 1822), ed. Jules Hoüel (1823 to 1886)
+  people:
+    - {who: jean-robert-argand, role: author}
+    - {who: jules-houel, role: editor}
+  lang: [fra]
+  why: The plane of complex numbers, by an amateur; the scan is the edition of 1874, with the letters from Gergonne's *Annales*.
+  size: ~168p
+  pages: 168
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/essaisurunemani00argauoft
+  edition: {year: 1874, note: archive.org record of the scan}
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: hamilton-algebraic-couples
+  tier: B
+  title:
+    orig: Theory of conjugate functions, or algebraic couples; with a preliminary and elementary essay on algebra as the science of pure time
+  date: '1837'
+  years: [1837, 1837]
+  author: William Rowan Hamilton (1805 to 1865)
+  people:
+    - {who: william-rowan-hamilton, role: author}
+  lang: [eng]
+  why: Complex numbers as pairs of reals, which removes the mystery.
+  size: ~130p
+  pages: 130
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/jstor-30078796
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: jacobi-determinants
+  tier: A
+  title:
+    orig: De formatione et proprietatibus determinantium; De determinantibus functionalibus
+    en: On the formation and properties of determinants; On functional determinants
+  date: '1841'
+  years: [1841, 1841]
+  author: Carl Gustav Jacob Jacobi (1804 to 1851)
+  people:
+    - {who: carl-gustav-jacob-jacobi, role: author}
+  lang: [lat]
+  why: The papers that made determinants a common tool, and the source of the Jacobian.
+  size: 75p
+  pages: 75
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0022/LOG_0014.pdf
+    - name: '2'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0022/LOG_0015.pdf
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: grassmann-ausdehnungslehre
+  tier: A
+  title:
+    orig: Die lineale Ausdehnungslehre
+    en: The theory of linear extension
+  date: '1844'
+  years: [1844, 1844]
+  author: Hermann Grassmann (1809 to 1877)
+  people:
+    - {who: hermann-grassmann, role: author}
+  lang: [deu]
+  why: Vector spaces, dimension and the exterior product, by a school teacher whom almost nobody read.
+  size: ~324p
+  pages: 324
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/dielinealeausde00grasgoog
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: hamilton-quaternions-papers
+  tier: A
+  title:
+    orig: On quaternions; or on a new system of imaginaries in algebra
+  date: 1844 to 1850
+  years: [1844, 1850]
+  author: William Rowan Hamilton (1805 to 1865)
+  people:
+    - {who: william-rowan-hamilton, role: author}
+  lang: [eng]
+  why: The first long account, in short papers in the *Philosophical Magazine*, of an algebra in which ab is not ba.
+  size: ~90p
+  pages: 90
+  claim: P
+  sources:
+    - name: Zenodo 1
+      url: https://zenodo.org/records/1431051
+    - name: '2'
+      url: https://zenodo.org/records/1431071
+    - name: '3'
+      url: https://zenodo.org/records/1431085
+    - name: '4'
+      url: https://zenodo.org/records/1431089
+    - name: '5'
+      url: https://zenodo.org/records/1431099
+    - name: '6'
+      url: https://zenodo.org/records/1431103
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: cayley-hyperdeterminants
+  tier: B
+  title:
+    orig: Mémoire sur les hyperdéterminants
+    en: Memoir on hyperdeterminants
+  date: '1846'
+  years: [1846, 1846]
+  author: Arthur Cayley (1821 to 1895)
+  people:
+    - {who: arthur-cayley, role: author}
+  lang: [fra]
+  why: The start of invariant theory as a subject.
+  size: 37p
+  pages: 37
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0030/LOG_0004.pdf
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: sylvester-law-of-inertia
+  tier: B
+  title:
+    orig: A demonstration of the theorem that every homogeneous quadratic polynomial is reducible ... to the form of a sum of positive and negative squares
+  date: '1852'
+  years: [1852, 1852]
+  author: James Joseph Sylvester (1814 to 1897), ed. H. F. Baker (d. 1956)
+  people:
+    - {who: james-joseph-sylvester, role: author}
+    - {who: h-f-baker, role: editor}
+  lang: [eng]
+  why: The law of inertia, in the volume that also gave us the words matrix and minor.
+  size: ~4p
+  pages: 4
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/collectedmathem01sylvrich
+  edition: {year: 1904, note: archive.org record of the scan}
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: cayley-quantics
+  tier: B
+  title:
+    orig: An introductory memoir upon quantics; A sixth memoir upon quantics
+  date: 1854 to 1859
+  years: [1854, 1859]
+  author: Arthur Cayley (1821 to 1895)
+  people:
+    - {who: arthur-cayley, role: author}
+  lang: [eng]
+  why: The first fixes the language of forms; the sixth derives lengths and angles from projective geometry.
+  size: ~46p
+  pages: 46
+  claim: P
+  sources:
+    - name: archive.org, first
+      url: https://archive.org/details/jstor-108500
+    - name: Zenodo, sixth
+      url: https://zenodo.org/records/1432432
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: cayley-matrices
+  tier: A
+  title:
+    orig: A memoir on the theory of matrices
+  date: '1858'
+  years: [1858, 1858]
+  author: Arthur Cayley (1821 to 1895)
+  people:
+    - {who: arthur-cayley, role: author}
+  lang: [eng]
+  why: Matrices get an algebra of their own, and the theorem of Cayley and Hamilton.
+  size: ~22p
+  pages: 22
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/jstor-108649
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: gordan-finite-basis
+  tier: B
+  title:
+    orig: Beweis, dass jede Covariante und Invariante einer binären Form eine ganze Function ... einer endlichen Anzahl solcher Formen ist
+    en: Proof that the invariants of a binary form have a finite basis
+  date: '1868'
+  years: [1868, 1868]
+  author: Paul Gordan (1837 to 1912)
+  people:
+    - {who: paul-gordan, role: author}
+  lang: [deu]
+  why: The high point of the method by calculation that Hilbert made old.
+  size: 32p
+  pages: 32
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0069/LOG_0023.pdf
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: peirce-linear-associative-algebra
+  tier: A
+  title:
+    orig: Linear associative algebra
+  date: 1870, printed 1881
+  years: [1870, 1881]
+  author: Benjamin Peirce (1809 to 1880), ed. C. S. Peirce (1839 to 1914)
+  people:
+    - {who: benjamin-peirce, role: author}
+    - {who: charles-sanders-peirce, role: editor}
+  lang: [eng]
+  why: It opens with "Mathematics is the science which draws necessary conclusions" and classifies over 150 algebras; the first large work of pure mathematics from the United States.
+  size: ~134p
+  pages: 134
+  claim: P
+  sources:
+    - name: archive.org, 1881
+      url: https://archive.org/details/jstor-2369153
+    - name: '1870'
+      url: https://archive.org/details/linearassociati01peirgoog
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: clifford-algebras
+  tier: A
+  title:
+    orig: Preliminary sketch of biquaternions; Applications of Grassmann's extensive algebra; On the space-theory of matter
+  date: 1871 to 1879
+  years: [1871, 1879]
+  author: William Kingdon Clifford (1845 to 1879), ed. Robert Tucker (d. 1905)
+  people:
+    - {who: william-kingdon-clifford, role: author}
+    - {who: robert-tucker, role: editor}
+  lang: [eng]
+  why: Clifford algebras, and the guess that matter is curved space; the second scan is the *Mathematical papers* of 1882.
+  size: ~45p
+  pages: 45
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1841328
+    - name: archive.org
+      url: https://archive.org/details/mathematicalpap00smitgoog
+  edition: {year: 1882}
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: frobenius-bilinear-forms
+  tier: B
+  title:
+    orig: Ueber lineare Substitutionen und bilineare Formen
+    en: On linear substitutions and bilinear forms
+  date: '1878'
+  years: [1878, 1878]
+  author: Georg Frobenius (1849 to 1917)
+  people:
+    - {who: georg-frobenius, role: author}
+  lang: [deu]
+  why: Matrix theory with full proofs, among them the first general proof of the theorem of Cayley and Hamilton.
+  size: 63p
+  pages: 63
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0084/LOG_0005.pdf
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: lie-engel-transformationsgruppen
+  tier: A
+  title:
+    orig: Theorie der Transformationsgruppen
+    en: Theory of transformation groups
+  date: 1888 to 1893
+  years: [1888, 1893]
+  author: Sophus Lie (1842 to 1899) with Friedrich Engel (1861 to 1941)
+  people:
+    - {who: sophus-lie, role: author}
+    - {who: friedrich-engel, role: author}
+  lang: [deu]
+  why: The three volumes that contain the whole of Lie's theory.
+  size: ~2114p
+  pages: 2114
+  claim: P
+  sources:
+    - name: archive.org I
+      url: https://archive.org/details/theotransformation01liesrich
+    - name: II
+      url: https://archive.org/details/theotransformation02liesrich
+    - name: III
+      url: https://archive.org/details/theotransformation03liesrich
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: killing-lie-algebras
+  tier: A
+  title:
+    orig: Die Zusammensetzung der stetigen endlichen Transformationsgruppen
+    en: The structure of the continuous finite transformation groups
+  date: 1888 to 1890
+  years: [1888, 1890]
+  author: Wilhelm Killing (1847 to 1923)
+  people:
+    - {who: wilhelm-killing, role: author}
+  lang: [deu]
+  why: The list of all simple Lie algebras, with roots and the exceptional cases, found by a teacher far from any centre.
+  size: 182p
+  pages: 182
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0031/LOG_0026.pdf
+    - name: '2'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0033/LOG_0007.pdf
+    - name: '3'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0034/LOG_0009.pdf
+    - name: '4'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0036/LOG_0019.pdf
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: hilbert-algebraic-forms
+  tier: A
+  title:
+    orig: Ueber die Theorie der algebraischen Formen
+    en: On the theory of algebraic forms
+  date: '1890'
+  years: [1890, 1890]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: The basis theorem and syzygies, proved by pure existence; modern algebra starts here.
+  size: 62p
+  pages: 62
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0036/LOG_0045.pdf
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: hilbert-invariant-systems
+  tier: A
+  title:
+    orig: Ueber die vollen Invariantensysteme
+    en: On complete systems of invariants
+  date: '1893'
+  years: [1893, 1893]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: 'The reply to critics: a method that can be carried out, and the Nullstellensatz.'
+  size: 61p
+  pages: 61
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0042/LOG_0034.pdf
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: cartan-thesis
+  tier: A
+  title:
+    orig: Sur la structure des groupes de transformations finis et continus
+    en: On the structure of finite and continuous transformation groups
+  date: '1894'
+  years: [1894, 1894]
+  author: Élie Cartan (1869 to 1951)
+  people:
+    - {who: elie-cartan, role: author}
+  lang: [fra]
+  why: The thesis that made Killing's classification sound.
+  size: ~162p
+  pages: 162
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/IA41539921_0003
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: hurwitz-composition
+  tier: B
+  title:
+    orig: Ueber die Composition der quadratischen Formen von beliebig vielen Variabeln
+    en: On the composition of quadratic forms in any number of variables
+  date: '1898'
+  years: [1898, 1898]
+  author: Adolf Hurwitz (1859 to 1919)
+  people:
+    - {who: adolf-hurwitz, role: author}
+  lang: [deu]
+  why: It proves that only dimensions 1, 2, 4 and 8 give such a product.
+  size: 8p
+  pages: 8
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN252457811_1898/LOG_0034.pdf
+  group: Determinants, invariants, new numbers and Lie groups
+
+- id: poncelet-proprietes-projectives
+  tier: A
+  title:
+    orig: Traité des propriétés projectives des figures
+    en: Treatise on the projective properties of figures
+  date: '1822'
+  years: [1822, 1822]
+  author: Jean-Victor Poncelet (1788 to 1867)
+  people:
+    - {who: jean-victor-poncelet, role: author}
+  lang: [fra]
+  why: It makes projective geometry a subject, with points at infinity, duality by polars and the principle of continuity.
+  size: ~504p
+  pages: 504
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_wJxlHB59JgQC
+  group: Projective and algebraic geometry
+
+- id: mobius-barycentrischer-calcul
+  tier: A
+  title:
+    orig: Der barycentrische Calcul
+    en: The barycentric calculus
+  date: '1827'
+  years: [1827, 1827]
+  author: August Ferdinand Möbius (1790 to 1868)
+  people:
+    - {who: august-ferdinand-mobius, role: author}
+  lang: [deu]
+  why: The first homogeneous coordinates, and a clear sorting of geometries by the changes they allow.
+  size: ~499p
+  pages: 499
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/11267597bsb
+  group: Projective and algebraic geometry
+
+- id: plucker-homogeneous-coordinates
+  tier: B
+  title:
+    orig: Ueber ein neues Coordinatensystem; Über ein neues Princip der Geometrie ...
+    en: On a new system of coordinates; On a new principle of geometry
+  date: '1830'
+  years: [1830, 1830]
+  author: Julius Plücker (1801 to 1868)
+  people:
+    - {who: julius-plucker, role: author}
+  lang: [deu]
+  why: Lines get coordinates of their own, and duality becomes plain algebra.
+  size: 55p
+  pages: 55
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0005/LOG_0004.pdf
+    - name: '2'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0005/LOG_0024.pdf
+  group: Projective and algebraic geometry
+
+- id: steiner-systematische-entwicklung
+  tier: A
+  title:
+    orig: Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander
+    en: Systematic development of the dependence of geometrical figures on one another
+  date: '1832'
+  years: [1832, 1832]
+  author: Jakob Steiner (1796 to 1863)
+  people:
+    - {who: jakob-steiner, role: author}
+  lang: [deu]
+  why: Conics come out of pencils of lines; the author learned to write at fourteen.
+  size: ~355p
+  pages: 355
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_K7woAAAAcAAJ
+  group: Projective and algebraic geometry
+
+- id: chasles-apercu-historique
+  tier: B
+  title:
+    orig: Aperçu historique sur l'origine et le développement des méthodes en géométrie
+    en: Historical view of the origin and growth of methods in geometry
+  date: '1837'
+  years: [1837, 1837]
+  author: Michel Chasles (1793 to 1880)
+  people:
+    - {who: michel-chasles, role: author}
+  lang: [fra]
+  why: Research and history in one book, with a long note on Indian mathematics; the scan is the printing of 1875.
+  size: ~874p
+  pages: 874
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/aperuhistoriq00chas
+  group: Projective and algebraic geometry
+
+- id: staudt-geometrie-der-lage
+  tier: A
+  title:
+    orig: Geometrie der Lage
+    en: Geometry of position
+  date: '1847'
+  years: [1847, 1847]
+  author: Karl Georg Christian von Staudt (1798 to 1867)
+  people:
+    - {who: karl-georg-christian-von-staudt, role: author}
+  lang: [deu]
+  why: Projective geometry with no lengths and no angles at all.
+  size: ~236p
+  pages: 236
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/geometriederlage00stauuoft
+  group: Projective and algebraic geometry
+
+- id: salmon-conic-sections
+  tier: B
+  title:
+    orig: A treatise on conic sections
+  date: '1848'
+  years: [1848, 1848]
+  author: George Salmon (1819 to 1904)
+  people:
+    - {who: george-salmon, role: author}
+  lang: [eng]
+  why: The book from which three generations learned coordinate geometry, in English and in many translations; the scan is the edition of 1863.
+  size: ~398p
+  pages: 398
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/treatiseonconics00salmrich
+  group: Projective and algebraic geometry
+
+- id: cremona-curve-piane
+  tier: B
+  title:
+    orig: Introduzione ad una teoria geometrica delle curve piane
+    en: Introduction to a geometrical theory of plane curves
+  date: '1862'
+  years: [1862, 1862]
+  author: Luigi Cremona (1830 to 1903)
+  people:
+    - {who: luigi-cremona, role: author}
+  lang: [ita]
+  why: The book that started the Italian school.
+  size: ~150p
+  pages: 150
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_NAhiAAAAcAAJ
+  group: Projective and algebraic geometry
+
+- id: klein-erlanger-programm
+  tier: A
+  title:
+    orig: Vergleichende Betrachtungen über neuere geometrische Forschungen
+    en: Comparative views on recent research in geometry
+  date: '1872'
+  years: [1872, 1872]
+  author: Felix Klein (1849 to 1925)
+  people:
+    - {who: felix-klein, role: author}
+  lang: [deu]
+  why: 'The Erlangen programme: a geometry is the study of what a group leaves unchanged.'
+  size: ~49p
+  pages: 49
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/abn7632.0001.001.umich.edu
+    - name: Gutenberg
+      url: https://www.gutenberg.org/ebooks/38033
+      kind: text
+  group: Projective and algebraic geometry
+
+- id: schubert-abzahlende-geometrie
+  tier: B
+  title:
+    orig: Kalkül der abzählenden Geometrie
+    en: Calculus of enumerative geometry
+  date: '1879'
+  years: [1879, 1879]
+  author: Hermann Schubert (1848 to 1911)
+  people:
+    - {who: hermann-schubert, role: author}
+  lang: [deu]
+  why: A working calculus without a proof; Hilbert made the proof his fifteenth problem.
+  size: ~384p
+  pages: 384
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/kalkulderabza00schurich
+  group: Projective and algebraic geometry
+
+- id: veronese-fondamenti
+  tier: B
+  title:
+    orig: Fondamenti di geometria a più dimensioni e a più specie di unità rettilinee
+    en: Foundations of geometry of several dimensions and several kinds of linear unit
+  date: '1891'
+  years: [1891, 1891]
+  author: Giuseppe Veronese (1854 to 1917)
+  people:
+    - {who: giuseppe-veronese, role: author}
+  lang: [ita]
+  why: Spaces of n dimensions by pure geometry, and the first geometry without the axiom of Archimedes.
+  size: ~680p
+  pages: 680
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/FondamentiDiGeometriaVeronese
+  group: Projective and algebraic geometry
+
+- id: segre-ente-algebrico
+  tier: B
+  title:
+    orig: Introduzione alla geometria sopra un ente algebrico semplicemente infinito
+    en: Introduction to the geometry on a simply infinite algebraic object
+  date: '1894'
+  years: [1894, 1894]
+  author: Corrado Segre (1863 to 1924)
+  people:
+    - {who: corrado-segre, role: author}
+  lang: [ita]
+  why: The text on curves from which Castelnuovo, Enriques and Severi set out.
+  size: ~102p
+  pages: 102
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/2287231
+  group: Projective and algebraic geometry
+
+- id: castelnuovo-involuzioni
+  tier: C
+  title:
+    orig: Sulla razionalità delle involuzioni piane
+    en: On the rationality of plane involutions
+  date: '1894'
+  years: [1894, 1894]
+  author: Guido Castelnuovo (1865 to 1952)
+  people:
+    - {who: guido-castelnuovo, role: author}
+  lang: [ita]
+  why: The first deep theorem on algebraic surfaces from the Italian school.
+  size: ~31p
+  pages: 31
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/2461836
+  group: Projective and algebraic geometry
+
+- id: gauss-curved-surfaces
+  tier: A
+  title:
+    orig: Disquisitiones generales circa superficies curvas
+    en: General investigations of curved surfaces
+  date: '1827'
+  years: [1827, 1827]
+  author: Carl Friedrich Gauss (1777 to 1855)
+  people:
+    - {who: carl-friedrich-gauss, role: author}
+  lang: [lat]
+  why: Curvature belongs to the surface itself and not to the space around it; the scan is *Werke* IV, 1873.
+  size: ~42p
+  pages: 42
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_0orB040cRWcC
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: lobachevsky-geometrische-untersuchungen
+  tier: A
+  title:
+    orig: Geometrische Untersuchungen zur Theorie der Parallellinien
+    en: Geometrical researches on the theory of parallels
+  date: '1840'
+  years: [1840, 1840]
+  author: Nikolai Lobachevsky (1792 to 1856)
+  people:
+    - {who: nikolai-lobachevsky, role: author}
+  lang: [deu]
+  why: The clearest short account of his geometry; I verified only Halsted's English version, so the German original is still to find.
+  size: ~61p
+  pages: 61
+  claim: P
+  sources:
+    - name: archive.org, English 1891
+      url: https://archive.org/details/geometricalresea00loba
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: lobachevsky-o-nachalakh-geometrii
+  tier: B
+  title:
+    orig: О началахъ геометріи; Новыя начала геометріи
+    roman: O nachalakh geometrii, On the principles of geometry
+    en: Novyye nachala geometrii, New principles of geometry
+  date: 1829 to 1838
+  years: [1829, 1838]
+  author: Nikolai Lobachevsky (1792 to 1856), ed. Friedrich Engel (d. 1941)
+  people:
+    - {who: nikolai-lobachevsky, role: author}
+    - {who: friedrich-engel, role: editor}
+  lang: [rus, deu]
+  why: The first printed non-Euclidean geometry; the scan is Engel's German edition of 1898 with notes.
+  size: ~480p
+  pages: 480
+  claim: P
+  sources:
+    - name: archive.org, German
+      url: https://archive.org/details/aca1481.0001.001.umich.edu
+  edition: {year: 1898, note: archive.org record of the scan}
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: lobachevsky-geometrie-imaginaire
+  tier: B
+  title:
+    orig: Géométrie imaginaire
+    en: Imaginary geometry
+  date: '1837'
+  years: [1837, 1837]
+  author: Nikolai Lobachevsky (1792 to 1856)
+  people:
+    - {who: nikolai-lobachevsky, role: author}
+  lang: [fra]
+  why: The paper in *Crelle* that put the new geometry before western readers.
+  size: 26p
+  pages: 26
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0017/LOG_0022.pdf
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: bolyai-appendix
+  tier: A
+  title:
+    orig: Appendix scientiam spatii absolute veram exhibens
+    en: Appendix that shows the absolutely true science of space
+  date: '1832'
+  years: [1832, 1832]
+  author: János Bolyai (1802 to 1860); Farkas Bolyai (1775 to 1856)
+  people:
+    - {who: janos-bolyai, role: author}
+    - {who: farkas-bolyai, role: author}
+  lang: [lat]
+  why: In Farkas Bolyai's *Tentamen*. Twenty-six pages by an army officer of under thirty, printed at the end of his father's school book.
+  size: ~26p
+  pages: 26
+  claim: P
+  sources:
+    - name: archive.org, Tentamen
+      url: https://archive.org/details/tentamenjuventut01boly
+    - name: English
+      url: https://archive.org/details/scienceabsolute00bolyrich
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: schlafli-vielfache-kontinuitat
+  tier: B
+  title:
+    orig: Theorie der vielfachen Kontinuität
+    en: Theory of manifold continuity
+  date: 1852, printed 1901
+  years: [1852, 1901]
+  author: Ludwig Schläfli (1814 to 1895), ed. J. H. Graf (d. 1918)
+  people:
+    - {who: ludwig-schlafli, role: author}
+    - {who: j-h-graf, role: editor}
+  lang: [deu]
+  why: The regular solids of four and more dimensions; it was refused in his lifetime because it was so long.
+  size: ~256p
+  pages: 256
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/theorie-der-vielfachen-kontinuitat
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: riemann-hypotheses
+  tier: A
+  title:
+    orig: Ueber die Hypothesen, welche der Geometrie zu Grunde liegen
+    en: On the hypotheses that lie at the base of geometry
+  date: 1854, printed 1868
+  years: [1854, 1868]
+  author: Bernhard Riemann (1826 to 1866), ed. Richard Dedekind (1831 to 1916)
+  people:
+    - {who: bernhard-riemann, role: author}
+    - {who: richard-dedekind, role: editor}
+  lang: [deu]
+  why: A lecture with almost no formulas that made geometry the study of manifolds.
+  size: 20p
+  pages: 20
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN250442582_0013/LOG_0015.pdf
+    - name: EMIS, TeX
+      url: https://www.emis.de/classics/Riemann/
+      kind: text
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: beltrami-saggio
+  tier: A
+  title:
+    orig: Saggio di interpretazione della geometria non-euclidea; Teoria fondamentale degli spazii di curvatura costante
+    en: Essay on an interpretation of non-Euclidean geometry; Fundamental theory of spaces of constant curvature
+  date: '1868'
+  years: [1868, 1868]
+  author: Eugenio Beltrami (1835 to 1900)
+  people:
+    - {who: eugenio-beltrami, role: author}
+  lang: [ita]
+  why: The first models of the new geometry.
+  size: ~56p
+  pages: 56
+  claim: P
+  sources:
+    - name: archive.org, Saggio
+      url: https://archive.org/details/operematematich00castgoog
+    - name: Zenodo, Teoria
+      url: https://zenodo.org/records/2243105
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: christoffel-transformation
+  tier: B
+  title:
+    orig: Ueber die Transformation der homogenen Differentialausdrücke zweiten Grades
+    en: On the transformation of homogeneous differential expressions of the second degree
+  date: '1869'
+  years: [1869, 1869]
+  author: Elwin Bruno Christoffel (1829 to 1900)
+  people:
+    - {who: elwin-bruno-christoffel, role: author}
+  lang: [deu]
+  why: The Christoffel symbols and the curvature tensor.
+  size: 25p
+  pages: 25
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0070/LOG_0007.pdf
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: klein-nicht-euklidische
+  tier: B
+  title:
+    orig: Ueber die sogenannte Nicht-Euklidische Geometrie
+    en: On the so-called non-Euclidean geometry
+  date: 1871 to 1873
+  years: [1871, 1873]
+  author: Felix Klein (1849 to 1925)
+  people:
+    - {who: felix-klein, role: author}
+  lang: [deu]
+  why: All three geometries of constant curvature inside projective geometry, with the names elliptic and hyperbolic.
+  size: 87p
+  pages: 87
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0004/LOG_0059.pdf
+    - name: '2'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0006/LOG_0017.pdf
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: pasch-neuere-geometrie
+  tier: B
+  title:
+    orig: Vorlesungen über neuere Geometrie
+    en: Lectures on recent geometry
+  date: '1882'
+  years: [1882, 1882]
+  author: Moritz Pasch (1843 to 1930)
+  people:
+    - {who: moritz-pasch, role: author}
+  lang: [deu]
+  why: The first axioms for order, and the rule that a proof may not lean on the figure.
+  size: ~224p
+  pages: 224
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/vorlesungenuber00pascgoog
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: ricci-forme-differenziali
+  tier: C
+  title:
+    orig: Principii di una teoria delle forme differenziali quadratiche
+    en: Principles of a theory of quadratic differential forms
+  date: '1883'
+  years: [1883, 1883]
+  author: Gregorio Ricci-Curbastro (1853 to 1925)
+  people:
+    - {who: gregorio-ricci-curbastro, role: author}
+  lang: [ita]
+  why: The first step to the tensor calculus; the full account with Levi-Civita is dated 1900 and belongs to the next file.
+  size: ~33p
+  pages: 33
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1699688
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: fedorov-symmetry
+  tier: B
+  title:
+    orig: Симметрія правильныхъ системъ фигуръ
+    en: Simmetriya pravil'nykh sistem figur, The symmetry of regular systems of figures
+  date: '1891'
+  years: [1891, 1891]
+  author: Evgraf Fedorov (1853 to 1919)
+  people:
+    - {who: evgraf-fedorov, role: author}
+  lang: [rus]
+  why: The 230 space groups, found by a mining engineer in the same year as Schoenflies and apart from him.
+  size: ~146p
+  pages: 146
+  claim: P
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: hilbert-grundlagen-der-geometrie
+  tier: A
+  title:
+    orig: Grundlagen der Geometrie
+    en: Foundations of geometry
+  date: '1899'
+  years: [1899, 1899]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: Axioms for points, lines and planes about which we may assume nothing else; the model for axioms ever since.
+  size: ~104p
+  pages: 104
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/grundlagendergeo00hilb
+  group: Curved surfaces, non-Euclidean geometry and the foundations
+
+- id: listing-vorstudien-zur-topologie
+  tier: B
+  title:
+    orig: Vorstudien zur Topologie
+    en: Preliminary studies on topology
+  date: '1847'
+  years: [1847, 1847]
+  author: Johann Benedict Listing (1808 to 1882)
+  people:
+    - {who: johann-benedict-listing, role: author}
+  lang: [deu]
+  why: The first use of the word topology in print, with knots, screws and plants.
+  size: ~90p
+  pages: 90
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/vorstudienzurto00listgoog
+  group: Topology, graphs and arrangements
+
+- id: kirkman-schoolgirls
+  tier: B
+  title:
+    orig: On a problem in combinations
+  date: '1847'
+  years: [1847, 1847]
+  author: Thomas Penyngton Kirkman (1806 to 1895)
+  people:
+    - {who: thomas-penyngton-kirkman, role: author}
+  lang: [eng]
+  why: Block designs, three years before the puzzle of the fifteen schoolgirls and six years before Steiner asked the same question.
+  size: 14p
+  pages: 14
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_cambridge-and-dublin-mathematical-journal_the-cambridge-and-dublin-mathematical-jour_1847_2
+  group: Topology, graphs and arrangements
+
+- id: cayley-trees
+  tier: B
+  title:
+    orig: On the theory of the analytical forms called trees
+  date: 1857 to 1889
+  years: [1857, 1889]
+  author: Arthur Cayley (1821 to 1895)
+  people:
+    - {who: arthur-cayley, role: author}
+  lang: [eng]
+  why: With the chemical paper of 1875 and *A theorem on trees*. Trees are named and counted, and used to count compounds of carbon.
+  size: ~43p
+  pages: 43
+  claim: P
+  sources:
+    - name: archive.org 1857
+      url: https://archive.org/details/rcin.org.pl.WA35_185808_12807-3_art-45_173708
+    - name: '1875'
+      url: https://archive.org/details/rcin.org.pl.WA35_151176_12807-9_610_121409
+    - name: '1889'
+      url: https://archive.org/details/rcin.org.pl.WA35_176630_12807-13_Art895_143722
+  group: Topology, graphs and arrangements
+
+- id: betti-spazi
+  tier: B
+  title:
+    orig: Sopra gli spazi di un numero qualunque di dimensioni
+    en: On spaces of any number of dimensions
+  date: '1871'
+  years: [1871, 1871]
+  author: Enrico Betti (1823 to 1892)
+  people:
+    - {who: enrico-betti, role: author}
+  lang: [ita]
+  why: The Betti numbers, from talks with Riemann in Pisa.
+  size: ~19p
+  pages: 19
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/rcin.org.pl.WA35_18220_7084_Sopra-gli-spazi_35231
+  group: Topology, graphs and arrangements
+
+- id: hierholzer-euler-walks
+  tier: B
+  title:
+    orig: Ueber die Möglichkeit, einen Linienzug ohne Wiederholung und ohne Unterbrechung zu umfahren
+    en: On the possibility of going round a system of lines without repetition or break
+  date: '1873'
+  years: [1873, 1873]
+  author: Carl Hierholzer (1840 to 1871), ed. Christian Wiener (d. 1896)
+  people:
+    - {who: carl-hierholzer, role: author}
+    - {who: christian-wiener, role: editor}
+  lang: [deu]
+  why: The missing half of Euler's theorem on the bridges of Königsberg.
+  size: 3p
+  pages: 3
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1447429
+  group: Topology, graphs and arrangements
+
+- id: tait-knots
+  tier: B
+  title:
+    orig: On knots
+  date: 1877 to 1885
+  years: [1877, 1885]
+  author: Peter Guthrie Tait (1831 to 1901)
+  people:
+    - {who: peter-guthrie-tait, role: author}
+  lang: [eng]
+  why: Parts I to III. The first tables of knots, and conjectures that stood for a century; the scan is volume I of the *Scientific papers*, 1898.
+  size: ~75p
+  pages: 75
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/scientificpaper00taitgoog
+  group: Topology, graphs and arrangements
+
+- id: kempe-four-colours
+  tier: B
+  title:
+    orig: On the geographical problem of the four colours
+  date: '1879'
+  years: [1879, 1879]
+  author: Alfred Bray Kempe (1849 to 1922)
+  people:
+    - {who: alfred-bray-kempe, role: author}
+  lang: [eng]
+  why: The false proof whose method of chains lives on in the true one.
+  size: ~9p
+  pages: 9
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/jstor-2369235
+  group: Topology, graphs and arrangements
+
+- id: heawood-map-colour
+  tier: B
+  title:
+    orig: Map-colour theorem
+  date: '1890'
+  years: [1890, 1890]
+  author: Percy John Heawood (1861 to 1955)
+  people:
+    - {who: percy-john-heawood, role: author}
+  lang: [eng]
+  why: It finds the error in Kempe, saves five colours, and colours maps on other surfaces.
+  size: 7p
+  pages: 7
+  claim: P
+  group: Topology, graphs and arrangements
+
+- id: petersen-regular-graphs
+  tier: B
+  title:
+    orig: Die Theorie der regulären graphs
+    en: The theory of regular graphs
+  date: '1891'
+  years: [1891, 1891]
+  author: Julius Petersen (1839 to 1910)
+  people:
+    - {who: julius-petersen, role: author}
+  lang: [deu]
+  why: The first paper that treats graphs as a theory; it keeps the English word graph inside German text.
+  size: ~28p
+  pages: 28
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/2304433
+  group: Topology, graphs and arrangements
+
+- id: poincare-analysis-situs
+  tier: A
+  title:
+    orig: Analysis situs
+    en: Analysis of position
+  date: '1895'
+  years: [1895, 1895]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: 'Homology, duality and the fundamental group: algebraic topology starts here. No scan of the main paper is verified yet.'
+  size: ~123p
+  pages: 123
+  claim: P
+  group: Topology, graphs and arrangements
+
+- id: poincare-analysis-situs-complement
+  tier: B
+  title:
+    orig: Complément à l'Analysis situs
+    en: Supplement to Analysis situs
+  date: '1899'
+  years: [1899, 1899]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: The reply to Heegaard's objection, with triangulations and torsion on the way.
+  size: ~59p
+  pages: 59
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/2063679
+  group: Topology, graphs and arrangements
+
+- id: boole-mathematical-analysis-of-logic
+  tier: B
+  title:
+    orig: The mathematical analysis of logic
+  date: '1847'
+  years: [1847, 1847]
+  author: George Boole (1815 to 1864)
+  people:
+    - {who: george-boole, role: author}
+  lang: [eng]
+  why: A pamphlet of eighty pages in which logic first becomes an algebra; the scan is a reprint of 1948.
+  size: ~98p
+  pages: 98
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/mathematicalanal00bool
+    - name: Gutenberg
+      url: https://www.gutenberg.org/ebooks/36884
+      kind: text
+  group: Logic, sets and the foundations of arithmetic
+
+- id: de-morgan-formal-logic
+  tier: B
+  title:
+    orig: 'Formal logic: or, the calculus of inference, necessary and probable'
+  date: '1847'
+  years: [1847, 1847]
+  author: Augustus De Morgan (1806 to 1871)
+  people:
+    - {who: augustus-de-morgan, role: author}
+  lang: [eng]
+  why: It frees logic from the old syllogism; the author was born in Madurai in India.
+  size: ~382p
+  pages: 382
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/formallogicorca00morggoog
+  group: Logic, sets and the foundations of arithmetic
+
+- id: bolzano-paradoxien
+  tier: B
+  title:
+    orig: Paradoxien des Unendlichen
+    en: Paradoxes of the infinite
+  date: '1851'
+  years: [1851, 1851]
+  author: Bernard Bolzano (1781 to 1848), ed. František Příhonský (d. 1859)
+  people:
+    - {who: bernard-bolzano, role: author}
+    - {who: frantisek-prihonsky, role: editor}
+  lang: [deu]
+  why: It defends infinite sets and pairs them off with their parts, and Cantor quoted it with respect.
+  size: ~174p
+  pages: 174
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/paradoxiendesun00bolzgoog
+  group: Logic, sets and the foundations of arithmetic
+
+- id: boole-laws-of-thought
+  tier: A
+  title:
+    orig: An investigation of the laws of thought
+  date: '1854'
+  years: [1854, 1854]
+  author: George Boole (1815 to 1864)
+  people:
+    - {who: george-boole, role: author}
+  lang: [eng]
+  why: Boolean algebra, with its use in probability.
+  size: ~440p
+  pages: 440
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_DqwAAAAAcAAJ
+    - name: Gutenberg
+      url: https://www.gutenberg.org/ebooks/15114
+      kind: text
+  group: Logic, sets and the foundations of arithmetic
+
+- id: dedekind-stetigkeit
+  tier: A
+  title:
+    orig: Stetigkeit und irrationale Zahlen
+    en: Continuity and irrational numbers
+  date: '1872'
+  years: [1872, 1872]
+  author: Richard Dedekind (1831 to 1916)
+  people:
+    - {who: richard-dedekind, role: author}
+  lang: [deu]
+  why: Real numbers as cuts, in thirty pages that a student can read; the scan is the second printing of 1892.
+  size: ~35p
+  pages: 35
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/stetigkeitundir00dedegoog
+  group: Logic, sets and the foundations of arithmetic
+
+- id: cantor-1874
+  tier: A
+  title:
+    orig: Ueber eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen
+    en: On a property of the collection of all real algebraic numbers
+  date: '1874'
+  years: [1874, 1874]
+  author: Georg Cantor (1845 to 1918)
+  people:
+    - {who: georg-cantor, role: author}
+  lang: [deu]
+  why: Five pages that prove that the real numbers cannot be counted.
+  size: 5p
+  pages: 5
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0077/LOG_0014.pdf
+  group: Logic, sets and the foundations of arithmetic
+
+- id: cantor-mannigfaltigkeitslehre
+  tier: B
+  title:
+    orig: Ein Beitrag zur Mannigfaltigkeitslehre
+    en: A contribution to the theory of manifolds
+  date: '1878'
+  years: [1878, 1878]
+  author: Georg Cantor (1845 to 1918)
+  people:
+    - {who: georg-cantor, role: author}
+  lang: [deu]
+  why: A line has as many points as a square, and the continuum hypothesis is stated for the first time.
+  size: 17p
+  pages: 17
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0084/LOG_0015.pdf
+  group: Logic, sets and the foundations of arithmetic
+
+- id: frege-begriffsschrift
+  tier: A
+  title:
+    orig: Begriffsschrift
+    en: Concept script
+  date: '1879'
+  years: [1879, 1879]
+  author: Gottlob Frege (1848 to 1925)
+  people:
+    - {who: gottlob-frege, role: author}
+  lang: [deu]
+  why: 'Modern logic in one thin book: quantifiers, relations and formal proof.'
+  size: ~109p
+  pages: 109
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/11388662
+  group: Logic, sets and the foundations of arithmetic
+
+- id: cantor-punktmannichfaltigkeiten
+  tier: A
+  title:
+    orig: Ueber unendliche, lineare Punktmannichfaltigkeiten
+    en: On infinite linear manifolds of points
+  date: 1879 to 1884
+  years: [1879, 1884]
+  author: Georg Cantor (1845 to 1918)
+  people:
+    - {who: georg-cantor, role: author}
+  lang: [deu]
+  why: Six parts. Part five, the *Grundlagen* of 1883, brings in the transfinite numbers.
+  size: 111p
+  pages: 111
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0015/LOG_0005.pdf
+    - name: '2'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0017/LOG_0043.pdf
+    - name: '3'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0020/LOG_0015.pdf
+    - name: '4'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0021/LOG_0008.pdf
+    - name: '5'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0021/LOG_0051.pdf
+    - name: '6'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0023/LOG_0042.pdf
+  group: Logic, sets and the foundations of arithmetic
+
+- id: peirce-algebra-of-logic
+  tier: B
+  title:
+    orig: On the algebra of logic
+  date: 1880 to 1885
+  years: [1880, 1885]
+  author: Charles Sanders Peirce (1839 to 1914)
+  people:
+    - {who: charles-sanders-peirce, role: author}
+  lang: [eng]
+  why: Two papers. Quantifiers and truth values, found in America apart from Frege.
+  size: ~69p
+  pages: 69
+  claim: P
+  sources:
+    - name: archive.org 1880
+      url: https://archive.org/details/jstor-2369442
+    - name: '1885'
+      url: https://archive.org/details/jstor-2369451
+  group: Logic, sets and the foundations of arithmetic
+
+- id: ladd-franklin-studies-in-logic
+  tier: B
+  title:
+    orig: Studies in logic, by members of the Johns Hopkins University
+  date: '1883'
+  years: [1883, 1883]
+  author: Christine Ladd-Franklin (1847 to 1930), O. H. Mitchell (d. 1889) and others, ed. C. S. Peirce (1839 to 1914)
+  people:
+    - {who: christine-ladd-franklin, role: author}
+    - {who: o-h-mitchell, role: author}
+    - {who: charles-sanders-peirce, role: editor}
+  lang: [eng]
+  why: It holds Ladd's *On the algebra of logic*, with her test for all syllogisms, by a woman whose degree the university held back for 44 years.
+  size: ~230p
+  pages: 230
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/studiesinlogic00peiruoft
+  group: Logic, sets and the foundations of arithmetic
+
+- id: frege-grundlagen-der-arithmetik
+  tier: A
+  title:
+    orig: Die Grundlagen der Arithmetik
+    en: The foundations of arithmetic
+  date: '1884'
+  years: [1884, 1884]
+  author: Gottlob Frege (1848 to 1925)
+  people:
+    - {who: gottlob-frege, role: author}
+  lang: [deu]
+  why: What is a number? The argument uses almost no symbols.
+  size: ~154p
+  pages: 154
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/diegrundlagende01freggoog
+    - name: Gutenberg
+      url: https://www.gutenberg.org/ebooks/48312
+      kind: text
+  group: Logic, sets and the foundations of arithmetic
+
+- id: dedekind-was-sind-zahlen
+  tier: A
+  title:
+    orig: Was sind und was sollen die Zahlen?
+    en: What are numbers and what are they for?
+  date: '1888'
+  years: [1888, 1888]
+  author: Richard Dedekind (1831 to 1916)
+  people:
+    - {who: richard-dedekind, role: author}
+  lang: [deu]
+  why: Natural numbers from sets and maps, with definition by recursion; the scan is the second printing of 1893.
+  size: ~88p
+  pages: 88
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/wassindundwasso01dedegoog
+  group: Logic, sets and the foundations of arithmetic
+
+- id: peano-arithmetices-principia
+  tier: A
+  title:
+    orig: Arithmetices principia, nova methodo exposita
+    en: The principles of arithmetic, set out by a new method
+  date: '1889'
+  years: [1889, 1889]
+  author: Giuseppe Peano (1858 to 1932)
+  people:
+    - {who: giuseppe-peano, role: author}
+  lang: [lat]
+  why: The Peano axioms, written in his new signs with a preface in Latin.
+  size: ~49p
+  pages: 49
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/arithmeticespri00peangoog
+  group: Logic, sets and the foundations of arithmetic
+
+- id: schroder-algebra-der-logik
+  tier: C
+  title:
+    orig: Vorlesungen über die Algebra der Logik
+    en: Lectures on the algebra of logic
+  date: 1890 to 1905
+  years: [1890, 1905]
+  author: Ernst Schröder (1841 to 1902)
+  people:
+    - {who: ernst-schroder, role: author}
+  lang: [deu]
+  why: The full account of Boole's line, with the algebra of relations in volume III.
+  size: ~1830p
+  pages: 1830
+  claim: P
+  sources:
+    - name: archive.org I
+      url: https://archive.org/details/bub_gb_P95LAAAAYAAJ
+    - name: II.1
+      url: https://archive.org/details/bub_gb_rIFKAAAAYAAJ
+    - name: III
+      url: https://archive.org/details/11879004bsb
+  group: Logic, sets and the foundations of arithmetic
+
+- id: cantor-diagonal
+  tier: A
+  title:
+    orig: Ueber eine elementare Frage der Mannigfaltigkeitslehre
+    en: On an elementary question of the theory of manifolds
+  date: '1891'
+  years: [1891, 1891]
+  author: Georg Cantor (1845 to 1918)
+  people:
+    - {who: georg-cantor, role: author}
+  lang: [deu]
+  why: The diagonal argument, in four pages of text.
+  size: 7p
+  pages: 7
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN37721857X_0001/LOG_0029.pdf
+  group: Logic, sets and the foundations of arithmetic
+
+- id: frege-grundgesetze
+  tier: C
+  title:
+    orig: Grundgesetze der Arithmetik
+    en: Basic laws of arithmetic
+  date: '1893'
+  years: [1893, 1893]
+  author: Gottlob Frege (1848 to 1925)
+  people:
+    - {who: gottlob-frege, role: author}
+  lang: [deu]
+  why: Volume I (Basic laws of arithmetic). Arithmetic derived in the concept script; the system in which Russell found his paradox.
+  size: ~301p
+  pages: 301
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/11505810
+  group: Logic, sets and the foundations of arithmetic
+
+- id: cantor-beitrage
+  tier: A
+  title:
+    orig: Beiträge zur Begründung der transfiniten Mengenlehre
+    en: Contributions to the founding of transfinite set theory
+  date: 1895 to 1897
+  years: [1895, 1897]
+  author: Georg Cantor (1845 to 1918)
+  people:
+    - {who: georg-cantor, role: author}
+  lang: [deu]
+  why: The final form of his theory of cardinals and ordinals.
+  size: 72p
+  pages: 72
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0046/LOG_0044.pdf
+    - name: '2'
+      url: https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0049/LOG_0024.pdf
+  group: Logic, sets and the foundations of arithmetic
+
+- id: burali-forti-paradox
+  tier: B
+  title:
+    orig: Una questione sui numeri transfiniti
+    en: A question on transfinite numbers
+  date: '1897'
+  years: [1897, 1897]
+  author: Cesare Burali-Forti (1861 to 1931)
+  people:
+    - {who: cesare-burali-forti, role: author}
+  lang: [ita]
+  why: The first printed paradox of set theory.
+  size: ~11p
+  pages: 11
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/2362091
+  group: Logic, sets and the foundations of arithmetic
+
+- id: da-silva-congruencias
+  tier: C
+  title:
+    orig: Propriedades geraes e resolução directa das congruencias binomias
+    en: General properties and direct solution of binomial congruences
+  date: '1854'
+  years: [1854, 1854]
+  author: Daniel Augusto da Silva (1814 to 1878)
+  people:
+    - {who: daniel-augusto-da-silva, role: author}
+  lang: [por]
+  why: Portuguese number theory ahead of its time, with the sieve formula in general form, unread outside Lisbon.
+  size: ~163p
+  pages: 163
+  claim: P
+  group: School books and works from other countries
+
+- id: todhunter-euclid
+  tier: B
+  title:
+    orig: The elements of Euclid for the use of schools and colleges
+  date: '1862'
+  years: [1862, 1862]
+  author: Isaac Todhunter (1820 to 1884)
+  people:
+    - {who: isaac-todhunter, role: author}
+  lang: [eng]
+  why: The Euclid of the British Empire for forty years; the scan is the edition of 1869.
+  size: ~424p
+  pages: 424
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/elementsofeuclid00todhuoft
+  group: School books and works from other countries
+
+- id: ray-intellectual-arithmetic
+  tier: C
+  title:
+    orig: 'Ray''s arithmetic, second book: intellectual arithmetic, by induction and analysis'
+  date: 1830s, this edition 1860
+  years: [1830, 1860]
+  author: Joseph Ray (1807 to 1855)
+  people:
+    - {who: joseph-ray, role: author}
+  lang: [eng]
+  why: Mental arithmetic from a series of Ohio school books that sold in the millions.
+  size: ~168p
+  pages: 168
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/raysarithmeticse00rayj
+  group: School books and works from other countries
+
+- id: abbott-flatland
+  tier: B
+  title:
+    orig: 'Flatland: a romance of many dimensions'
+  date: '1884'
+  years: [1884, 1884]
+  author: Edwin Abbott Abbott (1838 to 1926)
+  people:
+    - {who: edwin-abbott-abbott, role: author}
+  lang: [eng]
+  why: A square tells of worlds of one, two and three dimensions; it is also a satire on rank and on the treatment of women.
+  size: ~168p
+  pages: 168
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/gri_33125014241505
+    - name: Gutenberg
+      url: https://www.gutenberg.org/ebooks/201
+      kind: text
+  group: School books and works from other countries
+
+- id: hall-knight-higher-algebra
+  tier: B
+  title:
+    orig: 'Higher algebra: a sequel to elementary algebra for schools'
+  date: '1887'
+  years: [1887, 1887]
+  author: Henry Sinclair Hall (1848 to 1934) and Samuel Ratcliffe Knight
+  people:
+    - {who: henry-sinclair-hall, role: author}
+    - {who: samuel-ratcliffe-knight, role: author}
+  lang: [eng]
+  why: Still in print and in use in India; the scan is the edition of 1891.
+  size: ~596p
+  pages: 596
+  claim: '?'
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/higheralgebraseq00hall
+  group: School books and works from other countries
+
+- id: dickstein-pojecia-i-metody
+  tier: C
+  title:
+    orig: Pojęcia i metody matematyki
+    en: Concepts and methods of mathematics
+  date: '1891'
+  years: [1891, 1891]
+  author: Samuel Dickstein (1851 to 1939)
+  people:
+    - {who: samuel-dickstein, role: author}
+  lang: [pol]
+  why: Modern foundations in Polish, written when Polish schools in Warsaw were banned.
+  size: ~277p
+  pages: 277
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/pojciaimetodyma00dickgoog
+  group: School books and works from other countries
+
+- id: kiselev-geometry
+  tier: A
+  title:
+    orig: Элементарная геометрія
+    en: Elementarnaya geometriya, Elementary geometry
+  date: '1892'
+  years: [1892, 1892]
+  author: Andrei Kiselev (1852 to 1940)
+  people:
+    - {who: andrei-kiselev, role: author}
+  lang: [rus]
+  why: The school geometry of Russia and the Soviet Union for over sixty years.
+  size: ~309p
+  pages: 309
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/1892_202505245177
+  group: School books and works from other countries
+
+- id: scott-modern-analytical-geometry
+  tier: B
+  title:
+    orig: An introductory account of certain modern ideas and methods in plane analytical geometry
+  date: '1894'
+  years: [1894, 1894]
+  author: Charlotte Angas Scott (1858 to 1931)
+  people:
+    - {who: charlotte-angas-scott, role: author}
+  lang: [eng]
+  why: The first university textbook of new mathematics by a woman in English, from Bryn Mawr.
+  size: ~316p
+  pages: 316
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/introductoryacco00scotuoft
+  group: School books and works from other countries
+
+- id: fourier-chaleur
+  tier: A
+  title:
+    orig: Théorie analytique de la chaleur
+    en: The Analytical Theory of Heat
+  date: '1822'
+  years: [1822, 1822]
+  author: Joseph Fourier (1768 to 1830)
+  people:
+    - {who: joseph-fourier, role: author}
+  lang: [fra]
+  why: It solves the heat equation with trigonometric series and starts Fourier analysis.
+  size: ~684p
+  pages: 684
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/thorieanalytiq00four
+  group: Foundations of analysis and Fourier series
+
+- id: lacroix-traite-du-calcul
+  tier: B
+  title:
+    orig: Traité du calcul différentiel et du calcul intégral
+    en: Treatise on the differential and integral calculus
+  date: 1810 to 1819
+  years: [1810, 1819]
+  author: Sylvestre François Lacroix (1765 to 1843)
+  people:
+    - {who: sylvestre-francois-lacroix, role: author}
+  lang: [fra]
+  why: 2nd edition (Treatise on the Differential and Integral Calculus). It is the large reference work from which Europe learned the calculus around 1800.
+  size: ~2400p in 3 volumes
+  pages: 2400
+  claim: P
+  sources:
+    - name: Internet Archive, vol. 3
+      url: https://archive.org/details/bub_gb_HTZ35jAWZGwC
+  group: Foundations of analysis and Fourier series
+
+- id: bolzano-rein-analytischer-beweis
+  tier: A
+  title:
+    orig: Rein analytischer Beweis des Lehrsatzes, dass zwischen je zwey Werthen, die ein entgegengesetztes Resultat gewähren, wenigstens eine reelle Wurzel der Gleichung liege
+    en: Purely Analytic Proof of the Intermediate Value Theorem
+  date: '1817'
+  years: [1817, 1817]
+  author: Bernard Bolzano (1781 to 1848); ed. Philip E. B. Jourdain (d. 1919)
+  people:
+    - {who: bernard-bolzano, role: author}
+    - {who: philip-e-b-jourdain, role: editor}
+  lang: [deu]
+  why: It defines continuity and uses the least upper bound years before Cauchy and Weierstrass. The link is to the reprint of 1905.
+  size: ~60p
+  pages: 60
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/reinanalytische00hankgoog
+  edition: {year: 1905, note: archive.org record of the scan}
+  group: Foundations of analysis and Fourier series
+
+- id: cauchy-cours-d-analyse
+  tier: A
+  title:
+    orig: Cours d'analyse de l'École royale polytechnique
+    en: Course of Analysis
+  date: '1821'
+  years: [1821, 1821]
+  author: Augustin-Louis Cauchy (1789 to 1857)
+  people:
+    - {who: augustin-louis-cauchy, role: author}
+  lang: [fra]
+  why: It founds the calculus on limits and gives the first systematic theory of convergence.
+  size: ~612p
+  pages: 612
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/coursdanalysedel00cauc
+  group: Foundations of analysis and Fourier series
+
+- id: cauchy-resume-des-lecons
+  tier: A
+  title:
+    orig: Résumé des leçons sur le calcul infinitésimal
+    en: Summary of the Lectures on the Infinitesimal Calculus
+  date: '1823'
+  years: [1823, 1823]
+  author: Augustin-Louis Cauchy (1789 to 1857)
+  people:
+    - {who: augustin-louis-cauchy, role: author}
+  lang: [fra]
+  why: It defines the derivative and the definite integral by limits.
+  size: ~176p
+  pages: 176
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/TO0E033362_TO0324_PNI-2035_000000
+  group: Foundations of analysis and Fourier series
+
+- id: abel-binomial-series
+  tier: B
+  title:
+    orig: Untersuchungen über die Reihe 1 + (m/1)x + m(m-1)/(1.2) x² + ...
+    en: Researches on the Binomial Series
+  date: '1826'
+  years: [1826, 1826]
+  author: Niels Henrik Abel (1802 to 1829); ed. Alfred Wangerin (d. 1933)
+  people:
+    - {who: niels-henrik-abel, role: author}
+    - {who: alfred-wangerin, role: editor}
+  lang: [deu]
+  why: It proves the binomial theorem for complex arguments and corrects an error of Cauchy. The link is to the German reprint of 1895.
+  size: ~40p
+  pages: 40
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/untersuchungenb01abelgoog
+  edition: {year: 1895, note: archive.org record of the scan}
+  group: Foundations of analysis and Fourier series
+
+- id: dirichlet-convergence-series
+  tier: A
+  title:
+    orig: Sur la convergence des séries trigonométriques qui servent à représenter une fonction arbitraire entre des limites données
+    en: On the Convergence of Trigonometric Series
+  date: '1829'
+  years: [1829, 1829]
+  author: Peter Gustav Lejeune Dirichlet (1805 to 1859)
+  people:
+    - {who: peter-gustav-lejeune-dirichlet, role: author}
+  lang: [fra]
+  why: It is the first correct convergence proof for Fourier series and it names the function that is 1 on the rationals and 0 elsewhere.
+  size: 13p
+  pages: 13
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/sim_journal-fuer-die-reine-und-angewandte-mathematik_1829_4
+  group: Foundations of analysis and Fourier series
+
+- id: riemann-trigonometrische-reihe
+  tier: A
+  title:
+    orig: Ueber die Darstellbarkeit einer Function durch eine trigonometrische Reihe
+    en: On the Representation of a Function by a Trigonometric Series
+  date: 1854, printed 1867
+  years: [1854, 1867]
+  author: Bernhard Riemann (1826 to 1866); ed. Richard Dedekind (d. 1916) and Heinrich Weber (d. 1913)
+  people:
+    - {who: bernhard-riemann, role: author}
+    - {who: richard-dedekind, role: editor}
+    - {who: heinrich-weber, role: editor}
+  lang: [deu]
+  why: It defines the Riemann integral and starts the general theory of trigonometric series.
+  size: ~45p
+  pages: 45
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/bernardrgesamm00riemrich
+    - name: text
+      url: https://www.emis.de/classics/Riemann/
+      kind: text
+  group: Foundations of analysis and Fourier series
+
+- id: weierstrass-nowhere-diff
+  tier: A
+  title:
+    orig: Über continuirliche Functionen eines reellen Arguments, die für keinen Werth des letzteren einen bestimmten Differentialquotienten besitzen
+    en: On Continuous Functions without a Derivative
+  date: '1872'
+  years: [1872, 1872]
+  author: Karl Weierstrass (1815 to 1897)
+  people:
+    - {who: karl-weierstrass, role: author}
+  lang: [deu]
+  why: It gives a continuous function with no derivative at any point, which du Bois-Reymond first printed in 1875.
+  size: 4p
+  pages: 4
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/mathematischewer02weieuoft
+  group: Foundations of analysis and Fourier series
+
+- id: weierstrass-approximation
+  tier: A
+  title:
+    orig: Über die analytische Darstellbarkeit sogenannter willkürlicher Functionen einer reellen Veränderlichen
+    en: On the Analytic Representation of Arbitrary Functions of a Real Variable
+  date: '1885'
+  years: [1885, 1885]
+  author: Karl Weierstrass (1815 to 1897)
+  people:
+    - {who: karl-weierstrass, role: author}
+  lang: [deu]
+  why: It proves that polynomials approximate every continuous function on an interval.
+  size: ~40p
+  pages: 40
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/mathematischewer03weieuoft
+  group: Foundations of analysis and Fourier series
+
+- id: heine-functionenlehre
+  tier: B
+  title:
+    orig: Die Elemente der Functionenlehre
+    en: The Elements of the Theory of Functions
+  date: '1872'
+  years: [1872, 1872]
+  author: Eduard Heine (1821 to 1881)
+  people:
+    - {who: eduard-heine, role: author}
+  lang: [deu]
+  why: It prints the epsilon and delta method in full and proves uniform continuity on a closed interval.
+  size: 17p
+  pages: 17
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1448904
+  group: Foundations of analysis and Fourier series
+
+- id: cantor-trigonometrische-reihen
+  tier: A
+  title:
+    orig: Ueber die Ausdehnung eines Satzes aus der Theorie der trigonometrischen Reihen
+    en: On the Extension of a Theorem from the Theory of Trigonometric Series
+  date: '1872'
+  years: [1872, 1872]
+  author: Georg Cantor (1845 to 1918)
+  people:
+    - {who: georg-cantor, role: author}
+  lang: [deu]
+  why: It constructs the real numbers and the derived sets from which set theory grew.
+  size: 10p
+  pages: 10
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/sim_mathematische-annalen_1872_5
+  group: Foundations of analysis and Fourier series
+
+- id: darboux-fonctions-discontinues
+  tier: B
+  title:
+    orig: Mémoire sur les fonctions discontinues
+    en: Memoir on Discontinuous Functions
+  date: '1875'
+  years: [1875, 1875]
+  author: Gaston Darboux (1842 to 1917)
+  people:
+    - {who: gaston-darboux, role: author}
+  lang: [fra]
+  why: It gives the upper and lower integrals and the theorem that every derivative has the intermediate value property.
+  size: 56p
+  pages: 56
+  claim: P
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/ASENS_1875_2_4__57_0/
+  group: Foundations of analysis and Fourier series
+
+- id: dini-fondamenti
+  tier: B
+  title:
+    orig: Fondamenti per la teorica delle funzioni di variabili reali
+    en: Foundations for the Theory of Functions of Real Variables
+  date: '1878'
+  years: [1878, 1878]
+  author: Ulisse Dini (1845 to 1918)
+  people:
+    - {who: ulisse-dini, role: author}
+  lang: [ita]
+  why: It is one of the first text books of real analysis in the modern sense.
+  size: ~434p
+  pages: 434
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/fondamentiperla01dinigoog
+  group: Foundations of analysis and Fourier series
+
+- id: ascoli-curve-limite
+  tier: B
+  title:
+    orig: Le curve limite di una varietà data di curve
+    en: The Limit Curves of a Given Family of Curves
+  date: '1884'
+  years: [1884, 1884]
+  author: Giulio Ascoli (1843 to 1896)
+  people:
+    - {who: giulio-ascoli, role: author}
+  lang: [ita]
+  why: It brings in equicontinuity and the compactness theorem now called after Ascoli and Arzelà.
+  size: ~65p
+  pages: 65
+  claim: P
+  group: Foundations of analysis and Fourier series
+
+- id: genocchi-peano-calcolo
+  tier: B
+  title:
+    orig: Calcolo differenziale e principii di calcolo integrale
+    en: Differential Calculus and Principles of Integral Calculus
+  date: '1884'
+  years: [1884, 1884]
+  author: Angelo Genocchi (1817 to 1889) and Giuseppe Peano (1858 to 1932)
+  people:
+    - {who: angelo-genocchi, role: author}
+    - {who: giuseppe-peano, role: author}
+  lang: [ita]
+  why: Peano's notes list the errors in the calculus books of his time and give counterexamples.
+  size: ~386p
+  pages: 386
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/calcolodifferenz00genouoft
+  group: Foundations of analysis and Fourier series
+
+- id: peano-courbe
+  tier: A
+  title:
+    orig: Sur une courbe, qui remplit toute une aire plane
+    en: On a Curve That Fills a Whole Plane Area
+  date: '1890'
+  years: [1890, 1890]
+  author: Giuseppe Peano (1858 to 1932)
+  people:
+    - {who: giuseppe-peano, role: author}
+  lang: [fra]
+  why: It is the first space filling curve.
+  size: 4p
+  pages: 4
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/sim_mathematische-annalen_1890_36
+  group: Foundations of analysis and Fourier series
+
+- id: jordan-cours-d-analyse
+  tier: B
+  title:
+    orig: Cours d'analyse de l'École polytechnique
+    en: Course of Analysis
+  date: 1882 to 1887, 2nd edition 1893 to 1896
+  years: [1882, 1896]
+  author: Camille Jordan (1838 to 1922)
+  people:
+    - {who: camille-jordan, role: author}
+  lang: [fra]
+  why: The second edition brings content of sets, bounded variation and the Jordan curve theorem into a text book.
+  size: ~1900p in 3 volumes
+  pages: 1900
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/coursdanalyspoly01jorduoft
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/coursdanalysedel02jorduoft
+    - name: Internet Archive, part 3
+      url: https://archive.org/details/coursdanalysedel03jorduoft
+  group: Foundations of analysis and Fourier series
+
+- id: stieltjes-fractions-continues
+  tier: A
+  title:
+    orig: Recherches sur les fractions continues
+    en: Researches on Continued Fractions
+  date: 1894 to 1895
+  years: [1894, 1895]
+  author: Thomas Joannes Stieltjes (1856 to 1894)
+  people:
+    - {who: thomas-joannes-stieltjes, role: author}
+  lang: [fra]
+  why: It solves the moment problem on a half line and brings in the Stieltjes integral.
+  size: 169p
+  pages: 169
+  claim: P
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/AFST_1894_1_8_4_J1_0/
+  group: Foundations of analysis and Fourier series
+
+- id: borel-these
+  tier: A
+  title:
+    orig: Sur quelques points de la théorie des fonctions
+    en: On Some Points of the Theory of Functions
+  date: '1895'
+  years: [1895, 1895]
+  author: Émile Borel (1871 to 1956)
+  people:
+    - {who: emile-borel, role: author}
+  lang: [fra]
+  why: It contains the covering theorem and the first use of countable sets of measure zero.
+  size: 47p
+  pages: 47
+  claim: P
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/ASENS_1895_3_12__9_0/
+  group: Foundations of analysis and Fourier series
+
+- id: borel-theorie-des-fonctions
+  tier: B
+  title:
+    orig: Leçons sur la théorie des fonctions
+    en: Lectures on the Theory of Functions
+  date: '1898'
+  years: [1898, 1898]
+  author: Émile Borel (1871 to 1956)
+  people:
+    - {who: emile-borel, role: author}
+  lang: [fra]
+  why: It defines measure for the sets now called Borel sets.
+  size: ~160p
+  pages: 160
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/leconstheoriefon00borerich
+  group: Foundations of analysis and Fourier series
+
+- id: cauchy-limites-imaginaires
+  tier: A
+  title:
+    orig: Mémoire sur les intégrales définies, prises entre des limites imaginaires
+    en: Memoir on Definite Integrals Taken between Imaginary Limits
+  date: '1825'
+  years: [1825, 1825]
+  author: Augustin-Louis Cauchy (1789 to 1857)
+  people:
+    - {who: augustin-louis-cauchy, role: author}
+  lang: [fra]
+  why: It contains the integral theorem and the first calculus of residues.
+  size: ~84p
+  pages: 84
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/mmoiresurlesin00cauc
+  group: Functions of a complex variable
+
+- id: puiseux-fonctions-algebriques
+  tier: B
+  title:
+    orig: Recherches sur les fonctions algébriques
+    en: Researches on Algebraic Functions
+  date: '1850'
+  years: [1850, 1850]
+  author: Victor Puiseux (1820 to 1883)
+  people:
+    - {who: victor-puiseux, role: author}
+  lang: [fra]
+  why: It explains branch points and gives the series in fractional powers named after him.
+  size: 116p
+  pages: 116
+  claim: P
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/JMPA_1850_1_15__365_0/
+  group: Functions of a complex variable
+
+- id: riemann-inauguraldissertation
+  tier: A
+  title:
+    orig: Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse
+    en: Foundations for a General Theory of Functions of a Complex Variable
+  date: '1851'
+  years: [1851, 1851]
+  author: Bernhard Riemann (1826 to 1866); ed. Richard Dedekind (d. 1916) and Heinrich Weber (d. 1913)
+  people:
+    - {who: bernhard-riemann, role: author}
+    - {who: richard-dedekind, role: editor}
+    - {who: heinrich-weber, role: editor}
+  lang: [deu]
+  why: His thesis brings in Riemann surfaces and the mapping theorem.
+  size: ~45p
+  pages: 45
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/bernardrgesamm00riemrich
+    - name: text
+      url: https://www.emis.de/classics/Riemann/
+      kind: text
+  edition: {year: 1876, note: archive.org record of the scan}
+  group: Functions of a complex variable
+
+- id: casorati-teorica
+  tier: B
+  title:
+    orig: Teorica delle funzioni di variabili complesse
+    en: Theory of functions of complex variables
+  date: '1868'
+  years: [1868, 1868]
+  author: Felice Casorati (1835 to 1890)
+  people:
+    - {who: felice-casorati, role: author}
+  lang: [ita]
+  why: Vol. 1 (Theory of Functions of Complex Variables). It joins Cauchy and Riemann for Italian readers and contains the theorem on essential singularities, with a long history of the subject.
+  size: ~516p
+  pages: 516
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/teoricadellefun00casogoog
+  group: Functions of a complex variable
+
+- id: mittag-leffler-representation
+  tier: B
+  title:
+    orig: Sur la représentation analytique des fonctions monogènes uniformes d'une variable indépendante
+    en: On the Analytic Representation of Single-valued Functions of One Variable
+  date: '1884'
+  years: [1884, 1884]
+  author: Gösta Mittag-Leffler (1846 to 1927)
+  people:
+    - {who: gosta-mittag-leffler, role: author}
+  lang: [fra]
+  why: It constructs a function with given poles and was an early use of Cantor's sets.
+  size: 79p
+  pages: 79
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1751831
+  group: Functions of a complex variable
+
+- id: picard-fonctions-entieres
+  tier: B
+  title:
+    orig: Mémoire sur les fonctions entières
+    en: Memoir on Entire Functions
+  date: '1880'
+  years: [1880, 1880]
+  author: Émile Picard (1856 to 1941)
+  people:
+    - {who: emile-picard, role: author}
+  lang: [fra]
+  why: It proves that an entire function that is not constant misses at most one value.
+  size: 22p
+  pages: 22
+  claim: P
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/ASENS_1880_2_9__145_0/
+  group: Functions of a complex variable
+
+- id: hadamard-fonctions-entieres
+  tier: B
+  title:
+    orig: Étude sur les propriétés des fonctions entières et en particulier d'une fonction considérée par Riemann
+    en: Study of the Properties of Entire Functions
+  date: '1893'
+  years: [1893, 1893]
+  author: Jacques Hadamard (1865 to 1963)
+  people:
+    - {who: jacques-hadamard, role: author}
+  lang: [fra]
+  why: It links growth and zeros and prepares the prime number theorem.
+  size: 45p
+  pages: 45
+  claim: U
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/JMPA_1893_4_9__171_0/
+  group: Functions of a complex variable
+
+- id: hermite-fonction-exponentielle
+  tier: A
+  title:
+    orig: Sur la fonction exponentielle
+    en: On the Exponential Function
+  date: '1873'
+  years: [1873, 1873]
+  author: Charles Hermite (1822 to 1901); ed. Émile Picard (d. 1941)
+  people:
+    - {who: charles-hermite, role: author}
+    - {who: emile-picard, role: editor}
+  lang: [fra]
+  why: It proves that e is transcendental by analysis of integrals of polynomials.
+  size: ~32p
+  pages: 32
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/oeuvresdecharles03hermuoft
+  group: Functions of a complex variable
+
+- id: lindemann-zahl-pi
+  tier: A
+  title:
+    orig: Ueber die Zahl π
+    en: On the Number Pi
+  date: '1882'
+  years: [1882, 1882]
+  author: Ferdinand von Lindemann (1852 to 1939)
+  people:
+    - {who: ferdinand-von-lindemann, role: author}
+  lang: [deu]
+  why: It proves that pi is transcendental, so that the circle cannot be squared with ruler and compass.
+  size: 13p
+  pages: 13
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1428234
+  group: Functions of a complex variable
+
+- id: puzyna-teorya-funkcyj
+  tier: C
+  title:
+    orig: Teorya funkcyj analitycznych
+    en: Theory of Analytic Functions
+  date: 1898 to 1900
+  years: [1898, 1900]
+  author: Józef Puzyna (1856 to 1919)
+  people:
+    - {who: jozef-puzyna, role: author}
+  lang: [pol]
+  why: It is the first large Polish text on the subject and it opens with set theory and topology.
+  size: ~1200p in 2 volumes
+  pages: 1200
+  claim: P
+  group: Functions of a complex variable
+
+- id: legendre-fonctions-elliptiques
+  tier: A
+  title:
+    orig: Traité des fonctions elliptiques et des intégrales eulériennes
+    en: Treatise on Elliptic Functions and Eulerian Integrals
+  date: 1825 to 1828
+  years: [1825, 1828]
+  author: Adrien-Marie Legendre (1752 to 1833)
+  people:
+    - {who: adrien-marie-legendre, role: author}
+  lang: [fra]
+  why: It fixes the three normal forms and, in the supplements, reports the discoveries of Abel and Jacobi.
+  size: ~1400p in 3 volumes
+  pages: 1400
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/traitdesfonctio02legegoog
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/traitdesfonctio01legegoog
+    - name: Internet Archive, part 3
+      url: https://archive.org/details/traitdesfonctio03legegoog
+  group: Elliptic, abelian and automorphic functions
+
+- id: abel-recherches
+  tier: A
+  title:
+    orig: Recherches sur les fonctions elliptiques
+    en: Researches on Elliptic Functions
+  date: 1827 to 1828
+  years: [1827, 1828]
+  author: Niels Henrik Abel (1802 to 1829); ed. Ludwig Sylow (d. 1918) and Sophus Lie (d. 1899)
+  people:
+    - {who: niels-henrik-abel, role: author}
+    - {who: ludwig-sylow, role: editor}
+    - {who: sophus-lie, role: editor}
+  lang: [fra]
+  why: It inverts the elliptic integral, finds the two periods and solves the division of the lemniscate.
+  size: ~125p
+  pages: 125
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/117742591
+  edition: {year: 1881, note: archive.org record of the scan}
+  group: Elliptic, abelian and automorphic functions
+
+- id: abel-memoire-de-paris
+  tier: A
+  title:
+    orig: Mémoire sur une propriété générale d'une classe très étendue de fonctions transcendantes
+    en: Memoir on a General Property of a Very Wide Class of Transcendental Functions
+  date: 1826, printed 1841
+  years: [1826, 1841]
+  author: Niels Henrik Abel (1802 to 1829); ed. Ludwig Sylow (d. 1918) and Sophus Lie (d. 1899)
+  people:
+    - {who: niels-henrik-abel, role: author}
+    - {who: ludwig-sylow, role: editor}
+    - {who: sophus-lie, role: editor}
+  lang: [fra]
+  why: It states Abel's theorem on sums of algebraic integrals, which leads to the genus.
+  size: ~67p
+  pages: 67
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/117742591
+  edition: {year: 1881, note: archive.org record of the scan}
+  group: Elliptic, abelian and automorphic functions
+
+- id: jacobi-fundamenta-nova
+  tier: A
+  title:
+    orig: Fundamenta nova theoriae functionum ellipticarum
+    en: New Foundations of the Theory of Elliptic Functions
+  date: '1829'
+  years: [1829, 1829]
+  author: Carl Gustav Jacob Jacobi (1804 to 1851)
+  people:
+    - {who: carl-gustav-jacob-jacobi, role: author}
+  lang: [lat]
+  why: It gives the theta series, the transformation theory and the count of sums of four squares.
+  size: ~243p
+  pages: 243
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/fundamentanovat00unkngoog
+  group: Elliptic, abelian and automorphic functions
+
+- id: riemann-abelsche-functionen
+  tier: A
+  title:
+    orig: Theorie der Abel'schen Functionen
+    en: Theory of Abelian Functions
+  date: '1857'
+  years: [1857, 1857]
+  author: Bernhard Riemann (1826 to 1866)
+  people:
+    - {who: bernhard-riemann, role: author}
+  lang: [deu]
+  why: It brings topology into analysis, defines moduli and solves the inversion problem with theta functions of several variables.
+  size: 41p
+  pages: 41
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1448874
+    - name: text
+      url: https://www.emis.de/classics/Riemann/
+      kind: text
+  group: Elliptic, abelian and automorphic functions
+
+- id: halphen-fonctions-elliptiques
+  tier: B
+  title:
+    orig: Traité des fonctions elliptiques et de leurs applications
+    en: Treatise on Elliptic Functions and Their Applications
+  date: 1886 to 1891
+  years: [1886, 1891]
+  author: Georges Henri Halphen (1844 to 1889)
+  people:
+    - {who: georges-henri-halphen, role: author}
+  lang: [fra]
+  why: It applies them to the top, the elastic rod, geometry and differential equations.
+  size: ~1450p in 3 volumes
+  pages: 1450
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/traitedesfonctio01halprich
+  group: Elliptic, abelian and automorphic functions
+
+- id: klein-riemanns-theorie
+  tier: B
+  title:
+    orig: Ueber Riemann's Theorie der algebraischen Functionen und ihrer Integrale
+    en: On Riemann's Theory of Algebraic Functions and Their Integrals
+  date: '1882'
+  years: [1882, 1882]
+  author: Felix Klein (1849 to 1925)
+  people:
+    - {who: felix-klein, role: author}
+  lang: [deu]
+  why: It explains Riemann surfaces through the flow of a fluid on a closed surface.
+  size: ~106p
+  pages: 106
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/ueberriemannsthe00kleirich
+  group: Elliptic, abelian and automorphic functions
+
+- id: poincare-groupes-fuchsiens
+  tier: A
+  title:
+    orig: Théorie des groupes fuchsiens
+    en: Theory of Fuchsian Groups
+  date: '1882'
+  years: [1882, 1882]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: It finds the discrete groups of the hyperbolic plane by means of their polygons.
+  size: 62p
+  pages: 62
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/actamathematica01upps
+  group: Elliptic, abelian and automorphic functions
+
+- id: poincare-fonctions-fuchsiennes
+  tier: A
+  title:
+    orig: Mémoire sur les fonctions fuchsiennes
+    en: Memoir on Fuchsian functions
+  date: 1882 to 1884
+  years: [1882, 1884]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: And the later memoirs of the same series (Memoir on Fuchsian Functions). It builds automorphic functions from series and solves linear differential equations with algebraic coefficients.
+  size: ~330p in 4 memoirs
+  pages: 330
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/actamathematica01upps
+    - name: Zenodo, part 2
+      url: https://zenodo.org/records/2329792
+  group: Elliptic, abelian and automorphic functions
+
+- id: klein-fricke-modulfunctionen
+  tier: B
+  title:
+    orig: Vorlesungen über die Theorie der elliptischen Modulfunctionen
+    en: Lectures on the Theory of Elliptic Modular Functions
+  date: 1890 to 1892
+  years: [1890, 1892]
+  author: Felix Klein (1849 to 1925) and Robert Fricke (1861 to 1930)
+  people:
+    - {who: felix-klein, role: author}
+    - {who: robert-fricke, role: author}
+  lang: [deu]
+  why: It gives a very full account of the modular group and its subgroups.
+  size: ~1450p in 2 volumes
+  pages: 1450
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/vorlesungenberd05kleigoog
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/vorlesungenberd03kleigoog
+  group: Elliptic, abelian and automorphic functions
+
+- id: gauss-series-hypergeometrica
+  tier: A
+  title:
+    orig: Disquisitiones generales circa seriem infinitam 1 + αβ/(1.γ) x + ...
+    en: General Investigations on the Hypergeometric Series
+  date: '1813'
+  years: [1813, 1813]
+  author: Carl Friedrich Gauss (1777 to 1855); ed. Ernst Schering (d. 1897)
+  people:
+    - {who: carl-friedrich-gauss, role: author}
+    - {who: ernst-schering, role: editor}
+  lang: [lat]
+  why: It is the first strict study of when a series converges and it unites most special functions.
+  size: ~45p
+  pages: 45
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/werkecarlf03gausrich
+  group: Differential equations, calculus of variations and integral equations
+
+- id: sturm-equations-lineaires
+  tier: A
+  title:
+    orig: Mémoire sur les équations différentielles linéaires du second ordre
+    en: Memoir on Linear Differential Equations of the Second Order
+  date: '1836'
+  years: [1836, 1836]
+  author: Charles-François Sturm (1803 to 1855)
+  people:
+    - {who: jacques-charles-francois-sturm, role: author}
+  lang: [fra]
+  why: It compares the zeros of solutions without solving the equation.
+  size: 81p
+  pages: 81
+  claim: P
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/JMPA_1836_1_1__106_0/
+  group: Differential equations, calculus of variations and integral equations
+
+- id: liouville-series-de-fonctions
+  tier: A
+  title:
+    orig: Mémoire sur le développement des fonctions ou parties de fonctions en séries
+    en: Memoir on the expansion of functions or parts of functions in series
+  date: 1836 to 1837
+  years: [1836, 1837]
+  author: Joseph Liouville (1809 to 1882)
+  people:
+    - {who: joseph-liouville, role: author}
+  lang: [fra]
+  why: Three memoirs (Memoir on the Expansion of Functions in Series). It gives expansions in eigenfunctions, the second half of Sturm-Liouville theory.
+  size: ~52p in 3 memoirs
+  pages: 52
+  claim: P
+  sources:
+    - name: Numdam, part 1
+      url: http://www.numdam.org/item/JMPA_1836_1_1__253_0/
+    - name: Numdam, part 2
+      url: http://www.numdam.org/item/JMPA_1837_1_2__16_0/
+    - name: Numdam, part 3
+      url: http://www.numdam.org/item/JMPA_1837_1_2__418_0/
+  group: Differential equations, calculus of variations and integral equations
+
+- id: jacobi-variations-rechnung
+  tier: B
+  title:
+    orig: Zur Theorie der Variations-Rechnung und der Differential-Gleichungen
+    en: On the Theory of the Calculus of Variations and of Differential Equations
+  date: '1837'
+  years: [1837, 1837]
+  author: Carl Gustav Jacob Jacobi (1804 to 1851)
+  people:
+    - {who: carl-gustav-jacob-jacobi, role: author}
+  lang: [deu]
+  why: It gives the test by conjugate points for a minimum.
+  size: 15p
+  pages: 15
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1448832
+  group: Differential equations, calculus of variations and integral equations
+
+- id: fuchs-lineare-gleichungen
+  tier: A
+  title:
+    orig: Zur Theorie der linearen Differentialgleichungen mit veränderlichen Coefficienten
+    en: On the Theory of Linear Differential Equations with Variable Coefficients
+  date: '1866'
+  years: [1866, 1866]
+  author: Lazarus Fuchs (1833 to 1902)
+  people:
+    - {who: lazarus-fuchs, role: author}
+  lang: [deu]
+  why: It classifies the singular points and prompted Poincaré's work on Fuchsian functions.
+  size: 40p
+  pages: 40
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1591141
+  group: Differential equations, calculus of variations and integral equations
+
+- id: schwarz-hypergeometrische-reihe
+  tier: B
+  title:
+    orig: Ueber diejenigen Fälle, in welchen die Gaussische hypergeometrische Reihe eine algebraische Function ihres vierten Elementes darstellt
+    en: On the Cases in Which the Hypergeometric Series Is Algebraic
+  date: '1873'
+  years: [1873, 1873]
+  author: Hermann Amandus Schwarz (1843 to 1921)
+  people:
+    - {who: hermann-amandus-schwarz, role: author}
+  lang: [deu]
+  why: It links the equation with triangles on the sphere and the regular solids.
+  size: 44p
+  pages: 44
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1448906
+  group: Differential equations, calculus of variations and integral equations
+
+- id: kovalevskaya-partielle
+  tier: A
+  title:
+    orig: Zur Theorie der partiellen Differentialgleichungen
+    en: On the Theory of Partial Differential Equations
+  date: '1875'
+  years: [1875, 1875]
+  author: Sofya Kovalevskaya (1850 to 1891)
+  people:
+    - {who: sofya-kovalevskaya, role: author}
+  lang: [deu]
+  why: Her thesis proves the existence theorem now called after Cauchy and her.
+  size: 32p
+  pages: 32
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/sim_journal-fuer-die-reine-und-angewandte-mathematik_1875_80
+  group: Differential equations, calculus of variations and integral equations
+
+- id: poincare-courbes-definies
+  tier: A
+  title:
+    orig: Mémoire sur les courbes définies par une équation différentielle
+    en: Memoir on the curves defined by a differential equation
+  date: 1881 to 1886
+  years: [1881, 1886]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: 'And its sequels (Memoir on the Curves Defined by a Differential Equation). It starts the qualitative theory: saddles, nodes, foci, limit cycles and the index.'
+  size: ~240p in 4 memoirs
+  pages: 240
+  claim: P
+  sources:
+    - name: Numdam, part 1
+      url: http://www.numdam.org/item/JMPA_1881_3_7__375_0/
+    - name: Numdam, part 2
+      url: http://www.numdam.org/item/JMPA_1882_3_8__251_0/
+    - name: Numdam, part 3
+      url: http://www.numdam.org/item/JMPA_1885_4_1__167_0/
+    - name: Numdam, part 4
+      url: http://www.numdam.org/item/JMPA_1886_4_2__151_0/
+  group: Differential equations, calculus of variations and integral equations
+
+- id: picard-approximations
+  tier: B
+  title:
+    orig: Mémoire sur la théorie des équations aux dérivées partielles et la méthode des approximations successives
+    en: Memoir on Partial Differential Equations and the Method of Successive Approximations
+  date: '1890'
+  years: [1890, 1890]
+  author: Émile Picard (1856 to 1941)
+  people:
+    - {who: emile-picard, role: author}
+  lang: [fra]
+  why: It turns an old device into a general proof of existence.
+  size: 66p
+  pages: 66
+  claim: P
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/JMPA_1890_4_6__145_0/
+  group: Differential equations, calculus of variations and integral equations
+
+- id: lyapunov-obshchaya-zadacha
+  tier: A
+  title:
+    orig: Общая задача об устойчивости движения
+    roman: Obshchaya zadacha ob ustoichivosti dvizheniya
+    en: The General Problem of the Stability of Motion
+  date: '1892'
+  years: [1892, 1892]
+  author: Aleksandr Lyapunov (1857 to 1918)
+  people:
+    - {who: aleksandr-lyapunov, role: author}
+  lang: [rus]
+  why: It founds stability theory with the two Lyapunov methods.
+  size: ~260p
+  pages: 260
+  claim: P
+  sources:
+    - name: ekhnuir.karazin.ua
+      url: https://ekhnuir.karazin.ua/items/b0793312-1680-41e1-a73a-f9c3d50bf5fe
+  group: Differential equations, calculus of variations and integral equations
+
+- id: volterra-inversione
+  tier: B
+  title:
+    orig: Sulla inversione degli integrali definiti; Sopra alcune questioni di inversione di integrali definiti
+    en: On the Inversion of Definite Integrals
+  date: 1896 to 1897
+  years: [1896, 1897]
+  author: Vito Volterra (1860 to 1940)
+  people:
+    - {who: vito-volterra, role: author}
+  lang: [ita]
+  why: It solves the integral equations now called after him.
+  size: ~60p
+  pages: 60
+  claim: P
+  group: Differential equations, calculus of variations and integral equations
+
+- id: legendre-moindres-carres
+  tier: A
+  title:
+    orig: Nouvelles méthodes pour la détermination des orbites des comètes
+    en: New Methods for Finding the Orbits of Comets
+  date: '1805'
+  years: [1805, 1805]
+  author: Adrien-Marie Legendre (1752 to 1833)
+  people:
+    - {who: adrien-marie-legendre, role: author}
+  lang: [fra]
+  why: Its appendix is the first printed account of the method of least squares.
+  size: ~102p
+  pages: 102
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/nouvellesmthode01legegoog
+  group: Probability, statistics and actuarial science
+
+- id: laplace-theorie-des-probabilites
+  tier: A
+  title:
+    orig: Théorie analytique des probabilités
+    en: Analytic Theory of Probabilities
+  date: '1812'
+  years: [1812, 1812]
+  author: Pierre-Simon Laplace (1749 to 1827)
+  people:
+    - {who: pierre-simon-laplace, role: author}
+  lang: [fra]
+  why: It has generating functions, the central limit theorem and inference from data in one book.
+  size: ~486p
+  pages: 486
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/theorieanalytiqu0000mlec
+  group: Probability, statistics and actuarial science
+
+- id: laplace-essai-probabilites
+  tier: A
+  title:
+    orig: Essai philosophique sur les probabilités
+    en: Philosophical Essay on Probabilities
+  date: '1814'
+  years: [1814, 1814]
+  author: Pierre-Simon Laplace (1749 to 1827)
+  people:
+    - {who: pierre-simon-laplace, role: author}
+  lang: [fra]
+  why: It explains the theory without formulas and states Laplace's determinism.
+  size: ~120p
+  pages: 120
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/essaiphilosophi00laplgoog
+  group: Probability, statistics and actuarial science
+
+- id: gauss-theoria-combinationis
+  tier: A
+  title:
+    orig: Theoria combinationis observationum erroribus minimis obnoxiae
+    en: Theory of the Combination of Observations Least Subject to Errors
+  date: 1821 to 1826
+  years: [1821, 1826]
+  author: Carl Friedrich Gauss (1777 to 1855)
+  people:
+    - {who: carl-friedrich-gauss, role: author}
+  lang: [lat]
+  why: It proves that least squares is best among linear unbiased estimates, without the normal law.
+  size: ~71p
+  pages: 71
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/theoriacombinat00gausgoog
+  group: Probability, statistics and actuarial science
+
+- id: gompertz-human-mortality
+  tier: A
+  title:
+    orig: On the Nature of the Function Expressive of the Law of Human Mortality
+  date: '1825'
+  years: [1825, 1825]
+  author: Benjamin Gompertz (1779 to 1865)
+  people:
+    - {who: benjamin-gompertz, role: author}
+  lang: [eng]
+  why: It proposes that the force of mortality grows as a geometric progression, and actuaries still use it.
+  size: ~73p
+  pages: 73
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/philtrans04942340
+  group: Probability, statistics and actuarial science
+
+- id: quetelet-sur-l-homme
+  tier: B
+  title:
+    orig: Sur l'homme et le développement de ses facultés, ou Essai de physique sociale
+    en: On Man and the Development of His Faculties
+  date: '1835'
+  years: [1835, 1835]
+  author: Adolphe Quetelet (1796 to 1874)
+  people:
+    - {who: adolphe-quetelet, role: author}
+  lang: [fra]
+  why: It brings in the average man and starts social statistics.
+  size: ~660p in 2 volumes
+  pages: 660
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/surlhommeetled00quet
+  group: Probability, statistics and actuarial science
+
+- id: poisson-jugements
+  tier: A
+  title:
+    orig: Recherches sur la probabilité des jugements en matière criminelle et en matière civile
+    en: Researches on the Probability of Judgments
+  date: '1837'
+  years: [1837, 1837]
+  author: Siméon Denis Poisson (1781 to 1840)
+  people:
+    - {who: simeon-denis-poisson, role: author}
+  lang: [fra]
+  why: It names the law of large numbers and contains the Poisson distribution.
+  size: ~446p
+  pages: 446
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/recherchessurla02poisgoog
+  group: Probability, statistics and actuarial science
+
+- id: cournot-exposition
+  tier: B
+  title:
+    orig: Exposition de la théorie des chances et des probabilités
+    en: Exposition of the Theory of Chances and Probabilities
+  date: '1843'
+  years: [1843, 1843]
+  author: Antoine-Augustin Cournot (1801 to 1877)
+  people:
+    - {who: antoine-augustin-cournot, role: author}
+  lang: [fra]
+  why: It separates chance as a fact from probability as a state of belief.
+  size: ~473p
+  pages: 473
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/expositiondelat01courgoog
+  group: Probability, statistics and actuarial science
+
+- id: bunyakovsky-osnovaniya
+  tier: B
+  title:
+    orig: Основания математической теории вероятностей
+    roman: Osnovaniya matematicheskoi teorii veroyatnostei
+    en: Foundations of the Mathematical Theory of Probabilities
+  date: '1846'
+  years: [1846, 1846]
+  author: Viktor Bunyakovsky (1804 to 1889)
+  people:
+    - {who: viktor-bunyakovsky, role: author}
+  lang: [rus]
+  why: It is the first Russian text on the subject and made the Russian terms.
+  size: ~480p
+  pages: 480
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/20200411_20200411_0849
+  group: Probability, statistics and actuarial science
+
+- id: verhulst-loi-d-accroissement
+  tier: B
+  title:
+    orig: Recherches mathématiques sur la loi d'accroissement de la population
+    en: Mathematical Researches on the Law of Population Growth
+  date: '1845'
+  years: [1845, 1845]
+  author: Pierre François Verhulst (1804 to 1849)
+  people:
+    - {who: pierre-francois-verhulst, role: author}
+  lang: [fra]
+  why: It gives the logistic curve its name and its use.
+  size: ~41p
+  pages: 41
+  claim: P
+  group: Probability, statistics and actuarial science
+
+- id: bienayme-decouverte-de-laplace
+  tier: B
+  title:
+    orig: Considérations à l'appui de la découverte de Laplace sur la loi de probabilité dans la méthode des moindres carrés
+    en: Considerations in Support of Laplace's Discovery
+  date: 1853, reprinted 1867
+  years: [1853, 1867]
+  author: Irénée-Jules Bienaymé (1796 to 1878)
+  people:
+    - {who: irenee-jules-bienayme, role: author}
+  lang: [fra]
+  why: It contains the inequality usually called after Chebyshev.
+  size: ~19p
+  pages: 19
+  claim: P
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/JMPA_1867_2_12__158_0/
+  group: Probability, statistics and actuarial science
+
+- id: nightingale-mortality
+  tier: A
+  title:
+    orig: Mortality of the British Army, at Home and Abroad, and during the Russian War
+  date: '1858'
+  years: [1858, 1858]
+  author: Florence Nightingale (1820 to 1910)
+  people:
+    - {who: florence-nightingale, role: author}
+  lang: [eng]
+  why: Its coloured area diagrams were made to change policy, and they did.
+  size: ~62p
+  pages: 62
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/mortalityofbriti00lond
+  group: Probability, statistics and actuarial science
+
+- id: farr-english-life-table
+  tier: B
+  title:
+    orig: 'English Life Table: Tables of Lifetimes, Annuities, and Premiums'
+  date: '1864'
+  years: [1864, 1864]
+  author: William Farr (1807 to 1883)
+  people:
+    - {who: william-farr, role: author}
+  lang: [eng]
+  why: The tables come from national registers and were partly printed by the Scheutz calculating machine.
+  size: ~776p
+  pages: 776
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/englishlifetable00greauoft
+  group: Probability, statistics and actuarial science
+
+- id: venn-logic-of-chance
+  tier: B
+  title:
+    orig: The Logic of Chance
+  date: 1866, 3rd edition 1888
+  years: [1866, 1866]
+  author: John Venn (1834 to 1923)
+  people:
+    - {who: john-venn, role: author}
+  lang: [eng]
+  why: It argues in full for probability as a long run frequency.
+  size: ~554p
+  pages: 554
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/thelogicofchance00vennuoft
+    - name: text
+      url: https://www.gutenberg.org/ebooks/57359
+      kind: text
+  group: Probability, statistics and actuarial science
+
+- id: chebyshev-valeurs-moyennes
+  tier: A
+  title:
+    orig: Des valeurs moyennes
+    en: On Mean Values
+  date: '1867'
+  years: [1867, 1867]
+  author: Pafnuty Chebyshev (1821 to 1894)
+  people:
+    - {who: pafnuty-chebyshev, role: author}
+  lang: [fra]
+  why: It proves the law of large numbers in a few lines from his inequality.
+  size: 8p
+  pages: 8
+  claim: P
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/JMPA_1867_2_12__177_0/
+  group: Probability, statistics and actuarial science
+
+- id: lexis-massenerscheinungen
+  tier: B
+  title:
+    orig: Zur Theorie der Massenerscheinungen in der menschlichen Gesellschaft
+    en: On the Theory of Mass Phenomena in Human Society
+  date: '1877'
+  years: [1877, 1877]
+  author: Wilhelm Lexis (1837 to 1914)
+  people:
+    - {who: wilhelm-lexis, role: author}
+  lang: [deu]
+  why: It tests whether a series of rates is more scattered than chance allows.
+  size: ~110p
+  pages: 110
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/zurtheoriederma00lexigoog
+  group: Probability, statistics and actuarial science
+
+- id: peirce-probable-inference
+  tier: B
+  title:
+    orig: A Theory of Probable Inference
+  date: '1883'
+  years: [1883, 1883]
+  author: Charles Sanders Peirce (1839 to 1914), editor and author, and others
+  people:
+    - {who: charles-sanders-peirce, role: author}
+  lang: [eng]
+  why: In *Studies in Logic*. It describes random sampling and confidence in estimates in a way close to later practice.
+  size: ~56p
+  pages: 56
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/studiesinlogic00peiruoft
+  group: Probability, statistics and actuarial science
+
+- id: chebyshev-deux-theoremes
+  tier: B
+  title:
+    orig: Sur deux théorèmes relatifs aux probabilités
+    en: On Two Theorems about Probabilities
+  date: 1887, in French 1890
+  years: [1887, 1890]
+  author: Pafnuty Chebyshev (1821 to 1894)
+  people:
+    - {who: pafnuty-chebyshev, role: author}
+  lang: [fra]
+  why: It opens the proof of the central limit theorem by moments, which Markov and Lyapunov finished.
+  size: 11p
+  pages: 11
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1943161
+  group: Probability, statistics and actuarial science
+
+- id: galton-co-relations
+  tier: A
+  title:
+    orig: Co-relations and Their Measurement, Chiefly from Anthropometric Data
+  date: '1888'
+  years: [1888, 1888]
+  author: Francis Galton (1822 to 1911)
+  people:
+    - {who: francis-galton, role: author}
+  lang: [eng]
+  why: It brings in the coefficient of correlation.
+  size: ~11p
+  pages: 11
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/philtrans08024445
+  group: Probability, statistics and actuarial science
+
+- id: bertrand-calcul
+  tier: B
+  title:
+    orig: Calcul des probabilités
+    en: Calculus of Probabilities
+  date: '1889'
+  years: [1889, 1889]
+  author: Joseph Bertrand (1822 to 1900)
+  people:
+    - {who: joseph-bertrand, role: author}
+  lang: [fra]
+  why: It contains the chord paradox and the box paradox.
+  size: ~404p
+  pages: 404
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/calculdesprobab00bertgoog
+  group: Probability, statistics and actuarial science
+
+- id: thiele-iagttagelseslaere
+  tier: B
+  title:
+    orig: Forelæsninger over Almindelig Iagttagelseslære
+    en: Lectures on the General Theory of Observations
+  date: '1889'
+  years: [1889, 1889]
+  author: Thorvald Nicolai Thiele (1838 to 1910)
+  people:
+    - {who: thorvald-nicolai-thiele, role: author}
+  lang: [dan]
+  why: It brings in the quantities now called cumulants.
+  size: ~176p
+  pages: 176
+  claim: P
+  group: Probability, statistics and actuarial science
+
+- id: pearson-regression
+  tier: A
+  title:
+    orig: Mathematical Contributions to the Theory of Evolution. III. Regression, Heredity, and Panmixia
+  date: '1896'
+  years: [1896, 1896]
+  author: Karl Pearson (1857 to 1936)
+  people:
+    - {who: karl-pearson, role: author}
+  lang: [eng]
+  why: It gives the product moment formula for correlation that everyone now uses.
+  size: ~66p
+  pages: 66
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/philtrans00702488
+  group: Probability, statistics and actuarial science
+
+- id: gauss-methodus-nova
+  tier: B
+  title:
+    orig: Methodus nova integralium valores per approximationem inveniendi
+    en: A New Method of Finding Integrals by Approximation
+  date: '1814'
+  years: [1814, 1814]
+  author: Carl Friedrich Gauss (1777 to 1855); ed. Ernst Schering (d. 1897)
+  people:
+    - {who: carl-friedrich-gauss, role: author}
+    - {who: ernst-schering, role: editor}
+  lang: [lat]
+  why: It gives Gaussian quadrature.
+  size: ~34p
+  pages: 34
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/werkecarlf03gausrich
+  group: Numerical methods, tables and computing
+
+- id: fourier-equations-determinees
+  tier: B
+  title:
+    orig: Analyse des équations déterminées
+    en: Analysis of Determinate Equations
+  date: 1830 to 1831
+  years: [1830, 1831]
+  author: Joseph Fourier (1768 to 1830); ed. Claude-Louis Navier (d. 1836)
+  people:
+    - {who: joseph-fourier, role: author}
+    - {who: claude-louis-navier, role: editor}
+  lang: [fra]
+  why: It counts real roots in an interval, studies Newton's method and contains early linear inequalities.
+  size: ~300p
+  pages: 300
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/analysedesquati00fourgoog
+  group: Numerical methods, tables and computing
+
+- id: menabrea-lovelace-sketch
+  tier: A
+  title:
+    orig: Sketch of the Analytical Engine Invented by Charles Babbage
+  date: 1842 to 1843
+  years: [1842, 1843]
+  author: Luigi Federico Menabrea (1809 to 1896); translation and notes by Ada Lovelace (1815 to 1852)
+  people:
+    - {who: luigi-federico-menabrea, role: author}
+    - {who: ada-lovelace, role: commentator}
+  lang: [fra, eng]
+  why: With notes by the translator. Note G sets out the steps to compute the Bernoulli numbers.
+  size: ~66p
+  pages: 66
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/india.history.resource.53369
+    - name: text
+      url: https://www.fourmilab.ch/babbage/sketch.html
+      kind: text
+  group: Numerical methods, tables and computing
+
+- id: picarte-division-reducida
+  tier: B
+  title:
+    orig: La división reducida a una adición
+    en: Division Reduced to an Addition
+  date: 1860 to 1861
+  years: [1860, 1861]
+  author: Ramón Picarte Mujica (1830 to about 1884)
+  people:
+    - {who: ramon-picarte-mujica, role: author}
+  lang: [spa]
+  why: This table of reciprocals from Chile was approved by the Paris Academy.
+  size: ~130p
+  pages: 130
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/bub_gb_bNXpseJ8koUC
+  group: Numerical methods, tables and computing
+
+- id: babbage-passages
+  tier: B
+  title:
+    orig: Passages from the Life of a Philosopher
+  date: '1864'
+  years: [1864, 1864]
+  author: Charles Babbage (1791 to 1871)
+  people:
+    - {who: charles-babbage, role: author}
+  lang: [eng]
+  why: It is his own account of both engines and of the quarrels about them.
+  size: ~518p
+  pages: 518
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/TO00961792_TO0324_62184_000000
+  group: Numerical methods, tables and computing
+
+- id: bierens-de-haan-tables
+  tier: B
+  title:
+    orig: Nouvelles tables d'intégrales définies
+    en: New Tables of Definite Integrals
+  date: '1867'
+  years: [1867, 1867]
+  author: David Bierens de Haan (1822 to 1895)
+  people:
+    - {who: david-bierens-de-haan, role: author}
+  lang: [fra]
+  why: It is the large table of integrals behind many later ones.
+  size: ~750p
+  pages: 750
+  claim: P
+  group: Numerical methods, tables and computing
+
+- id: thomson-mechanical-integration
+  tier: B
+  title:
+    orig: Mechanical Integration of the General Linear Differential Equation of Any Order with Variable Coefficients
+  date: '1876'
+  years: [1876, 1876]
+  author: William Thomson, Lord Kelvin (1824 to 1907)
+  people:
+    - {who: william-thomson-lord-kelvin, role: author}
+  lang: [eng]
+  why: It describes the principle of the differential analyser fifty years before one was built.
+  size: ~5p
+  pages: 5
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/paper-doi-10_1098_rspl_1875_0036
+  group: Numerical methods, tables and computing
+
+- id: newcomb-digits
+  tier: B
+  title:
+    orig: Note on the Frequency of Use of the Different Digits in Natural Numbers
+  date: '1881'
+  years: [1881, 1881]
+  author: Simon Newcomb (1835 to 1909)
+  people:
+    - {who: simon-newcomb, role: author}
+  lang: [eng]
+  why: It states the law of first digits later called after Benford.
+  size: ~3p
+  pages: 3
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-2369148
+  group: Numerical methods, tables and computing
+
+- id: bashforth-adams-capillary
+  tier: B
+  title:
+    orig: An Attempt to Test the Theories of Capillary Action
+  date: '1883'
+  years: [1883, 1883]
+  author: Francis Bashforth (1819 to 1912) and John Couch Adams (1819 to 1892)
+  people:
+    - {who: francis-bashforth, role: author}
+    - {who: john-couch-adams, role: author}
+  lang: [eng]
+  why: It contains the Adams methods for solving differential equations step by step.
+  size: ~162p
+  pages: 162
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/attempttest00bashrich
+  group: Numerical methods, tables and computing
+
+- id: runge-numerische-aufloesung
+  tier: A
+  title:
+    orig: Ueber die numerische Auflösung von Differentialgleichungen
+    en: On the Numerical Solution of Differential Equations
+  date: '1895'
+  years: [1895, 1895]
+  author: Carl Runge (1856 to 1927)
+  people:
+    - {who: carl-runge, role: author}
+  lang: [deu]
+  why: It starts the Runge-Kutta methods.
+  size: 12p
+  pages: 12
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/2178704
+  group: Numerical methods, tables and computing
+
+- id: petrovic-integration-hydraulique
+  tier: B
+  title:
+    orig: Sur l'intégration hydraulique des équations différentielles
+    en: On the Hydraulic Integration of Differential Equations
+  date: '1898'
+  years: [1898, 1898]
+  author: Mihailo Petrović (1868 to 1943)
+  people:
+    - {who: mihailo-petrovic, role: author}
+  lang: [fra]
+  why: A mathematician in Belgrade describes an analog computer that works with water.
+  size: ~9p
+  pages: 9
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-2369511
+  group: Numerical methods, tables and computing
+
+- id: laplace-mecanique-celeste-3-5
+  tier: B
+  title:
+    orig: Traité de mécanique céleste
+    en: Treatise on celestial mechanics
+  date: 1802 to 1825
+  years: [1802, 1825]
+  author: Pierre-Simon Laplace (1749 to 1827)
+  people:
+    - {who: pierre-simon-laplace, role: author}
+  lang: [fra]
+  why: Vols. 3 to 5 (Treatise on Celestial Mechanics). They hold the theory of the moon, the planets and capillary action, and a history of the field; the file for 1600 to 1800 has vols. 1 and 2.
+  size: ~1400p in 3 volumes
+  pages: 1400
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/traitdemcaniquec03lapl
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/traitdemcaniquec04lapl
+    - name: Internet Archive, part 3
+      url: https://archive.org/details/traitdemcanique05lapl
+  group: Mechanics and astronomy
+
+- id: gauss-theoria-motus
+  tier: A
+  title:
+    orig: Theoria motus corporum coelestium in sectionibus conicis solem ambientium
+    en: Theory of the Motion of the Heavenly Bodies
+  date: '1809'
+  years: [1809, 1809]
+  author: Carl Friedrich Gauss (1777 to 1855)
+  people:
+    - {who: carl-friedrich-gauss, role: author}
+  lang: [lat]
+  why: It finds an orbit from three observations and derives the normal law of error.
+  size: ~268p
+  pages: 268
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/bub_gb_ORUOAAAAQAAJ
+  group: Mechanics and astronomy
+
+- id: bowditch-mecanique-celeste
+  tier: B
+  title:
+    orig: Mécanique céleste
+  date: 1829 to 1839
+  years: [1829, 1839]
+  author: Pierre-Simon Laplace (1749 to 1827); translation and notes by Nathaniel Bowditch (1773 to 1838)
+  people:
+    - {who: pierre-simon-laplace, role: author}
+    - {who: nathaniel-bowditch, role: commentator}
+  lang: [eng]
+  why: In English with a commentary. The notes fill the gaps in Laplace and were the first large work of mathematical science from the United States.
+  size: ~4100p in 4 volumes
+  pages: 4100
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/mcaniquecles01laplrich
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/mcaniquecles02laplrich
+    - name: Internet Archive, part 3
+      url: https://archive.org/details/mcaniquecles03laplrich
+    - name: Internet Archive, part 4
+      url: https://archive.org/details/mcaniquecles04laplrich
+  group: Mechanics and astronomy
+
+- id: somerville-mechanism
+  tier: A
+  title:
+    orig: Mechanism of the Heavens
+  date: '1831'
+  years: [1831, 1831]
+  author: Mary Somerville (1780 to 1872)
+  people:
+    - {who: mary-somerville, role: author}
+  lang: [eng]
+  why: It gave British students the French analysis and was used at Cambridge.
+  size: ~710p
+  pages: 710
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/mechanismofheave00somerich
+  group: Mechanics and astronomy
+
+- id: hamilton-general-method
+  tier: A
+  title:
+    orig: On a General Method in Dynamics; Second Essay on a General Method in Dynamics
+  date: 1834 to 1835
+  years: [1834, 1835]
+  author: William Rowan Hamilton (1805 to 1865)
+  people:
+    - {who: william-rowan-hamilton, role: author}
+  lang: [eng]
+  why: They bring in the principal function and the canonical equations.
+  size: ~112p
+  pages: 112
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/philtrans05549971
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/philtrans04757858
+  group: Mechanics and astronomy
+
+- id: jacobi-vorlesungen-dynamik
+  tier: A
+  title:
+    orig: Vorlesungen über Dynamik
+    en: Lectures on Dynamics
+  date: 1842 to 1843, printed 1866
+  years: [1842, 1866]
+  author: Carl Gustav Jacob Jacobi (1804 to 1851); ed. Alfred Clebsch (d. 1872) and Eduard Lottner (d. 1887)
+  people:
+    - {who: carl-gustav-jacob-jacobi, role: author}
+    - {who: alfred-clebsch, role: editor}
+    - {who: eduard-lottner, role: editor}
+  lang: [deu]
+  why: It develops the Hamilton-Jacobi equation and integrates the geodesics on an ellipsoid. The link is to the 2nd edition of 1884.
+  size: ~307p
+  pages: 307
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/cgjjacobisvorle00lottgoog
+  group: Mechanics and astronomy
+
+- id: le-verrier-herschel
+  tier: B
+  title:
+    orig: Recherches sur les mouvements de la planète Herschel
+    en: Researches on the Motions of the Planet Herschel
+  date: '1846'
+  years: [1846, 1846]
+  author: Urbain Le Verrier (1811 to 1877)
+  people:
+    - {who: urbain-le-verrier, role: author}
+  lang: [fra]
+  why: It computes the place of Neptune from the errors of Uranus.
+  size: ~265p
+  pages: 265
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/bub_gb_HMi0NyDVkhQC
+  group: Mechanics and astronomy
+
+- id: janet-taylor-navigation
+  tier: C
+  title:
+    orig: An Epitome of Navigation and Nautical Astronomy
+  date: '1842'
+  years: [1842, 1842]
+  author: Janet Taylor (1804 to 1870)
+  people:
+    - {who: janet-taylor, role: author}
+  lang: [eng]
+  why: She ran a school of navigation in London and computed her own tables. The link is to the edition of 1851.
+  size: ~655p
+  pages: 655
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/anepitomenaviga00taylgoog
+  group: Mechanics and astronomy
+
+- id: maxwell-on-governors
+  tier: B
+  title:
+    orig: On Governors
+  date: '1868'
+  years: [1868, 1868]
+  author: James Clerk Maxwell (1831 to 1879)
+  people:
+    - {who: james-clerk-maxwell, role: author}
+  lang: [eng]
+  why: It tests the stability of a machine by the roots of an equation and starts control theory.
+  size: ~14p
+  pages: 14
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/philtrans07756741
+  group: Mechanics and astronomy
+
+- id: hill-lunar-theory
+  tier: B
+  title:
+    orig: Researches in the Lunar Theory
+  date: '1878'
+  years: [1878, 1878]
+  author: George William Hill (1838 to 1914)
+  people:
+    - {who: george-william-hill, role: author}
+  lang: [eng]
+  why: It starts from a periodic solution of the three-body problem in place of an ellipse.
+  size: 60p
+  pages: 60
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/jstor-2369430
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/jstor-2369304
+    - name: Internet Archive, part 3
+      url: https://archive.org/details/jstor-2369313
+  group: Mechanics and astronomy
+
+- id: haret-grands-axes
+  tier: B
+  title:
+    orig: Sur l'invariabilité des grands axes des orbites planétaires
+    en: On the Invariability of the Major Axes of Planetary Orbits
+  date: '1878'
+  years: [1878, 1878]
+  author: Spiru Haret (1851 to 1912)
+  people:
+    - {who: spiru-haret, role: author}
+  lang: [fra]
+  why: The first Romanian with a Paris doctorate in mathematics shows that the axes do drift at the third order.
+  size: ~49p
+  pages: 49
+  claim: P
+  sources:
+    - name: dspace.bcu-iasi.ro
+      url: https://dspace.bcu-iasi.ro/handle/123456789/66652
+  group: Mechanics and astronomy
+
+- id: mach-mechanik
+  tier: B
+  title:
+    orig: Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt
+    en: The Science of Mechanics
+  date: '1883'
+  years: [1883, 1883]
+  author: Ernst Mach (1838 to 1916)
+  people:
+    - {who: ernst-mach, role: author}
+  lang: [deu]
+  why: It criticises absolute space and mass as Newton defined them.
+  size: ~497p
+  pages: 497
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/diemechanikinih03machgoog
+  group: Mechanics and astronomy
+
+- id: hill-lunar-perigee
+  tier: B
+  title:
+    orig: On the Part of the Motion of the Lunar Perigee Which Is a Function of the Mean Motions of the Sun and Moon
+  date: 1886, first printed 1877
+  years: [1877, 1886]
+  author: George William Hill (1838 to 1914)
+  people:
+    - {who: george-william-hill, role: author}
+  lang: [eng]
+  why: It uses an infinite determinant to solve an equation with periodic coefficients.
+  size: 36p
+  pages: 36
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1691491
+  group: Mechanics and astronomy
+
+- id: kovalevskaya-rotation
+  tier: A
+  title:
+    orig: Sur le problème de la rotation d'un corps solide autour d'un point fixe
+    en: On the Problem of the Rotation of a Solid Body about a Fixed Point
+  date: '1889'
+  years: [1889, 1889]
+  author: Sofya Kovalevskaya (1850 to 1891)
+  people:
+    - {who: sofya-kovalevskaya, role: author}
+  lang: [fra]
+  why: It finds the third integrable top and won a prize of the Paris Academy.
+  size: 56p
+  pages: 56
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1428414
+  group: Mechanics and astronomy
+
+- id: poincare-trois-corps
+  tier: A
+  title:
+    orig: Sur le problème des trois corps et les équations de la dynamique
+    en: On the Three-body Problem and the Equations of Dynamics
+  date: '1890'
+  years: [1890, 1890]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: It has the recurrence theorem and the doubly asymptotic orbits that show what is now called chaos.
+  size: 270p
+  pages: 270
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/actamathematica13upps
+  group: Mechanics and astronomy
+
+- id: poincare-methodes-nouvelles
+  tier: A
+  title:
+    orig: Les méthodes nouvelles de la mécanique céleste
+    en: New Methods of Celestial Mechanics
+  date: 1892 to 1899
+  years: [1892, 1899]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: It develops periodic orbits, integral invariants and divergent series.
+  size: ~1360p in 3 volumes
+  pages: 1360
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/lesmthodesnouv001poin
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/lesmthodesnouv002poin
+    - name: Internet Archive, part 3
+      url: https://archive.org/details/lesmthodesnouv003poin
+  group: Mechanics and astronomy
+
+- id: klumpke-anneaux-de-saturne
+  tier: C
+  title:
+    orig: Contribution à l'étude des anneaux de Saturne
+    en: Contribution to the Study of the Rings of Saturn
+  date: '1893'
+  years: [1893, 1893]
+  author: Dorothea Klumpke (1861 to 1942)
+  people:
+    - {who: dorothea-klumpke, role: author}
+  lang: [fra]
+  why: It was the first doctorate in the mathematical sciences earned by a woman at the Sorbonne.
+  size: ~78p
+  pages: 78
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/IA41552026_0041
+  group: Mechanics and astronomy
+
+- id: hertz-prinzipien-der-mechanik
+  tier: B
+  title:
+    orig: Die Prinzipien der Mechanik in neuem Zusammenhange dargestellt
+    en: The Principles of Mechanics Presented in a New Form
+  date: '1894'
+  years: [1894, 1894]
+  author: Heinrich Hertz (1857 to 1894); ed. Philipp Lenard (d. 1947)
+  people:
+    - {who: heinrich-hertz, role: author}
+    - {who: philipp-lenard, role: editor}
+  lang: [deu]
+  why: It builds mechanics without force and names holonomic systems.
+  size: ~343p
+  pages: 343
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/bub_gb_7U1WAAAAMAAJ
+  group: Mechanics and astronomy
+
+- id: germain-surfaces-elastiques
+  tier: A
+  title:
+    orig: Recherches sur la théorie des surfaces élastiques
+    en: Researches on the Theory of Elastic Surfaces
+  date: '1821'
+  years: [1821, 1821]
+  author: Sophie Germain (1776 to 1831)
+  people:
+    - {who: sophie-germain, role: author}
+  lang: [fra]
+  why: It is the work on vibrating plates that won the prize of the Paris Academy in 1816.
+  size: ~110p
+  pages: 110
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/TO0E039736_TO0324_PNI-1705_000000
+  group: Mathematical physics
+
+- id: navier-mouvement-des-fluides
+  tier: A
+  title:
+    orig: Mémoire sur les lois du mouvement des fluides
+    en: Memoir on the Laws of Motion of Fluids
+  date: 1822, printed 1827
+  years: [1822, 1827]
+  author: Claude-Louis Navier (1785 to 1836)
+  people:
+    - {who: claude-louis-navier, role: author}
+  lang: [fra]
+  why: It gives the equations of a viscous fluid.
+  size: ~52p
+  pages: 52
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/mmoiresdelacad06memo
+  group: Mathematical physics
+
+- id: carnot-puissance-motrice
+  tier: A
+  title:
+    orig: Réflexions sur la puissance motrice du feu
+    en: Reflections on the Motive Power of Fire
+  date: '1824'
+  years: [1824, 1824]
+  author: Sadi Carnot (1796 to 1832)
+  people:
+    - {who: sadi-carnot, role: author}
+  lang: [fra]
+  why: It is the start of thermodynamics and uses almost no formulas.
+  size: ~142p
+  pages: 142
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/bub_gb_QX9iIWF3yOMC
+  group: Mathematical physics
+
+- id: ampere-electro-dynamiques
+  tier: B
+  title:
+    orig: Théorie mathématique des phénomènes électro-dynamiques, uniquement déduite de l'expérience
+    en: Mathematical Theory of Electrodynamic Phenomena
+  date: '1826'
+  years: [1826, 1826]
+  author: André-Marie Ampère (1775 to 1836)
+  people:
+    - {who: andre-marie-ampere, role: author}
+  lang: [fra]
+  why: It derives the force between currents from four experiments.
+  size: ~191p
+  pages: 191
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/thoriemathmatiq00ampgoog
+  group: Mathematical physics
+
+- id: green-essay
+  tier: A
+  title:
+    orig: An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism
+  date: '1828'
+  years: [1828, 1828]
+  author: George Green (1793 to 1841)
+  people:
+    - {who: george-green, role: author}
+  lang: [eng]
+  why: A miller's son from Nottingham brings in the potential function, Green's theorem and Green's functions.
+  size: ~98p
+  pages: 98
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/essayonapplicati00gree
+  group: Mathematical physics
+
+- id: helmholtz-erhaltung-der-kraft
+  tier: B
+  title:
+    orig: Über die Erhaltung der Kraft
+    en: On the Conservation of Force
+  date: '1847'
+  years: [1847, 1847]
+  author: Hermann von Helmholtz (1821 to 1894)
+  people:
+    - {who: hermann-von-helmholtz, role: author}
+  lang: [deu]
+  why: It states the conservation of energy in mathematical form. The link is to the reprint of 1889.
+  size: ~72p
+  pages: 72
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/berdieerhaltun00helmuoft
+  group: Mathematical physics
+
+- id: helmholtz-wirbelbewegungen
+  tier: B
+  title:
+    orig: Über Integrale der hydrodynamischen Gleichungen, welche den Wirbelbewegungen entsprechen
+    en: On Integrals of the Hydrodynamic Equations That Correspond to Vortex Motions
+  date: '1858'
+  years: [1858, 1858]
+  author: Hermann von Helmholtz (1821 to 1894)
+  people:
+    - {who: hermann-von-helmholtz, role: author}
+  lang: [deu]
+  why: It proves the laws of vortex lines.
+  size: 31p
+  pages: 31
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1448878
+  group: Mathematical physics
+
+- id: lame-coordonnees-curvilignes
+  tier: B
+  title:
+    orig: Leçons sur les coordonnées curvilignes et leurs diverses applications
+    en: Lectures on Curvilinear Coordinates
+  date: '1859'
+  years: [1859, 1859]
+  author: Gabriel Lamé (1795 to 1870)
+  people:
+    - {who: gabriel-lame, role: author}
+  lang: [fra]
+  why: It gives the general method for the equations of physics in adapted coordinates.
+  size: ~410p
+  pages: 410
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/leonssurlescoor00lamgoog
+  group: Mathematical physics
+
+- id: maxwell-electromagnetic-field
+  tier: A
+  title:
+    orig: A Dynamical Theory of the Electromagnetic Field
+  date: '1865'
+  years: [1865, 1865]
+  author: James Clerk Maxwell (1831 to 1879)
+  people:
+    - {who: james-clerk-maxwell, role: author}
+  lang: [eng]
+  why: It gives the field equations and concludes that light is an electromagnetic wave.
+  size: ~54p
+  pages: 54
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/philtrans00041514
+  group: Mathematical physics
+
+- id: thomson-tait-natural-philosophy
+  tier: B
+  title:
+    orig: Treatise on Natural Philosophy
+  date: 1867, 2nd edition 1879 to 1883
+  years: [1867, 1883]
+  author: William Thomson, Lord Kelvin (1824 to 1907) and Peter Guthrie Tait (1831 to 1901)
+  people:
+    - {who: william-thomson-lord-kelvin, role: author}
+    - {who: peter-guthrie-tait, role: author}
+  lang: [eng]
+  why: It rebuilds mechanics on energy and has a large chapter on spherical harmonics. The link is to a printing of 1912 to 1923.
+  size: ~1100p in 2 volumes
+  pages: 1100
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/treatisnatphil01kelvrich
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/treatisnatphil02kelvrich
+  group: Mathematical physics
+
+- id: mathieu-membrane-elliptique
+  tier: B
+  title:
+    orig: Mémoire sur le mouvement vibratoire d'une membrane de forme elliptique
+    en: Memoir on the Vibration of an Elliptic Membrane
+  date: '1868'
+  years: [1868, 1868]
+  author: Émile Mathieu (1835 to 1890)
+  people:
+    - {who: emile-mathieu, role: author}
+  lang: [fra]
+  why: It brings in Mathieu functions.
+  size: 67p
+  pages: 67
+  claim: P
+  sources:
+    - name: Numdam
+      url: http://www.numdam.org/item/JMPA_1868_2_13__137_0/
+  group: Mathematical physics
+
+- id: maxwell-treatise
+  tier: A
+  title:
+    orig: A Treatise on Electricity and Magnetism
+  date: '1873'
+  years: [1873, 1873]
+  author: James Clerk Maxwell (1831 to 1879)
+  people:
+    - {who: james-clerk-maxwell, role: author}
+  lang: [eng]
+  why: It sets out the whole theory, with quaternions beside coordinates.
+  size: ~1000p in 2 volumes
+  pages: 1000
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/electricandmagne01maxwrich
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/electricandmagne02maxwrich
+  group: Mathematical physics
+
+- id: gibbs-heterogeneous-substances
+  tier: A
+  title:
+    orig: On the Equilibrium of Heterogeneous Substances
+  date: 1876 to 1878
+  years: [1876, 1878]
+  author: Josiah Willard Gibbs (1839 to 1903)
+  people:
+    - {who: josiah-willard-gibbs, role: author}
+  lang: [eng]
+  why: It founds chemical thermodynamics on a few inequalities and geometric surfaces.
+  size: ~320p
+  pages: 320
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/Onequilibriumhe00Gibb
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/Onequilibriumhe00GibbA
+  group: Mathematical physics
+
+- id: rayleigh-theory-of-sound
+  tier: A
+  title:
+    orig: The Theory of Sound
+  date: 1877 to 1878
+  years: [1877, 1878]
+  author: John William Strutt, Lord Rayleigh (1842 to 1919)
+  people:
+    - {who: john-william-strutt-lord-rayleigh, role: author}
+  lang: [eng]
+  why: It contains the Rayleigh method for frequencies and is still in use.
+  size: ~670p in 2 volumes
+  pages: 670
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/theorysound06raylgoog
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/theorysound08raylgoog
+  group: Mathematical physics
+
+- id: stokes-papers
+  tier: B
+  title:
+    orig: Mathematical and Physical Papers
+  date: 1880 to 1905
+  years: [1880, 1905]
+  author: George Gabriel Stokes (1819 to 1903); ed. Joseph Larmor (d. 1942)
+  people:
+    - {who: george-gabriel-stokes, role: author}
+    - {who: joseph-larmor, role: editor}
+  lang: [eng]
+  why: They hold the papers on viscous flow, uniform convergence and the jumps in divergent series.
+  size: ~2000p in 5 volumes
+  pages: 2000
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/mathphyspapers01stokrich
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/mathphyspapers02stokrich
+    - name: Internet Archive, part 3
+      url: https://archive.org/details/MathematicalAndPhysicalPapersIii
+    - name: Internet Archive, part 4
+      url: https://archive.org/details/mathematicalphys04stok
+    - name: Internet Archive, part 5
+      url: https://archive.org/details/bub_gb_O28ssiqLT9AC
+  group: Mathematical physics
+
+- id: gibbs-vector-analysis
+  tier: B
+  title:
+    orig: Elements of Vector Analysis, Arranged for the Use of Students in Physics
+  date: 1881 to 1884
+  years: [1881, 1884]
+  author: Josiah Willard Gibbs (1839 to 1903)
+  people:
+    - {who: josiah-willard-gibbs, role: author}
+  lang: [eng]
+  why: This private pamphlet has the dot and cross products in their present form.
+  size: ~83p
+  pages: 83
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/elementsvectora00gibb
+  group: Mathematical physics
+
+- id: reynolds-circumstances
+  tier: B
+  title:
+    orig: An Experimental Investigation of the Circumstances Which Determine Whether the Motion of Water Shall Be Direct or Sinuous
+  date: '1883'
+  years: [1883, 1883]
+  author: Osborne Reynolds (1842 to 1912)
+  people:
+    - {who: osborne-reynolds, role: author}
+  lang: [eng]
+  why: It finds the number that decides between smooth and turbulent flow.
+  size: ~48p
+  pages: 48
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/philtrans09957627
+  group: Mathematical physics
+
+- id: heaviside-operators
+  tier: B
+  title:
+    orig: On Operators in Physical Mathematics
+  date: '1893'
+  years: [1893, 1893]
+  author: Oliver Heaviside (1850 to 1925)
+  people:
+    - {who: oliver-heaviside, role: author}
+  lang: [eng]
+  why: It treats differentiation as an algebraic quantity; the Royal Society printed two parts and refused the third.
+  size: 65p
+  pages: 65
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/paper-doi-10_1098_rspl_1892_0093
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/paper-doi-10_1098_rspl_1893_0059
+  group: Mathematical physics
+
+- id: korteweg-de-vries
+  tier: B
+  title:
+    orig: On the Change of Form of Long Waves Advancing in a Rectangular Canal, and on a New Type of Long Stationary Waves
+  date: '1895'
+  years: [1895, 1895]
+  author: Diederik Korteweg (1848 to 1941) and Gustav de Vries (1866 to 1934)
+  people:
+    - {who: diederik-korteweg, role: author}
+    - {who: gustav-de-vries, role: author}
+  lang: [eng]
+  why: It gives the KdV equation and its solitary wave.
+  size: 22p
+  pages: 22
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1431215
+  group: Mathematical physics
+
+- id: boltzmann-gastheorie
+  tier: A
+  title:
+    orig: Vorlesungen über Gastheorie
+    en: Lectures on Gas Theory
+  date: 1896 to 1898
+  years: [1896, 1898]
+  author: Ludwig Boltzmann (1844 to 1906)
+  people:
+    - {who: ludwig-boltzmann, role: author}
+  lang: [deu]
+  why: It explains the kinetic equation, the H theorem and the replies to its critics.
+  size: ~490p in 2 volumes
+  pages: 490
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/vorlesungenber01bolt
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/vorlesungenber02bolt
+  group: Mathematical physics
+
+- id: de-morgan-calculus
+  tier: B
+  title:
+    orig: The Differential and Integral Calculus
+  date: '1842'
+  years: [1842, 1842]
+  author: Augustus De Morgan (1806 to 1871)
+  people:
+    - {who: augustus-de-morgan, role: author}
+  lang: [eng]
+  why: It was the first large English calculus built on limits, and the translators of Loomis also put his algebra into Chinese.
+  size: ~800p
+  pages: 800
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/differentialinte00demo
+  group: Text books and works from the Ottoman world, Egypt, Mexico, Portugal, Poland and Russia
+
+- id: al-falaki-calendrier-arabe
+  tier: B
+  title:
+    orig: Mémoire sur le calendrier arabe avant l'islamisme, et sur la naissance et l'âge du prophète Mohammad
+    en: Memoir on the Arab Calendar before Islam
+  date: '1858'
+  years: [1858, 1858]
+  author: Mahmud al-Falaki (1815 to 1885)
+  people:
+    - {who: mahmud-al-falaki, role: author}
+  lang: [fra]
+  why: An Egyptian astronomer uses eclipse computation to date early Islamic events.
+  size: ~84p
+  pages: 84
+  claim: P
+  group: Text books and works from the Ottoman world, Egypt, Mexico, Portugal, Poland and Russia
+
+- id: slonimski-toldot-ha-shamayim
+  tier: C
+  title:
+    orig: תולדות השמים
+    roman: Toldot ha-shamayim
+    en: History of the Heavens
+  date: 1838, later edition 1866
+  years: [1838, 1866]
+  author: Ḥayyim Selig Slonimski (1810 to 1904)
+  people:
+    - {who: hayyim-selig-slonimski, role: author}
+  lang: [heb]
+  why: It explains mathematical astronomy in Hebrew to Jewish readers in Poland and Russia. The link is to the edition of 1866.
+  size: ~155p
+  pages: 155
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/toldothashamayi00slongoog
+  group: Text books and works from the Ottoman world, Egypt, Mexico, Portugal, Poland and Russia
+
+- id: diaz-covarrubias-analisis
+  tier: B
+  title:
+    orig: Elementos de análisis trascendente ó cálculo infinitesimal
+    en: Elements of Transcendental Analysis
+  date: '1873'
+  years: [1873, 1873]
+  author: Francisco Díaz Covarrubias (1833 to 1889)
+  people:
+    - {who: francisco-diaz-covarrubias, role: author}
+  lang: [spa]
+  why: This Mexican text book tries to found the calculus without limits or infinitesimals.
+  size: ~330p
+  pages: 330
+  claim: P
+  group: Text books and works from the Ottoman world, Egypt, Mexico, Portugal, Poland and Russia
+
+- id: gomes-teixeira-curso
+  tier: B
+  title:
+    orig: 'Curso de analyse infinitesimal: calculo differencial'
+    en: 'Course of Infinitesimal Analysis: Differential Calculus'
+  date: 1887, 4th edition 1906
+  years: [1887, 1887]
+  author: Francisco Gomes Teixeira (1851 to 1933)
+  people:
+    - {who: francisco-gomes-teixeira, role: author}
+  lang: [por]
+  why: It brought the new strict analysis to Portugal and Brazil.
+  size: ~390p
+  pages: 390
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/obrassobremathem03gomeuoft
+  group: Text books and works from the Ottoman world, Egypt, Mexico, Portugal, Poland and Russia
+
+- id: chebyshev-oeuvres
+  tier: A
+  title:
+    orig: Œuvres de P. L. Tchebychef
+    en: Works
+  date: 1899 to 1907
+  years: [1899, 1907]
+  author: Pafnuty Chebyshev (1821 to 1894); ed. Andrei Markov (d. 1922) and Nikolai Sonin (d. 1915)
+  people:
+    - {who: pafnuty-chebyshev, role: author}
+    - {who: andrei-markov, role: editor}
+    - {who: nikolai-sonin, role: editor}
+  lang: [fra]
+  why: They hold the papers on best approximation, linkages, interpolation and integrals in finite form.
+  size: ~1516p in 2 volumes
+  pages: 1516
+  claim: P
+  sources:
+    - name: Internet Archive, part 1
+      url: https://archive.org/details/117744684_001
+    - name: Internet Archive, part 2
+      url: https://archive.org/details/117744684_002
+  group: Text books and works from the Ottoman world, Egypt, Mexico, Portugal, Poland and Russia

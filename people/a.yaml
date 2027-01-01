@@ -76,11 +76,26 @@
   died: 1136
   years: c. 1070 to c. 1136
 
+- id: abraham-de-moivre
+  name: Abraham de Moivre
+  born: 1667
+  died: 1754
+
+- id: abraham-fraenkel
+  name: Abraham Fraenkel
+  born: 1891
+  died: 1965
+
 - id: abraham-ibn-ezra
   name: Abraham ibn Ezra
   born: 1089
   died: 1167
   years: 1089 to c. 1167
+
+- id: abraham-wald
+  name: Abraham Wald
+  born: 1902
+  died: 1950
 
 - id: abraham-zacut
   name: Abraham Zacut
@@ -164,14 +179,54 @@
 - id: acyuta-pisarati
   name: Acyuta Pisarati
 
+- id: ada-lovelace
+  name: Ada Lovelace
+  born: 1815
+  died: 1852
+
+- id: adam-ries
+  name: Adam Ries
+  born: 1492
+  died: 1559
+
 - id: adam-schall
   name: Adam Schall
   born: 1592
   died: 1666
 
+- id: adelard-of-bath
+  name: Adelard of Bath
+  born: 1080
+  died: 1152
+  years: c. 1080 to c. 1152
+
+- id: adi-shamir
+  name: Adi Shamir
+  born: 1952
+
+- id: adolf-hurwitz
+  name: Adolf Hurwitz
+  born: 1859
+  died: 1919
+
+- id: adolphe-quetelet
+  name: Adolphe Quetelet
+  born: 1796
+  died: 1874
+
 - id: adolphus-mann
   name: Adolphus Mann
   active: 19th century
+
+- id: adrien-marie-legendre
+  name: Adrien-Marie Legendre
+  born: 1752
+  died: 1833
+
+- id: agner-k-erlang
+  name: Agner K. Erlang
+  born: 1878
+  died: 1929
 
 - id: ahmad-ibn-muhammad-al-farghani
   name: Ahmad ibn Muhammad al-Farghani
@@ -189,6 +244,10 @@
   name: Aida Yasuaki
   born: 1747
   died: 1817
+
+- id: aise-johan-de-jong
+  name: Aise Johan de Jong
+  born: 1966
 
 - id: ajima-naonobu
   name: Ajima Naonobu
@@ -220,6 +279,57 @@
   name: Alan H. Gardiner
   died: 1963
 
+- id: alan-turing
+  name: Alan Turing
+  born: 1912
+  died: 1954
+
+- id: albert-einstein
+  name: Albert Einstein
+  born: 1879
+  died: 1955
+
+- id: albert-girard
+  name: Albert Girard
+  born: 1595
+  died: 1632
+
+- id: alberto-p-calderon
+  name: Alberto P. Calderón
+  born: 1920
+  died: 1998
+
+- id: albrecht-durer
+  name: Albrecht Dürer
+  born: 1471
+  died: 1528
+
+- id: aleksandr-khinchin
+  name: Aleksandr Khinchin
+  born: 1894
+  died: 1959
+
+- id: aleksandr-korkin
+  name: Aleksandr Korkin
+  born: 1837
+  died: 1908
+
+- id: aleksandr-lyapunov
+  name: Aleksandr Lyapunov
+  born: 1857
+  died: 1918
+
+- id: alexander-de-villa-dei
+  name: Alexander de Villa Dei
+  born: 1170
+  died: 1250
+  years: c. 1170 to c. 1250
+
+- id: alexander-grothendieck
+  name: Alexander Grothendieck
+  born: 1928
+  died: 2014
+
 - id: alexander-jones
   name: Alexander Jones
 
@@ -227,6 +337,74 @@
   name: Alexander Wylie
   born: 1815
   died: 1887
+
+- id: alexandre-theophile-vandermonde
+  name: Alexandre-Théophile Vandermonde
+  born: 1735
+  died: 1796
+
+- id: alexis-claude-clairaut
+  name: Alexis Claude Clairaut
+  born: 1713
+  died: 1765
+
+- id: alfonso-x-of-castile
+  name: Alfonso X of Castile
+  born: 1221
+  died: 1284
+
+- id: alfred-bray-kempe
+  name: Alfred Bray Kempe
+  born: 1849
+  died: 1922
+
+- id: alfred-clebsch
+  name: Alfred Clebsch
+  died: 1872
+
+- id: alfred-haar
+  name: Alfréd Haar
+  born: 1885
+  died: 1933
+
+- id: alfred-j-lotka
+  name: Alfred J. Lotka
+  born: 1880
+  died: 1949
+
+- id: alfred-l-kroeber
+  name: Alfred L. Kroeber
+  born: 1876
+  died: 1960
+
+- id: alfred-north-whitehead
+  name: Alfred North Whitehead
+  born: 1861
+  died: 1947
+
+- id: alfred-tarski
+  name: Alfred Tarski
+  born: 1901
+  died: 1983
+
+- id: alfred-wangerin
+  name: Alfred Wangerin
+  died: 1933
+
+- id: alfred-william-howitt
+  name: Alfred William Howitt
+  born: 1830
+  died: 1908
+
+- id: alfred-wright
+  name: Alfred Wright
+  born: 1788
+  died: 1853
+
+- id: ali-moustafa-mosharrafa
+  name: Ali Moustafa Mosharrafa
+  born: 1898
+  died: 1950
 
 - id: ali-mubarak
   name: '''Ali Mubarak'
@@ -239,8 +417,23 @@
   died: 1474
   years: c. 1403 to 1474
 
+- id: alicia-boole-stott
+  name: Alicia Boole Stott
+  born: 1860
+  died: 1940
+
+- id: alonzo-church
+  name: Alonzo Church
+  born: 1903
+  died: 1995
+
 - id: alypius
   name: Alypius
+
+- id: amal-kumar-raychaudhuri
+  name: Amal Kumar Raychaudhuri
+  born: 1923
+  died: 2005
 
 - id: amaraja
   name: Amaraja
@@ -255,14 +448,90 @@
   died: 685
   years: c. 610 to c. 685
 
+- id: ananth-n-shankar
+  name: Ananth N. Shankar
+
+- id: anderson-g-mckendrick
+  name: Anderson G. McKendrick
+  born: 1876
+  died: 1943
+
+- id: andre-marie-ampere
+  name: André-Marie Ampère
+  born: 1775
+  died: 1836
+
+- id: andre-weil
+  name: André Weil
+  born: 1906
+  died: 1998
+
+- id: andrea-razmadze
+  name: Andrea Razmadze
+  born: 1889
+  died: 1929
+
+- id: andrei-kiselev
+  name: Andrei Kiselev
+  born: 1852
+  died: 1940
+
+- id: andrei-markov
+  name: Andrei Markov
+  born: 1856
+  died: 1922
+
+- id: andrew-wiles
+  name: Andrew Wiles
+  born: 1953
+
+- id: andrey-kolmogorov
+  name: Andrey Kolmogorov
+  born: 1903
+  died: 1987
+
+- id: andrey-tychonoff
+  name: Andrey Tychonoff
+  born: 1906
+  died: 1993
+
+- id: angelo-genocchi
+  name: Angelo Genocchi
+  born: 1817
+  died: 1889
+
+- id: anko
+  name: Anko
+
+- id: anna-johnson-pell
+  name: Anna Johnson Pell
+
 - id: anthemius-of-tralles
   name: Anthemius of Tralles
   died: 534
   years: d. c. 534
 
+- id: anthony-f-aveni
+  name: Anthony F. Aveni
+
+- id: antoine-augustin-cournot
+  name: Antoine-Augustin Cournot
+  born: 1801
+  died: 1877
+
 - id: anton-deimel
   name: Anton Deimel
   died: 1954
+
+- id: antoni-zygmund
+  name: Antoni Zygmund
+  born: 1900
+  died: 1992
+
+- id: antonio-de-leon-y-gama
+  name: Antonio de León y Gama
+  born: 1735
+  died: 1802
 
 - id: anu-aba-uter
   name: Anu-aba-uter
@@ -293,6 +562,11 @@
 - id: archytas
   name: Archytas
 
+- id: arianna-w-rosenbluth
+  name: Arianna W. Rosenbluth
+  born: 1927
+  died: 2020
+
 - id: arima-yoriyuki
   name: Arima Yoriyuki
   born: 1714
@@ -303,6 +577,11 @@
   born: -310
   died: -230
   years: c. 310 to 230 BCE
+
+- id: aristide-marre
+  name: Aristide Marre
+  born: 1823
+  died: 1918
 
 - id: aristides-quintilianus
   name: Aristides Quintilianus
@@ -317,6 +596,28 @@
   born: -375
   died: -300
   years: c. 375 to 300 BCE
+
+- id: arnaud-denjoy
+  name: Arnaud Denjoy
+  born: 1884
+  died: 1974
+
+- id: artemas-bishop
+  name: Artemas Bishop
+  born: 1795
+  died: 1872
+
+- id: arthur-cayley
+  name: Arthur Cayley
+  born: 1821
+  died: 1895
+
+- id: artur-avila
+  name: Artur Avila
+  born: 1979
+
+- id: arul-shankar
+  name: Arul Shankar
 
 - id: aryabhata
   name: Aryabhata
@@ -340,6 +641,37 @@
 - id: ata-allah-rashidi
   name: Ata Allah Rashidi
 
+- id: atle-selberg
+  name: Atle Selberg
+  born: 1917
+  died: 2007
+
+- id: attributed-to-alcuin-of-york
+  name: Attributed to Alcuin of York
+  born: 735
+  died: 804
+  years: c. 735 to 804
+
+- id: attributed-to-richard-de-fournival
+  name: Attributed to Richard de Fournival
+  born: 1201
+  died: 1260
+
+- id: august-ferdinand-mobius
+  name: August Ferdinand Möbius
+  born: 1790
+  died: 1868
+
+- id: augusta-h-teller
+  name: Augusta H. Teller
+  born: 1909
+  died: 2000
+
+- id: augustin-louis-cauchy
+  name: Augustin-Louis Cauchy
+  born: 1789
+  died: 1857
+
 - id: augustine-of-hippo
   name: Augustine of Hippo
   born: 354
@@ -358,3 +690,8 @@
   name: Avadhesh Narayan Singh
   born: 1901
   died: 1954
+
+- id: axel-thue
+  name: Axel Thue
+  born: 1863
+  died: 1922
