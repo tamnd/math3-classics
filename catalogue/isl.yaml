@@ -1,0 +1,2813 @@
+# The catalogue, area isl. The format is in docs/catalogue.md.
+
+- id: khwarizmi-algebra
+  tier: A
+  title:
+    orig: الكتاب المختصر في حساب الجبر والمقابلة
+    roman: al-Kitab al-mukhtasar fi hisab al-jabr wa-al-muqabala
+    en: The short book on calculating by restoring and balancing
+  date: c. 820
+  years: [820, 820]
+  author: Muhammad ibn Musa al-Khwarizmi (c. 780 to c. 850); ed. and tr. F. Rosen (d. 1837)
+  people:
+    - {who: muhammad-ibn-musa-al-khwarizmi, role: author}
+    - {who: f-rosen, role: editor and translator}
+  lang: [ara]
+  why: Algebra takes its name from this book, and its second half applies the method to trade, land and inheritance.
+  size: 382p
+  pages: 382
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/algebraofmohamme00khuwuoft
+    - name: Cairo ed. 1937
+      url: https://archive.org/details/AAlexandrina-139996
+    - name: geometry part, Gandz 1932
+      url: https://www.jphogendijk.nl/khwar/GandzGeo.pdf
+  edition: {year: 1831, note: archive.org record of the scan}
+  group: Number and algebra in the East
+
+- id: khwarizmi-indian-numbers
+  tier: A
+  title:
+    orig: Algoritmi de numero Indorum
+    en: Al-Khwarizmi on the numbers of the Indians
+  date: c. 825
+  years: [825, 825]
+  author: Muhammad ibn Musa al-Khwarizmi (c. 780 to c. 850); ed. B. Boncompagni (d. 1894)
+  people:
+    - {who: muhammad-ibn-musa-al-khwarizmi, role: author}
+    - {who: baldassarre-boncompagni, role: editor}
+  lang: [lat]
+  why: The Arabic is lost; this Latin version brought place value to Europe and gave us the word algorithm.
+  size: ~25p
+  pages: 25
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_Jyat9f1pSIYC
+  edition: {year: 1857, note: archive.org record of the scan}
+  group: Number and algebra in the East
+
+- id: ibn-turk-algebra
+  tier: B
+  title:
+    orig: الضرورات في المقترنات
+    roman: al-Darurat fi al-muqtaranat
+    en: Logical necessities in mixed equations
+  date: c. 830
+  years: [830, 830]
+  author: '''Abd al-Hamid ibn Turk (fl. c. 830); ed. A. Sayili (d. 1993)'
+  people:
+    - {who: abd-al-hamid-ibn-turk, role: author}
+    - {who: a-sayili, role: editor}
+  lang: [ara]
+  why: A surviving chapter of a second algebra from the time of al-Khwarizmi, with full figures for each case.
+  size: ~60p
+  pages: 60
+  claim: C
+  group: Number and algebra in the East
+
+- id: thabit-algebra-geometry
+  tier: B
+  title:
+    orig: رسالة في تصحيح مسائل الجبر بالبراهين الهندسية
+    roman: Risala fi tashih masa'il al-jabr bi-al-barahin al-handasiyya
+    en: On verifying problems of algebra by geometrical proofs
+  date: c. 870
+  years: [870, 870]
+  author: Thabit ibn Qurra (836 to 901)
+  people:
+    - {who: thabit-ibn-qurra, role: author}
+  lang: [ara]
+  why: It rests the rules of al-Khwarizmi on two propositions of Euclid; the scan is a film of Ayasofya 2457.
+  size: 9p
+  pages: 9
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAskZad-1154476
+  group: Number and algebra in the East
+
+- id: thabit-amicable-numbers
+  tier: A
+  title:
+    orig: كتاب الأعداد المتحابة
+    roman: Kitab al-a'dad al-mutahabba
+    en: Book of amicable numbers
+  date: c. 870
+  years: [870, 870]
+  author: Thabit ibn Qurra (836 to 901); ed. A. S. Saidan (d. 1991)
+  people:
+    - {who: thabit-ibn-qurra, role: author}
+    - {who: a-s-saidan, role: editor}
+  lang: [ara]
+  why: The first general theorem after Euclid on a class of numbers, proved with ten propositions.
+  size: ~62p
+  pages: 62
+  claim: C
+  sources:
+    - name: jphogendijk.nl
+      url: https://www.jphogendijk.nl/arabsci/Saidan-Thabit.pdf
+  group: Number and algebra in the East
+
+- id: kindi-cryptanalysis
+  tier: B
+  title:
+    orig: رسالة في استخراج المعمى
+    roman: Risala fi istikhraj al-mu'amma
+    en: On breaking enciphered messages
+  date: c. 850
+  years: [850, 850]
+  author: Abu Yusuf Ya'qub al-Kindi (c. 801 to c. 873)
+  people:
+    - {who: abu-yusuf-yaqub-al-kindi, role: author}
+  lang: [ara]
+  why: The oldest known use of letter counts to break a cipher, from Ayasofya 4832.
+  size: ~30p
+  pages: 30
+  claim: P
+  group: Number and algebra in the East
+
+- id: abu-kamil-algebra
+  tier: A
+  title:
+    orig: كتاب في الجبر والمقابلة
+    roman: Kitab fi al-jabr wa-al-muqabala
+    en: Book on algebra
+  date: c. 900
+  years: [900, 900]
+  author: Abu Kamil Shuja' ibn Aslam (c. 850 to c. 930)
+  people:
+    - {who: abu-kamil-shuja-ibn-aslam, role: author}
+  lang: [ara, heb]
+  why: It treats roots and high powers as numbers, and Fibonacci copied many of its problems; the link is to the Hebrew version, and the Arabic is in Kara Mustafa Pasha 379.
+  size: ~220p
+  pages: 220
+  claim: '?'
+  sources:
+    - name: Hebrew text
+      url: https://mispar.ethz.ch/wiki/%D7%97%D7%A9%D7%91%D7%95%D7%9F_%D7%94%D7%A9%D7%98%D7%97%D7%99%D7%9D
+  group: Number and algebra in the East
+
+- id: abu-kamil-rare-things
+  tier: B
+  title:
+    orig: كتاب الطرائف في الحساب
+    roman: Kitab al-tara'if fi al-hisab
+    en: Book of rare things in reckoning
+  date: c. 900
+  years: [900, 900]
+  author: Abu Kamil Shuja' ibn Aslam (c. 850 to c. 930)
+  people:
+    - {who: abu-kamil-shuja-ibn-aslam, role: author}
+  lang: [ara]
+  why: Six bird problems in whole numbers, one with 2676 answers that he counts out.
+  size: ~20p
+  pages: 20
+  claim: P
+  group: Number and algebra in the East
+
+- id: uqlidisi-fusul
+  tier: A
+  title:
+    orig: الفصول في الحساب الهندي
+    roman: al-Fusul fi al-hisab al-hindi
+    en: Chapters on Indian arithmetic
+  date: '952'
+  years: [952, 952]
+  author: Abu al-Hasan al-Uqlidisi (fl. 952); ed. A. S. Saidan (d. 1991)
+  people:
+    - {who: abu-al-hasan-al-uqlidisi, role: author}
+    - {who: a-s-saidan, role: editor}
+  lang: [ara]
+  why: The oldest Arabic book on the new figures that survives, and the first to use a decimal fraction with a mark.
+  size: ~500p
+  pages: 500
+  claim: C
+  group: Number and algebra in the East
+
+- id: abu-al-wafa-scribes
+  tier: B
+  title:
+    orig: كتاب فيما يحتاج إليه الكتاب والعمال من علم الحساب
+    roman: Kitab fima yahtaj ilayhi al-kuttab wa-al-'ummal min 'ilm al-hisab
+    en: What scribes and officials need from arithmetic
+  date: c. 976
+  years: [976, 976]
+  author: Abu al-Wafa' al-Buzjani (940 to 998); ed. A. S. Saidan (d. 1991)
+  people:
+    - {who: abu-al-wafa-al-buzjani, role: author}
+    - {who: a-s-saidan, role: editor}
+  lang: [ara]
+  why: Finger reckoning for the tax office, with debts treated as negative numbers in one place.
+  size: ~300p
+  pages: 300
+  claim: C
+  group: Number and algebra in the East
+
+- id: ikhwan-al-safa-epistles
+  tier: B
+  title:
+    orig: رسائل إخوان الصفاء
+    roman: Rasa'il Ikhwan al-Safa'
+    en: Epistles of the Brethren of Purity
+  date: c. 980
+  years: [980, 980]
+  author: Ikhwan al-Safa' (10th century); ed. F. Dieterici (d. 1903)
+  people:
+    - {who: ikhwan-al-safa, role: author}
+    - {who: f-dieterici, role: editor}
+  lang: [ara]
+  why: An encyclopaedia for lay readers that starts from number, geometry and music; the scan is an Arabic selection of 1886.
+  size: ~650p
+  pages: 650
+  claim: P
+  sources:
+    - name: menadoc
+      url: https://menadoc.bibliothek.uni-halle.de/publicdomain/content/titleinfo/528787
+  group: Number and algebra in the East
+
+- id: khwarizmi-katib-mafatih
+  tier: C
+  title:
+    orig: مفاتيح العلوم
+    roman: Mafatih al-'ulum
+    en: Keys of the sciences
+  date: c. 980
+  years: [980, 980]
+  author: Muhammad ibn Ahmad al-Khwarizmi al-Katib (fl. 980); ed. G. van Vloten (d. 1903)
+  people:
+    - {who: muhammad-ibn-ahmad-al-khwarizmi-al-katib, role: author}
+    - {who: g-van-vloten, role: editor}
+  lang: [ara]
+  why: A dictionary of technical words for clerks, so it fixes what each term of arithmetic, geometry and algebra meant.
+  size: 352p
+  pages: 352
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/libermafthal00khuwuoft
+  edition: {year: 1895, note: archive.org record of the scan}
+  group: Number and algebra in the East
+
+- id: kushyar-hindu-reckoning
+  tier: B
+  title:
+    orig: أصول حساب الهند
+    roman: Usul hisab al-hind
+    en: Principles of Hindu reckoning
+  date: c. 1000
+  years: [1000, 1000]
+  author: Kushyar ibn Labban (fl. 971 to 1029); ed. M. Levey and M. Petruck (1965)
+  people:
+    - {who: kushyar-ibn-labban, role: author}
+    - {who: m-levey, role: editor}
+    - {who: m-petruck, role: editor}
+  lang: [ara]
+  why: A short dust board arithmetic with roots in sexagesimals, printed from Ayasofya 4857.
+  size: ~120p
+  pages: 120
+  claim: C
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/kushyaribnlabban0000mart
+  edition: {year: 1965, note: year in the field author}
+  group: Number and algebra in the East
+
+- id: karaji-fakhri
+  tier: A
+  title:
+    orig: الفخري في الجبر والمقابلة
+    roman: al-Fakhri fi al-jabr wa-al-muqabala
+    en: The book of algebra for Fakhr al-Mulk
+  date: c. 1011
+  years: [1011, 1011]
+  author: Abu Bakr al-Karaji (d. c. 1029); ed. F. Woepcke (d. 1864)
+  people:
+    - {who: abu-bakr-al-karaji, role: author}
+    - {who: f-woepcke, role: editor}
+  lang: [ara, fra]
+  why: The first algebra of polynomials, with many problems from Diophantus; Woepcke gives a French account with extracts.
+  size: 173p
+  pages: 173
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/extraitdufakhrt00karagoog
+  edition: {year: 1853, note: archive.org record of the scan}
+  group: Number and algebra in the East
+
+- id: karaji-badi
+  tier: B
+  title:
+    orig: البديع في الحساب
+    roman: al-Badi' fi al-hisab
+    en: The wonderful book on reckoning
+  date: c. 1010
+  years: [1010, 1010]
+  author: Abu Bakr al-Karaji (d. c. 1029); ed. A. Anbouba (20th century)
+  people:
+    - {who: abu-bakr-al-karaji, role: author}
+    - {who: a-anbouba, role: editor}
+  lang: [ara]
+  why: It takes square roots of polynomials and sorts indeterminate equations by type.
+  size: ~136p
+  pages: 136
+  claim: C
+  sources:
+    - name: jphogendijk.nl
+      url: https://www.jphogendijk.nl/arabsci/Badi.pdf
+  group: Number and algebra in the East
+
+- id: khayyam-algebra
+  tier: A
+  title:
+    orig: رسالة في البراهين على مسائل الجبر والمقابلة
+    roman: Risala fi al-barahin 'ala masa'il al-jabr wa-al-muqabala
+    en: On the proofs of problems of algebra
+  date: c. 1079
+  years: [1079, 1079]
+  author: '''Umar al-Khayyam (1048 to 1131); ed. F. Woepcke (d. 1864)'
+  people:
+    - {who: umar-al-khayyam, role: author}
+    - {who: f-woepcke, role: editor}
+  lang: [ara]
+  why: It sorts all cubic equations and solves each type by two conics.
+  size: 225p
+  pages: 225
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/lalgbredomaralk00wpgoog
+    - name: OPenn, MS Or 34
+      url: https://openn.library.upenn.edu/Data/0032/html/ms_or_034.html
+  edition: {year: 1851, note: archive.org record of the scan}
+  group: Number and algebra in the East
+
+- id: samawal-bahir
+  tier: A
+  title:
+    orig: الباهر في الجبر
+    roman: al-Bahir fi al-jabr
+    en: The dazzling book on algebra
+  date: c. 1149
+  years: [1149, 1149]
+  author: al-Samaw'al ibn Yahya al-Maghribi (c. 1130 to c. 1180); ed. S. Ahmad and R. Rashed
+  people:
+    - {who: al-samawal-ibn-yahya-al-maghribi, role: author}
+    - {who: s-ahmad, role: editor}
+    - {who: r-rashed, role: editor}
+  lang: [ara]
+  why: It has division of polynomials in tables, the triangle of binomial coefficients and proofs that step from one case to the next.
+  size: ~340p
+  pages: 340
+  claim: C
+  group: Number and algebra in the East
+
+- id: sharaf-al-din-tusi-equations
+  tier: A
+  title:
+    orig: المعادلات
+    roman: al-Mu'adalat
+    en: Treatise on equations
+  date: c. 1200
+  years: [1200, 1200]
+  author: Sharaf al-Din al-Tusi (c. 1135 to c. 1213)
+  people:
+    - {who: sharaf-al-din-al-tusi, role: author}
+  lang: [ara]
+  why: For cubic equations it finds the largest value of an expression to decide if a root exists, and then computes the root digit by digit.
+  size: ~300p
+  pages: 300
+  claim: P
+  group: Number and algebra in the East
+
+- id: tusi-board-and-dust
+  tier: B
+  title:
+    orig: جوامع الحساب بالتخت والتراب
+    roman: Jawami' al-hisab bi-al-takht wa-al-turab
+    en: Collected arithmetic with board and dust
+  date: '1265'
+  years: [1265, 1265]
+  author: Nasir al-Din al-Tusi (1201 to 1274); ed. A. S. Saidan (d. 1991)
+  people:
+    - {who: nasir-al-din-al-tusi, role: author}
+    - {who: a-s-saidan, role: editor}
+  lang: [ara]
+  why: It takes roots of any order and lists the binomial coefficients that the method needs.
+  size: ~156p
+  pages: 156
+  claim: C
+  sources:
+    - name: jphogendijk.nl
+      url: https://www.jphogendijk.nl/arabsci/Takhtwaturab.pdf
+  group: Number and algebra in the East
+
+- id: kashi-miftah
+  tier: A
+  title:
+    orig: مفتاح الحساب
+    roman: Miftah al-hisab
+    en: The key to arithmetic
+  date: '1427'
+  years: [1427, 1427]
+  author: Jamshid Ghiyath al-Din al-Kashi (d. 1429)
+  people:
+    - {who: jamshid-ghiyath-al-din-al-kashi, role: author}
+  lang: [ara]
+  why: The widest handbook of medieval reckoning, with decimal fractions, a fifth root, and measures for domes and vaults; the scan is the Tehran lithograph.
+  size: 394p
+  pages: 394
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/KitabMiftahAlHisab
+  edition: {year: 1887, note: archive.org record of the scan}
+  group: Number and algebra in the East
+
+- id: tustari-magic-squares
+  tier: C
+  title:
+    orig: غایة المراد فی وفق الاعداد
+    roman: Ghayat al-murad fi wafq al-a'dad
+    en: The aim of desire on the harmony of numbers
+  date: 1462 (copy)
+  years: [1462, 1462]
+  author: Sufi Kamal Tustari (15th century)
+  people:
+    - {who: sufi-kamal-tustari, role: author}
+  lang: [fas]
+  why: A whole book on making magic squares, in a dated copy from Shiraz.
+  size: ~250p
+  pages: 250
+  claim: P
+  sources:
+    - name: OPenn, MS Or 65
+      url: https://openn.library.upenn.edu/Data/0032/html/ms_or_065.html
+  edition: {manuscript: 'OPenn, MS Or 65'}
+  group: Number and algebra in the East
+
+- id: taqi-al-din-hisab
+  tier: B
+  title:
+    orig: بغية الطلاب في علم الحساب
+    roman: Bughyat al-tullab fi 'ilm al-hisab
+    en: What students want from arithmetic
+  date: c. 1580
+  years: [1580, 1580]
+  author: Taqi al-Din ibn Ma'ruf (1526 to 1585)
+  people:
+    - {who: taqi-al-din-ibn-maruf, role: author}
+  lang: [ara]
+  why: The head of the Istanbul observatory explains decimal fractions here and used them in his own tables.
+  size: ~200p
+  pages: 200
+  claim: P
+  group: Number and algebra in the East
+
+- id: amili-khulasat-al-hisab
+  tier: B
+  title:
+    orig: خلاصة الحساب
+    roman: Khulasat al-hisab
+    en: The essence of arithmetic
+  date: c. 1600
+  years: [1600, 1600]
+  author: Baha' al-Din al-'Amili (1547 to 1621); ed. G. H. F. Nesselmann (d. 1881)
+  people:
+    - {who: baha-al-din-al-amili, role: author}
+    - {who: g-h-f-nesselmann, role: editor}
+  lang: [ara, deu]
+  why: The standard school arithmetic from Iran to India for three hundred years; it ends with seven problems that nobody had solved.
+  size: 161p
+  pages: 161
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/nyp.33433034279509
+    - name: lithograph 1866
+      url: https://archive.org/details/McGillLibrary-rbsc_isl_khulasat-al-hisab_QA33A481866-20567
+  edition: {year: 1866}
+  group: Number and algebra in the East
+
+- id: khwarizmi-zij
+  tier: B
+  title:
+    orig: Die astronomischen Tafeln des Muhammed ibn Musa al-Khwarizmi
+    en: Astronomical tables
+  date: c. 830
+  years: [830, 830]
+  author: Muhammad ibn Musa al-Khwarizmi (c. 780 to c. 850), revised by Maslama al-Majriti (d. c. 1007); ed. H. Suter (d. 1922)
+  people:
+    - {who: muhammad-ibn-musa-al-khwarizmi, role: author}
+    - {who: maslama-al-majriti, role: related}
+    - {who: h-suter, role: editor}
+  lang: [lat]
+  why: The oldest Arabic tables that survive nearly whole, known through the Latin of Adelard of Bath, with Indian methods and a sine table.
+  size: 296p
+  pages: 296
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/b24872489
+  edition: {year: 1914, note: archive.org record of the scan}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: khwarizmi-jewish-calendar
+  tier: C
+  title:
+    orig: استخراج تاريخ اليهود
+    roman: Istikhraj ta'rikh al-yahud
+    en: Finding the era of the Jews
+  date: '824'
+  years: [824, 824]
+  author: Muhammad ibn Musa al-Khwarizmi (c. 780 to c. 850); Hyderabad ed. 1947
+  people:
+    - {who: muhammad-ibn-musa-al-khwarizmi, role: author}
+  lang: [ara]
+  why: The oldest full account of the fixed Jewish calendar, written by a Muslim mathematician.
+  size: ~10p
+  pages: 10
+  claim: L
+  sources:
+    - name: jphogendijk.nl
+      url: https://www.jphogendijk.nl/khwar/Hyd-TarikhYahud.pdf
+  edition: {year: 1947, note: year in the field author}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: banu-musa-measurement
+  tier: A
+  title:
+    orig: كتاب معرفة مساحة الأشكال البسيطة والكرية
+    en: Book on the measurement of plane and spherical figures
+  date: c. 860
+  years: [860, 860]
+  author: Muhammad, Ahmad and al-Hasan, the Banu Musa (9th century); ed. M. Curtze (d. 1903)
+  people:
+    - {who: the-banu-musa, role: author}
+    - {who: maximilian-curtze, role: editor}
+  lang: [ara, lat]
+  why: Latin *Verba filiorum* (Kitab ma'rifat misahat al-ashkal; On the measurement of plane and spherical figures). It carried the results of Archimedes on circle, sphere and cone to Arabic and Latin readers.
+  size: ~60p
+  pages: 60
+  claim: P
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: farghani-elements
+  tier: B
+  title:
+    orig: جوامع علم النجوم
+    en: Elements of the science of the stars
+  date: c. 850
+  years: [850, 850]
+  author: Ahmad ibn Muhammad al-Farghani (9th century); ed. J. Golius (d. 1667)
+  people:
+    - {who: ahmad-ibn-muhammad-al-farghani, role: author}
+    - {who: j-golius, role: editor}
+  lang: [ara, lat]
+  why: Latin *Elementa astronomica* (Jawami' 'ilm al-nujum; Elements of astronomy). Dante and Columbus both knew its sizes for the earth and the planets; the print of 1669 has Arabic and Latin.
+  size: 577p
+  pages: 577
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_OvWTSYvB0TYC
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-1298
+  edition: {year: 1669, note: archive.org record of the scan}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: battani-zij
+  tier: A
+  title:
+    orig: كتاب الزيج الصابئ
+    roman: Kitab al-zij al-Sabi'
+    en: The Sabian tables
+  date: c. 900
+  years: [900, 900]
+  author: Muhammad ibn Jabir al-Battani (c. 858 to 929); ed. C. A. Nallino (d. 1938)
+  people:
+    - {who: muhammad-ibn-jabir-al-battani, role: author}
+    - {who: c-a-nallino, role: editor}
+  lang: [ara, lat]
+  why: It uses sines where Ptolemy used chords, and Copernicus still cites its numbers.
+  size: 296p
+  pages: 296
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/albattnsivealbat03battuoft
+    - name: all parts
+      url: https://archive.org/details/nallino-al-battini-opus-astronomicium-pars-1-3-1899
+  edition: {year: 1899, note: archive.org record of the scan}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: farabi-great-book-of-music
+  tier: B
+  title:
+    orig: كتاب الموسيقى الكبير
+    roman: Kitab al-musiqa al-kabir
+    en: The great book of music
+  date: c. 930
+  years: [930, 930]
+  author: Abu Nasr al-Farabi (c. 872 to 950)
+  people:
+    - {who: abu-nasr-al-farabi, role: author}
+  lang: [ara]
+  why: The largest Arabic work on ratios of pitch and on the division of the lute string.
+  size: ~1200p
+  pages: 1200
+  claim: '?'
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/elshandawily10290
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: ibrahim-ibn-sinan-rasail
+  tier: B
+  title:
+    orig: رسائل ابن سنان
+    roman: Rasa'il Ibn Sinan
+    en: Tracts
+  date: c. 940
+  years: [940, 940]
+  author: Ibrahim ibn Sinan (908 to 946); Hyderabad ed. 1948
+  people:
+    - {who: ibrahim-ibn-sinan, role: author}
+  lang: [ara]
+  why: It has the shortest proof for the area of a parabola before modern times and a study of how geometers analyse a problem.
+  size: 340p
+  pages: 340
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAlexandrina-166998
+  edition: {year: 1948, note: year in the field author}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: quhi-perfect-compass
+  tier: B
+  title:
+    orig: كتاب البركار التام
+    roman: Kitab al-birkar al-tamm
+    en: On the perfect compass
+  date: c. 980
+  years: [980, 980]
+  author: Abu Sahl al-Quhi (fl. 970 to 1000)
+  people:
+    - {who: abu-sahl-al-quhi, role: author}
+  lang: [ara]
+  why: It describes an instrument with a sliding leg that draws every conic section in one stroke; the scan is a hand copy of Ahmet III 3494.
+  size: 28p
+  pages: 28
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAskZad-1154458
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: abu-al-wafa-craftsmen
+  tier: A
+  title:
+    orig: كتاب فيما يحتاج إليه الصانع من الأعمال الهندسية
+    roman: Kitab fima yahtaj ilayhi al-sani' min al-a'mal al-handasiyya
+    en: What the craftsman needs from geometry
+  date: c. 990
+  years: [990, 990]
+  author: Abu al-Wafa' al-Buzjani (940 to 998); ed. S. A. al-'Ali (20th century)
+  people:
+    - {who: abu-al-wafa-al-buzjani, role: author}
+    - {who: s-a-al-ali, role: editor}
+  lang: [ara]
+  why: Constructions with a fixed compass and cut and paste squares, drawn from talks with artisans.
+  size: ~184p
+  pages: 184
+  claim: C
+  sources:
+    - name: jphogendijk.nl
+      url: https://www.jphogendijk.nl/arabsci/AbulWafa-Arabic.pdf
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: ibn-yunus-hakimi-zij
+  tier: B
+  title:
+    orig: الزيج الكبير الحاكمي
+    roman: al-Zij al-kabir al-Hakimi
+    en: The great tables for al-Hakim
+  date: c. 1005
+  years: [1005, 1005]
+  author: Ibn Yunus (d. 1009); ed. J. J. Caussin de Perceval (d. 1835)
+  people:
+    - {who: ibn-yunus, role: author}
+    - {who: j-j-caussin-de-perceval, role: editor}
+  lang: [ara, fra]
+  why: It lists old eclipses with times and heights, and later men used them to measure the slow change of the moon.
+  size: ~225p
+  pages: 225
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/NoticesEtExtraitsDesManuscrits71803
+  edition: {year: 1803, note: archive.org record of the scan}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: biruni-chronology
+  tier: B
+  title:
+    orig: الآثار الباقية عن القرون الخالية
+    roman: al-Athar al-baqiya 'an al-qurun al-khaliya
+    en: The remaining signs of past centuries
+  date: '1000'
+  years: [1000, 1000]
+  author: Abu al-Rayhan al-Biruni (973 to c. 1050); ed. E. Sachau (d. 1930)
+  people:
+    - {who: abu-al-rayhan-al-biruni, role: author}
+    - {who: e-sachau, role: editor}
+  lang: [ara]
+  why: The fullest medieval account of calendars, and it sums the grains on a chess board.
+  size: 489p
+  pages: 489
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/chronologieorie00sachgoog
+  edition: {year: 1878, note: archive.org record of the scan}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: biruni-shadows
+  tier: B
+  title:
+    orig: إفراد المقال في أمر الظلال
+    roman: Ifrad al-maqal fi amr al-zilal
+    en: A complete treatise on shadows
+  date: c. 1021
+  years: [1021, 1021]
+  author: Abu al-Rayhan al-Biruni (973 to c. 1050); Hyderabad ed. 1948
+  people:
+    - {who: abu-al-rayhan-al-biruni, role: author}
+  lang: [ara]
+  why: Tangent and cotangent start here as lengths of shadows, with their use for the hours of prayer.
+  size: 238p
+  pages: 238
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAlexandrina-161894
+  edition: {year: 1948, note: year in the field author}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: biruni-tafhim
+  tier: B
+  title:
+    orig: التفهیم لاوائل صناعة التنجیم
+    roman: al-Tafhim li-awa'il sina'at al-tanjim
+    en: Instruction in the elements of astrology
+  date: '1029'
+  years: [1029, 1029]
+  author: Abu al-Rayhan al-Biruni (973 to c. 1050); ed. J. Homa'i (d. 1980)
+  people:
+    - {who: abu-al-rayhan-al-biruni, role: author}
+    - {who: j-homai, role: editor}
+  lang: [fas, ara]
+  why: A primer in questions and answers made for a woman, Rayhana bint al-Hasan, and one of the first mathematical books in Persian.
+  size: 1080p
+  pages: 1080
+  claim: C
+  sources:
+    - name: jphogendijk.nl
+      url: https://www.jphogendijk.nl/biruni/Tafhim-Homai.pdf
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: biruni-masudic-canon
+  tier: A
+  title:
+    orig: القانون المسعودي
+    roman: al-Qanun al-Mas'udi
+    en: The Mas'udic canon
+  date: c. 1031
+  years: [1031, 1031]
+  author: Abu al-Rayhan al-Biruni (973 to c. 1050); Hyderabad ed. 1954 to 1956
+  people:
+    - {who: abu-al-rayhan-al-biruni, role: author}
+  lang: [ara]
+  why: Its third book builds a sine table from the side of the nonagon, and the work finds the radius of the earth from one mountain.
+  size: ~1500p
+  pages: 1500
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAlexandrina-028207
+    - name: second copy
+      url: https://archive.org/details/AAlexandrina-097221
+  edition: {year: 1956, note: year in the field author}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: ibn-al-haytham-optics
+  tier: A
+  title:
+    orig: كتاب المناظر
+    en: Book of optics
+  date: c. 1030
+  years: [1030, 1030]
+  author: al-Hasan Ibn al-Haytham (c. 965 to c. 1040); ed. F. Risner (d. 1580)
+  people:
+    - {who: al-hasan-ibn-al-haytham, role: author}
+    - {who: f-risner, role: editor}
+  lang: [lat, ara]
+  why: Latin *Opticae thesaurus* (Kitab al-manazir; Book of optics). It tests claims about sight by experiment and solves the mirror problem that carries his Latin name, Alhazen; the scan is the Latin print of 1572.
+  size: 793p
+  pages: 793
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_V27nL0HJd78C
+  edition: {year: 1572, note: archive.org record of the scan}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: ibn-al-haytham-rasail
+  tier: B
+  title:
+    orig: مجموع الرسائل
+    roman: Majmu' al-rasa'il
+    en: Collected tracts
+  date: c. 1030
+  years: [1030, 1030]
+  author: al-Hasan Ibn al-Haytham (c. 965 to c. 1040); Hyderabad ed. 1938 to 1939
+  people:
+    - {who: al-hasan-ibn-al-haytham, role: author}
+  lang: [ara]
+  why: Eight works on light, mirrors, place, areas and a lemma of the Banu Musa.
+  size: 555p
+  pages: 555
+  claim: L
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAlexandrina-120597
+  edition: {year: 1939, note: year in the field author}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: ibn-al-haytham-paraboloid
+  tier: A
+  title:
+    orig: مقالة في مساحة المجسم المكافئ
+    roman: Maqala fi misahat al-mujassam al-mukafi'
+    en: On the measurement of the paraboloid
+  date: c. 1020
+  years: [1020, 1020]
+  author: al-Hasan Ibn al-Haytham (c. 965 to c. 1040)
+  people:
+    - {who: al-hasan-ibn-al-haytham, role: author}
+  lang: [ara]
+  why: He sums fourth powers to find the volume made by turning a parabola about a line across its axis.
+  size: ~40p
+  pages: 40
+  claim: P
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: khayyam-euclid-difficulties
+  tier: B
+  title:
+    orig: شرح ما أشكل من مصادرات كتاب أقليدس
+    roman: Sharh ma ashkala min musadarat kitab Uqlidis
+    en: On the difficult postulates of Euclid
+  date: '1077'
+  years: [1077, 1077]
+  author: '''Umar al-Khayyam (1048 to 1131); ed. A. I. Sabra (d. 2013)'
+  people:
+    - {who: umar-al-khayyam, role: author}
+    - {who: a-i-sabra, role: editor}
+  lang: [ara]
+  why: It studies a four sided figure with two right angles and treats a ratio as something like a number.
+  size: ~106p
+  pages: 106
+  claim: C
+  sources:
+    - name: jphogendijk.nl
+      url: https://www.jphogendijk.nl/arabsci/Sabra-Khayyam.pdf
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: khazini-balance-of-wisdom
+  tier: B
+  title:
+    orig: ميزان الحكمة
+    roman: Mizan al-hikma
+    en: The balance of wisdom
+  date: '1121'
+  years: [1121, 1121]
+  author: '''Abd al-Rahman al-Khazini (fl. 1115 to 1130)'
+  people:
+    - {who: abd-al-rahman-al-khazini, role: author}
+  lang: [ara]
+  why: It joins the theory of centres of weight to tables of density and keeps parts of lost works; the copy is of about 1250.
+  size: 197p
+  pages: 197
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ljs386
+    - name: Hyderabad ed. 1940
+      url: https://archive.org/details/AAlexandrina-066954
+  edition: {year: 1940}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: tusi-euclid
+  tier: A
+  title:
+    orig: تحرير أصول أقليدس
+    roman: Tahrir usul Uqlidis
+    en: Edition of the Elements of Euclid
+  date: '1248'
+  years: [1248, 1248]
+  author: Nasir al-Din al-Tusi (1201 to 1274)
+  people:
+    - {who: nasir-al-din-al-tusi, role: author}
+  lang: [ara]
+  why: The form in which students from Morocco to India read Euclid, with notes that compare older versions.
+  size: 439p
+  pages: 439
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ljs286
+    - name: OPenn, MS Or 30, copy of 1348
+      url: https://openn.library.upenn.edu/Data/0032/html/ms_or_030.html
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: rome-arabic-euclid-1594
+  tier: C
+  title:
+    orig: كتاب تحرير أصول لأوقليدس
+    roman: Kitab tahrir usul li-Uqlidis
+    en: Edition of the Elements of Euclid
+  date: '1594'
+  years: [1594, 1594]
+  author: Unknown author (late 13th century), printed under the name of Nasir al-Din al-Tusi
+  people:
+    - {who: unknown-author, role: author}
+  lang: [ara]
+  why: One of the first mathematical books set in Arabic type; its proof of the parallel postulate reached Wallis and Saccheri.
+  size: 481p
+  pages: 481
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/KitabTahrirOsoolLeEculid
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: tusi-quadrilateral
+  tier: A
+  title:
+    orig: كتاب شكل القطاع
+    roman: Kitab shakl al-qatta'
+    en: Book on the complete quadrilateral
+  date: '1260'
+  years: [1260, 1260]
+  author: Nasir al-Din al-Tusi (1201 to 1274); ed. A. Carathéodory (d. 1906)
+  people:
+    - {who: nasir-al-din-al-tusi, role: author}
+    - {who: a-caratheodory, role: editor}
+  lang: [ara, fra]
+  why: The first book to treat plane and spherical trigonometry as a subject of its own; printed in Constantinople in 1891 with a French version.
+  size: 386p
+  pages: 386
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/elshandawily9657
+    - name: French, 1891
+      url: https://www.jphogendijk.nl/arabsci/Tusi-Car.pdf
+  edition: {year: 1891}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: samarqandi-ashkal
+  tier: B
+  title:
+    orig: أشكال التأسيس
+    roman: Ashkal al-ta'sis
+    en: The propositions of foundation
+  date: c. 1300
+  years: [1300, 1300]
+  author: Shams al-Din al-Samarqandi (fl. c. 1300), with Qadi Zada al-Rumi (d. c. 1440)
+  people:
+    - {who: shams-al-din-al-samarqandi, role: author}
+    - {who: qadi-zada-al-rumi, role: author}
+  lang: [ara]
+  why: Thirty five propositions of Euclid with a commentary of 1412, and the first geometry of most madrasa students.
+  size: ~120p
+  pages: 120
+  claim: P
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: farisi-tanqih-al-manazir
+  tier: A
+  title:
+    orig: تنقيح المناظر لذوي الأبصار والبصائر
+    roman: Tanqih al-manazir
+    en: Revision of the Optics
+  date: c. 1309
+  years: [1309, 1309]
+  author: Kamal al-Din al-Farisi (1267 to c. 1319); Hyderabad ed. 1928 to 1930
+  people:
+    - {who: kamal-al-din-al-farisi, role: author}
+  lang: [ara]
+  why: He follows rays through a glass ball of water and so explains both bows of the rainbow.
+  size: 794p
+  pages: 794
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAlexandrina-120551
+  edition: {year: 1930, note: year in the field author}
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: khalili-tables
+  tier: B
+  title:
+    orig: الجدول الآفاقي
+    roman: al-Jadwal al-afaqi
+    en: The universal table
+  date: c. 1360
+  years: [1360, 1360]
+  author: Shams al-Din al-Khalili (fl. 1365)
+  people:
+    - {who: shams-al-din-al-khalili, role: author}
+  lang: [ara]
+  why: More than thirteen thousand entries solve any spherical triangle for the time of day and the direction of Mecca.
+  size: ~100p
+  pages: 100
+  claim: P
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: kashi-circumference
+  tier: A
+  title:
+    orig: الرسالة المحيطية
+    roman: al-Risala al-muhitiyya
+    en: Treatise on the circumference
+  date: '1424'
+  years: [1424, 1424]
+  author: Jamshid Ghiyath al-Din al-Kashi (d. 1429); ed. P. Luckey (d. 1949)
+  people:
+    - {who: jamshid-ghiyath-al-din-al-kashi, role: author}
+    - {who: p-luckey, role: editor}
+  lang: [ara, deu]
+  why: It fixes the error in advance and then finds two pi to sixteen correct decimals from a polygon of 805306368 sides.
+  size: 97p
+  pages: 97
+  claim: L
+  sources:
+    - name: jphogendijk.nl
+      url: https://www.jphogendijk.nl/samarkand/Luckey-Kreis.pdf
+  group: Geometry, trigonometry, optics and the sky in the East
+
+- id: mutaman-istikmal
+  tier: A
+  title:
+    orig: كتاب الاستكمال
+    roman: Kitab al-istikmal
+    en: The book of completion
+  date: c. 1080
+  years: [1080, 1080]
+  author: al-Mu'taman ibn Hud, king of Zaragoza (d. 1085)
+  people:
+    - {who: yusuf-al-mutaman-ibn-hud, role: author}
+  lang: [ara]
+  why: A plan to put all of geometry and number theory in one book, with the theorem that Europe names after Ceva.
+  size: ~160p
+  pages: 160
+  claim: P
+  sources:
+    - name: Leiden, Or. 123a
+      url: https://digitalcollections.universiteitleiden.nl/view/item/3374250
+  edition: {manuscript: 'Leiden, Or. 123a'}
+  group: Al-Andalus and the Maghreb
+
+- id: jabir-ibn-aflah-islah
+  tier: B
+  title:
+    orig: إصلاح المجسطي
+    en: Correction of the Almagest
+  date: c. 1140
+  years: [1140, 1140]
+  author: Jabir ibn Aflah (12th century); printed by P. Apian (d. 1552)
+  people:
+    - {who: jabir-ibn-aflah, role: author}
+    - {who: p-apian, role: author}
+  lang: [lat]
+  why: Latin *Gebri filii Affla Hispalensis de astronomia libri IX* (Islah al-Majisti; Correction of the Almagest). Its first book gives spherical trigonometry without Menelaus, and Regiomontanus took from it.
+  size: 244p
+  pages: 244
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/instrumentumprim00apia
+  group: Al-Andalus and the Maghreb
+
+- id: hassar-bayan
+  tier: A
+  title:
+    orig: كتاب البيان والتذكار
+    roman: Kitab al-bayan wa-al-tadhkar
+    en: Book of proof and recall
+  date: before 1194
+  years: [1194, 1194]
+  author: Abu Bakr al-Hassar (12th century)
+  people:
+    - {who: abu-bakr-al-hassar, role: author}
+  lang: [ara]
+  why: The oldest known text that writes fractions with a bar; this copy was made in Baghdad in 1194 and Nasir al-Din al-Tusi owned it.
+  size: ~174p
+  pages: 174
+  claim: P
+  sources:
+    - name: OPenn, LJS 293
+      url: https://openn.library.upenn.edu/Data/0001/html/ljs293.html
+    - name: Hebrew version
+      url: https://mispar.ethz.ch/wiki/%D7%A1%D7%A4%D7%A8_%D7%94%D7%97%D7%A9%D7%91%D7%95%D7%9F_%D7%9C%D7%90%D7%9C_%D7%97%D7%A6%D7%90%D7%A8
+      kind: text
+  edition: {manuscript: 'OPenn, LJS 293'}
+  group: Al-Andalus and the Maghreb
+
+- id: ibn-al-yasamin-urjuza
+  tier: B
+  title:
+    orig: الأرجوزة الياسمينية في الجبر والمقابلة
+    roman: al-Urjuza al-Yasminiyya
+    en: Poem on algebra
+  date: c. 1190
+  years: [1190, 1190]
+  author: Ibn al-Yasamin (d. 1204)
+  people:
+    - {who: ibn-al-yasamin, role: author}
+  lang: [ara]
+  why: Algebra in verse for learning by heart, written by a scholar who was the son of a black mother and who also left early signs for fractions.
+  size: 4p
+  pages: 4
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAskZad-1154550
+    - name: second copy
+      url: https://archive.org/details/IbnAlYasamin
+  group: Al-Andalus and the Maghreb
+
+- id: ibn-munim-fiqh-al-hisab
+  tier: A
+  title:
+    orig: فقه الحساب
+    roman: Fiqh al-hisab
+    en: The science of reckoning
+  date: c. 1210
+  years: [1210, 1210]
+  author: Ibn Mun'im al-'Abdari (d. 1228); ed. D. Lamrabet (2005)
+  people:
+    - {who: ibn-munim-al-abdari, role: author}
+    - {who: d-lamrabet, role: editor}
+  lang: [ara]
+  why: He counts the words that the Arabic alphabet can form and builds the arithmetic triangle as a table of combinations.
+  size: ~400p
+  pages: 400
+  claim: C
+  edition: {year: 2005, note: year in the field author}
+  group: Al-Andalus and the Maghreb
+
+- id: abu-bakr-mensurationum
+  tier: B
+  title:
+    orig: Liber mensurationum
+    en: Book of measurements
+  date: 12th century (Latin)
+  years: [1101, 1200]
+  author: Abu Bakr (unknown date), tr. Gerard of Cremona (d. 1187); ed. H. L. L. Busard (d. 2007)
+  people:
+    - {who: abu-bakr, role: author}
+    - {who: gerard-of-cremona, role: translator}
+    - {who: h-l-l-busard, role: editor}
+  lang: [lat]
+  why: The Arabic is lost; its problems on squares and sides carry on the cut and paste algebra of Babylonian scribes.
+  size: ~40p
+  pages: 40
+  claim: C
+  group: Al-Andalus and the Maghreb
+
+- id: marrakushi-jami
+  tier: B
+  title:
+    orig: جامع المبادئ والغايات
+    roman: Jami' al-mabadi' wa-al-ghayat
+    en: Collection of beginnings and ends in timekeeping
+  date: c. 1280
+  years: [1280, 1280]
+  author: Abu 'Ali al-Hasan al-Marrakushi (fl. 1280); tr. J. J. Sédillot (d. 1832), ed. L. A. Sédillot (d. 1875)
+  people:
+    - {who: abu-ali-al-hasan-al-marrakushi, role: author}
+    - {who: j-j-sedillot, role: translator}
+    - {who: l-a-sedillot, role: editor}
+  lang: [ara, fra]
+  why: The largest medieval work on sundials, instruments and the sums behind them; the print has the French text.
+  size: ~700p
+  pages: 700
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/traitdesinstru01marruoft
+  edition: {year: 1834, note: archive.org record of the scan}
+  group: Al-Andalus and the Maghreb
+
+- id: ibn-al-banna-talkhis
+  tier: A
+  title:
+    orig: تلخيص أعمال الحساب
+    roman: Talkhis a'mal al-hisab
+    en: Summary of the operations of arithmetic
+  date: c. 1290
+  years: [1290, 1290]
+  author: Ibn al-Banna' al-Marrakushi (1256 to 1321)
+  people:
+    - {who: ibn-al-banna-al-marrakushi, role: author}
+  lang: [ara]
+  why: The most taught arithmetic of the Maghreb, short enough to learn by heart; the scan is a film of a Cairo manuscript.
+  size: 15p
+  pages: 15
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAskZad-1154485
+  group: Al-Andalus and the Maghreb
+
+- id: ibn-al-banna-raf-al-hijab
+  tier: B
+  title:
+    orig: رفع الحجاب عن وجوه أعمال الحساب
+    roman: Raf' al-hijab 'an wujuh a'mal al-hisab
+    en: Lifting the veil from the operations of arithmetic
+  date: '1302'
+  years: [1302, 1302]
+  author: Ibn al-Banna' al-Marrakushi (1256 to 1321)
+  people:
+    - {who: ibn-al-banna-al-marrakushi, role: author}
+  lang: [ara]
+  why: His own commentary gives the rule for combinations by multiplying, and gives reasons where the summary gives none.
+  size: ~200p
+  pages: 200
+  claim: P
+  group: Al-Andalus and the Maghreb
+
+- id: hawari-lubab
+  tier: B
+  title:
+    orig: اللباب في شرح تلخيص أعمال الحساب
+    roman: al-Lubab fi sharh Talkhis a'mal al-hisab
+    en: The essential commentary on the Summary
+  date: '1305'
+  years: [1305, 1305]
+  author: '''Abd al-''Aziz al-Hawari (fl. 1305); ed. and tr. M. Abdeljaouad and J. Oaks (2021)'
+  people:
+    - {who: abd-al-aziz-al-hawari, role: author}
+    - {who: m-abdeljaouad, role: editor and translator}
+    - {who: j-oaks, role: editor and translator}
+  lang: [ara]
+  why: A pupil fills the rules of Ibn al-Banna' with numbers; this is the one full critical edition here with an open licence, and it has an English version.
+  size: ~300p
+  pages: 300
+  claim: O
+  licence: CC-BY-SA-4.0
+  sources:
+    - name: Edition Open Sources
+      url: https://edition-open-sources.org/sources/14/
+    - name: PDF
+      url: https://edition-open-sources.org/media/sources/14/sources14.pdf
+      kind: text
+  edition: {year: 2021, note: year in the field author}
+  group: Al-Andalus and the Maghreb
+
+- id: ibn-badr-algebra
+  tier: B
+  title:
+    orig: اختصار الجبر والمقابلة
+    roman: Ikhtisar al-jabr wa-al-muqabala
+    en: Short algebra
+  date: c. 1300
+  years: [1300, 1300]
+  author: Ibn Badr (13th or 14th century); ed. J. A. Sánchez Pérez (d. 1958)
+  people:
+    - {who: ibn-badr, role: author}
+    - {who: j-a-sanchez-perez, role: editor}
+  lang: [ara, spa]
+  why: A schoolbook from al-Andalus in the line of Abu Kamil, printed in Madrid in 1916 with a Spanish version.
+  size: 260p
+  pages: 260
+  claim: U
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/compendiodealgeb00abenuoft
+  edition: {year: 1916, note: archive.org record of the scan}
+  group: Al-Andalus and the Maghreb
+
+- id: ibn-qunfudh-hatt-al-niqab
+  tier: B
+  title:
+    orig: حط النقاب عن وجوه أعمال الحساب
+    roman: Hatt al-niqab 'an wujuh a'mal al-hisab
+    en: Lowering the veil from the operations of arithmetic
+  date: c. 1370
+  years: [1370, 1370]
+  author: Ibn Qunfudh of Constantine (1340 to 1407)
+  people:
+    - {who: ibn-qunfudh-of-constantine, role: author}
+  lang: [ara]
+  why: A commentary from Algeria that writes algebra in signs.
+  size: ~318p
+  pages: 318
+  claim: P
+  sources:
+    - name: OPenn, LJS 481
+      url: https://openn.library.upenn.edu/Data/0001/html/ljs481.html
+  edition: {manuscript: 'OPenn, LJS 481'}
+  group: Al-Andalus and the Maghreb
+
+- id: ibn-khaldun-muqaddima
+  tier: B
+  title:
+    orig: المقدمة
+    en: The introduction to history
+  date: '1377'
+  years: [1377, 1377]
+  author: '''Abd al-Rahman ibn Khaldun (1332 to 1406); ed. E. Quatremère (d. 1857)'
+  people:
+    - {who: abd-al-rahman-ibn-khaldun, role: author}
+    - {who: e-quatremere, role: editor}
+  lang: [ara]
+  why: Chapters on the sciences of number (al-Muqaddima; Introduction to history). A historian tells what was taught, who the teachers were and why a state needs arithmetic.
+  size: 448p
+  pages: 448
+  claim: P
+  sources:
+    - name: vol. 3
+      url: https://archive.org/details/p3prolgomnes01abda
+  edition: {year: 1858, note: archive.org record of the scan}
+  group: Al-Andalus and the Maghreb
+
+- id: qalasadi-kashf-al-asrar
+  tier: A
+  title:
+    orig: كشف الأسرار عن علم حروف الغبار
+    roman: Kashf al-asrar 'an 'ilm huruf al-ghubar
+    en: Uncovering the secrets of the dust figures
+  date: c. 1460
+  years: [1460, 1460]
+  author: Abu al-Hasan 'Ali al-Qalasadi (1412 to 1486)
+  people:
+    - {who: abu-al-hasan-ali-al-qalasadi, role: author}
+  lang: [ara]
+  why: Equations appear in signs on the line, with letters for the unknown, its square, its cube and for equality.
+  size: ~100p
+  pages: 100
+  claim: P
+  printed: false
+  group: Al-Andalus and the Maghreb
+
+- id: akhdari-durra-bayda
+  tier: B
+  title:
+    orig: الدرة البيضاء
+    roman: al-Durra al-bayda'
+    en: The white pearl
+  date: c. 1540
+  years: [1540, 1540]
+  author: '''Abd al-Rahman al-Akhdari (1512 to 1575)'
+  people:
+    - {who: abd-al-rahman-al-akhdari, role: author}
+  lang: [ara]
+  why: A poem on arithmetic and the sharing of estates that students learned across the Maghreb and the Sahara; the copy is of 1734.
+  size: ~200p
+  pages: 200
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/MS.ARA.609
+  group: Al-Andalus and the Maghreb
+
+- id: apollonius-conics-5-7
+  tier: A
+  title:
+    orig: كتاب المخروطات
+    en: Conics, Books 5 to 7
+  date: c. 200 BCE
+  years: [-200, -200]
+  author: Apollonius of Perga (c. 240 to c. 190 BCE); tr. E. Halley (d. 1742)
+  people:
+    - {who: apollonius-of-perga, role: author}
+    - {who: edmond-halley, role: translator}
+  lang: [ara, lat]
+  why: Latin *Conicorum libri octo* (Kitab al-makhrutat; Conics, books V to VII). Book V, on the shortest and longest lines to a conic, is among the hardest Greek work we have, and it survives in Arabic only.
+  size: 545p
+  pages: 545
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/A210120
+    - name: text
+      url: https://www.graeco-arabic-studies.org/view/apoll.conica-transl-ar1
+      kind: text
+  edition: {year: 1710, note: archive.org record of the scan}
+  group: Greek mathematics that reached us through Arabic
+
+- id: apollonius-cutting-off-ratio
+  tier: B
+  title:
+    orig: كتاب في قطع الخطوط على النسبة
+    en: On cutting off lines in a ratio
+  date: c. 200 BCE
+  years: [-200, -200]
+  author: Apollonius of Perga (c. 240 to c. 190 BCE); tr. E. Halley (d. 1742)
+  people:
+    - {who: apollonius-of-perga, role: author}
+    - {who: edmond-halley, role: translator}
+  lang: [ara, lat]
+  why: Latin *De sectione rationis* (Kitab fi qat' al-khutut 'ala al-nisba; On cutting off a ratio). The best whole example of Greek analysis; Halley learned Arabic for it.
+  size: 263p
+  pages: 263
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_waRnNdCwoPQC
+  edition: {year: 1706, note: archive.org record of the scan}
+  group: Greek mathematics that reached us through Arabic
+
+- id: diophantus-arabic-books
+  tier: A
+  title:
+    orig: صناعة الجبر
+    roman: Sina'at al-jabr
+    en: Arithmetica, books IV to VII in Arabic
+  date: c. 250
+  years: [250, 250]
+  author: Diophantus of Alexandria (3rd century), tr. Qusta ibn Luqa (d. c. 912); eds J. Sesiano (1982) and R. Rashed (1975)
+  people:
+    - {who: diophantus-of-alexandria, role: author}
+    - {who: qusta-ibn-luqa, role: translator}
+    - {who: j-sesiano, role: editor}
+    - {who: r-rashed, role: editor}
+  lang: [ara]
+  why: Four lost books on squares and cubes that came to light in Mashhad in one copy of 1198.
+  size: 160p
+  pages: 160
+  claim: C
+  edition: {year: 1982, note: year in the field author}
+  group: Greek mathematics that reached us through Arabic
+
+- id: archimedes-heptagon
+  tier: B
+  title:
+    orig: كتاب عمل الدائرة المقسومة بسبعة أقسام متساوية
+    roman: Kitab 'amal al-da'ira al-maqsuma bi-sab'at aqsam
+    en: On dividing the circle into seven equal parts
+  date: c. 230 BCE
+  years: [-230, -230]
+  author: Archimedes (c. 287 to 212 BCE), tr. Thabit ibn Qurra; ed. C. Schoy (d. 1925)
+  people:
+    - {who: archimedes, role: author}
+    - {who: thabit-ibn-qurra, role: translator}
+    - {who: c-schoy, role: editor}
+  lang: [ara, deu]
+  why: The construction of the regular heptagon survives in one late copy from Cairo.
+  size: ~18p
+  pages: 18
+  claim: P
+  sources:
+    - name: jphogendijk.nl
+      url: https://www.jphogendijk.nl/arabsci/Schoy-TL-74-91.pdf
+  group: Greek mathematics that reached us through Arabic
+
+- id: archimedes-tangent-circles
+  tier: B
+  title:
+    orig: كتاب في الدوائر المتماسة
+    roman: Kitab fi al-dawa'ir al-mutamassa
+    en: On tangent circles
+  date: c. 230 BCE
+  years: [-230, -230]
+  author: Archimedes (c. 287 to 212 BCE), as the Arabic names him
+  people:
+    - {who: archimedes, role: author}
+  lang: [ara]
+  why: A tract on circles that touch, unknown in Greek; the scan is a film of the Patna codex of 1234.
+  size: 10p
+  pages: 10
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAskZad-1154507
+    - name: Hyderabad ed. 1947
+      url: https://www.jphogendijk.nl/arabsci/Dawair-Mutamassa.pdf
+  edition: {year: 1947}
+  group: Greek mathematics that reached us through Arabic
+
+- id: archimedes-lemmas
+  tier: B
+  title:
+    orig: كتاب المأخوذات
+    roman: Kitab al-ma'khudhat
+    en: Book of lemmas
+  date: c. 230 BCE
+  years: [-230, -230]
+  author: Archimedes (c. 287 to 212 BCE), as the Arabic names him, tr. Thabit ibn Qurra
+  people:
+    - {who: archimedes, role: author}
+  lang: [ara]
+  why: Fifteen small theorems, with the arbelos, the salt cellar and a way to trisect an angle with a marked ruler.
+  size: 6p
+  pages: 6
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAskZad-1154472
+    - name: Latin, Heiberg 1881
+      url: https://archive.org/details/archimedisoperao02arch
+  edition: {year: 1881}
+  group: Greek mathematics that reached us through Arabic
+
+- id: euclid-on-divisions
+  tier: B
+  title:
+    orig: كتاب أقليدس في القسمة
+    roman: Kitab Uqlidis fi al-qisma
+    en: On divisions of figures
+  date: c. 300 BCE
+  years: [-300, -300]
+  author: Euclid (fl. c. 300 BCE); ed. R. C. Archibald (d. 1955)
+  people:
+    - {who: euclid, role: author}
+    - {who: r-c-archibald, role: editor}
+  lang: [ara, eng]
+  why: How to cut a figure into parts of a given ratio; lost in Greek, kept in Arabic by al-Sijzi, and restored here with the help of Fibonacci.
+  size: 108p
+  pages: 108
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/euclidsbookondiv00archuoft
+    - name: text
+      url: https://archive.org/details/euclidsbookondiv38640gut
+      kind: text
+  edition: {year: 1915, note: archive.org record of the scan}
+  group: Greek mathematics that reached us through Arabic
+
+- id: nayrizi-euclid-commentary
+  tier: B
+  title:
+    orig: شرح أصول أقليدس
+    roman: Sharh usul Uqlidis
+    en: Commentary on the Elements
+  date: c. 900
+  years: [900, 900]
+  author: al-Fadl al-Nayrizi (d. c. 922); eds R. O. Besthorn (d. 1921) and J. L. Heiberg (d. 1928)
+  people:
+    - {who: al-fadl-al-nayrizi, role: author}
+    - {who: r-o-besthorn, role: editor}
+    - {who: j-l-heiberg, role: editor}
+  lang: [ara, lat]
+  why: It carries the version of al-Hajjaj and lost notes by Heron and Simplicius, with a proof of the parallel postulate by Aghanis.
+  size: ~500p
+  pages: 500
+  claim: P
+  sources:
+    - name: menadoc
+      url: http://menadoc.bibliothek.uni-halle.de/ssg/content/titleinfo/1156978
+    - name: text
+      url: https://mispar.ethz.ch/wiki/Commentary_of_al-Nayr%C4%ABz%C4%AB_on_Euclid%E2%80%99s_Elements
+      kind: text
+  group: Greek mathematics that reached us through Arabic
+
+- id: pappus-commentary-elements-10
+  tier: B
+  title:
+    orig: تفسير المقالة العاشرة من كتاب أقليدس
+    roman: Tafsir al-maqala al-'ashira min kitab Uqlidis
+    en: Commentary on book X of the Elements
+  date: c. 320
+  years: [320, 320]
+  author: Pappus of Alexandria (fl. 320), tr. Abu 'Uthman al-Dimashqi (d. after 914); eds G. Junge and W. Thomson (1930)
+  people:
+    - {who: pappus-of-alexandria, role: author}
+    - {who: abu-uthman-al-dimashqi, role: translator}
+    - {who: g-junge, role: editor}
+    - {who: w-thomson, role: editor}
+  lang: [ara, eng]
+  why: It tells what Theaetetus did with irrational lines; the Greek is lost.
+  size: ~294p
+  pages: 294
+  claim: '?'
+  sources:
+    - name: HathiTrust
+      url: https://catalog.hathitrust.org/Record/000472552
+    - name: text
+      url: https://www.graeco-arabic-studies.org/view/papp.ineuclelem10-transl-ar1
+      kind: text
+  edition: {year: 1930, note: year in the field author}
+  group: Greek mathematics that reached us through Arabic
+
+- id: menelaus-spherics
+  tier: A
+  title:
+    orig: كتاب الأشكال الكرية
+    roman: Kitab al-ashkal al-kuriyya
+    en: Spherics
+  date: c. 100
+  years: [100, 100]
+  author: Menelaus of Alexandria (fl. c. 100), revised by Abu Nasr ibn 'Iraq (d. c. 1036); ed. M. Krause (d. 1944)
+  people:
+    - {who: menelaus-of-alexandria, role: author}
+    - {who: abu-nasr-ibn-iraq, role: related}
+    - {who: m-krause, role: editor}
+  lang: [ara, deu]
+  why: The first geometry of triangles on a sphere, and the base of all later spherical trigonometry.
+  size: ~384p
+  pages: 384
+  claim: L
+  sources:
+    - name: jphogendijk.nl
+      url: https://www.jphogendijk.nl/biruni/Krause-Menelaus.pdf
+    - name: OPenn, MS Or 45
+      url: https://openn.library.upenn.edu/Data/0032/html/ms_or_045.html
+    - name: Latin, Halley 1758
+      url: https://archive.org/details/menelaisphaeric00costgoog
+  edition: {year: 1758}
+  group: Greek mathematics that reached us through Arabic
+
+- id: heron-mechanics
+  tier: A
+  title:
+    orig: كتاب في رفع الأشياء الثقيلة
+    roman: Kitab fi raf' al-ashya' al-thaqila
+    en: On lifting heavy things, the Mechanics
+  date: c. 60
+  years: [60, 60]
+  author: Heron of Alexandria (fl. c. 60), tr. Qusta ibn Luqa (d. c. 912); ed. B. Carra de Vaux (d. 1953)
+  people:
+    - {who: hero-of-alexandria, role: author}
+    - {who: qusta-ibn-luqa, role: translator}
+    - {who: b-carra-de-vaux, role: editor}
+  lang: [ara, fra]
+  why: The five simple machines, the parallelogram of motions and centres of weight, with quotes from a lost work of Archimedes.
+  size: 332p
+  pages: 332
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/lesmcaniquesoul00vauxgoog
+    - name: Arabic and German, 1900
+      url: https://archive.org/details/heronisalexandri21hero
+  edition: {year: 1900}
+  group: Greek mathematics that reached us through Arabic
+
+- id: ptolemy-planisphaerium
+  tier: B
+  title:
+    orig: تسطيح بسيط الكرة
+    en: The planisphere
+  date: c. 150
+  years: [150, 150]
+  author: Claudius Ptolemy (c. 100 to c. 170), Latin of Hermann of Carinthia (12th century); ed. F. Commandino (d. 1575)
+  people:
+    - {who: claudius-ptolemy, role: author}
+    - {who: latin-of-hermann-of-carinthia, role: author}
+    - {who: federico-commandino, role: editor}
+  lang: [lat, ara]
+  why: Latin *Planisphaerium* (Tastih basit al-kura; Flattening the sphere). The theory behind the astrolabe, the map of a sphere from one pole; lost in Greek.
+  size: 149p
+  pages: 149
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_DqcWniL6nesC
+  edition: {year: 1558, note: archive.org record of the scan}
+  group: Greek mathematics that reached us through Arabic
+
+- id: diocles-burning-mirrors
+  tier: B
+  title:
+    orig: كتاب ديوقليس في المرايا المحرقة
+    roman: Kitab Diyuqlis fi al-maraya al-muhriqa
+    en: On burning mirrors
+  date: c. 190 BCE
+  years: [-190, -190]
+  author: Diocles (fl. c. 190 BCE); ed. G. J. Toomer (1976)
+  people:
+    - {who: diocles, role: author}
+    - {who: g-j-toomer, role: editor}
+  lang: [ara]
+  why: The first proof that a parabola sends parallel rays to one point.
+  size: ~70p
+  pages: 70
+  claim: C
+  edition: {year: 1976, note: year in the field author}
+  group: Greek mathematics that reached us through Arabic
+
+- id: shirazi-persian-euclid
+  tier: B
+  title:
+    orig: ترجمهٔ تحریر اقلیدس
+    roman: Tarjuma-i Tahrir-i Uqlidus
+    en: Translation of the edition of Euclid
+  date: c. 1306
+  years: [1306, 1306]
+  author: Qutb al-Din al-Shirazi (1236 to 1311)
+  people:
+    - {who: qutb-al-din-al-shirazi, role: author}
+  lang: [fas]
+  why: Euclid in Persian for readers without Arabic, in a copy of 1378; a Persian Euclid is also part of his encyclopaedia Durrat al-taj.
+  size: 166p
+  pages: 166
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ldpd_14642715_000
+    - name: OPenn, MS Or 282
+      url: https://openn.library.upenn.edu/Data/0032/html/ms_or_282.html
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: ulugh-beg-zij
+  tier: A
+  title:
+    orig: زیج سلطانی
+    roman: Zij-i Sultani
+    en: The sultan's tables
+  date: c. 1440
+  years: [1440, 1440]
+  author: Ulugh Beg (1394 to 1449); ed. L. A. Sédillot (d. 1875)
+  people:
+    - {who: ulugh-beg, role: author}
+    - {who: l-a-sedillot, role: editor}
+  lang: [fas]
+  why: The tables of the Samarqand observatory, with sines to five sexagesimal places and a new star catalogue, and the peak of this whole tradition.
+  size: 349p
+  pages: 349
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_3J5SAAAAcAAJ
+    - name: OPenn, MS Or 1
+      url: https://openn.library.upenn.edu/Data/0032/html/ms_or_001.html
+  edition: {year: 1853, note: archive.org record of the scan}
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: qushji-persian-arithmetic
+  tier: B
+  title:
+    orig: رساله در حساب
+    roman: Risala dar hisab
+    en: Treatise on arithmetic
+  date: c. 1450
+  years: [1450, 1450]
+  author: '''Ali Qushji (c. 1403 to 1474)'
+  people:
+    - {who: ali-qushji, role: author}
+  lang: [fas]
+  why: A schoolbook by a pupil of Ulugh Beg that was taught in Ottoman, Persian and Indian schools; the copy is of 1619.
+  size: ~100p
+  pages: 100
+  claim: P
+  sources:
+    - name: OPenn, MS Or 460
+      url: https://openn.library.upenn.edu/Data/0032/html/ms_or_460.html
+  edition: {manuscript: 'OPenn, MS Or 460'}
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: qushji-muhammadiyya
+  tier: B
+  title:
+    orig: الرسالة المحمدية في الحساب
+    roman: al-Risala al-Muhammadiyya fi al-hisab
+    en: Treatise on arithmetic for Mehmed
+  date: c. 1472
+  years: [1472, 1472]
+  author: '''Ali Qushji (c. 1403 to 1474)'
+  people:
+    - {who: ali-qushji, role: author}
+  lang: [ara]
+  why: He gave it to Mehmed the Conqueror when he moved from Samarqand to Istanbul, and it uses the words for positive and negative numbers.
+  size: ~150p
+  pages: 150
+  claim: P
+  sources:
+    - name: OPenn, MS Or 290
+      url: https://openn.library.upenn.edu/Data/0032/html/ms_or_290.html
+  edition: {manuscript: 'OPenn, MS Or 290'}
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: matrakci-umdetul-hisab
+  tier: B
+  title:
+    orig: عمدة الحساب
+    roman: Umdetü'l-hisab
+    en: The support of arithmetic
+  date: c. 1533
+  years: [1533, 1533]
+  author: Matrakçı Nasuh (d. 1564)
+  people:
+    - {who: matrakci-nasuh, role: author}
+  lang: [ota]
+  why: Turkish arithmetic for the clerks of the treasury, by a man who was also a painter and a master of weapons.
+  size: ~300p
+  pages: 300
+  claim: P
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: ibn-hamza-tuhfat-al-adad
+  tier: B
+  title:
+    orig: تحفة الأعداد لذوي الرشد والسداد
+    roman: Tuhfet ül-a'dad
+    en: The gift of numbers
+  date: '1591'
+  years: [1591, 1591]
+  author: Ibn Hamza al-Maghribi (fl. 1591)
+  people:
+    - {who: ibn-hamza-al-maghribi, role: author}
+  lang: [ota]
+  why: A large Turkish arithmetic by a teacher from Algiers who wrote it in Mecca for pilgrims and traders.
+  size: 512p
+  pages: 512
+  claim: P
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: faizi-lilavati
+  tier: B
+  title:
+    orig: ترجمه لیلاوتی
+    roman: Tarjuma-i Lilavati
+    en: Translation of the Lilavati
+  date: '1587'
+  years: [1587, 1587]
+  author: Bhaskara II (1114 to c. 1185), tr. Abu al-Fayz Faizi (1547 to 1595)
+  people:
+    - {who: bhaskara-ii, role: author}
+    - {who: abu-al-fayz-faizi, role: translator}
+  lang: [fas]
+  why: Indian arithmetic put into Persian for Akbar, and read in India until the nineteenth century; the scan is a copy of 1675.
+  size: 166p
+  pages: 166
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ldpd_13892523_000
+    - name: copy of 1711
+      url: https://archive.org/details/ldpd_13604137_000
+  edition: {year: 1711}
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: tamani-usul-i-hendese
+  tier: B
+  title:
+    orig: اصول هندسه
+    roman: Usul-i hendese
+    en: Elements of geometry
+  date: '1797'
+  years: [1797, 1797]
+  author: Hüseyin Rıfkı Tamani (d. 1817), from John Bonnycastle (d. 1821)
+  people:
+    - {who: huseyin-rifki-tamani, role: author}
+    - {who: john-bonnycastle, role: related}
+  lang: [ota]
+  why: An English Euclid turned into Turkish for the new engineering school, and one of its first printed textbooks.
+  size: 167p
+  pages: 167
+  claim: P
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: ishak-efendi-mecmua
+  tier: A
+  title:
+    orig: مجموعۀ علوم ریاضیه
+    roman: Mecmua-i ulum-i riyaziye
+    en: Collection of the mathematical sciences
+  date: 1831 to 1834
+  years: [1831, 1834]
+  author: İshak Efendi (c. 1774 to 1836)
+  people:
+    - {who: ishak-efendi, role: author}
+  lang: [ota]
+  why: Four volumes that brought calculus, mechanics and chemistry into Turkish and fixed many modern terms; HathiTrust has the Bulaq print.
+  size: ~2000p
+  pages: 2000
+  claim: P
+  sources:
+    - name: HathiTrust
+      url: https://catalog.hathitrust.org/Record/008960943
+    - name: Wikilala
+      url: https://wikilala.com/kitaplar/mecmua-i-ulum-i-riyaziye-186028
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: tevfik-linear-algebra
+  tier: B
+  title:
+    orig: Linear Algebra
+    en: Linear algebra
+  date: '1882'
+  years: [1882, 1882]
+  author: Hüseyin Tevfik Pasha (1832 to 1901)
+  people:
+    - {who: huseyin-tevfik-pasha, role: author}
+  lang: [eng]
+  why: An Ottoman general wrote it in English in Istanbul and built his own system of products for lines in space.
+  size: ~190p
+  pages: 190
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/linearalgebra00tevfgoog
+    - name: 2nd ed. 1892
+      url: https://archive.org/details/linearalgebra00pach
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: isawi-zahran-kashf-rumuz
+  tier: B
+  title:
+    orig: كشف رموز السر المصون في تطبيق الهندسة على الفنون
+    roman: Kashf rumuz al-sirr al-masun fi tatbiq al-handasa 'ala al-funun
+    en: Geometry applied to the arts
+  date: '1844'
+  years: [1844, 1844]
+  author: '''Isawi Zahran (19th century), translator'
+  people:
+    - {who: isawi-zahran, role: author}
+  lang: [ara]
+  why: A Bulaq textbook for the technical schools of Muhammad 'Ali.
+  size: 346p
+  pages: 346
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AAlexandrina-046851
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: rajab-ali-badi-al-hisab
+  tier: C
+  title:
+    orig: بدیع الحساب
+    roman: Badi' al-hisab
+    en: The new arithmetic
+  date: '1851'
+  years: [1851, 1851]
+  author: Rajab 'Ali Beg (19th century)
+  people:
+    - {who: rajab-ali-beg, role: author}
+  lang: [fas]
+  why: A schoolbook printed in Lahore two years after the British took the Punjab.
+  size: 164p
+  pages: 164
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ldpd_13604121_000
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: ali-mubarak-taqrib-al-handasa
+  tier: C
+  title:
+    orig: تقريب الهندسة
+    roman: Taqrib al-handasa
+    en: Geometry made easy
+  date: '1863'
+  years: [1863, 1863]
+  author: '''Ali Mubarak (1823 to 1893)'
+  people:
+    - {who: ali-mubarak, role: author}
+  lang: [ara]
+  why: The man who built the Egyptian state schools wrote this for soldiers and children; the scan is the print of 1873.
+  size: 131p
+  pages: 131
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/KitabTaqreebAlHandasa
+    - name: '1863'
+      url: https://archive.org/details/AAlexandrina-137817
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: bustani-kashf-al-hijab
+  tier: C
+  title:
+    orig: كشف الحجاب في علم الحساب
+    roman: Kashf al-hijab fi 'ilm al-hisab
+    en: Lifting the veil from arithmetic
+  date: '1848'
+  years: [1848, 1848]
+  author: Butrus al-Bustani (1819 to 1883)
+  people:
+    - {who: butrus-al-bustani, role: author}
+  lang: [ara]
+  why: The arithmetic of the Arab revival, reprinted for forty years in Beirut; the scan is of 1887.
+  size: 432p
+  pages: 432
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/KashfAlHigabFeyElmAlHesab
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: salih-zeki-asar-i-bakiye
+  tier: B
+  title:
+    orig: آثار باقیه
+    roman: Asar-i bakiye
+    en: The works that remain
+  date: '1913'
+  years: [1913, 1913]
+  author: Salih Zeki (1864 to 1921)
+  people:
+    - {who: salih-zeki, role: author}
+  lang: [ota]
+  why: The first modern history of mathematics in Islam by a mathematician from within it, and a source for texts that few had read.
+  size: 524p
+  pages: 524
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sribiyel00lizeuoft
+  group: Persian, Ottoman Turkish and the new schools of the nineteenth century
+
+- id: mishnat-ha-middot
+  tier: A
+  title:
+    orig: משנת המדות
+    roman: Mishnat ha-Middot
+    en: Treatise of measures
+  date: c. 150 or c. 850
+  years: [150, 850]
+  author: Unknown author; ed. H. Schapira (d. 1898)
+  people:
+    - {who: h-schapira, role: editor}
+  lang: [heb]
+  why: The oldest geometry in Hebrew, and close in wording to the geometry of al-Khwarizmi, so its date decides who copied whom.
+  size: 56p
+  pages: 56
+  claim: P
+  sources:
+    - name: text
+      url: https://mispar.ethz.ch/wiki/%D7%9E%D7%A9%D7%A0%D7%AA_%D7%94%D7%9E%D7%93%D7%95%D7%AA
+      kind: text
+  group: Hebrew mathematics
+
+- id: sefer-yetzirah
+  tier: B
+  title:
+    orig: ספר יצירה
+    roman: Sefer yetzirah
+    en: Book of creation
+  date: between 200 and 800
+  years: [200, 800]
+  author: Unknown author; ed. P. Mordell (d. 1934)
+  people:
+    - {who: p-mordell, role: editor}
+  lang: [heb]
+  why: It counts the ways to arrange two to seven letters, up to 5040, and is the first Hebrew text with factorials.
+  size: 80p
+  pages: 80
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/originoflettersn00mord
+    - name: text
+      url: https://www.sefaria.org/Sefer_Yetzirah
+      kind: text
+  edition: {year: 1914, note: archive.org record of the scan}
+  group: Hebrew mathematics
+
+- id: bar-hiyya-hibbur-ha-meshihah
+  tier: A
+  title:
+    orig: חיבור המשיחה והתשבורת
+    roman: Hibbur ha-meshihah ve-ha-tishboret
+    en: Treatise on measurement and calculation
+  date: c. 1116
+  years: [1116, 1116]
+  author: Abraham bar Hiyya (c. 1070 to c. 1136); ed. M. Guttmann (d. 1942)
+  people:
+    - {who: abraham-bar-hiyya, role: author}
+    - {who: m-guttmann, role: editor}
+  lang: [heb]
+  why: Written to stop unfair division of land, it gave western Europe its first full solution of the quadratic equation.
+  size: ~130p
+  pages: 130
+  claim: P
+  group: Hebrew mathematics
+
+- id: bar-hiyya-liber-embadorum
+  tier: B
+  title:
+    orig: Liber embadorum
+    en: Book of areas
+  date: '1145'
+  years: [1145, 1145]
+  author: Abraham bar Hiyya (c. 1070 to c. 1136), tr. Plato of Tivoli (12th century); ed. M. Curtze (d. 1903)
+  people:
+    - {who: abraham-bar-hiyya, role: author}
+    - {who: plato-of-tivoli, role: translator}
+    - {who: maximilian-curtze, role: editor}
+  lang: [lat, deu]
+  why: The Latin form of the same book, which Fibonacci used in his practical geometry; it is in the first half of the volume.
+  size: ~183p
+  pages: 183
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/rcin.org.pl.WA35_13865_5086_Urkunden_1_68899
+  edition: {year: 1902, note: archive.org record of the scan}
+  group: Hebrew mathematics
+
+- id: bar-hiyya-yesodei-ha-tevunah
+  tier: B
+  title:
+    orig: יסודי התבונה ומגדל האמונה
+    roman: Yesodei ha-tevunah u-migdal ha-emunah
+    en: Foundations of understanding and tower of faith
+  date: c. 1120
+  years: [1120, 1120]
+  author: Abraham bar Hiyya (c. 1070 to c. 1136)
+  people:
+    - {who: abraham-bar-hiyya, role: author}
+  lang: [heb]
+  why: The part that remains of the first encyclopaedia in Hebrew, with number, geometry and optics.
+  size: 86p
+  pages: 86
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ldpd_18607246_000
+    - name: text
+      url: https://mispar.ethz.ch/wiki/%D7%A1%D7%A4%D7%A8_%D7%99%D7%A1%D7%95%D7%93%D7%99_%D7%94%D7%AA%D7%91%D7%95%D7%A0%D7%94_%D7%95%D7%9E%D7%92%D7%93%D7%9C_%D7%94%D7%90%D7%9E%D7%95%D7%A0%D7%94
+      kind: text
+  edition: {manuscript: copy on archive.org}
+  group: Hebrew mathematics
+
+- id: ibn-ezra-sefer-ha-mispar
+  tier: A
+  title:
+    orig: ספר המספר
+    roman: Sefer ha-mispar
+    en: Book of number
+  date: c. 1146
+  years: [1146, 1146]
+  author: Abraham ibn Ezra (1089 to c. 1167); ed. M. Silberberg (20th century)
+  people:
+    - {who: abraham-ibn-ezra, role: author}
+    - {who: m-silberberg, role: editor}
+  lang: [heb, deu]
+  why: It brings place value into Hebrew with the first nine letters and a small circle for zero.
+  size: 229p
+  pages: 229
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/seferhamispar00ezragoog
+    - name: text
+      url: https://mispar.ethz.ch/wiki/%D7%A1%D7%A4%D7%A8_%D7%94%D7%9E%D7%A1%D7%A4%D7%A8_/_%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%90%D7%91%D7%9F_%D7%A2%D7%96%D7%A8%D7%90
+      kind: text
+  edition: {year: 1895, note: archive.org record of the scan}
+  group: Hebrew mathematics
+
+- id: maimonides-kiddush-ha-hodesh
+  tier: A
+  title:
+    orig: הלכות קידוש החודש
+    roman: Hilkhot kiddush ha-hodesh
+    en: Laws of the sanctification of the new month
+  date: '1178'
+  years: [1178, 1178]
+  author: Moses Maimonides (1138 to 1204)
+  people:
+    - {who: moses-maimonides, role: author}
+  lang: [heb]
+  why: A law code that computes when the thin moon can first be seen, with rules anyone can follow.
+  size: ~60p
+  pages: 60
+  claim: '?'
+  sources:
+    - name: Sefaria text
+      url: https://www.sefaria.org/Mishneh_Torah%2C_Sanctification_of_the_New_Month
+  group: Hebrew mathematics
+
+- id: moses-ibn-tibbon-euclid
+  tier: B
+  title:
+    orig: ספר היסודות לאקלידס
+    roman: Sefer ha-yesodot le-Uqlidis
+    en: The Elements of Euclid
+  date: '1270'
+  years: [1270, 1270]
+  author: Euclid (fl. c. 300 BCE), tr. Moses ibn Tibbon (fl. 1240 to 1283)
+  people:
+    - {who: euclid, role: author}
+    - {who: moses-ibn-tibbon, role: translator}
+  lang: [heb]
+  why: The Euclid of Hebrew readers for five hundred years, made from the Arabic.
+  size: ~400p
+  pages: 400
+  claim: '?'
+  sources:
+    - name: Hebrew text
+      url: https://mispar.ethz.ch/wiki/%D7%A1%D7%A4%D7%A8_%D7%94%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%9C%D7%90%D7%A7%D7%9C%D7%99%D7%93%D7%A1
+  group: Hebrew mathematics
+
+- id: isaac-israeli-yesod-olam
+  tier: B
+  title:
+    orig: יסוד עולם
+    roman: Yesod 'olam
+    en: Foundation of the world
+  date: '1310'
+  years: [1310, 1310]
+  author: Isaac Israeli of Toledo (fl. 1310)
+  people:
+    - {who: isaac-israeli-of-toledo, role: author}
+  lang: [heb]
+  why: A full course from geometry to the calendar for Jews who knew no Arabic; the scan is the print of 1777.
+  size: 214p
+  pages: 214
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/seferyesodolamib01isra
+    - name: HathiTrust, 1846 to 1848
+      url: https://catalog.hathitrust.org/Record/011632462
+  edition: {year: 1777, note: archive.org record of the scan}
+  group: Hebrew mathematics
+
+- id: gersonides-maaseh-hoshev
+  tier: A
+  title:
+    orig: מעשה חושב
+    roman: Ma'aseh hoshev
+    en: The work of a calculator
+  date: '1321'
+  years: [1321, 1321]
+  author: Levi ben Gershom, called Gersonides (1288 to 1344); ed. G. Lange (d. 1923)
+  people:
+    - {who: levi-ben-gershom-called-gersonides, role: author}
+    - {who: g-lange, role: editor}
+  lang: [heb, deu]
+  why: It proves the rules for permutations and combinations by a step from each number to the next, one of the first clear uses of induction.
+  size: 266p
+  pages: 266
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sefermaasehoshev00levi
+    - name: text
+      url: https://mispar.ethz.ch/wiki/%D7%A1%D7%A4%D7%A8_%D7%9E%D7%A2%D7%A9%D7%94_%D7%97%D7%95%D7%A9%D7%91
+      kind: text
+  edition: {year: 1909, note: archive.org record of the scan}
+  group: Hebrew mathematics
+
+- id: gersonides-de-sinibus
+  tier: B
+  title:
+    orig: De sinibus, chordis et arcubus
+    en: On sines, chords and arcs
+  date: '1342'
+  years: [1342, 1342]
+  author: Levi ben Gershom, called Gersonides (1288 to 1344); ed. M. Curtze (d. 1903)
+  people:
+    - {who: levi-ben-gershom-called-gersonides, role: author}
+    - {who: maximilian-curtze, role: editor}
+  lang: [lat]
+  why: It states the law of sines for plane triangles and builds its own sine table; it comes from his Hebrew astronomy.
+  size: ~110p
+  pages: 110
+  claim: P
+  group: Hebrew mathematics
+
+- id: gersonides-harmonic-numbers
+  tier: B
+  title:
+    orig: De numeris harmonicis
+    en: On harmonic numbers
+  date: '1343'
+  years: [1343, 1343]
+  author: Levi ben Gershom, called Gersonides (1288 to 1344); ed. J. Carlebach (d. 1942)
+  people:
+    - {who: levi-ben-gershom-called-gersonides, role: author}
+    - {who: j-carlebach, role: editor}
+  lang: [lat]
+  why: Asked by the musician Philippe de Vitry, he proves that numbers made only from twos and threes differ by one in just four cases.
+  size: ~20p
+  pages: 20
+  claim: P
+  group: Hebrew mathematics
+
+- id: bonfils-decimal-powers
+  tier: A
+  title:
+    orig: דרך חילוק
+    roman: Derekh hilluq
+    en: The way of division
+  date: c. 1350
+  years: [1350, 1350]
+  author: Immanuel Bonfils of Tarascon (fl. 1340 to 1377)
+  people:
+    - {who: immanuel-bonfils-of-tarascon, role: author}
+  lang: [heb]
+  why: Two pages that set out decimal fractions and the rule for exponents, some 230 years before Stevin.
+  size: ~4p
+  pages: 4
+  claim: '?'
+  sources:
+    - name: Hebrew text
+      url: https://mispar.ethz.ch/wiki/Excerpts_Attributed_to_Immanuel_Bonfils
+  group: Hebrew mathematics
+
+- id: ibn-al-ahdab-iggeret-ha-mispar
+  tier: B
+  title:
+    orig: אגרת המספר
+    roman: Iggeret ha-mispar
+    en: The epistle of the number
+  date: c. 1400
+  years: [1400, 1400]
+  author: Isaac ibn al-Ahdab (c. 1350 to c. 1430)
+  people:
+    - {who: isaac-ibn-al-ahdab, role: author}
+  lang: [heb]
+  why: Written in Syracuse from the Summary of Ibn al-Banna', it is the first long Hebrew text on algebra with its rules.
+  size: ~250p
+  pages: 250
+  claim: '?'
+  sources:
+    - name: Hebrew text
+      url: https://mispar.ethz.ch/wiki/%D7%90%D7%92%D7%A8%D7%AA_%D7%94%D7%9E%D7%A1%D7%A4%D7%A8
+  group: Hebrew mathematics
+
+- id: motot-algebra
+  tier: C
+  title:
+    orig: ספר האלזיברא
+    roman: Sefer ha-alzibra
+    en: Book of algebra
+  date: c. 1460
+  years: [1460, 1460]
+  author: Simon Motot (15th century)
+  people:
+    - {who: simon-motot, role: author}
+  lang: [heb]
+  why: It brings the equations of the Italian abbacus schools, up to the fourth degree, into Hebrew.
+  size: ~30p
+  pages: 30
+  claim: '?'
+  sources:
+    - name: Hebrew text
+      url: https://mispar.ethz.ch/wiki/%D7%A1%D7%A4%D7%A8_%D7%94%D7%90%D7%9C%D7%96%D7%99%D7%91%D7%A8%D7%90
+  printed: false
+  group: Hebrew mathematics
+
+- id: finzi-dardi-algebra
+  tier: B
+  title:
+    orig: ספר ג'יבלי אלמוקבאלא
+    roman: Sefer jibli almuqabala
+    en: Book of algebra
+  date: '1473'
+  years: [1473, 1473]
+  author: Dardi of Pisa (14th century), tr. Mordecai Finzi (d. 1475)
+  people:
+    - {who: dardi-of-pisa, role: author}
+    - {who: mordecai-finzi, role: translator}
+  lang: [heb]
+  why: Finzi of Mantua put the largest Italian algebra of its age, with 198 types of equation, into Hebrew.
+  size: ~400p
+  pages: 400
+  claim: '?'
+  sources:
+    - name: Hebrew text
+      url: https://mispar.ethz.ch/wiki/%D7%A1%D7%A4%D7%A8_%D7%92%27%D7%99%D7%91%D7%9C%D7%99_%D7%90%D7%9C%D7%9E%D7%95%D7%A7%D7%91%D7%90%D7%9C%D7%90
+  printed: false
+  group: Hebrew mathematics
+
+- id: mizrahi-sefer-ha-mispar
+  tier: B
+  title:
+    orig: ספר המספר
+    roman: Sefer ha-mispar
+    en: Book of number
+  date: '1533'
+  years: [1533, 1533]
+  author: Elijah Mizrahi (c. 1450 to 1526)
+  people:
+    - {who: elijah-mizrahi, role: author}
+  lang: [heb]
+  why: The largest arithmetic of its time in Hebrew and one of the first mathematical books printed in Istanbul.
+  size: ~230p
+  pages: 230
+  claim: P
+  sources:
+    - name: text
+      url: https://mispar.ethz.ch/wiki/%D7%A1%D7%A4%D7%A8_%D7%94%D7%9E%D7%A1%D7%A4%D7%A8_/_%D7%90%D7%9C%D7%99%D7%94%D7%95_%D7%9E%D7%96%D7%A8%D7%97%D7%99
+      kind: text
+  group: Hebrew mathematics
+
+- id: zacut-almanach-perpetuum
+  tier: B
+  title:
+    orig: החיבור הגדול
+    en: The great composition
+  date: '1496'
+  years: [1496, 1496]
+  author: Abraham Zacut (1452 to c. 1515)
+  people:
+    - {who: abraham-zacut, role: author}
+  lang: [lat, heb]
+  why: Latin *Almanach perpetuum* (Ha-hibbur ha-gadol; Perpetual almanac). Tables made in Hebrew in Salamanca and printed in Leiria; Portuguese pilots found latitude with its sun tables.
+  size: 348p
+  pages: 348
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/zacuto-almanach-perpetuum-ed-1496
+    - name: study with Hebrew, 1918
+      url: https://archive.org/details/deralmanachperpe00cohn
+  edition: {year: 1918}
+  group: Hebrew mathematics
+
+- id: delmedigo-elim
+  tier: B
+  title:
+    orig: ספר אלים
+    roman: Sefer Elim
+    en: The book Elim
+  date: '1629'
+  years: [1629, 1629]
+  author: Joseph Solomon Delmedigo (1591 to 1655)
+  people:
+    - {who: joseph-solomon-delmedigo, role: author}
+  lang: [heb]
+  why: A pupil of Galileo tells Jewish readers about logarithms, trigonometry and the new sky; the scan is the print of 1864.
+  size: 484p
+  pages: 484
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/seferelim00delmuoft
+  group: Hebrew mathematics
+
+- id: worms-mafteah-ha-algebra
+  tier: C
+  title:
+    orig: מפתח האלגברה החדשה
+    roman: Mafteah ha-algebra ha-hadashah
+    en: Key to the new algebra
+  date: '1722'
+  years: [1722, 1722]
+  author: Asher Anshel Worms (1695 to 1759)
+  people:
+    - {who: asher-anshel-worms, role: author}
+  lang: [heb]
+  why: The first printed Hebrew book on algebra with letters in the manner of Descartes.
+  size: ~100p
+  pages: 100
+  claim: P
+  group: Hebrew mathematics
+
+- id: chisholm-young-kleyner-geometer
+  tier: C
+  title:
+    orig: דער קליינער געאָמעטער
+    roman: Der kleyner geometer
+    en: The little geometer
+  date: '1921'
+  years: [1921, 1921]
+  author: Grace Chisholm Young (1868 to 1944) and W. H. Young (1863 to 1942), Yiddish by Eliyahu Olsvanger (d. 1952)
+  people:
+    - {who: grace-chisholm-young, role: author}
+    - {who: william-henry-young, role: author}
+    - {who: eliyahu-olsvanger, role: translator}
+  lang: [yid]
+  why: A geometry for children by folding paper, by one of the first women with a German doctorate, for Yiddish schools.
+  size: 204p
+  pages: 204
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/nybc201975
+  group: Hebrew mathematics
+
+- id: sebokht-astrolabe
+  tier: B
+  title:
+    orig: ܥܠ ܐܣܛܪܠܒܘܢ
+    roman: '''Al astrolabon'
+    en: On the plane astrolabe
+  date: c. 660
+  years: [660, 660]
+  author: Severus Sebokht (d. 667); ed. F. Nau (d. 1931)
+  people:
+    - {who: severus-sebokht, role: author}
+    - {who: f-nau, role: editor}
+  lang: [syc, fra]
+  why: One of the two oldest full accounts of the instrument, from the monastery of Qenneshre on the Euphrates.
+  size: ~110p
+  pages: 110
+  claim: P
+  group: Syriac, Armenian, Georgian and Coptic
+
+- id: sebokht-letter-indian-numerals
+  tier: A
+  title:
+    orig: Letter without a title
+    en: On the Indians and their nine signs
+  date: '662'
+  years: [662, 662]
+  author: Severus Sebokht (d. 667); ed. F. Nau (d. 1931)
+  people:
+    - {who: severus-sebokht, role: author}
+    - {who: f-nau, role: editor}
+  lang: [syc, fra]
+  why: The oldest known mention of the Indian figures outside India.
+  size: ~5p
+  pages: 5
+  claim: P
+  group: Syriac, Armenian, Georgian and Coptic
+
+- id: barhebraeus-ascent-of-the-mind
+  tier: B
+  title:
+    orig: ܣܘܠܩܐ ܗܘܢܢܝܐ
+    roman: Sullaqa hawnanaya
+    en: The ascent of the mind
+  date: '1279'
+  years: [1279, 1279]
+  author: Barhebraeus (1226 to 1286); ed. F. Nau (d. 1931)
+  people:
+    - {who: barhebraeus, role: author}
+    - {who: f-nau, role: editor}
+  lang: [syc, fra]
+  why: Mathematical astronomy in Syriac from a bishop who taught Euclid and Ptolemy at Maragha.
+  size: ~330p
+  pages: 330
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bibliothquedelc16unkngoog
+  edition: {year: 1899, note: archive.org record of the scan}
+  group: Syriac, Armenian, Georgian and Coptic
+
+- id: shirakatsi-problems
+  tier: A
+  title:
+    orig: Հարցումն եւ լուծմունք
+    roman: Hartsumn ev lutsmunk'
+    en: Questions and solutions
+  date: c. 660
+  years: [660, 660]
+  author: Anania Shirakatsi (c. 610 to c. 685); ed. and tr. I. A. Orbeli (d. 1961)
+  people:
+    - {who: anania-shirakatsi, role: author}
+    - {who: i-a-orbeli, role: editor and translator}
+  lang: [xcl, rus]
+  why: Twenty four problems from Armenian life, war and hunting, most of them with unit fractions.
+  size: 80p
+  pages: 80
+  claim: U
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/shirakatsi-1918
+    - name: later ed. 1979
+      url: https://archive.org/details/AnaniaShirakatsi1979
+  edition: {year: 1979}
+  group: Syriac, Armenian, Georgian and Coptic
+
+- id: shirakatsi-astronomical-works
+  tier: C
+  title:
+    orig: Անանիա Շիրակացի
+    roman: Anania Shirakats'i
+    en: Works on the sky and the calendar
+  date: c. 667
+  years: [667, 667]
+  author: Anania Shirakatsi (c. 610 to c. 685); ed. Galust Ter-Mkrtchean (d. 1918)
+  people:
+    - {who: anania-shirakatsi, role: author}
+    - {who: galust-ter-mkrtchean, role: editor}
+  lang: [xcl]
+  why: Texts on calendar cycles and the heavens, in the print of 1896.
+  size: ~49p
+  pages: 49
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/TerMkrtcheanAnaniaShirakatsi
+  group: Syriac, Armenian, Georgian and Coptic
+
+- id: marseille-armenian-arithmetic
+  tier: B
+  title:
+    orig: Արհեստ համարողութեան
+    roman: Arhest hamaroghut'ean
+    en: The art of reckoning
+  date: '1675'
+  years: [1675, 1675]
+  author: Unknown author
+  lang: [xcl, hye]
+  why: The first arithmetic printed in Armenian, made in Marseille for merchants who traded from Isfahan to Amsterdam.
+  size: ~150p
+  pages: 150
+  claim: P
+  group: Syriac, Armenian, Georgian and Coptic
+
+- id: palagashean-arithmetic
+  tier: C
+  title:
+    orig: Նոր դասագիրք թուագիտութեան
+    roman: Nor dasagirk' t'uagitut'ean
+    en: New textbook on arithmetic
+  date: '1889'
+  years: [1889, 1889]
+  author: Hovhan Palagashean (19th century)
+  people:
+    - {who: hovhan-palagashean, role: author}
+  lang: [hye]
+  why: A Western Armenian schoolbook, printed in Constantinople and one of a set of four with a geometry.
+  size: 513p
+  pages: 513
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/palagasheanmath
+    - name: geometry
+      url: https://archive.org/details/palagasheanerkrachap
+  group: Syriac, Armenian, Georgian and Coptic
+
+- id: vakhtang-ulugh-beg-zij
+  tier: B
+  title:
+    orig: Georgian version of the tables of Ulugh Beg
+  date: c. 1720
+  years: [1720, 1720]
+  author: King Vakhtang VI of Kartli (1675 to 1737)
+  people:
+    - {who: king-vakhtang-vi-of-kartli, role: author}
+  lang: [kat]
+  why: A king put the Samarqand tables into Georgian and wrote notes on how to use them; the copies are in Tbilisi.
+  size: ~300p
+  pages: 300
+  claim: P
+  group: Syriac, Armenian, Georgian and Coptic
+
+- id: coptic-table-of-fractions
+  tier: B
+  title:
+    orig: A Byzantine table of fractions
+  date: 6th to 8th century
+  years: [501, 800]
+  author: Unknown author; ed. H. Thompson (d. 1944)
+  people:
+    - {who: h-thompson, role: editor}
+  lang: [cop, grc]
+  why: A table that splits whole numbers into parts, and shows that Egyptian fractions lived on in Coptic schools.
+  size: ~3p
+  pages: 3
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ancient-egypt-and-the-east_1914-1917
+  edition: {year: 1917, note: archive.org record of the scan}
+  group: Syriac, Armenian, Georgian and Coptic
+
+- id: enoch-astronomical-book
+  tier: B
+  title:
+    orig: መጽሐፈ ሄኖክ
+    roman: Mashafa Henok
+    en: Book of Enoch, chapters 72 to 82
+  date: 3rd century BCE (Ge'ez c. 500)
+  years: [-300, -201]
+  author: Unknown author; ed. R. H. Charles (d. 1931)
+  people:
+    - {who: r-h-charles, role: editor}
+  lang: [gez]
+  why: The length of day goes up and down by fixed steps over a year of 364 days; only the Ge'ez has it whole.
+  size: 286p
+  pages: 286
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ethiopicversiono00charuoft
+  edition: {year: 1906, note: archive.org record of the scan}
+  group: 'Africa: Ethiopia, the Sahel, the Swahili coast and Yoruba counting'
+
+- id: bahra-hasab
+  tier: B
+  title:
+    orig: ባሕረ ሐሳብ
+    roman: Bahra hasab
+    en: The sea of reckoning
+  date: 14th to 17th century
+  years: [1301, 1700]
+  author: Unknown authors; manuscript Munich, Cod. aethiop. 174
+  lang: [gez]
+  why: The rules that give Easter and the fasts from remainders of 19 and 30, still used each year in Ethiopia and Eritrea.
+  size: 69p
+  pages: 69
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: edition of 2026
+      url: https://github.com/KokunoYumeto/bahra-hasab
+  group: 'Africa: Ethiopia, the Sahel, the Swahili coast and Yoruba counting'
+
+- id: kishnawi-mughni-al-mawafi
+  tier: A
+  title:
+    orig: مغني الموافي عن جميع الخوافي
+    roman: Mughni al-mawafi 'an jami' al-khawafi
+    en: What frees the seeker from all hidden things
+  date: '1733'
+  years: [1733, 1733]
+  author: Muhammad ibn Muhammad al-Fullani al-Kishnawi (d. 1741)
+  people:
+    - {who: muhammad-ibn-muhammad-al-fullani-al-kishnawi, role: author}
+  lang: [ara]
+  why: A scholar from Katsina gives general ways to build magic squares; he finished it in Cairo on 29 January 1733, and his *Bahjat al-afaq* treats related matter.
+  size: ~200p
+  pages: 200
+  claim: P
+  group: 'Africa: Ethiopia, the Sahel, the Swahili coast and Yoruba counting'
+
+- id: tawati-kashf-al-ghumma
+  tier: C
+  title:
+    orig: كشف الغمة في نفع الأمة
+    roman: Kashf al-ghumma fi naf' al-umma
+    en: The important stars among the multitude of the heavens
+  date: '1733'
+  years: [1733, 1733]
+  author: Nasir al-Din Abu al-'Abbas al-Tawati (18th century)
+  people:
+    - {who: nasir-al-din-abu-al-abbas-al-tawati, role: author}
+  lang: [ara]
+  why: A Timbuktu manuscript that finds time and season from the stars.
+  size: 96p
+  pages: 96
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/kashf-al-ghummah_202212
+  edition: {manuscript: copy on archive.org}
+  group: 'Africa: Ethiopia, the Sahel, the Swahili coast and Yoruba counting'
+
+- id: timbuktu-arithmetic
+  tier: B
+  title:
+    orig: Treatise on arithmetic
+  date: 18th century
+  years: [1701, 1800]
+  author: Unknown author; manuscript from Timbuktu
+  lang: [ara]
+  why: A long reckoning book from a Timbuktu family library, and the best sign of what Sahel students learned.
+  size: ~234p
+  pages: 234
+  claim: P
+  group: 'Africa: Ethiopia, the Sahel, the Swahili coast and Yoruba counting'
+
+- id: mann-yoruba-numerals
+  tier: B
+  title:
+    orig: Notes on the Numeral System of the Yoruba Nation
+    en: Notes on the numeral system of the Yoruba nation
+  date: '1887'
+  years: [1887, 1887]
+  author: Adolphus Mann (19th century)
+  people:
+    - {who: adolphus-mann, role: author}
+  lang: [eng, yor]
+  why: The first full account of a system that builds numbers by taking away from twenties; the words are Yoruba.
+  size: ~6p
+  pages: 6
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_royal-anthropological-institute-of-great-britain-ireland_february-9-1886-january-25-1887_16
+  group: 'Africa: Ethiopia, the Sahel, the Swahili coast and Yoruba counting'
+
+- id: steere-chuo-cha-hesabu
+  tier: B
+  title:
+    orig: Chuo cha kwanza cha kufanyia hesabu
+    en: First book for doing sums
+  date: '1876'
+  years: [1876, 1876]
+  author: Edward Steere (1828 to 1882)
+  people:
+    - {who: edward-steere, role: author}
+  lang: [swa]
+  why: The oldest Swahili arithmetic I found, made for the mission schools of Zanzibar, with native terms for the four operations.
+  size: 95p
+  pages: 95
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/chuochakwanzach00steegoog
+  group: 'Africa: Ethiopia, the Sahel, the Swahili coast and Yoruba counting'

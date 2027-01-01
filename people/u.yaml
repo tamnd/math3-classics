@@ -1,0 +1,32 @@
+# People, letter u. The format is in docs/catalogue.md.
+
+- id: uchida-itsumi
+  name: Uchida Itsumi
+  born: 1805
+  died: 1882
+
+- id: uchida-kyumei
+  name: Uchida Kyumei
+  active: '1844'
+
+- id: udayadivakara
+  name: Udayadivakara
+
+- id: ueno-kiyoshi
+  name: Ueno Kiyoshi
+  born: 1854
+  died: 1924
+
+- id: ulugh-beg
+  name: Ulugh Beg
+  born: 1394
+  died: 1449
+
+- id: umar-al-khayyam
+  name: '''Umar al-Khayyam'
+  born: 1048
+  died: 1131
+
+- id: unknown-author
+  name: Unknown author
+  active: late 13th century
