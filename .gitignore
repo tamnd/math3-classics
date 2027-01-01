@@ -1,0 +1,20 @@
+# Output of the builder
+build/
+dist/
+
+# Page images and page readings. They are never in git.
+scans/
+readings/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Editor and system files
+.DS_Store
+*.swp
+*~

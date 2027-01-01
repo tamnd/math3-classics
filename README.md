@@ -1,0 +1,42 @@
+# Math 3.0 Classics
+
+Math 3.0 Classics is a public library of the works that made mathematics. It starts with clay tablets and goes to modern papers, and it covers all regions of the world. Each work has the original text in good type, a translation into English and a translation into Vietnamese.
+
+The name in Vietnamese is *Tủ sách Toán học kinh điển*.
+
+## What is in the repository
+
+- **The catalogue** lists the important works. It has the author, the date, the language, the size, the rights, and a link to a scan where we know one. A work in copyright is in the catalogue too, but its text is not in the library.
+- **The library** has the texts. A text is in the library only when the law permits it. See [the rules for rights](docs/rights.md).
+- **The tools** check the catalogue, the rights and the texts. They also make the books and the web pages.
+
+## How much is checked
+
+A program or a language model makes the first version of each text. That is fast, but it makes errors. So each text shows its state.
+
+| State | Meaning |
+| --- | --- |
+| `none` | The work on the text did not start |
+| `draft` | The text exists |
+| `checked` | Two readings were compared, or the translation was compared with the original, and the measured checks passed |
+| `signed` | A person compared a sample with the page and signed |
+| `read` | A person who knows the subject and the language read all of the text |
+
+Do not cite a text in the state `draft` or `checked` without a look at the page of the source. Each text has a link to that page.
+
+## Plan
+
+Each [milestone](https://github.com/tamnd/math3-classics/milestones) has one tracking issue with a checklist. The file [docs/plan.md](docs/plan.md) gives the reason for the order.
+
+## Help
+
+You can help with one page. The most useful work is to read a text in Vietnamese, to compare a text with its scan, or to find a scan that the catalogue does not have. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Related work
+
+- [Math 3.0 Handbook](https://github.com/tamnd/math3-handbook) teaches the mathematics from the start to the research level.
+- [Math 3.0 Tales](https://github.com/tamnd/math3-tales) tells the handbook as stories.
+
+## Licences
+
+Our texts, translations, notes and data have the [CC0 1.0](LICENSE) dedication. You can use them for all purposes. Some works come from a source that has a different licence, for example CC BY-SA 4.0. The file `work.yaml` of such a work gives the licence. The tools have the [MIT licence](LICENSE-CODE).
