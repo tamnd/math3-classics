@@ -10,6 +10,14 @@ The name in Vietnamese is *Tủ sách Toán học kinh điển*.
 - **The library** has the texts. A text is in the library only when the law permits it. See [the rules for rights](docs/rights.md).
 - **The tools** check the catalogue, the rights and the texts. They also make the books and the web pages.
 
+## Read the books
+
+Each [release](https://github.com/tamnd/math3-classics/releases/latest) has all books as PDF and EPUB files. A new release comes each week when a text changed.
+
+| Work | Original | English | Vietnamese |
+| --- | --- | --- | --- |
+| Riemann, *On the number of primes below a given size*, 1859 | [PDF](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-orig.pdf), [EPUB](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-orig.epub) | [PDF](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-en.pdf), [EPUB](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-en.epub) | [PDF](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-vi.pdf), [EPUB](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-vi.epub) |
+
 ## How much is checked
 
 A program or a language model makes the first version of each text. That is fast, but it makes errors. So each text shows its state.
@@ -18,7 +26,7 @@ A program or a language model makes the first version of each text. That is fast
 | --- | --- |
 | `none` | The work on the text did not start |
 | `draft` | The text exists |
-| `checked` | Two readings were compared, or the translation was compared with the original, and the measured checks passed |
+| `checked` | A second reading compared the text with the source, or the translation with the original, and the checks by program passed |
 | `signed` | A person compared a sample with the page and signed |
 | `read` | A person who knows the subject and the language read all of the text |
 

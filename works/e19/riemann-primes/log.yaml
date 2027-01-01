@@ -1,0 +1,12 @@
+- {date: 2027-01-01, step: transcribe, part: orig, by: Claude Opus 5.6, kind: model, what: Read from the images of the pages. Page 674 is from the Werke of 1876.}
+- {date: 2027-01-01, step: translate, part: en, by: Claude Opus 5.6, kind: model, what: Translated from the German.}
+- {date: 2027-01-01, step: translate, part: vi, by: Claude Opus 5.6, kind: model, what: Translated from the German.}
+- {date: 2027-01-01, step: note, part: notes, by: Claude Opus 5.6, kind: model, what: Notes and list of misprints. Three formulas were also calculated with numbers.}
+- {date: 2027-01-01, step: compare, part: orig, by: Claude Opus 5.6, kind: model, what: "A second reader compared each page with the images. It found two page breaks in the wrong place, one full stop that is not in the print, and one wrong quotation mark."}
+- {date: 2027-01-01, step: compare, part: en, by: Claude Opus 5.6, kind: model, what: "A second reader compared each block with the German. It found 2 errors and 6 places where the style was weak."}
+- {date: 2027-01-01, step: compare, part: vi, by: Claude Opus 5.6, kind: model, what: "A second reader compared each block with the German. It found 4 errors and 12 places that were unclear or weak in style."}
+- {date: 2027-01-01, step: compare, part: notes, by: Claude Opus 5.6, kind: model, what: "A second reader checked the mathematics of the notes. It found 3 errors, and one note was missing. The references to Hadamard, von Mangoldt and Littlewood were looked up in bibliographies."}
+- {date: 2027-01-01, step: correct, part: orig, by: Claude Opus 5.6, kind: model, what: All the places from the second reading are corrected.}
+- {date: 2027-01-01, step: correct, part: en, by: Claude Opus 5.6, kind: model, what: All the places from the second reading are corrected.}
+- {date: 2027-01-01, step: correct, part: vi, by: Claude Opus 5.6, kind: model, what: "All the errors from the second reading are corrected, and the other places too, except one."}
+- {date: 2027-01-01, step: correct, part: notes, by: Claude Opus 5.6, kind: model, what: The errors are corrected and the missing note is there.}

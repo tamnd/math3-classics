@@ -1,0 +1,18 @@
+id: riemann-primes
+title:
+  orig: Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse
+  en: On the number of primes below a given size
+  vi: Về số các số nguyên tố dưới một độ lớn cho trước
+why:
+  en: Ten pages that connect the primes with the zeros of the zeta function. The Riemann hypothesis is on page 674.
+  vi: Mười trang nối các số nguyên tố với các không điểm của hàm zeta. Giả thuyết Riemann nằm ở trang 674.
+edition:
+  what: Monatsberichte der Königlichen Preussischen Akademie der Wissenschaften zu Berlin, November 1859, pages 671 to 680 (printed 1860). Page 674 is from the Gesammelte mathematische Werke, Leipzig 1876, pages 138 and 139, because the scan of that page is damaged.
+  vi: Monatsberichte der Königlichen Preussischen Akademie der Wissenschaften zu Berlin, tháng 11 năm 1859, trang 671 đến 680 (in năm 1860). Trang 674 lấy từ Gesammelte mathematische Werke, Leipzig 1876, trang 138 và 139, vì bản quét của trang ấy bị hỏng.
+  url: https://archive.org/details/monatsberichted02unkngoog
+route: scan
+licence: CC0-1.0
+state:
+  orig: checked
+  en: checked
+  vi: checked
