@@ -22,6 +22,8 @@ The works are in `catalogue/<area>.yaml`. The people are in `people/<letter>.yam
 | `e20` | 1900 to 1931 |
 | `mod` | 1932 to today |
 
+The [notes on the areas](areas/README.md) say which translations we know, what makes the works hard to print, and what we did not find.
+
 ## A work
 
 ```yaml
