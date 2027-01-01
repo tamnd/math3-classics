@@ -6,7 +6,7 @@ import zipfile
 
 import pytest
 import yaml
-from test_text import LOG, ORIG, RECORD, WORK, english
+from test_text import FIGURE, LOG, ORIG, RECORD, WORK, english
 
 from mcl import book, catalogue
 from mcl.text import source_hash, split_head
@@ -25,6 +25,8 @@ def library(tmp_path):
     for part, text in (("orig", ORIG), ("en", english()), ("vi", vietnamese)):
         (folder / part).mkdir(parents=True)
         (folder / part / "01-text.md").write_text(text, encoding="utf-8")
+    (folder / "figures").mkdir()
+    (folder / "figures" / "g1.svg").write_text(FIGURE, encoding="utf-8")
     work = WORK | {"state": {"orig": "checked", "en": "draft", "vi": "draft"}, "why": {"en": "First.", "vi": "Đầu tiên."}}
     for name, data in {"work": work, "log": LOG, "notes": NOTES, "errata": ERRATA}.items():
         (folder / f"{name}.yaml").write_text(yaml.safe_dump(data, allow_unicode=True), encoding="utf-8")
@@ -100,6 +102,8 @@ def test_web_pages_and_epub(library, tmp_path):
     assert "với mọi số nguyên" in book.plain(page)
     assert 'id="p672"' in page
     assert '<span class="math display">' in page
+    assert '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300"' in page
+    assert "tikz" not in page
 
 
 @pytest.mark.skipif(not shutil.which("tectonic"), reason="Tectonic is not installed")

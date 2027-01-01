@@ -8,6 +8,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from mcl import figure
 from mcl.catalogue import Catalogue, read_yaml
 
 PARTS = ("orig", "en", "vi")
@@ -150,7 +151,7 @@ def parse(path: Path, where: str) -> Section:
         elif anchor := ANCHOR.match(text):
             classes, extra = attributes(anchor[2])
             rest = text[anchor.end() :].lstrip("\n")
-            kind = "verse" if anchor[1][0] == "v" else "table" if anchor[1][0] == "t" else "prose"
+            kind = {"v": "verse", "t": "table", "g": "figure"}.get(anchor[1][0], "prose")
             if kind == "prose" and "\n" in rest:
                 faults.append(f"{at}: a paragraph is broken into two lines")
             blocks.append(Block(kind, anchor[1], rest, line, classes, extra))
@@ -223,6 +224,13 @@ def check_section(section: Section, where: str) -> list[str]:
             faults += [f"{at}: unknown mark .{name}" for name in attributes(mark)[0] if name not in CLASSES]
         if block.kind in ("prose", "verse", "footnote", "heading") and not PAGE.sub("", block.text).strip() and not block.classes:
             faults.append(f"{at}: the block {block.name} is empty")
+        if block.kind == "figure":
+            image = figure.IMAGE.fullmatch(block.text)
+            faults += (
+                [f"{at}: {f}" for f in figure.check(section.path.parent.parent / image[2])]
+                if image
+                else [f"{at}: a figure needs ![Title](figures/g1.svg)"]
+            )
         if block.kind == "table":
             widths = {len(re.split(r"(?<!\\)\|", INLINE.sub("x", row).strip().strip("|"))) for row in block.text.split("\n")}
             if len(widths) > 1:

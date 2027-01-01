@@ -33,6 +33,9 @@ Zweite Zeile
 |---|---|
 | 1 | 2 |
 
+[]{#g1}
+![A circle](figures/g1.svg)
+
 ::: {.comm by="liu-hui"}
 
 []{#b3} Ein Commentar.
@@ -40,6 +43,14 @@ Zweite Zeile
 :::
 
 [^1]: Eine Note.
+"""
+FIGURE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+<line x1="10" y1="10" x2="200" y2="100"/>
+<polygon points="20,180 120,180 70,100" fill="#ddd"/>
+<circle cx="200" cy="140" r="40" stroke-dasharray="4 3"/>
+<path d="M 20 60 C 60 20 100 100 140 60 A 20 20 0 0 1 240 100"/>
+<text x="70" y="95" text-anchor="middle" font-style="italic">A &amp; Ö</text>
+</svg>
 """
 WORK = {
     "id": "riemann-test",
@@ -66,11 +77,13 @@ def english(orig=ORIG):
     )
 
 
-def faults(tmp_path, orig=ORIG, en=None, work=WORK, log=LOG, **more):
+def faults(tmp_path, orig=ORIG, en=None, work=WORK, log=LOG, drawing=FIGURE, **more):
     folder = tmp_path / "works" / "e19" / "riemann-test"
     for part, body in (("orig", orig), ("en", english() if en is None else en)):
         (folder / part).mkdir(parents=True)
         (folder / part / "01-text.md").write_text(body, encoding="utf-8")
+    (folder / "figures").mkdir()
+    (folder / "figures" / "g1.svg").write_text(drawing, encoding="utf-8")
     for name, data in {"work": work, "log": log, **more}.items():
         (folder / f"{name}.yaml").write_text(yaml.safe_dump(data, allow_unicode=True), encoding="utf-8")
     cat = catalogue.Catalogue()
@@ -100,6 +113,8 @@ def test_a_good_work_has_no_faults(tmp_path):
         ("$p$ ist", "$p ist", "a formula has no second $"),
         ("$p$ ist *", "$p$\nist *", "broken into two lines"),
         ("\n:::\n\n[^1]", "\n[^1]", "::: is not closed"),
+        ("g1.svg", "g2.svg", "no figure g2.svg"),
+        ("![A circle](figures/g1.svg)", "A circle", "a figure needs ![Title]"),
         ("lang: deu", "lang: fra", "the language fra is not in the catalogue"),
         ("section: 1", "section: 2", "section is not 1"),
         ("$$ {#f1}", "$$", "a formula needs $$ on its own lines and a name"),
@@ -154,3 +169,19 @@ def test_a_note_needs_a_block_and_both_languages(tmp_path):
 def test_page_numbers_have_an_order():
     numbers = ["iv", "ix", "xl", "1", "12", "12r", "12v", "13"]
     assert sorted(numbers, key=text.page_order) == numbers
+
+
+@pytest.mark.parametrize(
+    ("old", "new", "fault"),
+    [
+        ("<circle ", "<image ", "<image> is not permitted"),
+        ('r="40"', 'r="40" onclick="x"', "onclick is not permitted in <circle>"),
+        ("#ddd", "red", "unknown colour red"),
+        ("<svg ", "<!DOCTYPE svg><svg ", "no document type is permitted"),
+        ('viewBox="0 0 300 200"', 'viewBox="0 0"', "a viewBox of four numbers"),
+        ("</svg>", "", "no element found"),
+    ],
+)
+def test_faults_of_a_figure(tmp_path, old, new, fault):
+    assert old in FIGURE
+    assert any(fault in f for f in faults(tmp_path, drawing=FIGURE.replace(old, new)))
