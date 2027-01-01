@@ -1,0 +1,78 @@
+- date: 2027-01-01
+  step: transcribe
+  part: orig
+  by: Claude Opus 5.6
+  kind: model
+  what: Read from enlarged images of pages 1 to 15 of the Arabic text in the scan of the University of Toronto copy. They were then compared with the scan of a second copy of the same print (algebraofmohamme00khuwrich). The Cairo edition of 1937 was used only for doubtful letters and for the list of misprints.
+- date: 2027-01-01
+  step: transcribe
+  part: orig
+  by: Claude Opus 5.6
+  kind: model
+  what: The words with a line above them are in italics in our text. The stars of the print are kept. The four figures are drawn again as lines, with the letters of the print. The print has some wide spaces as pauses without a star, on pages 1, 2, 5, 6, 7 and 8. Our text does not show them.
+- date: 2027-01-01
+  step: translate
+  part: en
+  by: Claude Opus 5.6
+  kind: model
+  what: Translated from the Arabic. The English of Rosen was opened only after both translations were complete. Each difference was then checked in the Arabic, and no change of the translation was necessary.
+- date: 2027-01-01
+  step: translate
+  part: vi
+  by: Claude Opus 5.6
+  kind: model
+  what: Translated from the Arabic. The English of Rosen was opened only after both translations were complete. Each difference was then checked in the Arabic, and no change of the translation was necessary.
+- date: 2027-01-01
+  step: note
+  part: notes
+  by: Claude Opus 5.6
+  kind: model
+  what: Notes and list of misprints. All examples and the numbers of the three proofs were calculated again. The sources of the notes are the preface and the notes of Rosen, the Cairo edition of 1937 and the MacTutor article on al-Khwarizmi.
+- date: 2027-01-01
+  step: compare
+  part: orig
+  by: Claude Opus 5.6
+  kind: model
+  what: A second reader made a new transcription from the images of both copies and compared it with the text. It found one misprint that the text had corrected without an entry in the list, one new paragraph that the print does not have, and letters in the wrong place in two figures. It also found 9 misprints that were not in the list.
+- date: 2027-01-01
+  step: compare
+  part: en
+  by: Claude Opus 5.6
+  kind: model
+  what: A second reader compared each sentence with the Arabic. It found 16 errors of meaning or nuance and 7 points where the style was weak.
+- date: 2027-01-01
+  step: compare
+  part: vi
+  by: Claude Opus 5.6
+  kind: model
+  what: A second reader compared each sentence with the Arabic. It found 20 errors of meaning or nuance and 6 points where the style was weak.
+- date: 2027-01-01
+  step: compare
+  part: notes
+  by: Claude Opus 5.6
+  kind: model
+  what: A second reader checked the mathematics and the sources. It found no error in the mathematics. In 12 points it found a wrong page, a wrong or missing name, a missing source, a missing misprint or words that said too much.
+- date: 2027-01-01
+  step: correct
+  part: orig
+  by: Claude Opus 5.6
+  kind: model
+  what: All the differences from the print are corrected. Each place was first looked at again in the images. The list of misprints has 9 new lines. One reading of the second reader is not in the list, the word for inheritance on page 2, because the printed word gives a good sense.
+- date: 2027-01-01
+  step: correct
+  part: en
+  by: Claude Opus 5.6
+  kind: model
+  what: All the places from the second reading are corrected.
+- date: 2027-01-01
+  step: correct
+  part: vi
+  by: Claude Opus 5.6
+  kind: model
+  what: All the places from the second reading are corrected. The word for number is now the same in all blocks.
+- date: 2027-01-01
+  step: correct
+  part: notes
+  by: Claude Opus 5.6
+  kind: model
+  what: All the points are corrected. The places in the notes of Rosen and in the Cairo edition were looked up again for this, and each new line of the list of misprints has its reason.
