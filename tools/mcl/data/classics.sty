@@ -1,0 +1,64 @@
+% The page of a book of Math 3.0 Classics: 170 by 240 mm, Libertinus type, the page numbers of the source in the margin.
+% XeLaTeX through Tectonic, with the open fonts of the TeX Live bundle.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{classics}[2027/01/01 Math 3.0 Classics]
+\RequirePackage[paperwidth=170mm,paperheight=240mm,inner=22mm,outer=27mm,top=22mm,bottom=25mm,marginparwidth=16mm,marginparsep=4mm]{geometry}
+\RequirePackage{amsmath}
+\RequirePackage{mathtools}
+\RequirePackage{fontspec}
+\RequirePackage[warnings-off={mathtools-colon,mathtools-overbracket}]{unicode-math}
+\defaultfontfeatures{Ligatures=TeX}
+% Libertinus Serif Bold Italic has no Ơ, ơ, Ư and ư. The semibold italic has them.
+\setmainfont{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,BoldItalicFont=*-SemiboldItalic]
+\setmathfont{LibertinusMath-Regular.otf}
+\linespread{1.08}
+\RequirePackage[protrusion=true,expansion=false]{microtype}
+\setlength{\emergencystretch}{3em}
+\tolerance=1500
+\hbadness=3000
+\vbadness=10000
+\setlength{\parindent}{1.3em}
+\setlength{\parskip}{0pt plus 1pt}
+\frenchspacing
+\widowpenalty=3000
+\clubpenalty=3000
+\raggedbottom
+\allowdisplaybreaks[1]
+\RequirePackage[table]{xcolor}
+\definecolor{soft}{HTML}{6D6A60}
+\definecolor{accent}{HTML}{7A2E1F}
+\RequirePackage{graphicx,booktabs,longtable,array,calc,etoolbox,multirow}
+\newcounter{none}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\RequirePackage{enumitem}
+\setlist{topsep=4pt,parsep=1pt}
+\RequirePackage{marginnote}
+\renewcommand*{\marginfont}{\normalfont\footnotesize\color{soft}}
+% ---- the marks of the text
+\newcommand\classicspage[1]{\ifmmode\else\leavevmode\textcolor{soft}{\textbar}\marginnote{#1}\fi}
+\newcommand\classicsdoubt[1]{#1\textsuperscript{\textcolor{accent}{?}}}
+\newcommand\classicssupplied[1]{⟨#1⟩}
+\newcommand\classicsnote[1]{\textsuperscript{\textcolor{accent}{\normalfont[#1]}}}
+\newenvironment{classicscomm}{\begin{quote}\small}{\end{quote}}
+\newenvironment{classicscentered}{\begin{center}}{\end{center}}
+\newenvironment{classicsstate}{\par\medskip\noindent\begin{minipage}{\linewidth}\small\color{accent}\setlength{\parindent}{0pt}}{\end{minipage}\par\medskip}
+\newenvironment{classicsnotes}{\par\bigskip\noindent\textcolor{accent}{\rule{3cm}{.5pt}}\par\small}{\par}
+\newenvironment{classicsimprint}{\small\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}}{\par}
+% ---- headings
+\setcounter{secnumdepth}{-2}
+\setcounter{tocdepth}{1}
+\RequirePackage{titlesec}
+\titleformat{\chapter}[block]{\raggedright\huge}{}{0pt}{}[\vspace{6pt}]
+\titlespacing*{\chapter}{0pt}{8mm}{8mm}
+\titleformat{\section}[block]{\centering\large\bfseries}{}{0pt}{}
+\titleformat{\subsection}[block]{\centering\itshape}{}{0pt}{}
+\RequirePackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small\thepage}
+\fancyhead[C]{\small\itshape\classicshead}
+\newcommand\classicshead{}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}}
+\RequirePackage[hidelinks,bookmarksnumbered=false]{hyperref}
+\urlstyle{same}

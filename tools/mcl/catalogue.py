@@ -10,6 +10,14 @@ from typing import Any
 
 import yaml
 
+# The loader in C reads the same language and is ten times faster. Some Python packages of PyYAML do not have it.
+LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+
+def read_yaml(source: str) -> Any:
+    return yaml.load(source, Loader=LOADER)  # noqa: S506
+
+
 AREAS = {
     "anc": "Mesopotamia, Egypt, Greece, Rome, Byzantium",
     "eas": "China, Japan, Korea",
@@ -70,7 +78,7 @@ class Catalogue:
 
 def _records(path: Path, faults: list[str]) -> list[dict[str, Any]]:
     try:
-        data = yaml.safe_load(path.read_text(encoding="utf-8")) or []
+        data = read_yaml(path.read_text(encoding="utf-8")) or []
     except yaml.YAMLError as error:
         faults.append(f"{path.name}: not YAML: {str(error).splitlines()[0]}")
         return []

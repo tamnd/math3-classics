@@ -1,0 +1,33 @@
+\documentclass[11pt,oneside,openany]{book}
+\usepackage{classics}
+\usepackage[$babel$]{babel}
+$if(fonts)$
+$fonts$
+$endif$
+\hypersetup{pdftitle={$title$},pdfauthor={$author$},pdflang={$lang$}}
+\renewcommand\classicshead{$head$}
+\providecommand{\pandocbounded}[1]{#1}
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\begin{center}
+\vspace*{22mm}
+{\Large $author$\par}
+\vspace{12mm}
+{\huge $title$\par}
+$if(subtitle)$
+\vspace{8mm}
+{\large\itshape $subtitle$\par}
+$endif$
+\vspace{10mm}
+{\large $kind$\par}
+\vfill
+{\color{accent}\rule{2cm}{.6pt}\par}
+\vspace{4mm}
+{$library$\par}
+{\small $version$\par}
+\end{center}
+\clearpage
+\mainmatter
+$body$
+\end{document}

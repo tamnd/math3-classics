@@ -1,0 +1,21 @@
+body{line-height:1.5}
+h1,h2,h3{line-height:1.25;font-weight:normal;text-align:center}
+p{margin:0;text-indent:1.3em}
+h1+p,h2+p,h3+p,div>p:first-child,.noindent{text-indent:0}
+math[display="block"]{margin:.8em 0}
+.pb{font-size:.7em;color:#6d6a60;vertical-align:super;margin:0 .2em}
+.sc{font-variant:small-caps}
+.doubt{border-bottom:1px dotted #7a2e1f}
+.supplied:before{content:"\27E8"}
+.supplied:after{content:"\27E9"}
+.comm{margin:1em 0 1em 1.5em;font-size:.92em}
+.state{margin:1.2em 0;padding:.6em .8em;border:1px solid #7a2e1f;font-size:.9em}
+.state p,.imprint p,.notes p{text-indent:0;margin:.4em 0}
+.notes{margin-top:2em;padding-top:.6em;border-top:1px solid #999;font-size:.9em}
+.notes h2{text-align:left;font-size:1em;font-weight:bold}
+.note{font-size:.75em;vertical-align:super;line-height:1}
+.note a{color:#7a2e1f;text-decoration:none}
+.centered{text-align:center;text-indent:0}
+.line-block{margin:1em 0 1em 1.3em}
+table{border-collapse:collapse;margin:1em auto}
+th,td{padding:.2em .6em;border-bottom:1px solid #ccc}

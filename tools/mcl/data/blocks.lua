@@ -1,0 +1,57 @@
+-- The marks of a text (docs/text.md) for LaTeX, EPUB and web pages.
+local latex = FORMAT:match('latex') ~= nil
+local word = { page = 'Page' }
+
+local function raw(text) return pandoc.RawInline(latex and 'latex' or 'html', text) end
+local function escape(text) return (text:gsub('&', '&amp;'):gsub('<', '&lt;'):gsub('"', '&quot;')) end
+
+-- A note number, a page mark and a doubtful reading are commands of classics.sty.
+local function wrap(command, content)
+  local out = pandoc.List({ raw('\\' .. command .. '{') })
+  out:extend(content)
+  out:insert(raw('}'))
+  return out
+end
+
+local function span(el)
+  if el.classes:includes('pb') then
+    local n = el.attributes.n
+    if latex then return raw('\\classicspage{' .. n .. '}') end
+    local id = word.prefix .. 'p' .. n:gsub('%W', '-')
+    return raw(string.format('<span class="pb" id="%s" role="doc-pagebreak" aria-label="%s %s">%s</span>', id, word.page, escape(n), escape(n)))
+  end
+  if el.classes:includes('ab') then
+    if latex then return el.content end
+    return pandoc.Span(el.content, pandoc.Attr('', { 'ab' }, { title = el.attributes.o }))
+  end
+  if el.classes:includes('gap') and #el.content == 0 then return pandoc.Str('[...]') end
+  if latex then
+    for class, command in pairs({ sc = 'textsc', doubt = 'classicsdoubt', supplied = 'classicssupplied', note = 'classicsnote' }) do
+      if el.classes:includes(class) then return wrap(command, el.content) end
+    end
+  end
+end
+
+local function div(el)
+  if not latex then return nil end
+  for _, class in ipairs({ 'comm', 'state', 'notes', 'imprint', 'centered' }) do
+    if el.classes:includes(class) then
+      local out = pandoc.List({ pandoc.RawBlock('latex', '\\begin{classics' .. class .. '}') })
+      out:extend(el.content)
+      out:insert(pandoc.RawBlock('latex', '\\end{classics' .. class .. '}'))
+      return out
+    end
+  end
+end
+
+-- The arrow back to the text is for a screen. The font of the PDF does not have it.
+local function link(el)
+  if latex and el.classes:includes('back') then return {} end
+end
+
+local function meta(data)
+  if data.page_word then word.page = pandoc.utils.stringify(data.page_word) end
+  word.prefix = data.id_prefix and pandoc.utils.stringify(data.id_prefix) or ''
+end
+
+return { { Meta = meta }, { Span = span, Div = div, Link = link } }

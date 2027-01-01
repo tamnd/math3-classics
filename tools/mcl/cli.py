@@ -7,7 +7,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from mcl import catalogue, docs, export, gate, lists, text
+from mcl import book, catalogue, docs, export, gate, lists, text
 
 
 def report(name: str, faults: list[str]) -> int:
@@ -66,6 +66,17 @@ def check_texts(args: argparse.Namespace) -> int:
     return report("texts", text.check_work(folders[0], cat, folders[0].relative_to(args.root).as_posix()))
 
 
+def build_books(args: argparse.Namespace) -> int:
+    formats = tuple(args.formats.split(","))
+    try:
+        made = book.build(args.root, catalogue.load(args.root), args.out, args.version, args.work, formats)
+    except book.BuildError as error:
+        return report("build", [str(error)])
+    for path in made:
+        print(f"{path} {path.stat().st_size:,} bytes")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="mcl", description="The tools of Math 3.0 Classics.")
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="the folder of the repository")
@@ -93,6 +104,13 @@ def main(argv: list[str] | None = None) -> int:
     command.add_argument("--out", type=Path, default=Path("dist"), help="the folder for the files")
     command.add_argument("--version", default="draft", help="the version in the names of the files")
     command.set_defaults(run=write_export)
+
+    command = commands.add_parser("build", help="make the web pages, the EPUB files and the PDF files")
+    command.add_argument("work", nargs="?", help="build one work")
+    command.add_argument("--out", type=Path, default=Path("build"), help="the folder for the files")
+    command.add_argument("--version", default="draft", help="the version that is printed in the books")
+    command.add_argument("--formats", default=",".join(book.FORMATS), help="some of web, epub and pdf, with commas between them")
+    command.set_defaults(run=build_books)
 
     args = parser.parse_args(argv)
     return args.run(args)

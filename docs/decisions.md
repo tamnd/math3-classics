@@ -16,6 +16,7 @@ This file records the decisions that shape the repository. Each row has the date
 | 10 | What is the name in Vietnamese? | *Tủ sách Toán học kinh điển* | Default, 1 January 2027 |
 | 11 | Where can people read the library? | In a tab of [math3.tamnd.com](https://math3.tamnd.com), and in the files of each release | Decided, 1 January 2027 |
 | 12 | How often do we make a release? | A patch release each week when texts changed, and a minor release for each milestone | Decided, 1 January 2027 |
+| 13 | Which program makes the PDF files? | Tectonic, which is XeLaTeX in one file with a fixed version. So each build on each host gives the same pages | Default, 1 January 2027 |
 
 ## The label of a text that no person has read
 
