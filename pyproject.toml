@@ -1,0 +1,37 @@
+[project]
+name = "mcl"
+version = "0.1.0"
+description = "The tools of Math 3.0 Classics: checks for the catalogue, the rights, the texts and the documents"
+readme = "README.md"
+requires-python = ">=3.14"
+license = "MIT"
+license-files = ["LICENSE-CODE"]
+dependencies = ["pyyaml>=6.0.3"]
+
+[project.scripts]
+mcl = "mcl.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9", "ruff>=0.17"]
+
+[build-system]
+requires = ["uv_build>=0.14,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "mcl"
+module-root = "tools"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 140
+target-version = "py314"
+src = ["tools"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "C4", "PTH", "SIM", "RUF"]
+# S101: tests and programs use assert. RUF001 to RUF003: our data has letters of many scripts.
+ignore = ["S101", "RUF001", "RUF002", "RUF003"]
