@@ -20,8 +20,18 @@
   name: S. R. K. Glanville
   died: 1956
 
+- id: s-sivasankaranarayana-pillai
+  name: S. Sivasankaranarayana Pillai
+  born: 1901
+  died: 1950
+
 - id: s-subrahmanya-sastri
   name: S. Subrahmanya Sastri
+
+- id: sadi-carnot
+  name: Sadi Carnot
+  born: 1796
+  died: 1832
 
 - id: sakabe-kohan
   name: Sakabe Kohan
@@ -42,13 +52,37 @@
   born: 1843
   died: 1912
 
+- id: sam-raskin
+  name: Sam Raskin
+
 - id: samuel-davis
   name: Samuel Davis
   born: 1760
   died: 1819
 
+- id: samuel-de-fermat
+  name: Samuel de Fermat
+  born: 1630
+  died: 1690
+
+- id: samuel-dickstein
+  name: Samuel Dickstein
+  born: 1851
+  died: 1939
+
+- id: samuel-eilenberg
+  name: Samuel Eilenberg
+  born: 1913
+  died: 1998
+
+- id: samuel-ratcliffe-knight
+  name: Samuel Ratcliffe Knight
+
 - id: sangharakkhita
   name: Sangharakkhita
+
+- id: sanjoy-k-mitter
+  name: Sanjoy K. Mitter
 
 - id: sankar-balkrishna-dikshit
   name: Sankar Balkrishna Dikshit
@@ -76,6 +110,11 @@
 - id: satya-prakash
   name: Satya Prakash
 
+- id: saunders-mac-lane
+  name: Saunders Mac Lane
+  born: 1909
+  died: 2005
+
 - id: sawaguchi-kazuyuki
   name: Sawaguchi Kazuyuki
   active: '1671'
@@ -96,6 +135,22 @@
   died: 1708
   years: c. 1642 to 1708
 
+- id: selmer-m-johnson
+  name: Selmer M. Johnson
+  born: 1916
+  died: 1996
+
+- id: sergei-bernstein
+  name: Sergei Bernstein
+  born: 1880
+  died: 1968
+
+- id: sergei-sobolev
+  name: Sergei Sobolev
+  native: Сергей Соболев
+  born: 1908
+  died: 1989
+
 - id: severus-sebokht
   name: Severus Sebokht
   died: 667
@@ -111,6 +166,11 @@
   name: Shams al-Din al-Samarqandi
   active: c. 1300
 
+- id: sharadchandra-shankar-shrikhande
+  name: Sharadchandra Shankar Shrikhande
+  born: 1917
+  died: 2020
+
 - id: sharaf-al-din-al-tusi
   name: Sharaf al-Din al-Tusi
   born: 1135
@@ -122,6 +182,23 @@
   born: 1031
   died: 1095
 
+- id: shiing-shen-chern
+  name: Shiing-Shen Chern
+  native: 陳省身
+  born: 1911
+  died: 2004
+
+- id: shimura-goro
+  name: Shimura Gorō
+  native: 志村五郎
+  born: 1930
+  died: 2019
+
+- id: shing-tung-yau
+  name: Shing-Tung Yau
+  native: 丘成桐
+  born: 1949
+
 - id: shizuki-tadao
   name: Shizuki Tadao
   born: 1760
@@ -129,6 +206,19 @@
 
 - id: siculus-flaccus
   name: Siculus Flaccus
+
+- id: sidharth-hariharan
+  name: Sidharth Hariharan
+
+- id: silvanus-p-thompson
+  name: Silvanus P. Thompson
+  born: 1851
+  died: 1916
+
+- id: simeon-denis-poisson
+  name: Siméon Denis Poisson
+  born: 1781
+  died: 1840
 
 - id: simhasuri
   name: Simhasuri
@@ -142,9 +232,23 @@
   born: 1642
   died: 1729
 
+- id: simon-donaldson
+  name: Simon Donaldson
+  born: 1957
+
 - id: simon-motot
   name: Simon Motot
   active: 15th century
+
+- id: simon-newcomb
+  name: Simon Newcomb
+  born: 1835
+  died: 1909
+
+- id: simon-stevin
+  name: Simon Stevin
+  born: 1548
+  died: 1620
 
 - id: simplicius
   name: Simplicius
@@ -153,22 +257,105 @@
   active: 6th century
   years: c. 490 to 560 CE
 
+- id: sofya-kovalevskaya
+  name: Sofya Kovalevskaya
+  born: 1850
+  died: 1891
+
+- id: soichi-kakeya
+  name: Soichi Kakeya
+  born: 1886
+  died: 1947
+
+- id: solomon-kullback
+  name: Solomon Kullback
+  born: 1907
+  died: 1994
+
+- id: solomon-lefschetz
+  name: Solomon Lefschetz
+  born: 1884
+  died: 1972
+
 - id: somesvara
   name: Somesvara
+
+- id: sophie-germain
+  name: Sophie Germain
+  born: 1776
+  died: 1831
+
+- id: sophus-lie
+  name: Sophus Lie
+  born: 1842
+  died: 1899
+
+- id: spiru-haret
+  name: Spiru Haret
+  born: 1851
+  died: 1912
 
 - id: sridhara
   name: Sridhara
 
+- id: srinivasa-ramanujan
+  name: Srinivasa Ramanujan
+  born: 1887
+  died: 1920
+
 - id: sripati
   name: Sripati
+
+- id: stanislaw-grzepski
+  name: Stanisław Grzepski
+  born: 1524
+  died: 1570
+
+- id: stanislaw-saks
+  name: Stanisław Saks
+  born: 1897
+  died: 1942
+
+- id: stanislaw-ulam
+  name: Stanisław Ulam
+  born: 1909
+  died: 1984
+
+- id: stefan-banach
+  name: Stefan Banach
+  born: 1892
+  died: 1945
+
+- id: stefan-cohn-vossen
+  name: Stefan Cohn-Vossen
+  born: 1902
+  died: 1936
+
+- id: stefan-mazurkiewicz
+  name: Stefan Mazurkiewicz
+  born: 1888
+  died: 1945
 
 - id: stephanus-of-alexandria
   name: Stephanus of Alexandria
   active: 610 CE
 
+- id: stephen-a-cook
+  name: Stephen A. Cook
+  born: 1939
+
+- id: stephen-c-kleene
+  name: Stephen C. Kleene
+  born: 1909
+  died: 1994
+
 - id: stephen-langdon
   name: Stephen Langdon
   died: 1937
+
+- id: stephen-smale
+  name: Stephen Smale
+  born: 1930
 
 - id: subhankara
   name: Subhankara
@@ -190,3 +377,16 @@
 - id: sunzi
   name: Sunzi
   active: c. 400
+
+- id: sutton-monro
+  name: Sutton Monro
+
+- id: syamadas-mukhopadhyaya
+  name: Syamadas Mukhopadhyaya
+  born: 1866
+  died: 1937
+
+- id: sylvestre-francois-lacroix
+  name: Sylvestre François Lacroix
+  born: 1765
+  died: 1843

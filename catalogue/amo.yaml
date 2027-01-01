@@ -1,0 +1,888 @@
+# The catalogue, area amo. The format is in docs/catalogue.md.
+
+- id: maya-dresden-codex
+  tier: A
+  title:
+    orig: Codex Dresdensis
+    en: Dresden Codex
+  date: 11th to 14th century
+  years: [1001, 1400]
+  author: Maya scribes of Yucatan; facsimile by Ernst Förstemann (1822 to 1906)
+  people:
+    - {who: ernst-forstemann, role: editor}
+  lang: [emy]
+  why: Tables for Venus, eclipses and Mars with long count dates and zeros, the highest point of American mathematics before 1492.
+  size: 78p
+  pages: 78
+  claim: P
+  sources:
+    - name: FAMSI
+      url: https://www.famsi.org/mayawriting/codices/dresden.html
+    - name: Wikimedia Commons
+      url: https://commons.wikimedia.org/wiki/Category:Dresden_Codex
+  group: Maya and Aztec books and land records
+
+- id: maya-madrid-codex
+  tier: B
+  title:
+    orig: Codex Tro-Cortesianus
+    en: Madrid Codex
+  date: 14th to 15th century
+  years: [1301, 1500]
+  author: Maya scribes of Yucatan; facsimile in Charles-Étienne Brasseur de Bourbourg (1814 to 1874)
+  people:
+    - {who: charles-etienne-brasseur-de-bourbourg, role: editor}
+  lang: [emy]
+  why: The longest of the four books, with more than 200 almanacs of 260 days.
+  size: 112p
+  pages: 112
+  claim: P
+  sources:
+    - name: FAMSI
+      url: https://www.famsi.org/research/graz/madrid/index.html
+    - name: archive.org, Troano part
+      url: https://archive.org/details/manuscrittroanoe02bras
+  edition: {year: 1869, note: archive.org record of the scan}
+  group: Maya and Aztec books and land records
+
+- id: maya-paris-codex
+  tier: B
+  title:
+    orig: Codex Peresianus
+    en: Paris Codex
+  date: 13th to 15th century
+  years: [1201, 1500]
+  author: Maya scribes of Yucatan; facsimile by Léon de Rosny (1837 to 1914)
+  people:
+    - {who: leon-de-rosny, role: editor}
+  lang: [emy]
+  why: Cycles of katuns of 7200 days and a zodiac of thirteen signs.
+  size: ~24p
+  pages: 24
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/codexperesianusm00rosn
+  edition: {year: 1888, note: archive.org record of the scan}
+  group: Maya and Aztec books and land records
+
+- id: maya-codex-mexico
+  tier: B
+  title:
+    orig: Códice Maya de México
+    en: Maya Codex of Mexico
+  date: 11th to 12th century
+  years: [1001, 1200]
+  author: Maya scribes; study by Michael D. Coe (1929 to 2019) and others
+  people:
+    - {who: michael-d-coe, role: related}
+  lang: [emy]
+  why: Earlier called Grolier. A plain Venus almanac of 584 days, judged genuine after tests published in 2018, and likely the oldest book of the Americas.
+  size: ~11p
+  pages: 11
+  claim: C
+  sources:
+    - name: Mesoweb
+      url: https://www.mesoweb.com/publications/Grolier/Grolier.hires.pdf
+  source_note: Mesoweb (link only)
+  edition: {year: 2018}
+  group: Maya and Aztec books and land records
+
+- id: xultun-tables
+  tier: B
+  title:
+    orig: Ancient Maya astronomical tables from Xultun, Guatemala
+  date: early 9th century
+  years: [801, 900]
+  author: Maya scribes of Xultun; study by William A. Saturno, David Stuart, Anthony F. Aveni and Franco Rossi
+  people:
+    - {who: william-a-saturno, role: related}
+    - {who: david-stuart, role: related}
+    - {who: anthony-f-aveni, role: related}
+    - {who: franco-rossi, role: related}
+  lang: [emy, eng]
+  why: (2012). Tables of moons painted on a workroom wall, centuries older than the books.
+  size: ~4p
+  pages: 4
+  claim: C
+  edition: {year: 2012}
+  group: Maya and Aztec books and land records
+
+- id: forstemann-dresden-commentary
+  tier: B
+  title:
+    orig: Commentary on the Maya Manuscript in the Royal Public Library of Dresden
+  date: 1901, in English 1906
+  years: [1901, 1906]
+  author: Ernst Förstemann (1822 to 1906)
+  people:
+    - {who: ernst-forstemann, role: author}
+  lang: [eng]
+  why: The librarian who worked out Maya numbers, the zero and the long count from the codex itself.
+  size: ~140p
+  pages: 140
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/commentaryonmay00frgoog
+    - name: text
+      url: https://archive.org/details/commentaryonthem43519gut
+      kind: text
+  group: Maya and Aztec books and land records
+
+- id: codex-vergara
+  tier: A
+  title:
+    orig: Codex Vergara
+    en: Vergara Codex
+  date: c. 1540
+  years: [1540, 1540]
+  author: Nahua scribes of Tepetlaoztoc, near Texcoco
+  lang: [nci]
+  why: Field by field, side lengths and areas in Nahua number signs, so we can test how the surveyors computed.
+  size: ~110p
+  pages: 110
+  claim: '?'
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/codex-vergara
+    - name: study, PMC
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3174618/
+  edition: {manuscript: 'Codex Vergara, Bibliothèque nationale de France'}
+  group: Maya and Aztec books and land records
+
+- id: codex-asuncion
+  tier: B
+  title:
+    orig: Códice de Santa María Asunción
+    en: Codex of Santa María Asunción
+  date: c. 1540
+  years: [1540, 1540]
+  author: Nahua scribes of Tepetlaoztoc; ed. Barbara J. Williams and H. R. Harvey
+  people:
+    - {who: barbara-j-williams, role: editor}
+    - {who: h-r-harvey, role: editor}
+  lang: [nci]
+  why: The sister record of the Vergara, with census, field shape and soil for each household.
+  size: ~160p
+  pages: 160
+  claim: C
+  edition: {manuscript: 'Códice de Santa María Asunción, Biblioteca Nacional de México'}
+  group: Maya and Aztec books and land records
+
+- id: codex-mendoza
+  tier: B
+  title:
+    orig: Codex Mendoza
+    en: Mendoza Codex
+  date: c. 1541
+  years: [1541, 1541]
+  author: Nahua painters and a Spanish priest at Mexico City
+  lang: [nci, spa]
+  why: The tribute of an empire in counts of 1, 20, 400 and 8000, with a gloss in Spanish.
+  size: ~142p
+  pages: 142
+  claim: '?'
+  sources:
+    - name: INAH
+      url: https://codicemendoza.inah.gob.mx/inicio.php
+    - name: archive.org
+      url: https://archive.org/details/codex-mendoza_202409
+  edition: {manuscript: 'Codex Mendoza, Bodleian Library'}
+  group: Maya and Aztec books and land records
+
+- id: leon-y-gama-dos-piedras
+  tier: B
+  title:
+    orig: Descripción histórica y cronológica de las dos piedras
+    en: Historical and chronological description of the two stones
+  date: '1792'
+  years: [1792, 1792]
+  author: Antonio de León y Gama (1735 to 1802)
+  people:
+    - {who: antonio-de-leon-y-gama, role: author}
+  lang: [spa]
+  why: A Mexican astronomer reads the Aztec sun stone as a work of calendar science, soon after workmen dug it up.
+  size: ~140p
+  pages: 140
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/descripcionhistr00leny
+  group: Maya and Aztec books and land records
+
+- id: khipu-open-repository
+  tier: A
+  title:
+    orig: Open Khipu Repository
+  date: c. 1400 to 1600, data from 2002
+  years: [1400, 2002]
+  author: Khipu makers (*khipukamayuq*) of the Andes; data by Marcia Ascher (1935 to 2013), Robert Ascher (1931 to 2014), Gary Urton, Carrie Brezine and others
+  people:
+    - {who: marcia-ascher, role: editor}
+    - {who: robert-ascher, role: editor}
+    - {who: gary-urton, role: editor}
+  lang: [zxx]
+  why: Cord by cord and knot by knot records of more than 600 khipu in museums; the nearest thing to a full edition.
+  size: ~600 khipu
+  claim: O
+  licence: MIT
+  sources:
+    - name: GitHub
+      url: https://github.com/khipulab/open-khipu-repository
+  group: Khipu and the Andes
+
+- id: locke-ancient-quipu
+  tier: A
+  title:
+    orig: The Ancient Quipu, a Peruvian Knot Record
+  date: '1912'
+  years: [1912, 1912]
+  author: L. Leland Locke (1875 to 1943)
+  people:
+    - {who: l-leland-locke, role: author}
+  lang: [eng]
+  why: The proof, from cords whose top cord adds up the others, that khipu knots are decimal digits.
+  size: 9p
+  pages: 9
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/jstor-659935
+  group: Khipu and the Andes
+
+- id: guaman-poma-coronica
+  tier: A
+  title:
+    orig: El primer nueva corónica y buen gobierno
+    en: The first new chronicle and good government
+  date: c. 1615
+  years: [1615, 1615]
+  author: Felipe Guaman Poma de Ayala (c. 1535 to after 1616)
+  people:
+    - {who: felipe-guaman-poma-de-ayala, role: author}
+  lang: [spa, que]
+  why: An Andean author draws the khipu keeper beside a counting board, the only picture of the *yupana* we have.
+  size: ~1190p
+  pages: 1190
+  claim: L
+  sources:
+    - name: Royal Danish Library
+      url: https://poma.kb.dk/permalink/2006/poma/info/en/frontpage.htm
+  edition: {manuscript: 'Royal Danish Library, GKS 2232'}
+  group: Khipu and the Andes
+
+- id: sumario-compendioso
+  tier: A
+  title:
+    orig: Sumario compendioso de las quentas de plata y oro
+    en: Short summary of the accounts of silver and gold
+  date: '1556'
+  years: [1556, 1556]
+  author: Juan Díez Freyle (active 1556), ed. David Eugene Smith (1860 to 1944)
+  people:
+    - {who: juan-diez-freyle, role: author}
+    - {who: david-eugene-smith, role: editor}
+  lang: [spa, eng]
+  why: The first mathematical book printed in the Americas, with quadratic problems; the edition of 1921 has a facsimile of part of it and an English version.
+  size: ~92p
+  pages: 92
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sumariocompendio00dieziala
+  edition: {year: 1921, note: archive.org record of the scan}
+  group: Colonial Spanish America and Brazil
+
+- id: belveder-reduciones
+  tier: B
+  title:
+    orig: Libro general de las reduciones de plata y oro
+    en: General book of the conversions of silver and gold
+  date: '1597'
+  years: [1597, 1597]
+  author: Juan de Belveder (active 1597)
+  people:
+    - {who: juan-de-belveder, role: author}
+  lang: [spa]
+  why: Lima. The oldest printed book of calculation from South America that I know.
+  size: ~418p
+  pages: 418
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/librogeneraldela00belv
+  group: Colonial Spanish America and Brazil
+
+- id: rodriguez-tractatus
+  tier: B
+  title:
+    orig: Tractatus proemialium mathematices
+    en: Treatise of preliminaries to mathematics
+  date: c. 1640
+  years: [1640, 1640]
+  author: Diego Rodríguez (1596 to 1668)
+  people:
+    - {who: diego-rodriguez, role: author}
+  lang: [lat, spa]
+  why: The first holder of the chair of mathematics in Mexico on equations, roots and logarithms; it stayed in manuscript.
+  size: ~300p
+  pages: 300
+  claim: '?'
+  printed: false
+  group: Colonial Spanish America and Brazil
+
+- id: siguenza-libra-astronomica
+  tier: B
+  title:
+    orig: Libra astronómica y philosóphica
+    en: Astronomical and philosophical scales
+  date: '1690'
+  years: [1690, 1690]
+  author: Carlos de Sigüenza y Góngora (1645 to 1700)
+  people:
+    - {who: carlos-de-siguenza-y-gongora, role: author}
+  lang: [spa]
+  why: Mexico City. A Mexican professor answers the Jesuit Kino on comets with observation, parallax and plain sums.
+  size: ~222p
+  pages: 222
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/libraastronomica00sige
+  group: Colonial Spanish America and Brazil
+
+- id: alpoim-artilheiros
+  tier: B
+  title:
+    orig: Exame de artilheiros
+    en: Examination of gunners
+  date: '1744'
+  years: [1744, 1744]
+  author: José Fernandes Pinto Alpoim (1700 to 1765)
+  people:
+    - {who: jose-fernandes-pinto-alpoim, role: author}
+  lang: [por]
+  why: Written at Rio de Janeiro and printed in Lisbon. The first mathematics textbook written in Brazil, in questions and answers.
+  size: ~334p
+  pages: 334
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/examedeartilheir00alpo
+  group: Colonial Spanish America and Brazil
+
+- id: suarez-lunario
+  tier: B
+  title:
+    orig: Lunario de un siglo
+    en: Almanac of the moon for a century
+  date: '1748'
+  years: [1748, 1748]
+  author: Buenaventura Suárez (1679 to 1750)
+  people:
+    - {who: buenaventura-suarez, role: author}
+  lang: [spa]
+  why: Moons and eclipses for a hundred years, computed for the mission of San Cosme among the Guaraní, who helped to build his instruments.
+  size: ~204p
+  pages: 204
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/lunariodeunsiglo00su
+  group: Colonial Spanish America and Brazil
+
+- id: bartolache-lecciones
+  tier: B
+  title:
+    orig: Lecciones matemáticas
+    en: Mathematical lessons
+  date: '1769'
+  years: [1769, 1769]
+  author: José Ignacio Bartolache (1739 to 1790)
+  people:
+    - {who: jose-ignacio-bartolache, role: author}
+  lang: [spa]
+  why: Mexico City. A short and clear plea for mathematical method, by a poor scholar who taught at the university.
+  size: ~48p
+  pages: 48
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/2172039R.nlm.nih.gov
+  group: Colonial Spanish America and Brazil
+
+- id: gomes-de-souza-melanges
+  tier: C
+  title:
+    orig: Mélanges de calcul intégral
+    en: Papers on integral calculus
+  date: '1882'
+  years: [1882, 1882]
+  author: Joaquim Gomes de Souza (1829 to 1864), ed. Charles Henry (1859 to 1926)
+  people:
+    - {who: joaquim-gomes-de-souza, role: author}
+    - {who: charles-henry, role: editor}
+  lang: [fra]
+  why: The first research in mathematics by a Brazilian, on integral equations, printed in Leipzig after his early death.
+  size: ~300p
+  pages: 300
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/mlangesdecalcul00henrgoog
+  group: Colonial Spanish America and Brazil
+
+- id: fuller-thomas-account
+  tier: B
+  title:
+    orig: Account of a wonderful talent for arithmetical calculation in an African slave
+  date: 1788, printed 1789
+  years: [1788, 1789]
+  author: Benjamin Rush (1746 to 1813), on Thomas Fuller (c. 1710 to 1790)
+  people:
+    - {who: benjamin-rush, role: author}
+    - {who: thomas-fuller, role: related}
+  lang: [eng]
+  why: In *The American Museum*, January 1789. The main witness to a mental calculator, taken from West Africa as a boy and held in Virginia until he died.
+  size: ~2p
+  pages: 2
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_american-museum-or-universal-magazine_1789-01_5_1
+  group: Schoolbooks, almanacs and sums in North America
+
+- id: venema-arithmetica
+  tier: C
+  title:
+    orig: Arithmetica of Cyffer-Konst
+    en: Arithmetic or the art of figures
+  date: '1730'
+  years: [1730, 1730]
+  author: Pieter Venema (active 1714 to 1748)
+  people:
+    - {who: pieter-venema, role: author}
+  lang: [nld]
+  why: New York. The first printed book in North America with algebra, in Dutch.
+  size: ~120p
+  pages: 120
+  claim: P
+  group: Schoolbooks, almanacs and sums in North America
+
+- id: pike-arithmetic
+  tier: B
+  title:
+    orig: A New and Complete System of Arithmetic
+  date: '1788'
+  years: [1788, 1788]
+  author: Nicolas Pike (1743 to 1819)
+  people:
+    - {who: nicolas-pike, role: author}
+  lang: [eng]
+  why: The first big American textbook, sold as a work of independence; the scan is the school version of 1804.
+  size: ~362p
+  pages: 362
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/newcompletesyste00pike
+  group: Schoolbooks, almanacs and sums in North America
+
+- id: banneker-almanack
+  tier: A
+  title:
+    orig: Pennsylvania, Delaware, Maryland and Virginia Almanack and Ephemeris
+  date: '1791'
+  years: [1791, 1791]
+  author: Benjamin Banneker (1731 to 1806)
+  people:
+    - {who: benjamin-banneker, role: author}
+  lang: [eng]
+  why: For 1792. Positions of sun, moon and planets computed by a self taught Black farmer, who sent the work to Jefferson with a letter against slavery.
+  size: ~48p
+  pages: 48
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/pennsylvaniadel00bann
+  group: Schoolbooks, almanacs and sums in North America
+
+- id: adrain-errors
+  tier: A
+  title:
+    orig: Research concerning the probabilities of the errors which happen in making observations
+  date: '1808'
+  years: [1808, 1808]
+  author: Robert Adrain (1775 to 1843)
+  people:
+    - {who: robert-adrain, role: author}
+  lang: [eng]
+  why: In *The Analyst* 1, no. 4. The law of errors, one year before Gauss printed it.
+  size: ~17p
+  pages: 17
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sim_analyst-or-mathematical-museum_the-analyst-or-mathema_1808_1_4
+  group: Schoolbooks, almanacs and sums in North America
+
+- id: bouthillier-arithmetique
+  tier: C
+  title:
+    orig: Traité d'arithmétique pour l'usage des écoles
+    en: Treatise on arithmetic for the use of schools
+  date: '1809'
+  years: [1809, 1809]
+  author: Jean-Antoine Bouthillier (1782 to 1835)
+  people:
+    - {who: jean-antoine-bouthillier, role: author}
+  lang: [fra]
+  why: Quebec. The standard arithmetic of French Canada for half a century.
+  size: ~160p
+  pages: 160
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/cihm_33330
+  group: Schoolbooks, almanacs and sums in North America
+
+- id: bowditch-navigator
+  tier: B
+  title:
+    orig: The New American Practical Navigator
+  date: '1802'
+  years: [1802, 1802]
+  author: Nathaniel Bowditch (1773 to 1838)
+  people:
+    - {who: nathaniel-bowditch, role: author}
+  lang: [eng]
+  why: Thousands of errors in older tables put right by a self taught clerk, for every American ship; the scan is the edition of 1826.
+  size: ~697p
+  pages: 697
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_KcVBAAAAIAAJ
+  group: Schoolbooks, almanacs and sums in North America
+
+- id: colburn-intellectual-arithmetic
+  tier: B
+  title:
+    orig: Intellectual Arithmetic upon the Inductive Method of Instruction
+  date: '1821'
+  years: [1821, 1821]
+  author: Warren Colburn (1793 to 1833)
+  people:
+    - {who: warren-colburn, role: author}
+  lang: [eng]
+  why: Children reason from small questions before they meet a rule; it sold in the millions and was put into Hawaiian. The scan is of 1826.
+  size: ~192p
+  pages: 192
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/intellectualari07colbgoog
+  group: Schoolbooks, almanacs and sums in North America
+
+- id: beecher-arithmetic-simplified
+  tier: B
+  title:
+    orig: Arithmetic Simplified
+  date: '1832'
+  years: [1832, 1832]
+  author: Catharine Esther Beecher (1800 to 1878)
+  people:
+    - {who: catharine-esther-beecher, role: author}
+  lang: [eng]
+  why: A woman writes a full arithmetic, with reasons and not only rules, for the girls of her own seminary.
+  size: ~290p
+  pages: 290
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/arithmeticsimpli00beeciala
+  group: Schoolbooks, almanacs and sums in North America
+
+- id: ray-arithmetic
+  tier: B
+  title:
+    orig: Ray's Arithmetic
+  date: 1834 to 1877
+  years: [1834, 1877]
+  author: Joseph Ray (1807 to 1855)
+  people:
+    - {who: joseph-ray, role: author}
+  lang: [eng]
+  why: In several parts. The series that taught the American Midwest and West for two generations, here in the revision of 1877.
+  size: ~348p
+  pages: 348
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/raysnewpractical00rayjrich
+  group: Schoolbooks, almanacs and sums in North America
+
+- id: tupaia-chart
+  tier: A
+  title:
+    orig: Chart of the islands round Tahiti, drawn for James Cook (1728 to 1779) and kept in a copy
+  date: '1769'
+  years: [1769, 1769]
+  author: Tupaia of Raiatea (c. 1725 to 1770)
+  people:
+    - {who: tupaia-of-raiatea, role: author}
+  lang: [tah]
+  why: An expert navigator puts some seventy islands on a European sheet, with bearings that recent study reads from the canoe and not from a compass north.
+  size: 1p
+  pages: 1
+  claim: '?'
+  sources:
+    - name: Wikimedia Commons
+      url: https://commons.wikimedia.org/wiki/File:Tupaia%27s_map,_c._1769.jpg
+  edition: {manuscript: British Library}
+  group: Oceania and Native North America, as others wrote it down
+
+- id: marshall-stick-charts
+  tier: B
+  title:
+    orig: On Sea Charts Formerly Used in the Marshall Islands
+  date: 1898, in English 1899
+  years: [1898, 1899]
+  author: Navigators of the Marshall Islands, among them Lojak; written down by Captain Winkler of the German Navy
+  people:
+    - {who: captain-winkler, role: copyist}
+  lang: [eng, mah]
+  why: In the Smithsonian report for 1899. Lattices of sticks and shells that model how islands bend the swell, a mathematics of waves.
+  size: ~22p
+  pages: 22
+  claim: P
+  sources:
+    - name: archive.org, pp. 487 to 508
+      url: https://archive.org/details/annual-report-board-of-regents-smithsonian_1899-06-30
+  group: Oceania and Native North America, as others wrote it down
+
+- id: mariner-tonga-numerals
+  tier: B
+  title:
+    orig: An Account of the Natives of the Tonga Islands
+  date: '1817'
+  years: [1817, 1817]
+  author: People of Tonga; William Mariner (1791 to 1853) and John Martin (1789 to 1869)
+  people:
+    - {who: william-mariner, role: author}
+    - {who: john-martin, role: author}
+  lang: [eng, ton]
+  why: Grammar in volume 2. Counting to 100000, and the story of how Tongans gave Labillardière rude words as names for higher powers of ten; the scan is the edition of 1827.
+  size: ~360p
+  pages: 360
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/b22022107_0002
+  group: Oceania and Native North America, as others wrote it down
+
+- id: bailey-hoailona-helu-hawaiian
+  tier: A
+  title:
+    orig: Na haawina mua o ka hoailona helu, a me ka anahonua
+    en: First lessons in algebra, and geometry
+  date: '1843'
+  years: [1843, 1843]
+  author: Artemas Bishop (1795 to 1872) and others, after Ebenezer Bailey (1795 to 1839)
+  people:
+    - {who: artemas-bishop, role: author}
+    - {who: ebenezer-bailey, role: related}
+  lang: [haw]
+  why: Lahainaluna. Algebra, geometry, trigonometry, surveying and navigation in Hawaiian, printed at the school on Maui.
+  size: ~474p
+  pages: 474
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/nahaawinamuaoka00bailrich
+  group: Oceania and Native North America, as others wrote it down
+
+- id: taratoa-pukapuka-whika
+  tier: B
+  title:
+    orig: He pukapuka whika
+    en: A book of figures
+  date: '1858'
+  years: [1858, 1858]
+  author: Henare Wiremu Taratoa (c. 1830 to 1864)
+  people:
+    - {who: henare-wiremu-taratoa, role: author}
+  lang: [mri]
+  why: An arithmetic in Māori by a Māori teacher who died in the war at Te Ranga.
+  size: to find
+  claim: P
+  group: Oceania and Native North America, as others wrote it down
+
+- id: howitt-message-sticks
+  tier: C
+  title:
+    orig: The Native Tribes of South-East Australia
+  date: '1904'
+  years: [1904, 1904]
+  author: Peoples of south-east Australia; Alfred William Howitt (1830 to 1908)
+  people:
+    - {who: alfred-william-howitt, role: author}
+  lang: [eng]
+  why: Message sticks and a tally that runs over the body from finger to crown, against the claim that Australians could not count.
+  size: ~856p
+  pages: 856
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/nativetribesofso00howiuoft
+  group: Oceania and Native North America, as others wrote it down
+
+- id: jayne-string-figures
+  tier: B
+  title:
+    orig: 'String Figures: A Study of Cat''s-Cradle in Many Lands'
+  date: '1906'
+  years: [1906, 1906]
+  author: Makers of string figures from many peoples; Caroline Furness Jayne (1873 to 1909)
+  people:
+    - {who: caroline-furness-jayne, role: author}
+  lang: [eng]
+  why: Exact step by step records of loops and crossings, a practical topology told in words and drawings.
+  size: ~486p
+  pages: 486
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/stringfiguresstu00jayn
+  group: Oceania and Native North America, as others wrote it down
+
+- id: lone-dog-winter-count
+  tier: B
+  title:
+    orig: Lone-Dog's winter count
+  date: 1800 to 1871
+  years: [1800, 1871]
+  author: Lone Dog, Yanktonai Dakota (19th century); published by Garrick Mallery (1831 to 1894)
+  people:
+    - {who: lone-dog, role: author}
+    - {who: yanktonai-dakota, role: author}
+    - {who: garrick-mallery, role: editor}
+  lang: [dak, eng]
+  why: In *Picture-Writing of the American Indians* (1893). One picture for each year on a hide, a calendar and a count that the community kept and recited.
+  size: ~22p
+  pages: 22
+  claim: P
+  sources:
+    - name: archive.org, pp. 266 to 287
+      url: https://archive.org/details/picturewritingof00mall
+  edition: {year: 1893}
+  group: Oceania and Native North America, as others wrote it down
+
+- id: kiowa-calendars
+  tier: B
+  title:
+    orig: Calendar History of the Kiowa Indians
+  date: 1833 to 1892
+  years: [1833, 1892]
+  author: Dohasan (d. 1866), Settan and Anko, Kiowa calendar keepers; published by James Mooney (1861 to 1921)
+  people:
+    - {who: dohasan, role: author}
+    - {who: anko, role: author}
+    - {who: james-mooney, role: editor}
+  lang: [kio, eng]
+  why: (1898). Calendars by summers, winters and moons, by three named artists.
+  size: ~416p
+  pages: 416
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/b24856939
+    - name: text
+      url: https://archive.org/details/calendarhistoryo46479gut
+      kind: text
+  edition: {year: 1898}
+  group: Oceania and Native North America, as others wrote it down
+
+- id: dixon-kroeber-california
+  tier: B
+  title:
+    orig: Numeral Systems of the Languages of California
+  date: '1907'
+  years: [1907, 1907]
+  author: Peoples of California; Roland B. Dixon (1875 to 1934) and Alfred L. Kroeber (1876 to 1960)
+  people:
+    - {who: roland-b-dixon, role: author}
+    - {who: alfred-l-kroeber, role: author}
+  lang: [eng]
+  why: Counts by four, five, eight, ten and twenty within one state, evidence that base ten is a choice; several of the languages have no first speakers today.
+  size: ~29p
+  pages: 29
+  claim: U
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/jstor-659483
+  source_note: archive.org (link only)
+  group: Oceania and Native North America, as others wrote it down
+
+- id: jones-cherokee-arithmetic
+  tier: A
+  title:
+    orig: Elementary Arithmetic, in Cherokee and English
+  date: '1870'
+  years: [1870, 1870]
+  author: John B. Jones (1824 to 1876)
+  people:
+    - {who: john-b-jones, role: author}
+  lang: [chr, eng]
+  why: Tahlequah. Prepared by authority of the Cherokee National Council and printed on its own press, in the syllabary of Sequoyah beside English.
+  size: 119p
+  pages: 119
+  claim: P
+  sources:
+    - name: Wikisource, scan
+      url: https://wikisource.org/wiki/Page:Elementary_arithmetic_in_Cherokee_and_English.pdf/3
+      kind: text
+    - name: text in part
+      url: https://wikisource.org/wiki/Page:Elementary_arithmetic_in_Cherokee_and_English.pdf/5
+      kind: text
+  group: Oceania and Native North America, as others wrote it down
+
+- id: wright-choctaw-arithmetic
+  tier: B
+  title:
+    orig: 'Chahta na-holhtina: or Choctaw Arithmetic'
+    en: Choctaw arithmetic
+  date: '1835'
+  years: [1835, 1835]
+  author: Alfred Wright (1788 to 1853)
+  people:
+    - {who: alfred-wright, role: author}
+  lang: [cho]
+  why: Boston. Arithmetic for Choctaw schools, printed in the years of the forced removal from Mississippi.
+  size: 72p
+  pages: 72
+  claim: P
+  sources:
+    - name: Choctaw bookshelf, College of William and Mary
+      url: https://choctaw.pages.wm.edu/bookshelf/
+  source_note: Choctaw bookshelf, College of William and Mary (list, leads to HathiTrust)
+  group: Oceania and Native North America, as others wrote it down
+
+- id: kaktovik-numerals
+  tier: B
+  title:
+    orig: Kaktovik Iñupiaq numerals
+  date: '1994'
+  years: [1994, 1994]
+  author: Students of Harold Kaveolook School, Kaktovik, Alaska, with William Clark Bartley
+  lang: [ipk]
+  why: Base twenty digits whose strokes show the count, made by schoolchildren for their own language and now in Unicode.
+  size: ~2p
+  pages: 2
+  claim: C
+  sources:
+    - name: Unicode chart
+      url: http://www.unicode.org/Public/18.0.0/charts/PDF/U1D2C0.pdf
+  source_note: Unicode chart (link only)
+  group: Oceania and Native North America, as others wrote it down

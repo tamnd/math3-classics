@@ -8,9 +8,24 @@
   name: C. J. Gerhardt
   died: 1899
 
+- id: c-p-ramanujam
+  name: C. P. Ramanujam
+  born: 1938
+  died: 1974
+
+- id: c-s-seshadri
+  name: C. S. Seshadri
+  born: 1932
+  died: 2020
+
 - id: c-schoy
   name: C. Schoy
   died: 1925
+
+- id: cahit-arf
+  name: Cahit Arf
+  born: 1910
+  died: 1997
 
 - id: calcidius
   name: Calcidius
@@ -21,6 +36,22 @@
   born: 1836
   died: 1908
 
+- id: calyampudi-radhakrishna-rao
+  name: Calyampudi Radhakrishna Rao
+  born: 1920
+  died: 2023
+
+- id: camille-jordan
+  name: Camille Jordan
+  born: 1838
+  died: 1922
+
+- id: campanus-of-novara
+  name: Campanus of Novara
+  born: 1220
+  died: 1296
+  years: c. 1220 to 1296
+
 - id: candrasekhara-samanta
   name: Candrasekhara Samanta
   born: 1835
@@ -29,9 +60,37 @@
 - id: cao-xuan-thien
   name: Cao Xuân Thiện
 
+- id: captain-winkler
+  name: Captain Winkler
+
 - id: carl-frank
   name: Carl Frank
   died: 1945
+
+- id: carl-friedrich-gauss
+  name: Carl Friedrich Gauss
+  born: 1777
+  died: 1855
+
+- id: carl-gustav-jacob-jacobi
+  name: Carl Gustav Jacob Jacobi
+  born: 1804
+  died: 1851
+
+- id: carl-hierholzer
+  name: Carl Hierholzer
+  born: 1840
+  died: 1871
+
+- id: carl-ludwig-siegel
+  name: Carl Ludwig Siegel
+  born: 1896
+  died: 1981
+
+- id: carl-runge
+  name: Carl Runge
+  born: 1856
+  died: 1927
 
 - id: carl-schoch
   name: Carl Schoch
@@ -41,10 +100,38 @@
   name: Carl Thulin
   died: 1921
 
+- id: carlos-de-siguenza-y-gongora
+  name: Carlos de Sigüenza y Góngora
+  born: 1645
+  died: 1700
+
+- id: caroline-furness-jayne
+  name: Caroline Furness Jayne
+  born: 1873
+  died: 1909
+
 - id: carroll-visvanatha-pillai
   name: Carroll Visvanatha Pillai
   born: 1820
   died: 1880
+
+- id: caspar-wessel
+  name: Caspar Wessel
+  born: 1745
+  died: 1818
+
+- id: catharine-esther-beecher
+  name: Catharine Esther Beecher
+  born: 1800
+  died: 1878
+
+- id: cesare-burali-forti
+  name: Cesare Burali-Forti
+  born: 1861
+  died: 1931
+
+- id: chaim-goodman-strauss
+  name: Chaim Goodman-Strauss
 
 - id: chandra-mohana-ghosha
   name: Chandra Mohana Ghosha
@@ -52,23 +139,80 @@
 - id: chandrakala-dhananjaya
   name: Chandrakala Dhananjaya
 
+- id: charles-ange-laisant
+  name: Charles-Ange Laisant
+  born: 1841
+  died: 1920
+
+- id: charles-babbage
+  name: Charles Babbage
+  born: 1791
+  died: 1871
+
+- id: charles-chidume
+  name: Charles Chidume
+  born: 1947
+  died: 2021
+
+- id: charles-etienne-brasseur-de-bourbourg
+  name: Charles-Étienne Brasseur de Bourbourg
+  born: 1814
+  died: 1874
+
+- id: charles-henry
+  name: Charles Henry
+  born: 1859
+  died: 1926
+
+- id: charles-hermite
+  name: Charles Hermite
+  born: 1822
+  died: 1901
+
 - id: charles-hutton
   name: Charles Hutton
   born: 1737
   died: 1823
 
+- id: charles-jean-de-la-vallee-poussin
+  name: Charles-Jean de la Vallée Poussin
+  born: 1866
+  died: 1962
+
 - id: charles-matthew-whish
   name: Charles Matthew Whish
   died: 1833
+
+- id: charles-sanders-peirce
+  name: Charles Sanders Peirce
+  born: 1839
+  died: 1914
+
+- id: charlotte-angas-scott
+  name: Charlotte Angas Scott
+  born: 1858
+  died: 1931
 
 - id: chen-houyao
   name: Chen Houyao
   born: 1648
   died: 1722
 
+- id: chen-jingrun
+  name: Chen Jingrun
+  native: 陈景润
+  born: 1933
+  died: 1996
+
 - id: chen-jixin
   name: Chen Jixin
   active: '1774'
+
+- id: chen-ning-yang
+  name: Chen Ning Yang
+  native: 楊振寧
+  born: 1922
+  died: 2025
 
 - id: cheng-dawei
   name: Cheng Dawei
@@ -92,6 +236,42 @@
   born: 1646
   died: 1715
 
+- id: christiaan-huygens
+  name: Christiaan Huygens
+  born: 1629
+  died: 1695
+
+- id: christian-goldbach
+  name: Christian Goldbach
+  born: 1690
+  died: 1764
+
+- id: christian-of-prachatice
+  name: Christian of Prachatice
+  born: 1360
+  died: 1439
+  years: c. 1360 to 1439
+
+- id: christian-wiener
+  name: Christian Wiener
+  died: 1896
+
+- id: christian-wolff
+  name: Christian Wolff
+  born: 1679
+  died: 1754
+
+- id: christine-ladd-franklin
+  name: Christine Ladd-Franklin
+  born: 1847
+  died: 1930
+
+- id: christoff-rudolff
+  name: Christoff Rudolff
+  born: 1500
+  died: 1542
+  years: c. 1500 to before 1543
+
 - id: christoph-clavius
   name: Christoph Clavius
   born: 1538
@@ -103,10 +283,25 @@
   died: -206
   years: c. 279 to 206 BCE
 
+- id: claude-chevalley
+  name: Claude Chevalley
+  born: 1909
+  died: 1984
+
+- id: claude-e-shannon
+  name: Claude E. Shannon
+  born: 1916
+  died: 2001
+
 - id: claude-gaspard-bachet-de-meziriac
   name: Claude-Gaspard Bachet de Méziriac
   born: 1581
   died: 1638
+
+- id: claude-louis-navier
+  name: Claude-Louis Navier
+  born: 1785
+  died: 1836
 
 - id: claudius-ptolemy
   name: Claudius Ptolemy
@@ -120,3 +315,34 @@
 
 - id: cleonides
   name: Cleonides
+
+- id: colin-maclaurin
+  name: Colin Maclaurin
+  born: 1698
+  died: 1746
+
+- id: constantin-caratheodory
+  name: Constantin Carathéodory
+  born: 1873
+  died: 1950
+
+- id: constantin-winterberg
+  name: Constantin Winterberg
+
+- id: cornelius-lanczos
+  name: Cornelius Lanczos
+  born: 1893
+  died: 1974
+
+- id: corrado-segre
+  name: Corrado Segre
+  born: 1863
+  died: 1924
+
+- id: cosimo-bartoli
+  name: Cosimo Bartoli
+  born: 1503
+  died: 1572
+
+- id: craig-s-kaplan
+  name: Craig S. Kaplan

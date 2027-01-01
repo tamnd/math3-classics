@@ -4,9 +4,33 @@
   name: L. A. Sédillot
   died: 1875
 
+- id: l-brunschvicg
+  name: L. Brunschvicg
+  died: 1944
+
 - id: l-bull
   name: L. Bull
   died: 1954
+
+- id: l-c-young
+  name: L. C. Young
+  born: 1905
+  died: 2000
+
+- id: l-e-j-brouwer
+  name: L. E. J. Brouwer
+  born: 1881
+  died: 1966
+
+- id: l-leland-locke
+  name: L. Leland Locke
+  born: 1875
+  died: 1943
+
+- id: l-r-ford-jr
+  name: L. R. Ford Jr.
+  born: 1927
+  died: 2017
 
 - id: l-w-king
   name: L. W. King
@@ -20,14 +44,125 @@
   born: 1845
   died: 1912
 
+- id: larry-guth
+  name: Larry Guth
+  born: 1977
+
+- id: lars-hormander
+  name: Lars Hörmander
+  born: 1931
+  died: 2012
+
+- id: lars-onsager
+  name: Lars Onsager
+  born: 1903
+  died: 1976
+
 - id: latin-of-hermann-of-carinthia
   name: Latin of Hermann of Carinthia
   active: 12th century
+
+- id: laurent-schwartz
+  name: Laurent Schwartz
+  born: 1915
+  died: 2002
+
+- id: lazarus-fuchs
+  name: Lazarus Fuchs
+  born: 1833
+  died: 1902
+
+- id: le-dung-trang
+  name: Lê Dũng Tráng
+  born: 1947
+
+- id: le-tu-quoc-thang
+  name: Lê Tự Quốc Thắng
+
+- id: le-van-thiem
+  name: Lê Văn Thiêm
+  born: 1918
+  died: 1991
+
+- id: leon-battista-alberti
+  name: Leon Battista Alberti
+  born: 1404
+  died: 1472
+
+- id: leon-de-rosny
+  name: Léon de Rosny
+  born: 1837
+  died: 1914
+
+- id: leonard-adleman
+  name: Leonard Adleman
+  born: 1945
+
+- id: leonard-e-dickson
+  name: Leonard E. Dickson
+  born: 1874
+  died: 1954
+
+- id: leonardo-of-pisa-called-fibonacci
+  name: Leonardo of Pisa, called Fibonacci
+  born: 1170
+  died: 1240
+  years: c. 1170 to after 1240
+
+- id: leonardo-torres-quevedo
+  name: Leonardo Torres Quevedo
+  born: 1852
+  died: 1936
+
+- id: leonhard-euler
+  name: Leonhard Euler
+  born: 1707
+  died: 1783
+
+- id: leonid-kantorovich
+  name: Leonid Kantorovich
+  native: Леонид Канторович
+  born: 1912
+  died: 1986
+
+- id: leonid-levin
+  name: Leonid Levin
+  born: 1948
+
+- id: leonida-tonelli
+  name: Leonida Tonelli
+  born: 1885
+  died: 1946
+
+- id: leonty-magnitsky
+  name: Leonty Magnitsky
+  born: 1669
+  died: 1739
+
+- id: leopold-kronecker
+  name: Leopold Kronecker
+  born: 1823
+  died: 1891
+
+- id: leopold-lowenheim
+  name: Leopold Löwenheim
+  born: 1878
+  died: 1957
+
+- id: leopoldo-nachbin
+  name: Leopoldo Nachbin
+  born: 1922
+  died: 1993
 
 - id: levi-ben-gershom-called-gersonides
   name: Levi ben Gershom, called Gersonides
   born: 1288
   died: 1344
+
+- id: lewis-f-richardson
+  name: Lewis F. Richardson
+  born: 1881
+  died: 1953
 
 - id: li-chunfeng
   name: Li Chunfeng
@@ -49,6 +184,11 @@
   born: 1933
   died: 2019
 
+- id: li-yan
+  name: Li Yan
+  born: 1892
+  died: 1963
+
 - id: li-ye
   name: Li Ye
   born: 1192
@@ -59,9 +199,51 @@
   born: 1565
   died: 1630
 
+- id: lin-chen
+  name: Lin Chen
+
+- id: lipot-fejer
+  name: Lipót Fejér
+  born: 1880
+  died: 1959
+
 - id: liu-hui
   name: Liu Hui
   active: '263'
+
+- id: lloyd-s-shapley
+  name: Lloyd S. Shapley
+  born: 1923
+  died: 2016
+
+- id: lodovico-ferrari
+  name: Lodovico Ferrari
+  born: 1522
+  died: 1565
+
+- id: lone-dog
+  name: Lone Dog
+
+- id: louis-bachelier
+  name: Louis Bachelier
+  born: 1870
+  died: 1946
+
+- id: louis-charles-karpinski
+  name: Louis Charles Karpinski
+  born: 1878
+  died: 1956
+
+- id: louis-j-mordell
+  name: Louis J. Mordell
+  born: 1888
+  died: 1972
+
+- id: luca-pacioli
+  name: Luca Pacioli
+  born: 1447
+  died: 1517
+  years: c. 1447 to 1517
 
 - id: lucius-volusius-maecianus
   name: Lucius Volusius Maecianus
@@ -69,18 +251,76 @@
   died: 175
   years: c. 110 to 175 CE
 
+- id: ludolph-van-ceulen
+  name: Ludolph van Ceulen
+  born: 1540
+  died: 1610
+
+- id: ludwig-baur
+  name: Ludwig Baur
+  born: 1871
+  died: 1943
+
+- id: ludwig-bieberbach
+  name: Ludwig Bieberbach
+  born: 1886
+  died: 1982
+
+- id: ludwig-boltzmann
+  name: Ludwig Boltzmann
+  born: 1844
+  died: 1906
+
 - id: ludwig-nix
   name: Ludwig Nix
   died: 1904
+
+- id: ludwig-schlafli
+  name: Ludwig Schläfli
+  born: 1814
+  died: 1895
 
 - id: ludwig-schopen
   name: Ludwig Schopen
   died: 1867
 
+- id: ludwig-sylow
+  name: Ludwig Sylow
+  born: 1832
+  died: 1918
+
+- id: ludwig-wittgenstein
+  name: Ludwig Wittgenstein
+  born: 1889
+  died: 1951
+
+- id: luigi-bianchi
+  name: Luigi Bianchi
+  born: 1856
+  died: 1928
+
+- id: luigi-cremona
+  name: Luigi Cremona
+  born: 1830
+  died: 1903
+
+- id: luigi-federico-menabrea
+  name: Luigi Federico Menabrea
+  born: 1809
+  died: 1896
+
+- id: luis-a-santalo
+  name: Luis A. Santaló
+  born: 1911
+  died: 2001
+
 - id: luo-shilin
   name: Luo Shilin
   born: 1789
   died: 1853
+
+- id: luong-minh-thang
+  name: Lương Minh Thắng
 
 - id: luong-the-vinh
   name: Lương Thế Vinh

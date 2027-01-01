@@ -17,6 +17,16 @@
   born: 1854
   died: 1924
 
+- id: ulisse-dini
+  name: Ulisse Dini
+  born: 1845
+  died: 1918
+
+- id: ulrich-wagner
+  name: Ulrich Wagner
+  died: 1490
+  years: d. 1489 or 1490
+
 - id: ulugh-beg
   name: Ulugh Beg
   born: 1394
@@ -30,3 +40,8 @@
 - id: unknown-author
   name: Unknown author
   active: late 13th century
+
+- id: urbain-le-verrier
+  name: Urbain Le Verrier
+  born: 1811
+  died: 1877

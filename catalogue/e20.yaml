@@ -1,0 +1,4869 @@
+# The catalogue, area e20. The format is in docs/catalogue.md.
+
+- id: hilbert-mathematische-probleme
+  tier: A
+  title:
+    orig: Mathematische Probleme
+    en: Mathematical Problems
+  date: '1900'
+  years: [1900, 1900]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: The 23 problems; the best known programme in the history of mathematics.
+  size: 45p
+  pages: 45
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1900?tify=%7B%22pages%22%3A%5B277%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: fredholm-equations-fonctionnelles
+  tier: A
+  title:
+    orig: Sur une classe d'équations fonctionnelles
+    en: On a class of functional equations
+  date: '1903'
+  years: [1903, 1903]
+  author: Ivar Fredholm (1866 to 1927)
+  people:
+    - {who: ivar-fredholm, role: author}
+  lang: [fra]
+  why: First full theory of linear integral equations, with the alternative named after him.
+  size: 26p
+  pages: 26
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1925972
+  group: Hilbert, integral equations and Göttingen
+
+- id: hilbert-integralgleichungen
+  tier: A
+  title:
+    orig: Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen
+    en: Foundations of a general theory of linear integral equations
+  date: 1904 to 1912
+  years: [1904, 1912]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: Six papers made into one book; the start of spectral theory.
+  size: 324p
+  pages: 324
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/grundzgeeinera00hilbuoft
+    - name: '4'
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1906?tify=%7B%22pages%22%3A%5B170%5D%7D
+    - name: '5'
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1906?tify=%7B%22pages%22%3A%5B460%5D%7D
+    - name: '6'
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1910?tify=%7B%22pages%22%3A%5B376%5D%7D
+  source_note: 'Internet Archive; papers 4 to 6 in the journal: 4, 5, 6'
+  group: Hilbert, integral equations and Göttingen
+
+- id: hilbert-dirichletsches-prinzip
+  tier: B
+  title:
+    orig: Über das Dirichletsche Prinzip
+    en: On Dirichlet's principle
+  date: '1904'
+  years: [1904, 1904]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: Saves a method that Weierstrass had shown to be unproved, and opens the direct methods of the calculus of variations.
+  size: 26p
+  pages: 26
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0059?tify=%7B%22pages%22%3A%5B168%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: hilbert-waringsches-problem
+  tier: B
+  title:
+    orig: Beweis für die Darstellbarkeit der ganzen Zahlen durch eine feste Anzahl n-ter Potenzen (Waringsches Problem)
+    en: Proof that whole numbers are sums of a fixed number of n-th powers
+  date: '1909'
+  years: [1909, 1909]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: First general proof for a question of 1770.
+  size: 20p
+  pages: 20
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0067?tify=%7B%22pages%22%3A%5B300%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: hilbert-axiomatisches-denken
+  tier: B
+  title:
+    orig: Axiomatisches Denken
+    en: Axiomatic thought
+  date: '1918'
+  years: [1918, 1918]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: Short public statement of why mathematics and physics need axioms.
+  size: 11p
+  pages: 11
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0078?tify=%7B%22pages%22%3A%5B410%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: hilbert-logische-grundlagen
+  tier: A
+  title:
+    orig: Die logischen Grundlagen der Mathematik; Über das Unendliche
+    en: The logical foundations of mathematics; On the infinite
+  date: 1923 to 1926
+  years: [1923, 1926]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: The programme that Gödel answered, in Hilbert's own words.
+  size: 15p and 30p
+  pages: 45
+  claim: P
+  sources:
+    - name: GDZ 1923
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0088?tify=%7B%22pages%22%3A%5B156%5D%7D
+    - name: GDZ 1926
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0095?tify=%7B%22pages%22%3A%5B166%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: schmidt-integralgleichungen
+  tier: B
+  title:
+    orig: Zur Theorie der linearen und nichtlinearen Integralgleichungen
+    en: On the theory of linear and nonlinear integral equations
+  date: 1907 to 1908
+  years: [1907, 1908]
+  author: Erhard Schmidt (1876 to 1959)
+  people:
+    - {who: erhard-schmidt, role: author}
+  lang: [deu]
+  why: Source of the Gram and Schmidt process and of the singular value expansion.
+  size: 44p, 14p, 30p
+  pages: 88
+  claim: U
+  sources:
+    - name: part 1
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0063?tify=%7B%22pages%22%3A%5B458%5D%7D
+    - name: part 2
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0064?tify=%7B%22pages%22%3A%5B172%5D%7D
+    - name: part 3
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0065?tify=%7B%22pages%22%3A%5B385%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: myller-lebedeff-integralgleichungen
+  tier: C
+  title:
+    orig: Die Theorie der Integralgleichungen in Anwendung auf einige Reihenentwicklungen
+    en: The theory of integral equations applied to some series expansions
+  date: '1907'
+  years: [1907, 1907]
+  author: Vera Myller-Lebedeff (1880 to 1970)
+  people:
+    - {who: vera-myller-lebedeff, role: author}
+  lang: [deu]
+  why: By a pupil of Hilbert who became the first woman professor in Romania.
+  size: 29p
+  pages: 29
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0064?tify=%7B%22pages%22%3A%5B403%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: ritz-variationsprobleme
+  tier: B
+  title:
+    orig: Über eine neue Methode zur Lösung gewisser Variationsprobleme der mathematischen Physik
+    en: On a new method for some variational problems of mathematical physics
+  date: '1909'
+  years: [1909, 1909]
+  author: Walther Ritz (1878 to 1909)
+  people:
+    - {who: walther-ritz, role: author}
+  lang: [deu]
+  why: Root of the finite element method.
+  size: 61p
+  pages: 61
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN243919689_0135?tify=%7B%22pages%22%3A%5B6%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: weyl-eigenwerte
+  tier: B
+  title:
+    orig: Über gewöhnliche Differentialgleichungen mit Singularitäten; Das asymptotische Verteilungsgesetz der Eigenwerte
+    en: On ordinary differential equations with singularities; The asymptotic law of eigenvalues
+  date: 1910 to 1912
+  years: [1910, 1912]
+  author: Hermann Weyl (1885 to 1955)
+  people:
+    - {who: hermann-weyl, role: author}
+  lang: [deu]
+  why: Spectral theory on a half line, and the count of the tones of a drum.
+  size: 50p and 39p
+  pages: 89
+  claim: P
+  sources:
+    - name: GDZ 1910
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0068?tify=%7B%22pages%22%3A%5B233%5D%7D
+    - name: GDZ 1912
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0071?tify=%7B%22pages%22%3A%5B460%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: caratheodory-thermodynamik
+  tier: B
+  title:
+    orig: Untersuchungen über die Grundlagen der Thermodynamik
+    en: Studies on the foundations of thermodynamics
+  date: '1909'
+  years: [1909, 1909]
+  author: Constantin Carathéodory (1873 to 1950)
+  people:
+    - {who: constantin-caratheodory, role: author}
+  lang: [deu]
+  why: First axiomatic thermodynamics, by a Greek mathematician with a career in many countries.
+  size: 32p
+  pages: 32
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0067?tify=%7B%22pages%22%3A%5B374%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: courant-hilbert-methoden
+  tier: A
+  title:
+    orig: Methoden der mathematischen Physik
+    en: Methods of mathematical physics
+  date: '1924'
+  years: [1924, 1924]
+  author: Richard Courant (1888 to 1972) and David Hilbert (1862 to 1943)
+  people:
+    - {who: richard-courant, role: author}
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: Vol. 1 (Methods of mathematical physics). The book that physicists used when quantum mechanics came; the scan is of the second edition of 1931.
+  size: ~490p
+  pages: 490
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/in.ernet.dli.2015.169699
+  group: Hilbert, integral equations and Göttingen
+
+- id: courant-friedrichs-lewy
+  tier: A
+  title:
+    orig: Über die partiellen Differenzengleichungen der mathematischen Physik
+    en: On the partial difference equations of mathematical physics
+  date: '1928'
+  years: [1928, 1928]
+  author: Richard Courant (1888 to 1972), Kurt Friedrichs (1901 to 1982) and Hans Lewy (1904 to 1988)
+  people:
+    - {who: richard-courant, role: author}
+    - {who: kurt-friedrichs, role: author}
+    - {who: hans-lewy, role: author}
+  lang: [deu]
+  why: The stability condition that every numerical code still obeys.
+  size: 43p
+  pages: 43
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0100?tify=%7B%22pages%22%3A%5B37%5D%7D
+  group: Hilbert, integral equations and Göttingen
+
+- id: lebesgue-these
+  tier: A
+  title:
+    orig: Intégrale, longueur, aire
+    en: Integral, length, area
+  date: '1902'
+  years: [1902, 1902]
+  author: Henri Lebesgue (1875 to 1941)
+  people:
+    - {who: henri-lebesgue, role: author}
+  lang: [fra]
+  why: The thesis that defines the Lebesgue integral.
+  size: 129p
+  pages: 129
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/2313710
+  group: Measure, integral and function spaces
+
+- id: lebesgue-generalisation-note
+  tier: B
+  title:
+    orig: Sur une généralisation de l'intégrale définie
+    en: On a generalisation of the definite integral
+  date: '1901'
+  years: [1901, 1901]
+  author: Henri Lebesgue (1875 to 1941)
+  people:
+    - {who: henri-lebesgue, role: author}
+  lang: [fra]
+  why: The first announcement, three pages long.
+  size: ~3p
+  pages: 3
+  claim: P
+  sources:
+    - name: Internet Archive, Comptes rendus 132
+      url: https://archive.org/details/ComptesRendusAcademieDesSciences0132
+  group: Measure, integral and function spaces
+
+- id: lebesgue-lecons-integration
+  tier: A
+  title:
+    orig: Leçons sur l'intégration et la recherche des fonctions primitives
+    en: Lectures on integration and the search for primitives
+  date: '1904'
+  years: [1904, 1904]
+  author: Henri Lebesgue (1875 to 1941)
+  people:
+    - {who: henri-lebesgue, role: author}
+  lang: [fra]
+  why: The first textbook of the new integral.
+  size: ~140p
+  pages: 140
+  claim: P
+  group: Measure, integral and function spaces
+
+- id: lebesgue-series-trigonometriques
+  tier: B
+  title:
+    orig: Leçons sur les séries trigonométriques
+    en: Lectures on trigonometric series
+  date: '1906'
+  years: [1906, 1906]
+  author: Henri Lebesgue (1875 to 1941)
+  people:
+    - {who: henri-lebesgue, role: author}
+  lang: [fra]
+  why: Shows at once what the new integral can do.
+  size: ~135p
+  pages: 135
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/leonssurless00lebeuoft
+  group: Measure, integral and function spaces
+
+- id: baire-fonctions-discontinues
+  tier: B
+  title:
+    orig: Leçons sur les fonctions discontinues
+    en: Lectures on discontinuous functions
+  date: '1905'
+  years: [1905, 1905]
+  author: René Baire (1874 to 1932), written up by Arnaud Denjoy (1884 to 1974)
+  people:
+    - {who: rene-baire, role: author}
+    - {who: arnaud-denjoy, role: copyist}
+  lang: [fra]
+  why: Baire classes and category.
+  size: ~135p
+  pages: 135
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/leonssurlesfon00bairuoft
+  group: Measure, integral and function spaces
+
+- id: cinq-lettres-ensembles
+  tier: A
+  title:
+    orig: Cinq lettres sur la théorie des ensembles
+    en: Five letters on set theory
+  date: '1905'
+  years: [1905, 1905]
+  author: René Baire (1874 to 1932), Émile Borel (1871 to 1956), Jacques Hadamard (1865 to 1963) and Henri Lebesgue (1875 to 1941)
+  people:
+    - {who: rene-baire, role: author}
+    - {who: emile-borel, role: author}
+    - {who: jacques-hadamard, role: author}
+    - {who: henri-lebesgue, role: author}
+  lang: [fra]
+  why: Four masters argue in public about the axiom of choice.
+  size: 13p
+  pages: 13
+  claim: U
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/BSMF_1905__33__261_1/
+  group: Measure, integral and function spaces
+
+- id: vitali-gruppi-di-punti
+  tier: B
+  title:
+    orig: Sul problema della misura dei gruppi di punti di una retta
+    en: On the problem of measuring sets of points on a line
+  date: '1905'
+  years: [1905, 1905]
+  author: Giuseppe Vitali (1875 to 1932)
+  people:
+    - {who: giuseppe-vitali, role: author}
+  lang: [ita]
+  why: First set without a measure.
+  size: ~5p
+  pages: 5
+  claim: P
+  group: Measure, integral and function spaces
+
+- id: frechet-calcul-fonctionnel
+  tier: A
+  title:
+    orig: Sur quelques points du calcul fonctionnel
+    en: On some points of functional calculus
+  date: '1906'
+  years: [1906, 1906]
+  author: Maurice Fréchet (1878 to 1973)
+  people:
+    - {who: maurice-frechet, role: author}
+  lang: [fra]
+  why: The thesis that defines metric spaces.
+  size: 72p
+  pages: 72
+  claim: U
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1428464
+  group: Measure, integral and function spaces
+
+- id: young-theory-of-sets
+  tier: B
+  title:
+    orig: The Theory of Sets of Points
+  date: '1906'
+  years: [1906, 1906]
+  author: William Henry Young (1863 to 1942) and Grace Chisholm Young (1868 to 1944)
+  people:
+    - {who: william-henry-young, role: author}
+    - {who: grace-chisholm-young, role: author}
+  lang: [eng]
+  why: First book on the subject in English; she was the first woman to take a doctorate in Germany by the normal rules.
+  size: ~316p
+  pages: 316
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/theoryofsetsofpo00youniala
+  group: Measure, integral and function spaces
+
+- id: jensen-fonctions-convexes
+  tier: B
+  title:
+    orig: Sur les fonctions convexes et les inégalités entre les valeurs moyennes
+    en: On convex functions and inequalities between mean values
+  date: '1906'
+  years: [1906, 1906]
+  author: Johan Jensen (1859 to 1925)
+  people:
+    - {who: johan-jensen, role: author}
+  lang: [fra]
+  why: Source of Jensen's inequality, by a telephone engineer.
+  size: 19p
+  pages: 19
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/2371297
+  group: Measure, integral and function spaces
+
+- id: koch-courbes-planes
+  tier: B
+  title:
+    orig: Une méthode géométrique élémentaire pour l'étude de certaines questions de la théorie des courbes planes
+    en: An elementary geometrical method for some questions on plane curves
+  date: '1906'
+  years: [1906, 1906]
+  author: Helge von Koch (1870 to 1924)
+  people:
+    - {who: helge-von-koch, role: author}
+  lang: [fra]
+  why: The snowflake curve, full version.
+  size: 30p
+  pages: 30
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/2298240
+  group: Measure, integral and function spaces
+
+- id: riesz-integrierbare-funktionen
+  tier: A
+  title:
+    orig: Über orthogonale Funktionensysteme; Untersuchungen über Systeme integrierbarer Funktionen
+    en: On orthogonal systems of functions; Studies on systems of integrable functions
+  date: 1907 to 1910
+  years: [1907, 1910]
+  author: Frigyes Riesz (1880 to 1956)
+  people:
+    - {who: frigyes-riesz, role: author}
+  lang: [deu]
+  why: The Riesz and Fischer theorem, then the spaces L^p and their duals.
+  size: 9p and 49p
+  pages: 58
+  claim: P
+  sources:
+    - name: GDZ 1907
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1907?tify=%7B%22pages%22%3A%5B123%5D%7D
+    - name: GDZ 1910
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0069?tify=%7B%22pages%22%3A%5B472%5D%7D
+  group: Measure, integral and function spaces
+
+- id: haar-orthogonale-systeme
+  tier: B
+  title:
+    orig: Zur Theorie der orthogonalen Funktionensysteme
+    en: On the theory of orthogonal systems of functions
+  date: '1910'
+  years: [1910, 1910]
+  author: Alfréd Haar (1885 to 1933)
+  people:
+    - {who: alfred-haar, role: author}
+  lang: [deu]
+  why: Holds the first wavelet basis.
+  size: 41p
+  pages: 41
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0069?tify=%7B%22pages%22%3A%5B348%5D%7D
+  group: Measure, integral and function spaces
+
+- id: fejer-fouriersche-reihen
+  tier: B
+  title:
+    orig: Untersuchungen über Fouriersche Reihen
+    en: Studies on Fourier series
+  date: '1904'
+  years: [1904, 1904]
+  author: Lipót Fejér (1880 to 1959)
+  people:
+    - {who: lipot-fejer, role: author}
+  lang: [deu]
+  why: Means of the partial sums converge where the series does not.
+  size: 19p
+  pages: 19
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0058?tify=%7B%22pages%22%3A%5B58%5D%7D
+  group: Measure, integral and function spaces
+
+- id: radon-integralwerte
+  tier: A
+  title:
+    orig: Über die Bestimmung von Funktionen durch ihre Integralwerte längs gewisser Mannigfaltigkeiten
+    en: On finding functions from their integrals along certain manifolds
+  date: '1917'
+  years: [1917, 1917]
+  author: Johann Radon (1887 to 1956)
+  people:
+    - {who: johann-radon, role: author}
+  lang: [deu]
+  why: The mathematics of the CT scanner, fifty years early.
+  size: 16p
+  pages: 16
+  claim: P
+  group: Measure, integral and function spaces
+
+- id: souslin-ensembles-mesurables-b
+  tier: A
+  title:
+    orig: Sur une définition des ensembles mesurables B sans nombres transfinis
+    en: On a definition of Borel sets without transfinite numbers
+  date: '1917'
+  years: [1917, 1917]
+  author: Mikhail Suslin (1894 to 1919)
+  people:
+    - {who: mikhail-suslin, role: author}
+  lang: [fra]
+  why: A student corrects Lebesgue and starts descriptive set theory in Moscow.
+  size: ~4p
+  pages: 4
+  claim: P
+  sources:
+    - name: Internet Archive, Comptes rendus 164
+      url: https://archive.org/details/ComptesRendusAcademieDesSciences0164
+  group: Measure, integral and function spaces
+
+- id: hausdorff-dimension
+  tier: A
+  title:
+    orig: Dimension und äußeres Maß
+    en: Dimension and outer measure
+  date: '1919'
+  years: [1919, 1919]
+  author: Felix Hausdorff (1868 to 1942)
+  people:
+    - {who: felix-hausdorff, role: author}
+  lang: [deu]
+  why: Dimension that need not be a whole number.
+  size: 23p
+  pages: 23
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0079?tify=%7B%22pages%22%3A%5B164%5D%7D
+  group: Measure, integral and function spaces
+
+- id: fundamenta-volume-one
+  tier: B
+  title:
+    orig: Fundamenta Mathematicae
+    en: Foundations of mathematics, volume 1
+  date: '1920'
+  years: [1920, 1920]
+  author: Zygmunt Janiszewski (1888 to 1920), Stefan Mazurkiewicz (1888 to 1945), Wacław Sierpiński (1882 to 1969) and others
+  people:
+    - {who: zygmunt-janiszewski, role: author}
+    - {who: stefan-mazurkiewicz, role: author}
+    - {who: waclaw-sierpinski, role: author}
+  lang: [fra]
+  why: Vol. 1. First journal for one field of mathematics, planned as the base of a national school; the link opens its list of problems, with the Suslin problem.
+  size: ~230p
+  pages: 230
+  claim: U
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv1i1p223bwm
+  group: Measure, integral and function spaces
+
+- id: janiszewski-potrzeby
+  tier: B
+  title:
+    orig: O potrzebach matematyki w Polsce
+    en: On the needs of mathematics in Poland
+  date: '1918'
+  years: [1918, 1918]
+  author: Zygmunt Janiszewski (1888 to 1920)
+  people:
+    - {who: zygmunt-janiszewski, role: author}
+  lang: [pol]
+  why: The plan that made the Polish school.
+  size: ~8p
+  pages: 8
+  claim: P
+  group: Measure, integral and function spaces
+
+- id: banach-operations-ensembles-abstraits
+  tier: A
+  title:
+    orig: Sur les opérations dans les ensembles abstraits et leur application aux équations intégrales
+    en: On operations in abstract sets and their use for integral equations
+  date: '1922'
+  years: [1922, 1922]
+  author: Stefan Banach (1892 to 1945)
+  people:
+    - {who: stefan-banach, role: author}
+  lang: [fra]
+  why: Defines Banach spaces and proves the fixed point theorem.
+  size: 49p
+  pages: 49
+  claim: P
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv3i1p20bwm
+  group: Measure, integral and function spaces
+
+- id: banach-tarski-decomposition
+  tier: A
+  title:
+    orig: Sur la décomposition des ensembles de points en parties respectivement congruentes
+    en: On cutting sets of points into congruent parts
+  date: '1924'
+  years: [1924, 1924]
+  author: Stefan Banach (1892 to 1945) and Alfred Tarski (1901 to 1983)
+  people:
+    - {who: stefan-banach, role: author}
+    - {who: alfred-tarski, role: author}
+  lang: [fra]
+  why: One ball becomes two.
+  size: 34p
+  pages: 34
+  claim: U
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv6i1p27bwm
+  group: Measure, integral and function spaces
+
+- id: banach-steinhaus-condensation
+  tier: B
+  title:
+    orig: Sur le principe de la condensation de singularités
+    en: On the principle of condensation of singularities
+  date: '1927'
+  years: [1927, 1927]
+  author: Stefan Banach (1892 to 1945) and Hugo Steinhaus (1887 to 1972)
+  people:
+    - {who: stefan-banach, role: author}
+    - {who: hugo-steinhaus, role: author}
+  lang: [fra]
+  why: Uniform boundedness in its modern form.
+  size: ~12p
+  pages: 12
+  claim: U
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv9i1p8bwm
+  group: Measure, integral and function spaces
+
+- id: hahn-lineare-gleichungssysteme
+  tier: A
+  title:
+    orig: Über lineare Gleichungssysteme in linearen Räumen
+    en: On systems of linear equations in linear spaces
+  date: '1927'
+  years: [1927, 1927]
+  author: Hans Hahn (1879 to 1934)
+  people:
+    - {who: hans-hahn, role: author}
+  lang: [deu]
+  why: First proof of the Hahn and Banach theorem.
+  size: 16p
+  pages: 16
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN243919689_0157?tify=%7B%22pages%22%3A%5B227%5D%7D
+  group: Measure, integral and function spaces
+
+- id: von-neumann-funktionaloperatoren
+  tier: A
+  title:
+    orig: Allgemeine Eigenwerttheorie Hermitescher Funktionaloperatoren
+    en: General eigenvalue theory of Hermitian operators
+  date: '1930'
+  years: [1930, 1930]
+  author: John von Neumann (1903 to 1957)
+  people:
+    - {who: john-von-neumann, role: author}
+  lang: [deu]
+  why: Gives Hilbert space its abstract definition.
+  size: 83p
+  pages: 83
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0102?tify=%7B%22pages%22%3A%5B54%5D%7D
+  group: Measure, integral and function spaces
+
+- id: banach-teorja-operacyj
+  tier: A
+  title:
+    orig: Teorja operacyj. Tom I. Operacje linjowe
+    en: Theory of operations, vol. 1, linear operations
+  date: '1931'
+  years: [1931, 1931]
+  author: Stefan Banach (1892 to 1945)
+  people:
+    - {who: stefan-banach, role: author}
+  lang: [pol]
+  why: The Polish first version of the book that the world knows in French from 1932.
+  size: ~244p
+  pages: 244
+  claim: P
+  sources:
+    - name: Polona
+      url: https://polona.pl/preview/b1695ba4-1ce1-43b9-8f72-4c93494ac4ff
+  group: Measure, integral and function spaces
+
+- id: bary-unicite-trigonometrique
+  tier: C
+  title:
+    orig: Sur l'unicité du développement trigonométrique
+    en: On the uniqueness of trigonometric expansions
+  date: '1927'
+  years: [1927, 1927]
+  author: Nina Bari (1901 to 1961)
+  people:
+    - {who: nina-bari, role: author}
+  lang: [fra]
+  why: Main work of a woman of the Moscow school.
+  size: ~54p
+  pages: 54
+  claim: U
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv9i1p9bwm
+  group: Measure, integral and function spaces
+
+- id: kolmogorov-serie-divergente
+  tier: B
+  title:
+    orig: Une série de Fourier-Lebesgue divergente presque partout
+    en: A Fourier and Lebesgue series that diverges almost everywhere
+  date: '1923'
+  years: [1923, 1923]
+  author: Andrey Kolmogorov (1903 to 1987)
+  people:
+    - {who: andrey-kolmogorov, role: author}
+  lang: [fra]
+  why: Written at nineteen; it ended a long hope.
+  size: ~5p
+  pages: 5
+  claim: U
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv4i1p27bwm
+  group: Measure, integral and function spaces
+
+- id: luzin-ensembles-analytiques
+  tier: B
+  title:
+    orig: Leçons sur les ensembles analytiques et leurs applications
+    en: Lectures on analytic sets and their uses
+  date: '1930'
+  years: [1930, 1930]
+  author: Nikolai Luzin (1883 to 1950)
+  people:
+    - {who: nikolai-luzin, role: author}
+  lang: [fra]
+  why: The Moscow school summed up by its head; the preface is by Lebesgue and a note by Sierpiński (d. 1969).
+  size: ~340p
+  pages: 340
+  claim: U
+  group: Measure, integral and function spaces
+
+- id: bohr-fastperiodische-funktionen
+  tier: B
+  title:
+    orig: Zur Theorie der fastperiodischen Funktionen
+    en: On the theory of almost periodic functions
+  date: 1925 to 1926
+  years: [1925, 1926]
+  author: Harald Bohr (1887 to 1951)
+  people:
+    - {who: harald-bohr, role: author}
+  lang: [deu]
+  why: I to III (On the theory of almost periodic functions). A new class of functions between Fourier series and integrals.
+  size: 99p, 114p, 45p
+  pages: 258
+  claim: P
+  group: Measure, integral and function spaces
+
+- id: poincare-cinquieme-complement
+  tier: A
+  title:
+    orig: Cinquième complément à l'analysis situs
+    en: Fifth supplement to analysis situs
+  date: '1904'
+  years: [1904, 1904]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: The homology sphere and the Poincaré conjecture.
+  size: 66p
+  pages: 66
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1428448
+  group: Topology
+
+- id: poincare-dernier-theoreme
+  tier: B
+  title:
+    orig: Sur un théorème de géométrie
+    en: On a theorem of geometry
+  date: '1912'
+  years: [1912, 1912]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: Left without proof by a dying man; Birkhoff proved it the next year.
+  size: 33p
+  pages: 33
+  claim: P
+  group: Topology
+
+- id: dehn-heegaard-analysis-situs
+  tier: B
+  title:
+    orig: Analysis situs
+    en: Analysis situs
+  date: '1907'
+  years: [1907, 1907]
+  author: Max Dehn (1878 to 1952) and Poul Heegaard (1871 to 1948)
+  people:
+    - {who: max-dehn, role: author}
+    - {who: poul-heegaard, role: author}
+  lang: [deu]
+  why: Article III AB 3 of the *Encyklopädie der mathematischen Wissenschaften*. First systematic account of combinatorial topology.
+  size: ~68p
+  pages: 68
+  claim: P
+  group: Topology
+
+- id: dehn-topologie-raum
+  tier: A
+  title:
+    orig: Über die Topologie des dreidimensionalen Raumes; Über unendliche diskontinuierliche Gruppen
+    en: On the topology of three-dimensional space; On infinite discontinuous groups
+  date: 1910 to 1912
+  years: [1910, 1912]
+  author: Max Dehn (1878 to 1952)
+  people:
+    - {who: max-dehn, role: author}
+  lang: [deu]
+  why: Dehn surgery, and the word problem for groups.
+  size: 32p and 29p
+  pages: 61
+  claim: P
+  sources:
+    - name: GDZ 1910
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0069?tify=%7B%22pages%22%3A%5B144%5D%7D
+    - name: GDZ 1911
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0071?tify=%7B%22pages%22%3A%5B123%5D%7D
+  group: Topology
+
+- id: dehn-kleeblattschlingen
+  tier: B
+  title:
+    orig: Die beiden Kleeblattschlingen
+    en: The two trefoil knots
+  date: '1914'
+  years: [1914, 1914]
+  author: Max Dehn (1878 to 1952)
+  people:
+    - {who: max-dehn, role: author}
+  lang: [deu]
+  why: Proof that the left and the right trefoil differ.
+  size: 12p
+  pages: 12
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0075?tify=%7B%22pages%22%3A%5B417%5D%7D
+  group: Topology
+
+- id: brouwer-abbildung-mannigfaltigkeiten
+  tier: A
+  title:
+    orig: Beweis der Invarianz der Dimensionenzahl; Über Abbildung von Mannigfaltigkeiten
+    en: Proof that dimension is invariant; On maps of manifolds
+  date: '1911'
+  years: [1911, 1911]
+  author: L. E. J. Brouwer (1881 to 1966)
+  people:
+    - {who: l-e-j-brouwer, role: author}
+  lang: [deu]
+  why: Degree of a map and the fixed point theorem.
+  size: 5p and 19p
+  pages: 24
+  claim: U
+  sources:
+    - name: GDZ dimension
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0070?tify=%7B%22pages%22%3A%5B174%5D%7D
+    - name: GDZ maps
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0071?tify=%7B%22pages%22%3A%5B104%5D%7D
+  group: Topology
+
+- id: weyl-riemannsche-flaeche
+  tier: A
+  title:
+    orig: Die Idee der Riemannschen Fläche
+    en: The concept of a Riemann surface
+  date: '1913'
+  years: [1913, 1913]
+  author: Hermann Weyl (1885 to 1955)
+  people:
+    - {who: hermann-weyl, role: author}
+  lang: [deu]
+  why: Defines a surface by neighbourhoods, the form of the definition of a manifold in use today.
+  size: ~180p
+  pages: 180
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/dieideederrieman00weyluoft
+  group: Topology
+
+- id: hausdorff-mengenlehre
+  tier: A
+  title:
+    orig: Grundzüge der Mengenlehre
+    en: Basics of set theory
+  date: '1914'
+  years: [1914, 1914]
+  author: Felix Hausdorff (1868 to 1942)
+  people:
+    - {who: felix-hausdorff, role: author}
+  lang: [deu]
+  why: Defines topological spaces; the book from which a generation learned.
+  size: ~484p
+  pages: 484
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/grundzgedermen00hausuoft
+  group: Topology
+
+- id: veblen-plane-curves
+  tier: B
+  title:
+    orig: Theory on Plane Curves in Non-Metrical Analysis Situs
+  date: '1905'
+  years: [1905, 1905]
+  author: Oswald Veblen (1880 to 1960)
+  people:
+    - {who: oswald-veblen, role: author}
+  lang: [eng]
+  why: First proof of the Jordan curve theorem that later writers accepted.
+  size: 17p
+  pages: 17
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-1986378
+  group: Topology
+
+- id: birkhoff-map-coloring
+  tier: B
+  title:
+    orig: A Determinant Formula for the Number of Ways of Coloring a Map
+  date: '1912'
+  years: [1912, 1912]
+  author: George David Birkhoff (1884 to 1944)
+  people:
+    - {who: george-david-birkhoff, role: author}
+  lang: [eng]
+  why: The chromatic polynomial.
+  size: 6p
+  pages: 6
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-1967597
+  group: Topology
+
+- id: alexander-topology-papers
+  tier: A
+  title:
+    orig: A Proof of the Invariance of Certain Constants of Analysis Situs; A Proof and Extension of the Jordan-Brouwer Separation Theorem; Topological Invariants of Knots and Links
+  date: 1915 to 1928
+  years: [1915, 1928]
+  author: James W. Alexander (1888 to 1971)
+  people:
+    - {who: james-w-alexander, role: author}
+  lang: [eng]
+  why: Homology made safe, duality, and the first knot polynomial.
+  size: 8p, 17p, 32p
+  pages: 57
+  claim: U
+  sources:
+    - name: '1915'
+      url: https://archive.org/details/jstor-1988715
+    - name: 1922, whole issue
+      url: https://archive.org/details/sim_american-mathematical-society-transactions_1922-10_23_4
+    - name: 1928, whole issue
+      url: https://archive.org/details/sim_american-mathematical-society-transactions_1928-04_30_2
+  group: Topology
+
+- id: lefschetz-intersections
+  tier: B
+  title:
+    orig: On Certain Numerical Invariants of Algebraic Varieties; Intersections and Transformations of Complexes and Manifolds
+  date: 1921 to 1926
+  years: [1921, 1926]
+  author: Solomon Lefschetz (1884 to 1972)
+  people:
+    - {who: solomon-lefschetz, role: author}
+  lang: [eng]
+  why: Topology of algebraic varieties, and the fixed point formula.
+  size: 158p and 49p
+  pages: 207
+  claim: U
+  sources:
+    - name: 1921 part 1
+      url: https://archive.org/details/jstor-1988897
+    - name: 1921 part 2
+      url: https://archive.org/details/jstor-1988964
+    - name: 1926, whole issue
+      url: https://archive.org/details/sim_american-mathematical-society-transactions_1926-01_28_1
+  group: Topology
+
+- id: morse-critical-points
+  tier: A
+  title:
+    orig: Relations between the Critical Points of a Real Function of n Independent Variables
+  date: '1925'
+  years: [1925, 1925]
+  author: Marston Morse (1892 to 1977)
+  people:
+    - {who: marston-morse, role: author}
+  lang: [eng]
+  why: Start of Morse theory.
+  size: 52p
+  pages: 52
+  claim: U
+  sources:
+    - name: Internet Archive, whole issue
+      url: https://archive.org/details/sim_american-mathematical-society-transactions_1925-07_27_3
+  group: Topology
+
+- id: urysohn-cantoriennes
+  tier: B
+  title:
+    orig: Mémoire sur les multiplicités cantoriennes; Über die Mächtigkeit der zusammenhängenden Mengen
+    en: Memoir on Cantorian manifolds; On the cardinal of connected sets
+  date: 1925 to 1926
+  years: [1925, 1926]
+  author: Pavel Urysohn (1898 to 1924)
+  people:
+    - {who: pavel-urysohn, role: author}
+  lang: [fra, deu]
+  why: Dimension theory and Urysohn's lemma; he drowned at 26 and friends saw it through the press.
+  size: 235p and 34p
+  pages: 269
+  claim: P
+  sources:
+    - name: part 1
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv7i1p4bwm
+    - name: part 2
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv8i1p19bwm
+    - name: GDZ lemma
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0094?tify=%7B%22pages%22%3A%5B267%5D%7D
+  group: Topology
+
+- id: alexandroff-urysohn-raeume
+  tier: B
+  title:
+    orig: Zur Theorie der topologischen Räume; Über den allgemeinen Dimensionsbegriff
+    en: On the theory of topological spaces; On the general concept of dimension
+  date: 1924 to 1928
+  years: [1924, 1928]
+  author: Pavel Alexandroff (1896 to 1982) and Pavel Urysohn (1898 to 1924)
+  people:
+    - {who: pavel-alexandroff, role: author}
+    - {who: pavel-urysohn, role: author}
+  lang: [deu]
+  why: Compactness, and spaces as limits of complexes.
+  size: 9p and ~19p
+  pages: 28
+  claim: U
+  sources:
+    - name: GDZ 1924
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0092?tify=%7B%22pages%22%3A%5B263%5D%7D
+    - name: GDZ 1928
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0098?tify=%7B%22pages%22%3A%5B622%5D%7D
+  group: Topology
+
+- id: koenig-graphen-matrizen
+  tier: B
+  title:
+    orig: Über Graphen und ihre Anwendung auf Determinantentheorie und Mengenlehre; Gráfok és mátrixok
+    en: On graphs and their use for determinants and sets; Graphs and matrices
+  date: 1916 to 1931
+  years: [1916, 1931]
+  author: Dénes Kőnig (1884 to 1944)
+  people:
+    - {who: denes-konig, role: author}
+  lang: [deu, hun]
+  why: Matching theory before it had a name.
+  size: 13p and ~4p
+  pages: 17
+  claim: P
+  sources:
+    - name: GDZ 1916
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0077?tify=%7B%22pages%22%3A%5B472%5D%7D
+  source_note: GDZ 1916; 1931 paper to find
+  group: Topology
+
+- id: kuratowski-courbes-gauches
+  tier: B
+  title:
+    orig: Sur le problème des courbes gauches en topologie
+    en: On the problem of skew curves in topology
+  date: '1930'
+  years: [1930, 1930]
+  author: Kazimierz Kuratowski (1896 to 1980)
+  people:
+    - {who: kazimierz-kuratowski, role: author}
+  lang: [fra]
+  why: Which graphs can be drawn in the plane.
+  size: ~13p
+  pages: 13
+  claim: U
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv15i1p26bwm
+  group: Topology
+
+- id: artin-theorie-der-zoepfe
+  tier: B
+  title:
+    orig: Theorie der Zöpfe
+    en: Theory of braids
+  date: '1925'
+  years: [1925, 1925]
+  author: Emil Artin (1898 to 1962)
+  people:
+    - {who: emil-artin, role: author}
+  lang: [deu]
+  why: Braids become a group.
+  size: ~26p
+  pages: 26
+  claim: U
+  group: Topology
+
+- id: reidemeister-knotentheorie
+  tier: B
+  title:
+    orig: Elementare Begründung der Knotentheorie; Knoten und Verkettungen
+    en: Elementary foundation of knot theory; Knots and links
+  date: 1927 to 1929
+  years: [1927, 1929]
+  author: Kurt Reidemeister (1893 to 1971)
+  people:
+    - {who: kurt-reidemeister, role: author}
+  lang: [deu]
+  why: The three moves.
+  size: 9p and 17p
+  pages: 26
+  claim: U
+  sources:
+    - name: GDZ 1929
+      url: https://gdz.sub.uni-goettingen.de/id/PPN266833020_0029?tify=%7B%22pages%22%3A%5B718%5D%7D
+  source_note: GDZ 1929; 1927 paper to find
+  group: Topology
+
+- id: hopf-abbildungen
+  tier: A
+  title:
+    orig: Eine Verallgemeinerung der Euler-Poincaréschen Formel; Über die Abbildungen der dreidimensionalen Sphäre auf die Kugelfläche
+    en: A generalisation of the Euler and Poincaré formula; On maps of the 3-sphere to the sphere
+  date: 1928 to 1931
+  years: [1928, 1931]
+  author: Heinz Hopf (1894 to 1971)
+  people:
+    - {who: heinz-hopf, role: author}
+  lang: [deu]
+  why: Groups enter homology, and the Hopf map.
+  size: 10p and 29p
+  pages: 39
+  claim: U
+  sources:
+    - name: GDZ 1928
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1928?tify=%7B%22pages%22%3A%5B138%5D%7D
+    - name: GDZ 1931
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0104?tify=%7B%22pages%22%3A%5B642%5D%7D
+  group: Topology
+
+- id: tychonoff-erweiterung
+  tier: B
+  title:
+    orig: Über die topologische Erweiterung von Räumen
+    en: On the topological extension of spaces
+  date: '1930'
+  years: [1930, 1930]
+  author: Andrey Tychonoff (1906 to 1993)
+  people:
+    - {who: andrey-tychonoff, role: author}
+  lang: [deu]
+  why: Products of compact spaces.
+  size: 18p
+  pages: 18
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0102?tify=%7B%22pages%22%3A%5B549%5D%7D
+  group: Topology
+
+- id: de-rham-these
+  tier: B
+  title:
+    orig: Sur l'analysis situs des variétés à n dimensions
+    en: On the topology of manifolds of n dimensions
+  date: '1931'
+  years: [1931, 1931]
+  author: Georges de Rham (1903 to 1990)
+  people:
+    - {who: georges-de-rham, role: author}
+  lang: [fra]
+  why: Differential forms compute homology.
+  size: ~87p
+  pages: 87
+  claim: U
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/THESE_1931__129__1_0/
+  group: Topology
+
+- id: menger-kurventheorie
+  tier: B
+  title:
+    orig: Zur allgemeinen Kurventheorie
+    en: On the general theory of curves
+  date: '1927'
+  years: [1927, 1927]
+  author: Karl Menger (1902 to 1985)
+  people:
+    - {who: karl-menger, role: author}
+  lang: [deu]
+  why: Menger's theorem on graphs, by a Viennese student of curves.
+  size: ~20p
+  pages: 20
+  claim: U
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv10i1p2bwm
+  group: Topology
+
+- id: frege-grundgesetze-ii
+  tier: A
+  title:
+    orig: Grundgesetze der Arithmetik
+    en: Basic laws of arithmetic
+  date: '1903'
+  years: [1903, 1903]
+  author: Gottlob Frege (1848 to 1925)
+  people:
+    - {who: gottlob-frege, role: author}
+  lang: [deu]
+  why: Vol. 2 (Basic laws of arithmetic). Ends with the afterword on Russell's paradox.
+  size: ~265p
+  pages: 265
+  claim: P
+  sources:
+    - name: Internet Archive, 587 images
+      url: https://archive.org/details/bub_gb_LZ5tAAAAMAAJ
+  group: Logic, sets and foundations
+
+- id: russell-principles
+  tier: A
+  title:
+    orig: The Principles of Mathematics
+  date: '1903'
+  years: [1903, 1903]
+  author: Bertrand Russell (1872 to 1970)
+  people:
+    - {who: bertrand-russell, role: author}
+  lang: [eng]
+  why: Vol. 1. Says that mathematics is logic, and prints the paradox.
+  size: ~534p
+  pages: 534
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/principlesofmath01russ
+  group: Logic, sets and foundations
+
+- id: russell-theory-of-types
+  tier: A
+  title:
+    orig: Mathematical Logic as Based on the Theory of Types
+  date: '1908'
+  years: [1908, 1908]
+  author: Bertrand Russell (1872 to 1970)
+  people:
+    - {who: bertrand-russell, role: author}
+  lang: [eng]
+  why: First full type theory.
+  size: 42p
+  pages: 42
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-2369948
+  group: Logic, sets and foundations
+
+- id: whitehead-russell-principia
+  tier: A
+  title:
+    orig: Principia Mathematica
+  date: 1910 to 1913
+  years: [1910, 1913]
+  author: Alfred North Whitehead (1861 to 1947) and Bertrand Russell (1872 to 1970)
+  people:
+    - {who: alfred-north-whitehead, role: author}
+    - {who: bertrand-russell, role: author}
+  lang: [eng]
+  why: 3 vols. The largest attempt to derive mathematics from logic.
+  size: ~1990p
+  pages: 1990
+  claim: U
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/cu31924001575244
+    - name: vol. 2
+      url: https://archive.org/details/PrincipiaMathematicaVol2
+    - name: vol. 3
+      url: https://archive.org/details/PrincipiaMathematicaVol3
+  group: Logic, sets and foundations
+
+- id: zermelo-wohlordnung
+  tier: A
+  title:
+    orig: Beweis, daß jede Menge wohlgeordnet werden kann; Neuer Beweis für die Möglichkeit einer Wohlordnung
+    en: Proof that every set can be well ordered; New proof
+  date: 1904 and 1908
+  years: [1904, 1908]
+  author: Ernst Zermelo (1871 to 1953)
+  people:
+    - {who: ernst-zermelo, role: author}
+  lang: [deu]
+  why: The axiom of choice and its defence.
+  size: 3p and 22p
+  pages: 25
+  claim: P
+  sources:
+    - name: GDZ 1904
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0059?tify=%7B%22pages%22%3A%5B533%5D%7D
+    - name: GDZ 1908
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0065?tify=%7B%22pages%22%3A%5B114%5D%7D
+  group: Logic, sets and foundations
+
+- id: zermelo-grundlagen-mengenlehre
+  tier: A
+  title:
+    orig: Untersuchungen über die Grundlagen der Mengenlehre. I
+    en: Studies on the foundations of set theory
+  date: '1908'
+  years: [1908, 1908]
+  author: Ernst Zermelo (1871 to 1953)
+  people:
+    - {who: ernst-zermelo, role: author}
+  lang: [deu]
+  why: First axioms for sets, the base of ZFC.
+  size: 21p
+  pages: 21
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0065?tify=%7B%22pages%22%3A%5B272%5D%7D
+  group: Logic, sets and foundations
+
+- id: zermelo-grenzzahlen
+  tier: B
+  title:
+    orig: Über Grenzzahlen und Mengenbereiche
+    en: On boundary numbers and domains of sets
+  date: '1930'
+  years: [1930, 1930]
+  author: Ernst Zermelo (1871 to 1953)
+  people:
+    - {who: ernst-zermelo, role: author}
+  lang: [deu]
+  why: The cumulative hierarchy and inaccessible cardinals.
+  size: 19p
+  pages: 19
+  claim: P
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv16i1p5bwm
+  group: Logic, sets and foundations
+
+- id: brouwer-over-de-grondslagen
+  tier: A
+  title:
+    orig: Over de grondslagen der wiskunde
+    en: On the foundations of mathematics
+  date: '1907'
+  years: [1907, 1907]
+  author: L. E. J. Brouwer (1881 to 1966)
+  people:
+    - {who: l-e-j-brouwer, role: author}
+  lang: [nld]
+  why: The thesis from which intuitionism grew.
+  size: ~183p
+  pages: 183
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/overdegrondslage00brouuoft
+  group: Logic, sets and foundations
+
+- id: brouwer-intuitionistische-mathematik
+  tier: B
+  title:
+    orig: Zur Begründung der intuitionistischen Mathematik
+    en: On the founding of intuitionistic mathematics
+  date: 1925 to 1927
+  years: [1925, 1927]
+  author: L. E. J. Brouwer (1881 to 1966)
+  people:
+    - {who: l-e-j-brouwer, role: author}
+  lang: [deu]
+  why: Three papers. The mature system.
+  size: 14p, 20p, 37p
+  pages: 71
+  claim: U
+  sources:
+    - name: GDZ part 1
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0093?tify=%7B%22pages%22%3A%5B249%5D%7D
+    - name: part 2
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0095?tify=%7B%22pages%22%3A%5B458%5D%7D
+    - name: part 3
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0096?tify=%7B%22pages%22%3A%5B456%5D%7D
+  group: Logic, sets and foundations
+
+- id: peano-formulario
+  tier: B
+  title:
+    orig: Formulario mathematico
+    en: Mathematical formulary
+  date: '1908'
+  years: [1908, 1908]
+  author: Giuseppe Peano (1858 to 1932) and his school
+  people:
+    - {who: giuseppe-peano, role: author}
+  lang: [lat]
+  why: 5th ed. (Mathematical formulary). Mathematics written in symbols and in simplified Latin.
+  size: ~500p
+  pages: 500
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/formulario-mathematico
+  group: Logic, sets and foundations
+
+- id: loewenheim-relativkalkuel
+  tier: A
+  title:
+    orig: Über Möglichkeiten im Relativkalkül
+    en: On possibilities in the calculus of relatives
+  date: '1915'
+  years: [1915, 1915]
+  author: Leopold Löwenheim (1878 to 1957)
+  people:
+    - {who: leopold-lowenheim, role: author}
+  lang: [deu]
+  why: First theorem of model theory.
+  size: 24p
+  pages: 24
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0076?tify=%7B%22pages%22%3A%5B462%5D%7D
+  group: Logic, sets and foundations
+
+- id: skolem-foundations-papers
+  tier: A
+  title:
+    orig: Logisch-kombinatorische Untersuchungen; Einige Bemerkungen zur axiomatischen Begründung der Mengenlehre; Begründung der elementaren Arithmetik
+    en: Logical and combinatorial studies; Remarks on the axioms of set theory; Foundation of elementary arithmetic
+  date: 1920 to 1923
+  years: [1920, 1923]
+  author: Thoralf Skolem (1887 to 1963)
+  people:
+    - {who: thoralf-skolem, role: author}
+  lang: [deu]
+  why: Skolem's paradox and recursive arithmetic.
+  size: ~36p, ~16p, ~38p
+  pages: 90
+  claim: U
+  group: Logic, sets and foundations
+
+- id: weyl-das-kontinuum
+  tier: B
+  title:
+    orig: Das Kontinuum
+    en: The continuum
+  date: '1918'
+  years: [1918, 1918]
+  author: Hermann Weyl (1885 to 1955)
+  people:
+    - {who: hermann-weyl, role: author}
+  lang: [deu]
+  why: Analysis without circular definitions.
+  size: ~83p
+  pages: 83
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/daskontinuumkrit00weyluoft
+  group: Logic, sets and foundations
+
+- id: fraenkel-grundlagen-mengenlehre
+  tier: B
+  title:
+    orig: Einleitung in die Mengenlehre; Zu den Grundlagen der Cantor-Zermeloschen Mengenlehre
+    en: Introduction to set theory; On the foundations of set theory
+  date: 1919 to 1922
+  years: [1919, 1922]
+  author: Abraham Fraenkel (1891 to 1965)
+  people:
+    - {who: abraham-fraenkel, role: author}
+  lang: [deu]
+  why: A book written for fellow soldiers, and the axiom of replacement.
+  size: ~156p and 8p
+  pages: 164
+  claim: U
+  sources:
+    - name: book, 1919
+      url: https://archive.org/details/einleitungindiem00frae
+    - name: GDZ 1922
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0086?tify=%7B%22pages%22%3A%5B235%5D%7D
+  group: Logic, sets and foundations
+
+- id: post-elementary-propositions
+  tier: B
+  title:
+    orig: Introduction to a General Theory of Elementary Propositions
+  date: '1921'
+  years: [1921, 1921]
+  author: Emil Post (1897 to 1954)
+  people:
+    - {who: emil-l-post, role: author}
+  lang: [eng]
+  why: Truth tables, completeness and many-valued logic.
+  size: 23p
+  pages: 23
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-2370324
+  group: Logic, sets and foundations
+
+- id: wittgenstein-tractatus
+  tier: B
+  title:
+    orig: Logisch-philosophische Abhandlung
+    en: Tractatus Logico-Philosophicus
+  date: 1921 to 1922
+  years: [1921, 1922]
+  author: Ludwig Wittgenstein (1889 to 1951)
+  people:
+    - {who: ludwig-wittgenstein, role: author}
+  lang: [deu, eng]
+  why: Logic as the limit of language. The German text of 1921 is P; the linked book of 1922 is U, because C. K. Ogden (d. 1957) signed the translation.
+  size: ~190p
+  pages: 190
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/tractatuslogicop1971witt
+    - name: Gutenberg text
+      url: https://archive.org/details/tractatuslogicop05740gut
+      kind: text
+  group: Logic, sets and foundations
+
+- id: von-neumann-mengenlehre
+  tier: B
+  title:
+    orig: Zur Einführung der transfiniten Zahlen; Die Axiomatisierung der Mengenlehre
+    en: On introducing transfinite numbers; The axioms of set theory
+  date: 1923 to 1928
+  years: [1923, 1928]
+  author: John von Neumann (1903 to 1957)
+  people:
+    - {who: john-von-neumann, role: author}
+  lang: [deu]
+  why: Ordinals and classes as used today.
+  size: ~10p and 84p
+  pages: 94
+  claim: U
+  sources:
+    - name: GDZ 1928
+      url: https://gdz.sub.uni-goettingen.de/id/PPN266833020_0027?tify=%7B%22pages%22%3A%5B674%5D%7D
+  source_note: GDZ 1928; 1923 paper to find
+  group: Logic, sets and foundations
+
+- id: schoenfinkel-bausteine
+  tier: B
+  title:
+    orig: Über die Bausteine der mathematischen Logik
+    en: On the building blocks of mathematical logic
+  date: '1924'
+  years: [1924, 1924]
+  author: Moses Schönfinkel (about 1888 to 1942), written up by Heinrich Behmann (1891 to 1970)
+  people:
+    - {who: moses-schonfinkel, role: author}
+    - {who: heinrich-behmann, role: copyist}
+  lang: [deu]
+  why: Combinatory logic, an ancestor of functional programming.
+  size: 12p
+  pages: 12
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0092?tify=%7B%22pages%22%3A%5B310%5D%7D
+  group: Logic, sets and foundations
+
+- id: hilbert-ackermann-logik
+  tier: A
+  title:
+    orig: Grundzüge der theoretischen Logik
+    en: Principles of mathematical logic
+  date: '1928'
+  years: [1928, 1928]
+  author: David Hilbert (1862 to 1943) and Wilhelm Ackermann (1896 to 1962)
+  people:
+    - {who: david-hilbert, role: author}
+    - {who: wilhelm-ackermann, role: author}
+  lang: [deu]
+  why: First modern logic textbook; asks the decision problem.
+  size: ~120p
+  pages: 120
+  claim: U
+  group: Logic, sets and foundations
+
+- id: ackermann-reelle-zahlen
+  tier: B
+  title:
+    orig: Zum Hilbertschen Aufbau der reellen Zahlen
+    en: On Hilbert's construction of the real numbers
+  date: '1928'
+  years: [1928, 1928]
+  author: Wilhelm Ackermann (1896 to 1962)
+  people:
+    - {who: wilhelm-ackermann, role: author}
+  lang: [deu]
+  why: A computable function that is not primitive recursive.
+  size: 16p
+  pages: 16
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0099?tify=%7B%22pages%22%3A%5B123%5D%7D
+  group: Logic, sets and foundations
+
+- id: lukasiewicz-trojwartosciowa
+  tier: B
+  title:
+    orig: O logice trójwartościowej
+    en: On three-valued logic
+  date: '1920'
+  years: [1920, 1920]
+  author: Jan Łukasiewicz (1878 to 1956)
+  people:
+    - {who: jan-lukasiewicz, role: author}
+  lang: [pol]
+  why: First published logic with a third value.
+  size: ~2p
+  pages: 2
+  claim: P
+  group: Logic, sets and foundations
+
+- id: tarski-ensembles-definissables
+  tier: B
+  title:
+    orig: Sur les ensembles définissables de nombres réels
+    en: On definable sets of real numbers
+  date: '1931'
+  years: [1931, 1931]
+  author: Alfred Tarski (1901 to 1983)
+  people:
+    - {who: alfred-tarski, role: author}
+  lang: [fra]
+  why: First step to his theory of truth and to quantifier elimination.
+  size: ~30p
+  pages: 30
+  claim: U
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv17i1p14bwm
+  group: Logic, sets and foundations
+
+- id: ramsey-formal-logic
+  tier: A
+  title:
+    orig: On a Problem of Formal Logic
+  date: '1930'
+  years: [1930, 1930]
+  author: Frank P. Ramsey (1903 to 1930)
+  people:
+    - {who: frank-p-ramsey, role: author}
+  lang: [eng]
+  why: Ramsey's theorem, found on the way to a decision procedure.
+  size: 23p
+  pages: 23
+  claim: P
+  group: Logic, sets and foundations
+
+- id: presburger-vollstaendigkeit
+  tier: B
+  title:
+    orig: Über die Vollständigkeit eines gewissen Systems der Arithmetik
+    en: On the completeness of a certain system of arithmetic
+  date: '1930'
+  years: [1930, 1930]
+  author: Mojżesz Presburger (1904 to about 1943)
+  people:
+    - {who: mojzesz-presburger, role: author}
+  lang: [deu]
+  why: Arithmetic with addition only can be decided; he was killed in the Holocaust.
+  size: ~10p
+  pages: 10
+  claim: P
+  group: Logic, sets and foundations
+
+- id: herbrand-demonstration
+  tier: A
+  title:
+    orig: Recherches sur la théorie de la démonstration
+    en: Studies on proof theory
+  date: '1930'
+  years: [1930, 1930]
+  author: Jacques Herbrand (1908 to 1931)
+  people:
+    - {who: jacques-herbrand, role: author}
+  lang: [fra]
+  why: Herbrand's theorem, base of automated proof.
+  size: ~128p
+  pages: 128
+  claim: P
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/THESE_1930__110__1_0/
+  group: Logic, sets and foundations
+
+- id: goedel-vollstaendigkeit
+  tier: A
+  title:
+    orig: Die Vollständigkeit der Axiome des logischen Funktionenkalküls
+    en: The completeness of the axioms of the logical calculus of functions
+  date: '1930'
+  years: [1930, 1930]
+  author: Kurt Gödel (1906 to 1978)
+  people:
+    - {who: kurt-godel, role: author}
+  lang: [deu]
+  why: Every valid sentence of first-order logic has a proof.
+  size: 12p
+  pages: 12
+  claim: U
+  group: Logic, sets and foundations
+
+- id: goedel-unentscheidbare-saetze
+  tier: A
+  title:
+    orig: Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I
+    en: On formally undecidable propositions
+  date: '1931'
+  years: [1931, 1931]
+  author: Kurt Gödel (1906 to 1978)
+  people:
+    - {who: kurt-godel, role: author}
+  lang: [deu]
+  why: The incompleteness theorems.
+  size: 26p
+  pages: 26
+  claim: U
+  group: Logic, sets and foundations
+
+- id: burnside-finite-groups
+  tier: A
+  title:
+    orig: Theory of Groups of Finite Order
+  date: '1911'
+  years: [1911, 1911]
+  author: William Burnside (1852 to 1927)
+  people:
+    - {who: william-burnside, role: author}
+  lang: [eng]
+  why: 2nd ed. The book that set the questions of the subject for a century.
+  size: ~512p
+  pages: 512
+  claim: P
+  sources:
+    - name: Internet Archive, reprint of the 1911 edition by Dover
+      url: https://archive.org/details/bwb_P9-CCF-743
+    - name: Gutenberg text of the 1st ed. 1897
+      url: https://archive.org/details/theoryofgroupsof40395gut
+      kind: text
+  group: Algebra and number theory
+
+- id: dickson-linear-groups
+  tier: B
+  title:
+    orig: Linear Groups with an Exposition of the Galois Field Theory
+  date: '1901'
+  years: [1901, 1901]
+  author: Leonard E. Dickson (1874 to 1954)
+  people:
+    - {who: leonard-e-dickson, role: author}
+  lang: [eng]
+  why: All finite fields, and the finite simple groups of matrix type.
+  size: ~312p
+  pages: 312
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/lineargroupswith00dickuoft
+  group: Algebra and number theory
+
+- id: dickson-history-numbers
+  tier: B
+  title:
+    orig: History of the Theory of Numbers
+  date: 1919 to 1923
+  years: [1919, 1923]
+  author: Leonard E. Dickson (1874 to 1954)
+  people:
+    - {who: leonard-e-dickson, role: author}
+  lang: [eng]
+  why: 3 vols. Names almost every paper on the subject up to its day; still a search tool.
+  size: ~1600p
+  pages: 1600
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/historyoftheoryo01dick
+    - name: vol. 2
+      url: https://archive.org/details/historyoftheoryo02dickuoft
+    - name: vol. 3
+      url: https://archive.org/details/historyoftheoryo03dickuoft
+  group: Algebra and number theory
+
+- id: frobenius-schur-darstellungen
+  tier: A
+  title:
+    orig: Neue Begründung der Theorie der Gruppencharaktere; Untersuchungen über die Darstellung der endlichen Gruppen durch gebrochene lineare Substitutionen
+    en: New foundation of the theory of group characters; Studies on projective representations
+  date: 1905 to 1907
+  years: [1905, 1907]
+  author: Issai Schur (1875 to 1941)
+  people:
+    - {who: issai-schur, role: author}
+  lang: [deu]
+  why: Schur's lemma and multiplier make Frobenius' theory teachable.
+  size: 27p and 53p
+  pages: 80
+  claim: P
+  sources:
+    - name: Internet Archive, Berlin 1905 volume
+      url: https://archive.org/details/dli.ministry.22792
+    - name: GDZ 1907
+      url: https://gdz.sub.uni-goettingen.de/id/PPN243919689_0132?tify=%7B%22pages%22%3A%5B90%5D%7D
+  group: Algebra and number theory
+
+- id: wedderburn-hypercomplex
+  tier: A
+  title:
+    orig: A Theorem on Finite Algebras; On Hypercomplex Numbers
+  date: 1905 to 1908
+  years: [1905, 1908]
+  author: Joseph Wedderburn (1882 to 1948)
+  people:
+    - {who: joseph-wedderburn, role: author}
+  lang: [eng]
+  why: Finite division rings are fields; the structure of algebras.
+  size: 4p and ~42p
+  pages: 46
+  claim: P
+  sources:
+    - name: '1905'
+      url: https://archive.org/details/jstor-1986226
+  source_note: 1905; 1908 paper to find
+  group: Algebra and number theory
+
+- id: lasker-moduln-ideale
+  tier: B
+  title:
+    orig: Zur Theorie der Moduln und Ideale
+    en: On the theory of modules and ideals
+  date: '1905'
+  years: [1905, 1905]
+  author: Emanuel Lasker (1868 to 1941)
+  people:
+    - {who: emanuel-lasker, role: author}
+  lang: [deu]
+  why: Primary decomposition, by the world chess champion.
+  size: 97p
+  pages: 97
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0060?tify=%7B%22pages%22%3A%5B27%5D%7D
+  group: Algebra and number theory
+
+- id: macaulay-modular-systems
+  tier: B
+  title:
+    orig: The Algebraic Theory of Modular Systems
+  date: '1916'
+  years: [1916, 1916]
+  author: Francis S. Macaulay (1862 to 1937)
+  people:
+    - {who: francis-s-macaulay, role: author}
+  lang: [eng]
+  why: Polynomial ideals by a school teacher; modern algebra keeps his name.
+  size: ~126p
+  pages: 126
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/algebraictheoryo00macauoft
+  group: Algebra and number theory
+
+- id: hensel-zahlentheorie
+  tier: A
+  title:
+    orig: Theorie der algebraischen Zahlen; Zahlentheorie
+    en: Theory of algebraic numbers; Number theory
+  date: 1908 and 1913
+  years: [1908, 1913]
+  author: Kurt Hensel (1861 to 1941)
+  people:
+    - {who: kurt-hensel, role: author}
+  lang: [deu]
+  why: The p-adic numbers in book form.
+  size: ~350p and ~356p
+  pages: 706
+  claim: P
+  sources:
+    - name: '1908'
+      url: https://archive.org/details/theoriederalgebr00hens
+    - name: '1913'
+      url: https://archive.org/details/zahlentheorie00hens
+    - name: Gutenberg text
+      url: https://archive.org/details/zahlentheorie38986gut
+      kind: text
+  group: Algebra and number theory
+
+- id: steinitz-koerper
+  tier: A
+  title:
+    orig: Algebraische Theorie der Körper
+    en: Algebraic theory of fields
+  date: '1910'
+  years: [1910, 1910]
+  author: Ernst Steinitz (1871 to 1928)
+  people:
+    - {who: ernst-steinitz, role: author}
+  lang: [deu]
+  why: First abstract theory of a structure from start to end.
+  size: 143p
+  pages: 143
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN243919689_0137?tify=%7B%22pages%22%3A%5B172%5D%7D
+  group: Algebra and number theory
+
+- id: noether-variationsprobleme
+  tier: A
+  title:
+    orig: Invariante Variationsprobleme
+    en: Invariant variational problems
+  date: '1918'
+  years: [1918, 1918]
+  author: Emmy Noether (1882 to 1935)
+  people:
+    - {who: emmy-noether, role: author}
+  lang: [deu]
+  why: Every symmetry gives a conservation law.
+  size: 23p
+  pages: 23
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1918?tify=%7B%22pages%22%3A%5B242%5D%7D
+  group: Algebra and number theory
+
+- id: noether-idealtheorie
+  tier: A
+  title:
+    orig: Idealtheorie in Ringbereichen
+    en: Ideal theory in rings
+  date: '1921'
+  years: [1921, 1921]
+  author: Emmy Noether (1882 to 1935)
+  people:
+    - {who: emmy-noether, role: author}
+  lang: [deu]
+  why: Chain conditions replace computation.
+  size: 43p
+  pages: 43
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0083?tify=%7B%22pages%22%3A%5B31%5D%7D
+  group: Algebra and number theory
+
+- id: noether-abstrakter-aufbau
+  tier: B
+  title:
+    orig: Abstrakter Aufbau der Idealtheorie in algebraischen Zahl- und Funktionenkörpern
+    en: Abstract construction of ideal theory in number and function fields
+  date: '1927'
+  years: [1927, 1927]
+  author: Emmy Noether (1882 to 1935)
+  people:
+    - {who: emmy-noether, role: author}
+  lang: [deu]
+  why: Axioms for what are now Dedekind domains.
+  size: 36p
+  pages: 36
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0096?tify=%7B%22pages%22%3A%5B31%5D%7D
+  group: Algebra and number theory
+
+- id: noether-hyperkomplexe-groessen
+  tier: A
+  title:
+    orig: Hyperkomplexe Größen und Darstellungstheorie
+    en: Hypercomplex quantities and representation theory
+  date: '1929'
+  years: [1929, 1929]
+  author: Emmy Noether (1882 to 1935)
+  people:
+    - {who: emmy-noether, role: author}
+  lang: [deu]
+  why: Joins algebras and representations through modules.
+  size: 52p
+  pages: 52
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN266833020_0030?tify=%7B%22pages%22%3A%5B646%5D%7D
+  group: Algebra and number theory
+
+- id: hermann-polynomideale
+  tier: B
+  title:
+    orig: Die Frage der endlich vielen Schritte in der Theorie der Polynomideale
+    en: The question of finitely many steps in the theory of polynomial ideals
+  date: '1926'
+  years: [1926, 1926]
+  author: Grete Hermann (1901 to 1984)
+  people:
+    - {who: grete-hermann, role: author}
+  lang: [deu]
+  why: First computer algebra, by Noether's first doctoral student in Göttingen.
+  size: 53p
+  pages: 53
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0095?tify=%7B%22pages%22%3A%5B741%5D%7D
+  group: Algebra and number theory
+
+- id: sanderson-modular-invariants
+  tier: C
+  title:
+    orig: Formal Modular Invariants with Application to Binary Modular Covariants
+  date: '1913'
+  years: [1913, 1913]
+  author: Mildred Sanderson (1889 to 1914)
+  people:
+    - {who: mildred-sanderson, role: author}
+  lang: [eng]
+  why: Doctoral work that Dickson praised; she died at 25.
+  size: 13p
+  pages: 13
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-1988702
+  group: Algebra and number theory
+
+- id: hazlett-nilpotent-algebras
+  tier: C
+  title:
+    orig: On the Classification and Invariantive Characterization of Nilpotent Algebras
+  date: '1916'
+  years: [1916, 1916]
+  author: Olive C. Hazlett (1890 to 1974)
+  people:
+    - {who: olive-c-hazlett, role: author}
+  lang: [eng]
+  why: By one of the most active American women in algebra of her time.
+  size: 31p
+  pages: 31
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-2370262
+  group: Algebra and number theory
+
+- id: artin-schreier-reelle-koerper
+  tier: B
+  title:
+    orig: Algebraische Konstruktion reeller Körper
+    en: Algebraic construction of real fields
+  date: '1927'
+  years: [1927, 1927]
+  author: Emil Artin (1898 to 1962) and Otto Schreier (1901 to 1929)
+  people:
+    - {who: emil-artin, role: author}
+    - {who: otto-schreier, role: author}
+  lang: [deu]
+  why: Ordered fields, used at once for Hilbert's 17th problem.
+  size: ~15p
+  pages: 15
+  claim: U
+  group: Algebra and number theory
+
+- id: artin-reziprozitaetsgesetz
+  tier: A
+  title:
+    orig: Beweis des allgemeinen Reziprozitätsgesetzes
+    en: Proof of the general reciprocity law
+  date: '1927'
+  years: [1927, 1927]
+  author: Emil Artin (1898 to 1962)
+  people:
+    - {who: emil-artin, role: author}
+  lang: [deu]
+  why: The centre of class field theory.
+  size: 11p
+  pages: 11
+  claim: U
+  group: Algebra and number theory
+
+- id: artin-hoehere-kongruenzen
+  tier: B
+  title:
+    orig: Quadratische Körper im Gebiete der höheren Kongruenzen
+    en: Quadratic fields in the domain of higher congruences
+  date: '1924'
+  years: [1924, 1924]
+  author: Emil Artin (1898 to 1962)
+  people:
+    - {who: emil-artin, role: author}
+  lang: [deu]
+  why: The Riemann hypothesis for curves is stated and tested.
+  size: 94p
+  pages: 94
+  claim: U
+  sources:
+    - name: GDZ part 1
+      url: https://gdz.sub.uni-goettingen.de/id/PPN266833020_0019?tify=%7B%22pages%22%3A%5B160%5D%7D
+    - name: GDZ part 2
+      url: https://gdz.sub.uni-goettingen.de/id/PPN266833020_0019?tify=%7B%22pages%22%3A%5B214%5D%7D
+  group: Algebra and number theory
+
+- id: van-der-waerden-moderne-algebra
+  tier: A
+  title:
+    orig: Moderne Algebra
+    en: Modern algebra
+  date: 1930 to 1931
+  years: [1930, 1931]
+  author: B. L. van der Waerden (1903 to 1996), from lectures by Emil Artin (1898 to 1962) and Emmy Noether (1882 to 1935)
+  people:
+    - {who: b-l-van-der-waerden, role: author}
+    - {who: emil-artin, role: related}
+    - {who: emmy-noether, role: related}
+  lang: [deu]
+  why: 2 vols. (Modern algebra). Fixed the order and the words in which algebra is taught.
+  size: ~460p
+  pages: 460
+  claim: U
+  group: Algebra and number theory
+
+- id: takagi-abelscher-zahlkoerper
+  tier: A
+  title:
+    orig: Über eine Theorie des relativ Abelschen Zahlkörpers
+    en: On a theory of relatively abelian number fields
+  date: '1920'
+  years: [1920, 1920]
+  author: Teiji Takagi (1875 to 1960)
+  people:
+    - {who: teiji-takagi, role: author}
+  lang: [deu]
+  why: The main theorems of class field theory, found in Tokyo during the war years.
+  size: ~133p
+  pages: 133
+  claim: U
+  group: Algebra and number theory
+
+- id: chebotarev-dichtigkeit
+  tier: B
+  title:
+    orig: Die Bestimmung der Dichtigkeit einer Menge von Primzahlen
+    en: Finding the density of a set of primes
+  date: '1926'
+  years: [1926, 1926]
+  author: Nikolai Chebotarev (1894 to 1947)
+  people:
+    - {who: nikolai-chebotarev, role: author}
+  lang: [deu]
+  why: The density theorem whose method gave Artin his proof.
+  size: 38p
+  pages: 38
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0095?tify=%7B%22pages%22%3A%5B196%5D%7D
+  group: Algebra and number theory
+
+- id: hasse-lokal-global
+  tier: B
+  title:
+    orig: Über die Äquivalenz quadratischer Formen im Körper der rationalen Zahlen; Darstellbarkeit von Zahlen durch quadratische Formen in einem beliebigen algebraischen Zahlkörper
+    en: On the equivalence of quadratic forms over the rationals; Representing numbers by quadratic forms
+  date: 1923 to 1924
+  years: [1923, 1924]
+  author: Helmut Hasse (1898 to 1979)
+  people:
+    - {who: helmut-hasse, role: author}
+  lang: [deu]
+  why: The local and global principle.
+  size: 20p and 18p
+  pages: 38
+  claim: U
+  sources:
+    - name: GDZ 1923
+      url: https://gdz.sub.uni-goettingen.de/id/PPN243919689_0152?tify=%7B%22pages%22%3A%5B212%5D%7D
+    - name: GDZ 1924
+      url: https://gdz.sub.uni-goettingen.de/id/PPN243919689_0153?tify=%7B%22pages%22%3A%5B120%5D%7D
+  group: Algebra and number theory
+
+- id: hecke-zahlen
+  tier: A
+  title:
+    orig: Über die Zetafunktion beliebiger algebraischer Zahlkörper; Vorlesungen über die Theorie der algebraischen Zahlen
+    en: On the zeta function of any number field; Lectures on algebraic numbers
+  date: 1917 to 1923
+  years: [1917, 1923]
+  author: Erich Hecke (1887 to 1947)
+  people:
+    - {who: erich-hecke, role: author}
+  lang: [deu]
+  why: The functional equation, and the best textbook of its time.
+  size: 13p and ~266p
+  pages: 279
+  claim: P
+  sources:
+    - name: GDZ 1917
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1917?tify=%7B%22pages%22%3A%5B84%5D%7D
+    - name: book, 1923
+      url: https://archive.org/details/vorlesungenber00heckuoft
+  group: Algebra and number theory
+
+- id: minkowski-diophantische
+  tier: B
+  title:
+    orig: Diophantische Approximationen
+    en: Diophantine approximations
+  date: '1907'
+  years: [1907, 1907]
+  author: Hermann Minkowski (1864 to 1909)
+  people:
+    - {who: hermann-minkowski, role: author}
+  lang: [deu]
+  why: His geometry of numbers, for students.
+  size: ~236p
+  pages: 236
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/diophantischeapp00minkuoft
+  group: Algebra and number theory
+
+- id: voronoi-formes-quadratiques
+  tier: B
+  title:
+    orig: Nouvelles applications des paramètres continus à la théorie des formes quadratiques
+    en: New uses of continuous parameters in the theory of quadratic forms
+  date: 1908 to 1909
+  years: [1908, 1909]
+  author: Georgy Voronoi (1868 to 1908)
+  people:
+    - {who: georgy-voronoi, role: author}
+  lang: [fra]
+  why: Voronoi cells, by a Ukrainian mathematician who taught in Warsaw.
+  size: 82p and 90p, a third part follows
+  pages: 82
+  claim: P
+  sources:
+    - name: GDZ part 1
+      url: https://gdz.sub.uni-goettingen.de/id/PPN243919689_0133?tify=%7B%22pages%22%3A%5B102%5D%7D
+    - name: GDZ part 2
+      url: https://gdz.sub.uni-goettingen.de/id/PPN243919689_0134?tify=%7B%22pages%22%3A%5B205%5D%7D
+  group: Algebra and number theory
+
+- id: thue-annaeherungswerte
+  tier: B
+  title:
+    orig: Über Annäherungswerte algebraischer Zahlen
+    en: On approximations to algebraic numbers
+  date: '1909'
+  years: [1909, 1909]
+  author: Axel Thue (1863 to 1922)
+  people:
+    - {who: axel-thue, role: author}
+  lang: [deu]
+  why: Many equations have only finitely many whole solutions.
+  size: 22p
+  pages: 22
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN243919689_0135?tify=%7B%22pages%22%3A%5B289%5D%7D
+  group: Algebra and number theory
+
+- id: landau-verteilung-primzahlen
+  tier: B
+  title:
+    orig: Handbuch der Lehre von der Verteilung der Primzahlen
+    en: Handbook of the theory of the distribution of the primes
+  date: '1909'
+  years: [1909, 1909]
+  author: Edmund Landau (1877 to 1938)
+  people:
+    - {who: edmund-landau, role: author}
+  lang: [deu]
+  why: 2 vols. (Handbook of the distribution of primes). Made analytic number theory a discipline, and spread the O notation.
+  size: ~961p
+  pages: 961
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/handbuchderlehre01landuoft
+    - name: vol. 2
+      url: https://archive.org/details/handbuchderlehre02landuoft
+  group: Algebra and number theory
+
+- id: ramanujan-letters-to-hardy
+  tier: A
+  title:
+    orig: First letters to G
+  date: '1913'
+  years: [1913, 1913]
+  author: Srinivasa Ramanujan (1887 to 1920)
+  people:
+    - {who: srinivasa-ramanujan, role: author}
+  lang: [eng]
+  why: H. Hardy, January and February 1913. Formulas with no proofs, from a clerk in Madras; extracts are printed in the *Collected Papers*.
+  size: ~20p
+  pages: 20
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/papers-ramanujan
+  source_note: manuscripts to find; extracts in Internet Archive
+  group: Algebra and number theory
+
+- id: ramanujan-collected-papers
+  tier: A
+  title:
+    orig: Collected Papers of Srinivasa Ramanujan
+  date: '1927'
+  years: [1927, 1927]
+  author: Srinivasa Ramanujan (1887 to 1920), ed. G. H. Hardy (d. 1947), P. V. Seshu Aiyar (d. 1935) and B. M. Wilson (d. 1935)
+  people:
+    - {who: srinivasa-ramanujan, role: author}
+    - {who: g-h-hardy, role: editor}
+    - {who: p-v-seshu-aiyar, role: editor}
+    - {who: b-m-wilson, role: editor}
+  lang: [eng]
+  why: All the printed papers, with the modular equations of 1914 and the tau function of 1916.
+  size: ~355p
+  pages: 355
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/papers-ramanujan
+  group: Algebra and number theory
+
+- id: hardy-ramanujan-partitions
+  tier: A
+  title:
+    orig: Asymptotic Formulae in Combinatory Analysis
+  date: '1918'
+  years: [1918, 1918]
+  author: G. H. Hardy (1877 to 1947) and Srinivasa Ramanujan (1887 to 1920)
+  people:
+    - {who: g-h-hardy, role: author}
+    - {who: srinivasa-ramanujan, role: author}
+  lang: [eng]
+  why: First use of the circle method.
+  size: 41p
+  pages: 41
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1560148
+  group: Algebra and number theory
+
+- id: hardy-littlewood-partitio
+  tier: A
+  title:
+    orig: Some Problems of "Partitio Numerorum"
+  date: 1920 to 1923
+  years: [1920, 1923]
+  author: G. H. Hardy (1877 to 1947) and J. E. Littlewood (1885 to 1977)
+  people:
+    - {who: g-h-hardy, role: author}
+    - {who: j-e-littlewood, role: author}
+  lang: [eng]
+  why: I to III. Waring's problem and Goldbach's conjecture with numbers in them.
+  size: 22p, 14p, 70p
+  pages: 106
+  claim: U
+  sources:
+    - name: GDZ I
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1920?tify=%7B%22pages%22%3A%5B40%5D%7D
+    - name: GDZ II
+      url: https://gdz.sub.uni-goettingen.de/id/PPN266833020_0009?tify=%7B%22pages%22%3A%5B21%5D%7D
+  source_note: GDZ I; GDZ II; III to find
+  group: Algebra and number theory
+
+- id: macmahon-combinatory-analysis
+  tier: B
+  title:
+    orig: Combinatory Analysis
+  date: 1915 to 1916
+  years: [1915, 1916]
+  author: Percy A. MacMahon (1854 to 1929)
+  people:
+    - {who: percy-a-macmahon, role: author}
+  lang: [eng]
+  why: 2 vols. First large book on counting, with plane partitions.
+  size: ~640p
+  pages: 640
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/combinatoryanal01macmuoft
+    - name: vol. 2
+      url: https://archive.org/details/combinatoryanaly02macmuoft
+  group: Algebra and number theory
+
+- id: mordell-rational-solutions
+  tier: A
+  title:
+    orig: On the Rational Solutions of the Indeterminate Equations of the Third and Fourth Degrees
+  date: '1922'
+  years: [1922, 1922]
+  author: Louis J. Mordell (1888 to 1972)
+  people:
+    - {who: louis-j-mordell, role: author}
+  lang: [eng]
+  why: Finite basis theorem, and the conjecture that Faltings proved in 1983.
+  size: ~14p
+  pages: 14
+  claim: U
+  group: Algebra and number theory
+
+- id: siegel-approximation
+  tier: B
+  title:
+    orig: Approximation algebraischer Zahlen
+    en: Approximation of algebraic numbers
+  date: '1921'
+  years: [1921, 1921]
+  author: Carl Ludwig Siegel (1896 to 1981)
+  people:
+    - {who: carl-ludwig-siegel, role: author}
+  lang: [deu]
+  why: Sharpens Thue and leads to the theorem on integral points of 1929.
+  size: 41p
+  pages: 41
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN266833020_0010?tify=%7B%22pages%22%3A%5B184%5D%7D
+  group: Algebra and number theory
+
+- id: weil-arithmetique-courbes
+  tier: B
+  title:
+    orig: L'arithmétique sur les courbes algébriques
+    en: Arithmetic on algebraic curves
+  date: 1928 to 1929
+  years: [1928, 1929]
+  author: André Weil (1906 to 1998)
+  people:
+    - {who: andre-weil, role: author}
+  lang: [fra]
+  why: The Mordell and Weil theorem.
+  size: ~35p
+  pages: 35
+  claim: U
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/THESE_1928__95__1_0/
+  group: Algebra and number theory
+
+- id: koebe-uniformisierung
+  tier: A
+  title:
+    orig: Über die Uniformisierung beliebiger analytischer Kurven
+    en: On the uniformisation of any analytic curves
+  date: '1907'
+  years: [1907, 1907]
+  author: Paul Koebe (1882 to 1945)
+  people:
+    - {who: paul-koebe, role: author}
+  lang: [deu]
+  why: Proof of the theorem that Klein and Poincaré had wanted.
+  size: 20p and 37p
+  pages: 57
+  claim: P
+  sources:
+    - name: GDZ part 1
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1907?tify=%7B%22pages%22%3A%5B203%5D%7D
+    - name: GDZ part 2
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1907?tify=%7B%22pages%22%3A%5B660%5D%7D
+  group: Complex functions, differential equations and dynamics
+
+- id: poincare-uniformisation
+  tier: B
+  title:
+    orig: Sur l'uniformisation des fonctions analytiques
+    en: On the uniformisation of analytic functions
+  date: '1908'
+  years: [1908, 1908]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: The other proof, found in the same year.
+  size: 63p
+  pages: 63
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/2012595
+  group: Complex functions, differential equations and dynamics
+
+- id: hartogs-mehrere-veraenderliche
+  tier: B
+  title:
+    orig: Zur Theorie der analytischen Funktionen mehrerer unabhängiger Veränderlichen
+    en: On the theory of analytic functions of several variables
+  date: '1906'
+  years: [1906, 1906]
+  author: Friedrich Hartogs (1874 to 1943)
+  people:
+    - {who: friedrich-hartogs, role: author}
+  lang: [deu]
+  why: Singularities behave in a new way from two variables on; persecuted as a Jew, he took his own life in 1943.
+  size: 88p
+  pages: 88
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0062?tify=%7B%22pages%22%3A%5B8%5D%7D
+  group: Complex functions, differential equations and dynamics
+
+- id: lindeloef-calcul-des-residus
+  tier: B
+  title:
+    orig: Le calcul des résidus et ses applications à la théorie des fonctions
+    en: The calculus of residues and its uses
+  date: '1905'
+  years: [1905, 1905]
+  author: Ernst Lindelöf (1870 to 1946)
+  people:
+    - {who: ernst-lindelof, role: author}
+  lang: [fra]
+  why: A small Finnish book that is still good to learn from.
+  size: ~145p
+  pages: 145
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/lecalculdesrsi00linduoft
+    - name: Gutenberg text
+      url: https://archive.org/details/lecalculdesrsidu29781gut
+      kind: text
+  group: Complex functions, differential equations and dynamics
+
+- id: whittaker-modern-analysis
+  tier: B
+  title:
+    orig: A Course of Modern Analysis
+  date: '1902'
+  years: [1902, 1902]
+  author: Edmund T. Whittaker (1873 to 1956)
+  people:
+    - {who: edmund-t-whittaker, role: author}
+  lang: [eng]
+  why: 1st ed. First of the editions; from 1915 on the book has G. N. Watson (d. 1965) as co-author and is U.
+  size: ~378p
+  pages: 378
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/courseofmoder1st00whituoft
+  group: Complex functions, differential equations and dynamics
+
+- id: montel-familles-normales
+  tier: B
+  title:
+    orig: Sur les familles de fonctions analytiques qui admettent des valeurs exceptionnelles dans un domaine
+    en: On families of analytic functions with exceptional values
+  date: '1912'
+  years: [1912, 1912]
+  author: Paul Montel (1876 to 1975)
+  people:
+    - {who: paul-montel, role: author}
+  lang: [fra]
+  why: Normal families, the tool of Julia and Fatou.
+  size: 49p
+  pages: 49
+  claim: U
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/ASENS_1912_3_29__487_0/
+  group: Complex functions, differential equations and dynamics
+
+- id: fatou-equations-fonctionnelles
+  tier: A
+  title:
+    orig: Sur les équations fonctionnelles
+    en: On functional equations
+  date: 1919 to 1920
+  years: [1919, 1920]
+  author: Pierre Fatou (1878 to 1929)
+  people:
+    - {who: pierre-fatou, role: author}
+  lang: [fra]
+  why: The Fatou and Julia sets, in three long papers.
+  size: 111p, 62p, 107p
+  pages: 280
+  claim: P
+  sources:
+    - name: part 1
+      url: https://www.numdam.org/item/BSMF_1919__47__161_0/
+    - name: part 2
+      url: https://www.numdam.org/item/BSMF_1920__48__33_0/
+    - name: part 3
+      url: https://www.numdam.org/item/BSMF_1920__48__208_1/
+  group: Complex functions, differential equations and dynamics
+
+- id: julia-iteration
+  tier: A
+  title:
+    orig: Mémoire sur l'itération des fonctions rationnelles
+    en: Memoir on the iteration of rational functions
+  date: '1918'
+  years: [1918, 1918]
+  author: Gaston Julia (1893 to 1978)
+  people:
+    - {who: gaston-julia, role: author}
+  lang: [fra]
+  why: Prize work by a wounded soldier of the First World War.
+  size: ~199p
+  pages: 199
+  claim: U
+  group: Complex functions, differential equations and dynamics
+
+- id: bieberbach-koeffizienten
+  tier: B
+  title:
+    orig: Über die Koeffizienten derjenigen Potenzreihen, welche eine schlichte Abbildung des Einheitskreises vermitteln
+    en: On the coefficients of power series of one-to-one maps of the disc
+  date: '1916'
+  years: [1916, 1916]
+  author: Ludwig Bieberbach (1886 to 1982)
+  people:
+    - {who: ludwig-bieberbach, role: author}
+  lang: [deu]
+  why: The conjecture that de Branges proved in 1984.
+  size: ~16p
+  pages: 16
+  claim: U
+  group: Complex functions, differential equations and dynamics
+
+- id: nevanlinna-meromorphe-funktionen
+  tier: B
+  title:
+    orig: Zur Theorie der meromorphen Funktionen
+    en: On the theory of meromorphic functions
+  date: '1925'
+  years: [1925, 1925]
+  author: Rolf Nevanlinna (1895 to 1980)
+  people:
+    - {who: rolf-nevanlinna, role: author}
+  lang: [deu]
+  why: Value distribution theory.
+  size: ~99p
+  pages: 99
+  claim: U
+  group: Complex functions, differential equations and dynamics
+
+- id: polya-szego-aufgaben
+  tier: B
+  title:
+    orig: Aufgaben und Lehrsätze aus der Analysis
+    en: Problems and theorems in analysis
+  date: '1925'
+  years: [1925, 1925]
+  author: George Pólya (1887 to 1985) and Gábor Szegő (1895 to 1985)
+  people:
+    - {who: george-polya, role: author}
+    - {who: gabor-szego, role: author}
+  lang: [deu]
+  why: 2 vols. (Problems and theorems in analysis). Teaches research through ordered chains of problems.
+  size: ~690p
+  pages: 690
+  claim: U
+  group: Complex functions, differential equations and dynamics
+
+- id: hadamard-cauchy-problem
+  tier: B
+  title:
+    orig: Lectures on Cauchy's Problem in Linear Partial Differential Equations
+  date: '1923'
+  years: [1923, 1923]
+  author: Jacques Hadamard (1865 to 1963)
+  people:
+    - {who: jacques-hadamard, role: author}
+  lang: [eng]
+  why: Well posed problems, and integrals with a finite part.
+  size: ~316p
+  pages: 316
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/lecturesoncauchy00hadauoft
+  group: Complex functions, differential equations and dynamics
+
+- id: bernstein-variations-nature
+  tier: B
+  title:
+    orig: Sur la nature analytique des solutions des équations aux dérivées partielles du second ordre
+    en: On the analytic nature of solutions of second order partial differential equations
+  date: '1904'
+  years: [1904, 1904]
+  author: Sergei Bernstein (1880 to 1968)
+  people:
+    - {who: sergei-bernstein, role: author}
+  lang: [fra]
+  why: First answer to Hilbert's 19th problem.
+  size: 57p
+  pages: 57
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0059?tify=%7B%22pages%22%3A%5B27%5D%7D
+  group: Complex functions, differential equations and dynamics
+
+- id: tonelli-calcolo-variazioni
+  tier: B
+  title:
+    orig: Fondamenti di calcolo delle variazioni
+    en: Foundations of the calculus of variations
+  date: 1921 to 1923
+  years: [1921, 1923]
+  author: Leonida Tonelli (1885 to 1946)
+  people:
+    - {who: leonida-tonelli, role: author}
+  lang: [ita]
+  why: 2 vols. (Foundations of the calculus of variations). The direct method as a system.
+  size: ~1120p
+  pages: 1120
+  claim: P
+  group: Complex functions, differential equations and dynamics
+
+- id: razmadze-solutions-discontinues
+  tier: B
+  title:
+    orig: Sur les solutions discontinues dans le calcul des variations
+    en: On discontinuous solutions in the calculus of variations
+  date: '1925'
+  years: [1925, 1925]
+  author: Andrea Razmadze (1889 to 1929)
+  people:
+    - {who: andrea-razmadze, role: author}
+  lang: [fra]
+  why: By a founder of the university in Tbilisi and of mathematics in Georgian.
+  size: 52p
+  pages: 52
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0094?tify=%7B%22pages%22%3A%5B6%5D%7D
+  group: Complex functions, differential equations and dynamics
+
+- id: pell-biorthogonal-systems
+  tier: C
+  title:
+    orig: Biorthogonal Systems of Functions
+  date: '1911'
+  years: [1911, 1911]
+  author: Anna Johnson Pell, later Wheeler (1883 to 1966)
+  people:
+    - {who: anna-johnson-pell, role: author}
+    - {who: wheeler, role: author}
+  lang: [eng]
+  why: Start of the work that made her the first woman to give the Colloquium Lectures of the American Mathematical Society.
+  size: 31p
+  pages: 31
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-1988573
+  group: Complex functions, differential equations and dynamics
+
+- id: birkhoff-poincare-geometric-theorem
+  tier: B
+  title:
+    orig: Proof of Poincaré's Geometric Theorem
+  date: '1913'
+  years: [1913, 1913]
+  author: George David Birkhoff (1884 to 1944)
+  people:
+    - {who: george-david-birkhoff, role: author}
+  lang: [eng]
+  why: Ten pages that made an American famous in Europe.
+  size: 10p
+  pages: 10
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-1988766
+  group: Complex functions, differential equations and dynamics
+
+- id: birkhoff-dynamical-systems
+  tier: A
+  title:
+    orig: Dynamical Systems
+  date: '1927'
+  years: [1927, 1927]
+  author: George David Birkhoff (1884 to 1944)
+  people:
+    - {who: george-david-birkhoff, role: author}
+  lang: [eng]
+  why: Names and founds the field.
+  size: ~295p
+  pages: 295
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/dynamicalsystems00birk
+  group: Complex functions, differential equations and dynamics
+
+- id: birkhoff-ergodic-theorem
+  tier: A
+  title:
+    orig: Proof of the Ergodic Theorem
+  date: '1931'
+  years: [1931, 1931]
+  author: George David Birkhoff (1884 to 1944)
+  people:
+    - {who: george-david-birkhoff, role: author}
+  lang: [eng]
+  why: Time mean equals space mean.
+  size: 5p
+  pages: 5
+  claim: P
+  sources:
+    - name: Internet Archive, whole issue
+      url: https://archive.org/details/sim_proceedings-of-the-national-academy-of-sciences-usa_1931-12-15_17_12
+  group: Complex functions, differential equations and dynamics
+
+- id: koopman-hamiltonian-systems
+  tier: B
+  title:
+    orig: Hamiltonian Systems and Transformations in Hilbert Space
+  date: '1931'
+  years: [1931, 1931]
+  author: Bernard O. Koopman (1900 to 1981)
+  people:
+    - {who: bernard-o-koopman, role: author}
+  lang: [eng]
+  why: Makes a nonlinear flow a linear operator; much used again in data science.
+  size: 4p
+  pages: 4
+  claim: U
+  sources:
+    - name: Internet Archive, whole issue
+      url: https://archive.org/details/sim_proceedings-of-the-national-academy-of-sciences-usa_1931-05-15_17_5
+  group: Complex functions, differential equations and dynamics
+
+- id: douglas-problem-of-plateau
+  tier: B
+  title:
+    orig: Solution of the Problem of Plateau
+  date: '1931'
+  years: [1931, 1931]
+  author: Jesse Douglas (1897 to 1965)
+  people:
+    - {who: jesse-douglas, role: author}
+  lang: [eng]
+  why: Soap films; one of the first two Fields Medals was for this.
+  size: ~59p
+  pages: 59
+  claim: U
+  sources:
+    - name: Internet Archive, whole volume
+      url: https://archive.org/details/sim_american-mathematical-society-transactions_1931_33
+  group: Complex functions, differential equations and dynamics
+
+- id: ricci-levi-civita-calcul-differentiel
+  tier: A
+  title:
+    orig: Méthodes de calcul différentiel absolu et leurs applications
+    en: Methods of absolute differential calculus and their uses
+  date: '1900'
+  years: [1900, 1900]
+  author: Gregorio Ricci-Curbastro (1853 to 1925) and Tullio Levi-Civita (1873 to 1941)
+  people:
+    - {who: gregorio-ricci-curbastro, role: author}
+    - {who: tullio-levi-civita, role: author}
+  lang: [fra]
+  why: The tensor calculus that general relativity is written in.
+  size: 77p
+  pages: 77
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0054?tify=%7B%22pages%22%3A%5B132%5D%7D
+  group: Geometry, groups and relativity
+
+- id: levi-civita-parallelismo
+  tier: B
+  title:
+    orig: Nozione di parallelismo in una varietà qualunque
+    en: The notion of parallelism in any manifold
+  date: '1917'
+  years: [1917, 1917]
+  author: Tullio Levi-Civita (1873 to 1941)
+  people:
+    - {who: tullio-levi-civita, role: author}
+  lang: [ita]
+  why: What it means to keep a direction on a curved space.
+  size: 32p
+  pages: 32
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1428456
+  group: Geometry, groups and relativity
+
+- id: levi-civita-calcolo-assoluto
+  tier: B
+  title:
+    orig: Lezioni di calcolo differenziale assoluto
+    en: Lectures on the absolute differential calculus
+  date: '1925'
+  years: [1925, 1925]
+  author: Tullio Levi-Civita (1873 to 1941), written up by Enrico Persico (1900 to 1969)
+  people:
+    - {who: tullio-levi-civita, role: author}
+    - {who: enrico-persico, role: copyist}
+  lang: [ita]
+  why: The textbook of the subject by one of its makers.
+  size: ~314p
+  pages: 314
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/levi-civita-lezioni-di-calcolo-differenziale-assoluto-1925
+  group: Geometry, groups and relativity
+
+- id: poincare-dynamique-electron
+  tier: A
+  title:
+    orig: Sur la dynamique de l'électron
+    en: On the dynamics of the electron
+  date: '1906'
+  years: [1906, 1906]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: The Lorentz group and its invariants, sent in before he saw Einstein's paper.
+  size: 47p
+  pages: 47
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1428444
+  group: Geometry, groups and relativity
+
+- id: einstein-elektrodynamik
+  tier: A
+  title:
+    orig: Zur Elektrodynamik bewegter Körper
+    en: On the electrodynamics of moving bodies
+  date: '1905'
+  years: [1905, 1905]
+  author: Albert Einstein (1879 to 1955)
+  people:
+    - {who: albert-einstein, role: author}
+  lang: [deu]
+  why: Special relativity.
+  size: 31p
+  pages: 31
+  claim: P
+  sources:
+    - name: Internet Archive, whole issue
+      url: https://archive.org/details/sim_annalen-der-physik_1905_17_5
+  group: Geometry, groups and relativity
+
+- id: minkowski-raum-und-zeit
+  tier: A
+  title:
+    orig: Raum und Zeit
+    en: Space and time
+  date: '1909'
+  years: [1909, 1909]
+  author: Hermann Minkowski (1864 to 1909)
+  people:
+    - {who: hermann-minkowski, role: author}
+  lang: [deu]
+  why: Relativity becomes geometry in four dimensions.
+  size: 14p
+  pages: 14
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN37721857X_0018?tify=%7B%22pages%22%3A%5B82%5D%7D
+    - name: Wikisource text
+      url: https://de.wikisource.org/wiki/Raum_und_Zeit_%28Minkowski%29
+      kind: text
+  group: Geometry, groups and relativity
+
+- id: minkowski-grundgleichungen
+  tier: B
+  title:
+    orig: Die Grundgleichungen für die elektromagnetischen Vorgänge in bewegten Körpern
+    en: The basic equations for electromagnetic processes in moving bodies
+  date: '1908'
+  years: [1908, 1908]
+  author: Hermann Minkowski (1864 to 1909)
+  people:
+    - {who: hermann-minkowski, role: author}
+  lang: [deu]
+  why: The longer work behind the famous lecture, with four-dimensional matrices.
+  size: 59p
+  pages: 59
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1908?tify=%7B%22pages%22%3A%5B60%5D%7D
+  group: Geometry, groups and relativity
+
+- id: einstein-feldgleichungen
+  tier: A
+  title:
+    orig: Die Feldgleichungen der Gravitation
+    en: The field equations of gravitation
+  date: '1915'
+  years: [1915, 1915]
+  author: Albert Einstein (1879 to 1955)
+  people:
+    - {who: albert-einstein, role: author}
+  lang: [deu]
+  why: The final form, in four pages.
+  size: 4p
+  pages: 4
+  claim: P
+  sources:
+    - name: Internet Archive, Berlin 1915 part 2
+      url: https://archive.org/details/SitzungsberichtePreussAkad19152
+  group: Geometry, groups and relativity
+
+- id: einstein-allgemeine-relativitaet
+  tier: A
+  title:
+    orig: Die Grundlage der allgemeinen Relativitätstheorie
+    en: The foundation of the general theory of relativity
+  date: '1916'
+  years: [1916, 1916]
+  author: Albert Einstein (1879 to 1955)
+  people:
+    - {who: albert-einstein, role: author}
+  lang: [deu]
+  why: The full account, with its own introduction to tensors.
+  size: 54p
+  pages: 54
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1424302
+    - name: Internet Archive, whole issue
+      url: https://archive.org/details/sim_annalen-der-physik_1916_49_7
+  group: Geometry, groups and relativity
+
+- id: hilbert-grundlagen-der-physik
+  tier: B
+  title:
+    orig: Die Grundlagen der Physik
+    en: The foundations of physics
+  date: 1915 to 1917
+  years: [1915, 1917]
+  author: David Hilbert (1862 to 1943)
+  people:
+    - {who: david-hilbert, role: author}
+  lang: [deu]
+  why: Two notes. Field equations from a variational principle.
+  size: 14p and 24p
+  pages: 38
+  claim: P
+  sources:
+    - name: GDZ 1
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1915?tify=%7B%22pages%22%3A%5B412%5D%7D
+    - name: GDZ 2
+      url: https://gdz.sub.uni-goettingen.de/id/PPN252457811_1917?tify=%7B%22pages%22%3A%5B60%5D%7D
+  group: Geometry, groups and relativity
+
+- id: weyl-raum-zeit-materie
+  tier: A
+  title:
+    orig: Raum, Zeit, Materie
+    en: Space, time, matter
+  date: '1918'
+  years: [1918, 1918]
+  author: Hermann Weyl (1885 to 1955)
+  people:
+    - {who: hermann-weyl, role: author}
+  lang: [deu]
+  why: First textbook of general relativity by a mathematician; the idea of gauge came in its later editions.
+  size: ~234p
+  pages: 234
+  claim: P
+  sources:
+    - name: 1st ed. 1918
+      url: https://archive.org/details/RaumZeitMaterieVolIMeinerFrauGewidmet
+    - name: 1919 ed.
+      url: https://archive.org/details/raumzeitmateriev00weyl
+  group: Geometry, groups and relativity
+
+- id: weyl-darstellung-gruppen
+  tier: A
+  title:
+    orig: Theorie der Darstellung kontinuierlicher halb-einfacher Gruppen durch lineare Transformationen; Die Vollständigkeit der primitiven Darstellungen einer geschlossenen kontinuierlichen Gruppe
+    en: Representations of semisimple groups; Completeness of representations of a compact group
+  date: 1925 to 1927
+  years: [1925, 1927]
+  author: Hermann Weyl (1885 to 1955) and Fritz Peter (1899 to 1949)
+  people:
+    - {who: hermann-weyl, role: author}
+    - {who: fritz-peter, role: author}
+  lang: [deu]
+  why: The character formula, and Fourier analysis on groups.
+  size: ~110p and 19p
+  pages: 129
+  claim: P
+  sources:
+    - name: GDZ part 1
+      url: https://gdz.sub.uni-goettingen.de/id/PPN266833020_0023?tify=%7B%22pages%22%3A%5B279%5D%7D
+    - name: GDZ Peter and Weyl
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0097?tify=%7B%22pages%22%3A%5B744%5D%7D
+  source_note: GDZ part 1, parts 2 and 3 in vol. 24; GDZ Peter and Weyl
+  group: Geometry, groups and relativity
+
+- id: weyl-gruppentheorie-quantenmechanik
+  tier: B
+  title:
+    orig: Gruppentheorie und Quantenmechanik
+    en: The theory of groups and quantum mechanics
+  date: '1928'
+  years: [1928, 1928]
+  author: Hermann Weyl (1885 to 1955)
+  people:
+    - {who: hermann-weyl, role: author}
+  lang: [deu]
+  why: Brought groups to physicists, who did not all like it.
+  size: ~288p
+  pages: 288
+  claim: P
+  group: Geometry, groups and relativity
+
+- id: cartan-groupes-infinis
+  tier: B
+  title:
+    orig: Sur la structure des groupes infinis de transformations
+    en: On the structure of infinite transformation groups
+  date: 1904 to 1905
+  years: [1904, 1905]
+  author: Élie Cartan (1869 to 1951)
+  people:
+    - {who: elie-cartan, role: author}
+  lang: [fra]
+  why: Moving frames and exterior forms at work.
+  size: 54p and 90p
+  pages: 144
+  claim: P
+  sources:
+    - name: part 1
+      url: https://www.numdam.org/item/ASENS_1904_3_21__153_0/
+    - name: part 2
+      url: https://www.numdam.org/item/ASENS_1905_3_22__219_0/
+  group: Geometry, groups and relativity
+
+- id: cartan-groupes-projectifs-spineurs
+  tier: B
+  title:
+    orig: Les groupes projectifs qui ne laissent invariante aucune multiplicité plane
+    en: Projective groups that leave no plane set fixed
+  date: '1913'
+  years: [1913, 1913]
+  author: Élie Cartan (1869 to 1951)
+  people:
+    - {who: elie-cartan, role: author}
+  lang: [fra]
+  why: Holds spinors, fifteen years before Dirac.
+  size: 44p
+  pages: 44
+  claim: P
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/BSMF_1913__41__53_1/
+  group: Geometry, groups and relativity
+
+- id: cartan-connexion-affine
+  tier: A
+  title:
+    orig: Sur les variétés à connexion affine et la théorie de la relativité généralisée
+    en: On manifolds with an affine connection and general relativity
+  date: 1923 to 1925
+  years: [1923, 1925]
+  author: Élie Cartan (1869 to 1951)
+  people:
+    - {who: elie-cartan, role: author}
+  lang: [fra]
+  why: Connections, curvature and torsion as we use them.
+  size: 88p, 25p, 72p
+  pages: 185
+  claim: P
+  sources:
+    - name: part 1
+      url: https://www.numdam.org/item/ASENS_1923_3_40__325_0/
+    - name: part 2
+      url: https://www.numdam.org/item/ASENS_1924_3_41__1_0/
+    - name: part 3
+      url: https://www.numdam.org/item/ASENS_1925_3_42__17_0/
+  group: Geometry, groups and relativity
+
+- id: cartan-espaces-symetriques
+  tier: B
+  title:
+    orig: Sur une classe remarquable d'espaces de Riemann
+    en: On a special class of Riemannian spaces
+  date: 1926 to 1927
+  years: [1926, 1927]
+  author: Élie Cartan (1869 to 1951)
+  people:
+    - {who: elie-cartan, role: author}
+  lang: [fra]
+  why: Full list of symmetric spaces.
+  size: 51p and 21p
+  pages: 72
+  claim: P
+  sources:
+    - name: part 1
+      url: https://www.numdam.org/item/BSMF_1926__54__214_0/
+    - name: part 2
+      url: https://www.numdam.org/item/BSMF_1927__55__114_0/
+  group: Geometry, groups and relativity
+
+- id: veblen-young-projective-geometry
+  tier: B
+  title:
+    orig: Projective Geometry
+  date: 1910 to 1918
+  years: [1910, 1918]
+  author: Oswald Veblen (1880 to 1960) and John Wesley Young (1879 to 1932)
+  people:
+    - {who: oswald-veblen, role: author}
+    - {who: john-wesley-young, role: author}
+  lang: [eng]
+  why: 2 vols. Axiomatic geometry that works over any field.
+  size: ~850p
+  pages: 850
+  claim: U
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/projectivegeomet01vebluoft
+    - name: vol. 2
+      url: https://archive.org/details/projectivegeomet02vebluoft
+  group: Geometry, groups and relativity
+
+- id: bianchi-geometria-differenziale
+  tier: B
+  title:
+    orig: Lezioni di geometria differenziale
+    en: Lectures on differential geometry
+  date: 1902 to 1903
+  years: [1902, 1903]
+  author: Luigi Bianchi (1856 to 1928)
+  people:
+    - {who: luigi-bianchi, role: author}
+  lang: [ita]
+  why: 2nd ed., 2 vols. (Lectures on differential geometry). The reference book of classical differential geometry.
+  size: ~1100p
+  pages: 1100
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/lezionidigeomet01unkngoog
+  source_note: vol. 1; vol. 2 to find
+  group: Geometry, groups and relativity
+
+- id: boole-stott-polytopes
+  tier: B
+  title:
+    orig: On Certain Series of Sections of the Regular Four-dimensional Hypersolids; Geometrical Deduction of Semiregular from Regular Polytopes and Space Fillings
+  date: 1900 to 1910
+  years: [1900, 1910]
+  author: Alicia Boole Stott (1860 to 1940)
+  people:
+    - {who: alicia-boole-stott, role: author}
+  lang: [eng]
+  why: A woman without a degree sees in four dimensions.
+  size: ~24p and ~24p
+  pages: 48
+  claim: P
+  group: Geometry, groups and relativity
+
+- id: mukhopadhyaya-geometrical-papers
+  tier: B
+  title:
+    orig: Collected Geometrical Papers
+  date: 1909 to 1931
+  years: [1909, 1931]
+  author: Syamadas Mukhopadhyaya (1866 to 1937)
+  people:
+    - {who: syamadas-mukhopadhyaya, role: author}
+  lang: [eng]
+  why: 2 parts. Holds the four vertex theorem of 1909, first printed in Calcutta.
+  size: ~250p
+  pages: 250
+  claim: P
+  sources:
+    - name: part 1
+      url: https://archive.org/details/dli.calcutta.10300
+    - name: part 2
+      url: https://archive.org/details/dli.calcutta.10341
+  group: Geometry, groups and relativity
+
+- id: castelnuovo-enriques-flaechen
+  tier: B
+  title:
+    orig: Die algebraischen Flächen vom Gesichtspunkte der birationalen Transformationen aus
+    en: Algebraic surfaces from the point of view of birational maps
+  date: '1914'
+  years: [1914, 1914]
+  author: Guido Castelnuovo (1865 to 1952) and Federigo Enriques (1871 to 1946)
+  people:
+    - {who: guido-castelnuovo, role: author}
+    - {who: federigo-enriques, role: author}
+  lang: [deu]
+  why: Article in the *Encyklopädie*. The Italian classification, by its makers.
+  size: ~95p
+  pages: 95
+  claim: P
+  group: Geometry, groups and relativity
+
+- id: gomes-teixeira-curvas
+  tier: B
+  title:
+    orig: Tratado de las curvas especiales notables
+    en: Treatise on special curves
+  date: '1905'
+  years: [1905, 1905]
+  author: Francisco Gomes Teixeira (1851 to 1933)
+  people:
+    - {who: francisco-gomes-teixeira, role: author}
+  lang: [spa]
+  why: A catalogue of curves by the leading mathematician of Portugal, with a prize from Madrid.
+  size: ~640p
+  pages: 640
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/tratadodelascurv00gome
+  group: Geometry, groups and relativity
+
+- id: varicak-relativitaet-lobatschewski
+  tier: C
+  title:
+    orig: Über die nichteuklidische Interpretation der Relativtheorie
+    en: On the non-Euclidean interpretation of relativity
+  date: '1912'
+  years: [1912, 1912]
+  author: Vladimir Varićak (1865 to 1942)
+  people:
+    - {who: vladimir-varicak, role: author}
+  lang: [deu]
+  why: Velocities live in Lobachevsky's plane; by a professor in Zagreb.
+  size: 25p
+  pages: 25
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN37721857X_0021?tify=%7B%22pages%22%3A%5B112%5D%7D
+  group: Geometry, groups and relativity
+
+- id: bachelier-theorie-speculation
+  tier: A
+  title:
+    orig: Théorie de la spéculation
+    en: Theory of speculation
+  date: '1900'
+  years: [1900, 1900]
+  author: Louis Bachelier (1870 to 1946)
+  people:
+    - {who: louis-bachelier, role: author}
+  lang: [fra]
+  why: Brownian motion and option prices, five years before Einstein.
+  size: 66p
+  pages: 66
+  claim: P
+  sources:
+    - name: Numdam
+      url: https://www.numdam.org/item/ASENS_1900_3_17__21_0/
+  group: Probability, statistics and mathematics for use
+
+- id: pearson-chi-square
+  tier: A
+  title:
+    orig: On the Criterion that a Given System of Deviations ... Can Be Reasonably Supposed to Have Arisen from Random Sampling
+  date: '1900'
+  years: [1900, 1900]
+  author: Karl Pearson (1857 to 1936)
+  people:
+    - {who: karl-pearson, role: author}
+  lang: [eng]
+  why: The chi-squared test.
+  size: 19p
+  pages: 19
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1430618
+  group: Probability, statistics and mathematics for use
+
+- id: lyapunov-theoreme-limite
+  tier: A
+  title:
+    orig: Nouvelle forme du théorème sur la limite de probabilité
+    en: New form of the theorem on the limit of probability
+  date: '1901'
+  years: [1901, 1901]
+  author: Aleksandr Lyapunov (1857 to 1918)
+  people:
+    - {who: aleksandr-lyapunov, role: author}
+  lang: [fra]
+  why: First full proof of the central limit theorem under wide conditions.
+  size: ~24p
+  pages: 24
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: markov-chains
+  tier: A
+  title:
+    orig: Распространение закона больших чисел на величины, зависящие друг от друга
+    roman: Rasprostranenie zakona bolshikh chisel na velichiny, zavisyashchie drug ot druga
+    en: Extension of the law of large numbers to dependent quantities
+  date: '1906'
+  years: [1906, 1906]
+  author: Andrei Markov (1856 to 1922)
+  people:
+    - {who: andrei-markov, role: author}
+  lang: [rus]
+  why: Birth of Markov chains.
+  size: ~22p
+  pages: 22
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: markov-wahrscheinlichkeitsrechnung
+  tier: B
+  title:
+    orig: Wahrscheinlichkeitsrechnung
+    en: Calculus of probability
+  date: '1912'
+  years: [1912, 1912]
+  author: Andrei Markov (1856 to 1922), translator Heinrich Liebmann (1874 to 1939)
+  people:
+    - {who: andrei-markov, role: author}
+    - {who: heinrich-liebmann, role: translator}
+  lang: [deu]
+  why: German form of his Russian textbook, with papers on chains as appendices.
+  size: ~318p
+  pages: 318
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/wahrscheinlich00markrich
+  group: Probability, statistics and mathematics for use
+
+- id: einstein-brownsche-bewegung
+  tier: B
+  title:
+    orig: Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen
+    en: On the movement of small particles in a liquid at rest
+  date: '1905'
+  years: [1905, 1905]
+  author: Albert Einstein (1879 to 1955)
+  people:
+    - {who: albert-einstein, role: author}
+  lang: [deu]
+  why: Diffusion from chance; it led to the proof that atoms exist.
+  size: 12p
+  pages: 12
+  claim: P
+  sources:
+    - name: Internet Archive, whole issue
+      url: https://archive.org/details/sim_annalen-der-physik_1905_17_3
+  group: Probability, statistics and mathematics for use
+
+- id: borel-probabilites-denombrables
+  tier: A
+  title:
+    orig: Les probabilités dénombrables et leurs applications arithmétiques
+    en: Countable probabilities and their uses in arithmetic
+  date: '1909'
+  years: [1909, 1909]
+  author: Émile Borel (1871 to 1956)
+  people:
+    - {who: emile-borel, role: author}
+  lang: [fra]
+  why: Strong law of large numbers and normal numbers.
+  size: 25p
+  pages: 25
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: borel-theorie-du-jeu
+  tier: B
+  title:
+    orig: La théorie du jeu et les équations intégrales à noyau symétrique
+    en: The theory of play and integral equations with a symmetric kernel
+  date: '1921'
+  years: [1921, 1921]
+  author: Émile Borel (1871 to 1956)
+  people:
+    - {who: emile-borel, role: author}
+  lang: [fra]
+  why: First idea of a mixed strategy.
+  size: ~3p
+  pages: 3
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: zermelo-schachspiel
+  tier: B
+  title:
+    orig: Über eine Anwendung der Mengenlehre auf die Theorie des Schachspiels
+    en: On the use of set theory in the theory of chess
+  date: '1913'
+  years: [1913, 1913]
+  author: Ernst Zermelo (1871 to 1953)
+  people:
+    - {who: ernst-zermelo, role: author}
+  lang: [deu]
+  why: Chess has a determined result; first theorem on games.
+  size: 4p
+  pages: 4
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: von-neumann-gesellschaftsspiele
+  tier: A
+  title:
+    orig: Zur Theorie der Gesellschaftsspiele
+    en: On the theory of games of society
+  date: '1928'
+  years: [1928, 1928]
+  author: John von Neumann (1903 to 1957)
+  people:
+    - {who: john-von-neumann, role: author}
+  lang: [deu]
+  why: The minimax theorem.
+  size: 26p
+  pages: 26
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0100?tify=%7B%22pages%22%3A%5B300%5D%7D
+  group: Probability, statistics and mathematics for use
+
+- id: student-probable-error-mean
+  tier: A
+  title:
+    orig: The Probable Error of a Mean
+  date: '1908'
+  years: [1908, 1908]
+  author: William S. Gosset, "Student" (1876 to 1937)
+  people:
+    - {who: william-s-gosset, role: author}
+  lang: [eng]
+  why: The t distribution, from a brewer at Guinness in Dublin.
+  size: 25p
+  pages: 25
+  claim: P
+  sources:
+    - name: Zenodo
+      url: https://zenodo.org/records/1449458
+    - name: Wikisource text
+      url: https://en.wikisource.org/wiki/The_Probable_Error_of_a_Mean
+      kind: text
+  group: Probability, statistics and mathematics for use
+
+- id: fisher-mathematical-foundations
+  tier: A
+  title:
+    orig: On the Mathematical Foundations of Theoretical Statistics
+  date: '1922'
+  years: [1922, 1922]
+  author: Ronald A. Fisher (1890 to 1962)
+  people:
+    - {who: ronald-a-fisher, role: author}
+  lang: [eng]
+  why: Likelihood, sufficiency, information.
+  size: ~60p
+  pages: 60
+  claim: U
+  group: Probability, statistics and mathematics for use
+
+- id: fisher-statistical-methods
+  tier: A
+  title:
+    orig: Statistical Methods for Research Workers
+  date: '1925'
+  years: [1925, 1925]
+  author: Ronald A. Fisher (1890 to 1962)
+  people:
+    - {who: ronald-a-fisher, role: author}
+  lang: [eng]
+  why: The handbook that put significance tests into every science; the scan is of the 2nd edition of 1928.
+  size: ~269p
+  pages: 269
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/statisticalmethoe2fish
+  group: Probability, statistics and mathematics for use
+
+- id: neyman-pearson-test-criteria
+  tier: B
+  title:
+    orig: On the Use and Interpretation of Certain Test Criteria for Purposes of Statistical Inference
+  date: '1928'
+  years: [1928, 1928]
+  author: Jerzy Neyman (1894 to 1981) and Egon S. Pearson (1895 to 1980)
+  people:
+    - {who: jerzy-neyman, role: author}
+    - {who: egon-s-pearson, role: author}
+  lang: [eng]
+  why: Part 1. Two kinds of error, and the likelihood ratio.
+  size: 66p
+  pages: 66
+  claim: U
+  sources:
+    - name: Internet Archive, whole issue
+      url: https://archive.org/details/sim_biometrika_1928-07_20_part-i-ii
+  group: Probability, statistics and mathematics for use
+
+- id: hotelling-student-ratio
+  tier: B
+  title:
+    orig: The Generalization of Student's Ratio
+  date: '1931'
+  years: [1931, 1931]
+  author: Harold Hotelling (1895 to 1973)
+  people:
+    - {who: harold-hotelling, role: author}
+  lang: [eng]
+  why: First test for many variables at once.
+  size: 19p
+  pages: 19
+  claim: U
+  sources:
+    - name: Internet Archive, whole issue
+      url: https://archive.org/details/sim_annals-of-mathematical-statistics_1931-08_2_3
+  group: Probability, statistics and mathematics for use
+
+- id: yule-sunspot-numbers
+  tier: B
+  title:
+    orig: On a Method of Investigating Periodicities in Disturbed Series, with Special Reference to Wolfer's Sunspot Numbers
+  date: '1927'
+  years: [1927, 1927]
+  author: George Udny Yule (1871 to 1951)
+  people:
+    - {who: george-udny-yule, role: author}
+  lang: [eng]
+  why: First autoregressive model.
+  size: 32p
+  pages: 32
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: slutsky-random-causes
+  tier: B
+  title:
+    orig: Сложение случайных причин как источник циклических процессов
+    roman: Slozhenie sluchainykh prichin kak istochnik tsiklicheskikh protsessov
+    en: The summation of random causes as the source of cyclic processes
+  date: '1927'
+  years: [1927, 1927]
+  author: Eugen Slutsky (1880 to 1948)
+  people:
+    - {who: eugen-slutsky, role: author}
+  lang: [rus]
+  why: Chance alone can make business cycles.
+  size: ~31p
+  pages: 31
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: lindeberg-exponentialgesetz
+  tier: A
+  title:
+    orig: Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung
+    en: A new derivation of the exponential law in probability
+  date: '1922'
+  years: [1922, 1922]
+  author: Jarl W. Lindeberg (1876 to 1932)
+  people:
+    - {who: jarl-w-lindeberg, role: author}
+  lang: [deu]
+  why: The central limit theorem in the form that is taught.
+  size: 15p
+  pages: 15
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN266833020_0015?tify=%7B%22pages%22%3A%5B218%5D%7D
+  group: Probability, statistics and mathematics for use
+
+- id: mises-wahrscheinlichkeitsrechnung
+  tier: B
+  title:
+    orig: Grundlagen der Wahrscheinlichkeitsrechnung
+    en: Foundations of the calculus of probability
+  date: '1919'
+  years: [1919, 1919]
+  author: Richard von Mises (1883 to 1953)
+  people:
+    - {who: richard-von-mises, role: author}
+  lang: [deu]
+  why: Probability as a limit of frequencies; later the start of the theory of random sequences.
+  size: 48p
+  pages: 48
+  claim: P
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN266833020_0005?tify=%7B%22pages%22%3A%5B59%5D%7D
+  group: Probability, statistics and mathematics for use
+
+- id: keynes-treatise-on-probability
+  tier: B
+  title:
+    orig: A Treatise on Probability
+  date: '1921'
+  years: [1921, 1921]
+  author: John Maynard Keynes (1883 to 1946)
+  people:
+    - {who: john-maynard-keynes, role: author}
+  lang: [eng]
+  why: Probability as a relation of logic.
+  size: ~466p
+  pages: 466
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/atreatiseonproba00keynuoft
+    - name: Gutenberg text
+      url: https://archive.org/details/atreatiseonproba32625gut
+      kind: text
+  group: Probability, statistics and mathematics for use
+
+- id: polya-irrfahrt
+  tier: B
+  title:
+    orig: Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz
+    en: On a problem about a random walk in a net of streets
+  date: '1921'
+  years: [1921, 1921]
+  author: George Pólya (1887 to 1985)
+  people:
+    - {who: george-polya, role: author}
+  lang: [deu]
+  why: A lost walker comes home in two dimensions and not in three.
+  size: 12p
+  pages: 12
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0084?tify=%7B%22pages%22%3A%5B153%5D%7D
+  group: Probability, statistics and mathematics for use
+
+- id: levy-calcul-des-probabilites
+  tier: B
+  title:
+    orig: Calcul des probabilités
+    en: Calculus of probability
+  date: '1925'
+  years: [1925, 1925]
+  author: Paul Lévy (1886 to 1971)
+  people:
+    - {who: paul-levy, role: author}
+  lang: [fra]
+  why: Characteristic functions and stable laws.
+  size: ~350p
+  pages: 350
+  claim: U
+  group: Probability, statistics and mathematics for use
+
+- id: wiener-differential-space
+  tier: B
+  title:
+    orig: Differential-Space
+  date: '1923'
+  years: [1923, 1923]
+  author: Norbert Wiener (1894 to 1964)
+  people:
+    - {who: norbert-wiener, role: author}
+  lang: [eng]
+  why: 'A measure on paths: Brownian motion as mathematics.'
+  size: ~44p
+  pages: 44
+  claim: U
+  group: Probability, statistics and mathematics for use
+
+- id: khinchin-iterierter-logarithmus
+  tier: B
+  title:
+    orig: Über einen Satz der Wahrscheinlichkeitsrechnung
+    en: On a theorem of probability
+  date: '1924'
+  years: [1924, 1924]
+  author: Aleksandr Khinchin (1894 to 1959)
+  people:
+    - {who: aleksandr-khinchin, role: author}
+  lang: [deu]
+  why: The law of the iterated logarithm.
+  size: ~12p
+  pages: 12
+  claim: U
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv6i1p3bwm
+  group: Probability, statistics and mathematics for use
+
+- id: kolmogorov-analytische-methoden
+  tier: A
+  title:
+    orig: Über die analytischen Methoden in der Wahrscheinlichkeitsrechnung
+    en: On analytical methods in probability
+  date: '1931'
+  years: [1931, 1931]
+  author: Andrey Kolmogorov (1903 to 1987)
+  people:
+    - {who: andrey-kolmogorov, role: author}
+  lang: [deu]
+  why: Diffusion equations for random processes.
+  size: 44p
+  pages: 44
+  claim: U
+  sources:
+    - name: GDZ
+      url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0104?tify=%7B%22pages%22%3A%5B420%5D%7D
+  group: Probability, statistics and mathematics for use
+
+- id: de-finetti-significato-soggettivo
+  tier: B
+  title:
+    orig: Sul significato soggettivo della probabilità
+    en: On the subjective meaning of probability
+  date: '1931'
+  years: [1931, 1931]
+  author: Bruno de Finetti (1906 to 1985)
+  people:
+    - {who: bruno-de-finetti, role: author}
+  lang: [ita]
+  why: Probability as the price of a fair bet.
+  size: 32p
+  pages: 32
+  claim: U
+  sources:
+    - name: DML-PL
+      url: https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-fmv17i1p21bwm
+  group: Probability, statistics and mathematics for use
+
+- id: erlang-telefonsamtaler
+  tier: B
+  title:
+    orig: Sandsynlighedsregning og Telefonsamtaler
+    en: Probability and telephone calls
+  date: '1909'
+  years: [1909, 1909]
+  author: Agner K. Erlang (1878 to 1929)
+  people:
+    - {who: agner-k-erlang, role: author}
+  lang: [dan]
+  why: Start of queueing theory, in Danish.
+  size: ~7p
+  pages: 7
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: hartley-transmission-of-information
+  tier: B
+  title:
+    orig: Transmission of Information
+  date: '1928'
+  years: [1928, 1928]
+  author: Ralph V. L. Hartley (1888 to 1970)
+  people:
+    - {who: ralph-v-l-hartley, role: author}
+  lang: [eng]
+  why: Measures information by a logarithm, twenty years before Shannon.
+  size: 29p
+  pages: 29
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/bstj7-3-535
+  group: Probability, statistics and mathematics for use
+
+- id: ross-prevention-of-malaria
+  tier: B
+  title:
+    orig: The Prevention of Malaria
+  date: '1911'
+  years: [1911, 1911]
+  author: Ronald Ross (1857 to 1932), with others
+  people:
+    - {who: ronald-ross, role: author}
+  lang: [eng]
+  why: 2nd ed. Its mathematical addendum is the first theory of how an epidemic spreads; other authors wrote other chapters, so take the addendum alone.
+  size: ~750p
+  pages: 750
+  claim: '?'
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/b21351508
+  group: Probability, statistics and mathematics for use
+
+- id: kermack-mckendrick-epidemics
+  tier: A
+  title:
+    orig: A Contribution to the Mathematical Theory of Epidemics
+  date: '1927'
+  years: [1927, 1927]
+  author: William O. Kermack (1898 to 1970) and Anderson G. McKendrick (1876 to 1943)
+  people:
+    - {who: william-o-kermack, role: author}
+    - {who: anderson-g-mckendrick, role: author}
+  lang: [eng]
+  why: The SIR model and its threshold.
+  size: 22p
+  pages: 22
+  claim: U
+  group: Probability, statistics and mathematics for use
+
+- id: lotka-physical-biology
+  tier: A
+  title:
+    orig: Elements of Physical Biology
+  date: '1925'
+  years: [1925, 1925]
+  author: Alfred J. Lotka (1880 to 1949)
+  people:
+    - {who: alfred-j-lotka, role: author}
+  lang: [eng]
+  why: Predator and prey, and energy in nature, in equations.
+  size: ~460p
+  pages: 460
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/elementsofphysic017171mbp
+  group: Probability, statistics and mathematics for use
+
+- id: volterra-variazioni-fluttuazioni
+  tier: B
+  title:
+    orig: Variazioni e fluttuazioni del numero d'individui in specie animali conviventi
+    en: Changes in the number of individuals in animal species that live together
+  date: '1926'
+  years: [1926, 1926]
+  author: Vito Volterra (1860 to 1940)
+  people:
+    - {who: vito-volterra, role: author}
+  lang: [ita]
+  why: Fish in the Adriatic after the war; the same equations as Lotka.
+  size: ~83p
+  pages: 83
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: richardson-weather-prediction
+  tier: A
+  title:
+    orig: Weather Prediction by Numerical Process
+  date: '1922'
+  years: [1922, 1922]
+  author: Lewis F. Richardson (1881 to 1953)
+  people:
+    - {who: lewis-f-richardson, role: author}
+  lang: [eng]
+  why: A forecast by hand, worked out near the front in France; wrong in its result and right in its method.
+  size: ~236p
+  pages: 236
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/weatherpredictio00richrich
+  group: Probability, statistics and mathematics for use
+
+- id: kutta-naeherungsweise-integration
+  tier: B
+  title:
+    orig: Beitrag zur näherungsweisen Integration totaler Differentialgleichungen
+    en: On the approximate integration of ordinary differential equations
+  date: '1901'
+  years: [1901, 1901]
+  author: Wilhelm Kutta (1867 to 1944)
+  people:
+    - {who: wilhelm-kutta, role: author}
+  lang: [deu]
+  why: The Runge and Kutta method.
+  size: ~19p
+  pages: 19
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: ludgate-analytical-machine
+  tier: B
+  title:
+    orig: On a Proposed Analytical Machine
+  date: '1909'
+  years: [1909, 1909]
+  author: Percy Ludgate (1883 to 1922)
+  people:
+    - {who: percy-ludgate, role: author}
+  lang: [eng]
+  why: A programmable computer designed by an accountant in Dublin who did not know of Babbage when he began.
+  size: ~15p
+  pages: 15
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: torres-quevedo-automatica
+  tier: B
+  title:
+    orig: Ensayos sobre automática
+    en: Essays on automatics
+  date: '1914'
+  years: [1914, 1914]
+  author: Leonardo Torres Quevedo (1852 to 1936)
+  people:
+    - {who: leonardo-torres-quevedo, role: author}
+  lang: [spa]
+  why: Machines that decide, with an early description of floating-point numbers.
+  size: ~28p
+  pages: 28
+  claim: P
+  group: Probability, statistics and mathematics for use
+
+- id: bush-differential-analyzer
+  tier: B
+  title:
+    orig: 'The Differential Analyzer: A New Machine for Solving Differential Equations'
+  date: '1931'
+  years: [1931, 1931]
+  author: Vannevar Bush (1890 to 1974)
+  people:
+    - {who: vannevar-bush, role: author}
+  lang: [eng]
+  why: The large analogue computer.
+  size: 42p
+  pages: 42
+  claim: U
+  group: Probability, statistics and mathematics for use
+
+- id: mikami-china-japan
+  tier: A
+  title:
+    orig: The Development of Mathematics in China and Japan
+  date: '1913'
+  years: [1913, 1913]
+  author: Yoshio Mikami (1875 to 1950)
+  people:
+    - {who: mikami-yoshio, role: author}
+  lang: [eng]
+  why: First history of both by a scholar who read the sources.
+  size: ~347p
+  pages: 347
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/DevelopmentOfMat01MikaUMic
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: smith-mikami-japanese-mathematics
+  tier: B
+  title:
+    orig: A History of Japanese Mathematics
+  date: '1914'
+  years: [1914, 1914]
+  author: David Eugene Smith (1860 to 1944) and Yoshio Mikami (1875 to 1950)
+  people:
+    - {who: david-eugene-smith, role: author}
+    - {who: mikami-yoshio, role: author}
+  lang: [eng]
+  why: Made wasan known in the West.
+  size: ~288p
+  pages: 288
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/historyofjapanes00smituoft
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: takagi-shinshiki-sanjutsu
+  tier: B
+  title:
+    orig: 新式算術講義
+    roman: Shinshiki sanjutsu kōgi
+    en: Lectures on arithmetic in a new style
+  date: '1904'
+  years: [1904, 1904]
+  author: Teiji Takagi (1875 to 1960)
+  people:
+    - {who: teiji-takagi, role: author}
+  lang: [jpn]
+  why: Builds the real numbers from nothing for Japanese teachers.
+  size: ~456p
+  pages: 456
+  claim: U
+  sources:
+    - name: National Diet Library
+      url: https://dl.ndl.go.jp/pid/827403
+    - name: Wikisource text
+      url: https://ja.wikisource.org/wiki/新式算術講義
+      kind: text
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: fujisawa-teaching-japan
+  tier: B
+  title:
+    orig: Summary Report on the Teaching of Mathematics in Japan
+  date: '1912'
+  years: [1912, 1912]
+  author: Rikitaro Fujisawa (1861 to 1933)
+  people:
+    - {who: fujisawa-rikitaro, role: author}
+  lang: [eng]
+  why: How a country changed its whole school mathematics in forty years, told by a man who did it.
+  size: ~238p
+  pages: 238
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/summaryreportont00fujiuoft
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: fujiwara-daisugaku
+  tier: B
+  title:
+    orig: 代數學
+    roman: Daisūgaku
+    en: Algebra
+  date: 1928 to 1929
+  years: [1928, 1929]
+  author: Matsusaburo Fujiwara (1881 to 1946)
+  people:
+    - {who: matsusaburo-fujiwara, role: author}
+  lang: [jpn]
+  why: 2 vols. The large Japanese algebra, used for decades.
+  size: ~1100p
+  pages: 1100
+  claim: P
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: kakeya-ovals
+  tier: B
+  title:
+    orig: Some Problems on Maxima and Minima Regarding Ovals
+  date: '1917'
+  years: [1917, 1917]
+  author: Soichi Kakeya (1886 to 1947)
+  people:
+    - {who: soichi-kakeya, role: author}
+  lang: [eng]
+  why: Source of the needle problem, which Besicovitch solved in an unexpected way.
+  size: ~18p
+  pages: 18
+  claim: P
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: hu-minfu-integro-differential
+  tier: B
+  title:
+    orig: Linear Integro-Differential Equations with a Boundary Condition
+  date: '1918'
+  years: [1918, 1918]
+  author: Hu Minfu, also Minfu Tah Hu (1891 to 1927)
+  people:
+    - {who: hu-minfu, role: author}
+    - {who: minfu-tah-hu, role: author}
+  lang: [eng]
+  why: Thesis of the first Chinese doctor of mathematics, who then taught in Shanghai and drowned at 35.
+  size: 46p
+  pages: 46
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/jstor-1988975
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: li-yan-shuxue-dagang
+  tier: B
+  title:
+    orig: 中國數學大綱
+    roman: Zhongguo shuxue dagang
+    en: Outline of Chinese mathematics
+  date: '1931'
+  years: [1931, 1931]
+  author: Li Yan (1892 to 1963)
+  people:
+    - {who: li-yan, role: author}
+  lang: [zho]
+  why: Vol. 1. A railway engineer starts the modern history of Chinese mathematics.
+  size: ~200p
+  pages: 200
+  claim: U
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: qian-baocong-gusuan-kaoyuan
+  tier: C
+  title:
+    orig: 古算考源
+    roman: Gusuan kaoyuan
+    en: On the origins of ancient mathematics
+  date: '1930'
+  years: [1930, 1930]
+  author: Qian Baocong (1892 to 1974)
+  people:
+    - {who: qian-baocong, role: author}
+  lang: [zho]
+  why: The other founder of the field, with a critical method.
+  size: ~90p
+  pages: 90
+  claim: U
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: ganesh-prasad-partial-equations
+  tier: C
+  title:
+    orig: The Place of Partial Differential Equations in Mathematical Physics
+  date: '1924'
+  years: [1924, 1924]
+  author: Ganesh Prasad (1876 to 1935)
+  people:
+    - {who: ganesh-prasad, role: author}
+  lang: [eng]
+  why: Lectures at Patna by the head of the Benares school.
+  size: ~49p
+  pages: 49
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/placeofpartialdi030498mbp
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: lalescu-ecuatiile-integrale
+  tier: B
+  title:
+    orig: Introducere la teoria ecuațiilor integrale
+    en: Introduction to the theory of integral equations
+  date: '1911'
+  years: [1911, 1911]
+  author: Traian Lalescu (1882 to 1929)
+  people:
+    - {who: traian-lalescu, role: author}
+  lang: [ron]
+  why: Among the first books anywhere on the subject, in Romanian; a French edition followed in 1912.
+  size: ~130p
+  pages: 130
+  claim: P
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: krawtchouk-polynomes
+  tier: B
+  title:
+    orig: Sur une généralisation des polynômes d'Hermite
+    en: On a generalisation of Hermite's polynomials
+  date: '1929'
+  years: [1929, 1929]
+  author: Mykhailo Kravchuk (1892 to 1942)
+  people:
+    - {who: mykhailo-kravchuk, role: author}
+  lang: [fra]
+  why: Polynomials that coding theory uses now; he died in a camp at Kolyma.
+  size: ~3p
+  pages: 3
+  claim: P
+  sources:
+    - name: Internet Archive, Comptes rendus 189
+      url: https://archive.org/details/ComptesRendusAcademieDesSciences0189
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: landau-hebrew-lecture
+  tier: C
+  title:
+    orig: Lecture on solved and unsolved problems in elementary number theory, given in Hebrew at the opening of the Hebrew University in Jerusalem
+  date: '1925'
+  years: [1925, 1925]
+  author: Edmund Landau (1877 to 1938)
+  people:
+    - {who: edmund-landau, role: author}
+  lang: [heb]
+  why: One of the first modern mathematical texts in Hebrew.
+  size: ~12p
+  pages: 12
+  claim: P
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: ramos-funcoes-variaveis-reais
+  tier: B
+  title:
+    orig: Sobre as funções de variáveis reais
+    en: On functions of real variables
+  date: '1918'
+  years: [1918, 1918]
+  author: Theodoro Ramos (1895 to 1935)
+  people:
+    - {who: theodoro-ramos, role: author}
+  lang: [por]
+  why: Thesis that brought modern analysis to Brazil.
+  size: ~100p
+  pages: 100
+  claim: P
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: amoroso-costa-ideias-fundamentais
+  tier: B
+  title:
+    orig: As idéas fundamentaes da mathematica
+    en: The fundamental ideas of mathematics
+  date: '1929'
+  years: [1929, 1929]
+  author: Manuel Amoroso Costa (1885 to 1928)
+  people:
+    - {who: manuel-amoroso-costa, role: author}
+  lang: [por]
+  why: Foundations explained in Portuguese; he died in a plane crash and friends printed it.
+  size: ~250p
+  pages: 250
+  claim: P
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: roxo-curso-mathematica
+  tier: C
+  title:
+    orig: Curso de mathematica elementar
+    en: Course of elementary mathematics
+  date: 1929 to 1931
+  years: [1929, 1931]
+  author: Euclides Roxo (1890 to 1950)
+  people:
+    - {who: euclides-roxo, role: author}
+  lang: [por]
+  why: Joined arithmetic, algebra and geometry in one school subject in Brazil, after Klein.
+  size: ~400p
+  pages: 400
+  claim: P
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: rey-pastor-ejercicios
+  tier: C
+  title:
+    orig: Ejercicios de matemáticas especiales para físicos y químicos
+    en: Exercises in special mathematics for physicists and chemists
+  date: '1930'
+  years: [1930, 1930]
+  author: Julio Rey Pastor (1888 to 1962)
+  people:
+    - {who: julio-rey-pastor, role: author}
+  lang: [spa]
+  why: By the man who built research schools in Spain and Argentina.
+  size: ~230p
+  pages: 230
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/ejerciciosDeMatematicas
+  group: Asia, eastern Europe and Latin America in their own words
+
+- id: poincare-science-hypothese
+  tier: A
+  title:
+    orig: La Science et l'Hypothèse
+    en: Science and Hypothesis
+  date: '1902'
+  years: [1902, 1902]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: What is convention and what is fact in geometry and physics; Einstein and his friends read it together.
+  size: ~290p
+  pages: 290
+  claim: P
+  sources:
+    - name: Internet Archive, printing of 1917
+      url: https://archive.org/details/lascienceetlhypo00poin
+  group: Popular books, school books and histories
+
+- id: poincare-valeur-et-methode
+  tier: B
+  title:
+    orig: La Valeur de la Science; Science et Méthode
+    en: The value of science; Science and method
+  date: 1905 to 1908
+  years: [1905, 1908]
+  author: Henri Poincaré (1854 to 1912)
+  people:
+    - {who: henri-poincare, role: author}
+  lang: [fra]
+  why: With the famous pages on how a mathematician finds things.
+  size: ~280p and ~315p
+  pages: 595
+  claim: P
+  sources:
+    - name: Valeur, printing of 1911
+      url: https://archive.org/details/valeurdelascience00poin
+    - name: Méthode, 1908
+      url: https://archive.org/details/scienceetmthod00poin
+  group: Popular books, school books and histories
+
+- id: klein-elementarmathematik
+  tier: B
+  title:
+    orig: Elementarmathematik vom höheren Standpunkte aus
+    en: Elementary mathematics from a higher standpoint
+  date: '1908'
+  years: [1908, 1908]
+  author: Felix Klein (1849 to 1925), written up by Ernst Hellinger (1883 to 1950)
+  people:
+    - {who: felix-klein, role: author}
+    - {who: ernst-hellinger, role: copyist}
+  lang: [deu]
+  why: Part 1 (Elementary mathematics from a higher standpoint). Still the best known book for future teachers.
+  size: ~590p
+  pages: 590
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/elementarmathem00hellgoog
+  group: Popular books, school books and histories
+
+- id: einstein-gemeinverstaendlich
+  tier: B
+  title:
+    orig: Über die spezielle und die allgemeine Relativitätstheorie (Gemeinverständlich)
+    en: On the special and the general theory of relativity, for all
+  date: '1917'
+  years: [1917, 1917]
+  author: Albert Einstein (1879 to 1955)
+  people:
+    - {who: albert-einstein, role: author}
+  lang: [deu]
+  why: He explains his own work with school mathematics only.
+  size: ~70p
+  pages: 70
+  claim: P
+  sources:
+    - name: Internet Archive, printing of 1920
+      url: https://archive.org/details/bub_gb_kTdWAAAAMAAJ
+  group: Popular books, school books and histories
+
+- id: hardy-pure-mathematics
+  tier: A
+  title:
+    orig: A Course of Pure Mathematics
+  date: '1908'
+  years: [1908, 1908]
+  author: G. H. Hardy (1877 to 1947)
+  people:
+    - {who: g-h-hardy, role: author}
+  lang: [eng]
+  why: Brought rigorous analysis to English students.
+  size: ~430p
+  pages: 430
+  claim: P
+  sources:
+    - name: '1908'
+      url: https://archive.org/details/in.ernet.dli.2015.239784
+    - name: 3rd ed. 1921
+      url: https://archive.org/details/coursepuremath00hardrich
+  group: Popular books, school books and histories
+
+- id: mary-boole-philosophy-fun
+  tier: B
+  title:
+    orig: Philosophy and Fun of Algebra
+  date: '1909'
+  years: [1909, 1909]
+  author: Mary Everest Boole (1832 to 1916)
+  people:
+    - {who: mary-everest-boole, role: author}
+  lang: [eng]
+  why: Algebra for children as honest talk about what we do not know; with *The Preparation of the Child for Science* (1904).
+  size: ~92p
+  pages: 92
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/philosophyfunofa00boolrich
+    - name: Gutenberg text
+      url: https://archive.org/details/philosophyandfun13447gut
+      kind: text
+    - name: Preparation, 1904
+      url: https://archive.org/details/preparationofchi00boolrich
+  group: Popular books, school books and histories
+
+- id: laisant-initiation
+  tier: B
+  title:
+    orig: Initiation mathématique
+    en: Initiation into mathematics
+  date: '1906'
+  years: [1906, 1906]
+  author: Charles-Ange Laisant (1841 to 1920)
+  people:
+    - {who: charles-ange-laisant, role: author}
+  lang: [fra]
+  why: Games before rules, for parents and teachers; an early classic of free education.
+  size: ~167p
+  pages: 167
+  claim: P
+  sources:
+    - name: Internet Archive, printing of 1915
+      url: https://archive.org/details/initiationmathm00laisgoog
+  group: Popular books, school books and histories
+
+- id: thompson-calculus-made-easy
+  tier: B
+  title:
+    orig: Calculus Made Easy
+  date: '1910'
+  years: [1910, 1910]
+  author: Silvanus P. Thompson (1851 to 1916)
+  people:
+    - {who: silvanus-p-thompson, role: author}
+  lang: [eng]
+  why: Infinitesimals with no fear; never out of print.
+  size: ~265p
+  pages: 265
+  claim: P
+  sources:
+    - name: 2nd ed. 1914
+      url: https://archive.org/details/CalculusMadeEasy
+    - name: Gutenberg text
+      url: https://archive.org/details/ost-math-33283-pdf
+      kind: text
+  group: Popular books, school books and histories
+
+- id: whitehead-introduction
+  tier: B
+  title:
+    orig: An Introduction to Mathematics
+  date: '1911'
+  years: [1911, 1911]
+  author: Alfred North Whitehead (1861 to 1947)
+  people:
+    - {who: alfred-north-whitehead, role: author}
+  lang: [eng]
+  why: Short and wide view for any reader, from the years when he also read the proofs of *Principia*.
+  size: ~256p
+  pages: 256
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/introductiontoma00whitiala
+    - name: Gutenberg text
+      url: https://archive.org/details/anintroductionto41568gut
+      kind: text
+  group: Popular books, school books and histories
+
+- id: russell-introduction-philosophy
+  tier: B
+  title:
+    orig: Introduction to Mathematical Philosophy
+  date: '1919'
+  years: [1919, 1919]
+  author: Bertrand Russell (1872 to 1970)
+  people:
+    - {who: bertrand-russell, role: author}
+  lang: [eng]
+  why: Principia without symbols, written in prison.
+  size: ~208p
+  pages: 208
+  claim: U
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/cu31924001598188
+    - name: Gutenberg text
+      url: https://archive.org/details/introductiontoma41654gut
+      kind: text
+  group: Popular books, school books and histories
+
+- id: darcy-thompson-growth-form
+  tier: A
+  title:
+    orig: On Growth and Form
+  date: '1917'
+  years: [1917, 1917]
+  author: D'Arcy Wentworth Thompson (1860 to 1948)
+  people:
+    - {who: darcy-wentworth-thompson, role: author}
+  lang: [eng]
+  why: Mathematics of living shapes, with the grids that turn one fish into another.
+  size: ~793p
+  pages: 793
+  claim: P
+  sources:
+    - name: Internet Archive
+      url: https://archive.org/details/ongrowthform1917thom
+    - name: Gutenberg text
+      url: https://archive.org/details/ongrowthandform55264gut
+      kind: text
+  group: Popular books, school books and histories
+
+- id: dudeney-amusements
+  tier: B
+  title:
+    orig: The Canterbury Puzzles; Amusements in Mathematics
+  date: 1907 to 1917
+  years: [1907, 1917]
+  author: Henry E. Dudeney (1857 to 1930)
+  people:
+    - {who: henry-e-dudeney, role: author}
+  lang: [eng]
+  why: The best puzzle maker in English; some puzzles led to research.
+  size: ~195p and ~258p
+  pages: 453
+  claim: P
+  sources:
+    - name: Canterbury, 1908
+      url: https://archive.org/details/117770747
+    - name: Gutenberg text
+      url: https://archive.org/details/thecanterburypuz27635gut
+      kind: text
+    - name: Amusements
+      url: https://archive.org/details/amusementsinmath00dude
+    - name: Gutenberg text
+      url: https://archive.org/details/amusementsinmath16713gut
+      kind: text
+  group: Popular books, school books and histories
+
+- id: ignatyev-tsarstvo-smekalki
+  tier: B
+  title:
+    orig: В царстве смекалки
+    roman: V tsarstve smekalki
+    en: In the kingdom of quick wits
+  date: 1908 to 1915
+  years: [1908, 1915]
+  author: Emelyan Ignatyev (1869 to 1923)
+  people:
+    - {who: emelyan-ignatyev, role: author}
+  lang: [rus]
+  why: 3 books. Start of Russian popular mathematics.
+  size: not known
+  claim: P
+  sources:
+    - name: book 1, 1911
+      url: https://archive.org/details/ignatiev1_1911
+    - name: book 2, 1912
+      url: https://archive.org/details/ignatiev2_1912
+    - name: book 3, 1915
+      url: https://archive.org/details/ignatiev3_1915
+  group: Popular books, school books and histories
+
+- id: perelman-zanimatelnaya-geometriya
+  tier: B
+  title:
+    orig: Занимательная геометрия
+    roman: Zanimatelnaya geometriya
+    en: Geometry for fun
+  date: '1925'
+  years: [1925, 1925]
+  author: Yakov Perelman (1882 to 1942)
+  people:
+    - {who: yakov-perelman, role: author}
+  lang: [rus]
+  why: Outdoor geometry; read by millions, also in Việt Nam. He died of hunger in the siege of Leningrad.
+  size: ~200p
+  pages: 200
+  claim: P
+  group: Popular books, school books and histories
+
+- id: kuerschak-versenytetelek
+  tier: B
+  title:
+    orig: Matematikai versenytételek
+    en: Mathematical competition problems
+  date: '1929'
+  years: [1929, 1929]
+  author: József Kürschák (1864 to 1933)
+  people:
+    - {who: jozsef-kurschak, role: author}
+  lang: [hun]
+  why: Problems of the Eötvös contests from 1894 on; the ancestor of every olympiad book.
+  size: ~150p
+  pages: 150
+  claim: P
+  group: Popular books, school books and histories
+
+- id: dantzig-number
+  tier: B
+  title:
+    orig: 'Number: The Language of Science'
+  date: '1930'
+  years: [1930, 1930]
+  author: Tobias Dantzig (1884 to 1956)
+  people:
+    - {who: tobias-dantzig, role: author}
+  lang: [eng]
+  why: History of the number concept for all; Einstein praised it.
+  size: ~260p
+  pages: 260
+  claim: P
+  group: Popular books, school books and histories
+
+- id: cajori-notations
+  tier: B
+  title:
+    orig: A History of Mathematical Notations
+  date: 1928 to 1929
+  years: [1928, 1929]
+  author: Florian Cajori (1859 to 1930)
+  people:
+    - {who: florian-cajori, role: author}
+  lang: [eng]
+  why: 2 vols. Where every sign comes from; this project needs it as a tool as well.
+  size: ~820p
+  pages: 820
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/historyofmathema031756mbp
+    - name: vol. 2
+      url: https://archive.org/details/historyofmathema027671mbp
+  group: Popular books, school books and histories

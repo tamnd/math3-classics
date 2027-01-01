@@ -10,6 +10,9 @@
   born: 1860
   died: 1926
 
+- id: t-h-skopinski
+  name: T. H. Skopinski
+
 - id: t-s-kuppanna-sastri
   name: T. S. Kuppanna Sastri
 
@@ -37,10 +40,26 @@
   born: 1651
   died: 1719
 
+- id: taniyama-yutaka
+  name: Taniyama Yutaka
+  native: 谷山豊
+  born: 1927
+  died: 1958
+
 - id: taqi-al-din-ibn-maruf
   name: Taqi al-Din ibn Ma'ruf
   born: 1526
   died: 1585
+
+- id: teiji-takagi
+  name: Teiji Takagi
+  born: 1875
+  died: 1960
+
+- id: terence-tao
+  name: Terence Tao
+  native: 陶哲軒
+  born: 1975
 
 - id: thabit-ibn-qurra
   name: Thabit ibn Qurra
@@ -57,6 +76,9 @@
   name: The Banu Musa
   active: 9th century
 
+- id: the-univalent-foundations-program
+  name: The Univalent Foundations Program
+
 - id: theodor-waitz
   name: Theodor Waitz
   died: 1864
@@ -66,6 +88,11 @@
   born: 1320
   died: 1393
   years: c. 1320 to 1393
+
+- id: theodoro-ramos
+  name: Theodoro Ramos
+  born: 1895
+  died: 1935
 
 - id: theodosius-of-bithynia
   name: Theodosius of Bithynia
@@ -79,17 +106,85 @@
   name: Theon of Smyrna
   active: c. 120 CE
 
+- id: thomas-bayes
+  name: Thomas Bayes
+  born: 1701
+  died: 1761
+  years: c. 1701 to 1761
+
+- id: thomas-bradwardine
+  name: Thomas Bradwardine
+  born: 1300
+  died: 1349
+  years: c. 1300 to 1349
+
+- id: thomas-f-bloom
+  name: Thomas F. Bloom
+
+- id: thomas-fuller
+  name: Thomas Fuller
+  born: 1710
+  died: 1790
+  years: c. 1710 to 1790
+
 - id: thomas-galloway
   name: Thomas Galloway
   born: 1796
   died: 1851
 
+- id: thomas-hales
+  name: Thomas Hales
+  born: 1958
+
+- id: thomas-harriot
+  name: Thomas Harriot
+  born: 1560
+  died: 1621
+  years: c. 1560 to 1621
+
+- id: thomas-hubert
+  name: Thomas Hubert
+
+- id: thomas-joannes-stieltjes
+  name: Thomas Joannes Stieltjes
+  born: 1856
+  died: 1894
+
 - id: thomas-l-heath
   name: Thomas L. Heath
   died: 1940
 
+- id: thomas-leybourn
+  name: Thomas Leybourn
+  born: 1770
+  died: 1840
+
+- id: thomas-penyngton-kirkman
+  name: Thomas Penyngton Kirkman
+  born: 1806
+  died: 1895
+
+- id: thoralf-skolem
+  name: Thoralf Skolem
+  born: 1887
+  died: 1963
+
+- id: thorvald-nicolai-thiele
+  name: Thorvald Nicolai Thiele
+  born: 1838
+  died: 1910
+
 - id: tikaram-dhananjaya
   name: Tikaram Dhananjaya
+
+- id: tobias-dantzig
+  name: Tobias Dantzig
+  born: 1884
+  died: 1956
+
+- id: toby-gee
+  name: Toby Gee
+  born: 1980
 
 - id: todaramala
   name: Todaramala
@@ -97,12 +192,35 @@
   died: 1767
   years: c. 1720 to 1767
 
+- id: tomasz-klos
+  name: Tomasz Kłos
+  active: '1538'
+
+- id: traian-lalescu
+  name: Traian Lalescu
+  born: 1882
+  died: 1929
+
 - id: tran-trong-kim
   name: Trần Trọng Kim
   born: 1883
   died: 1953
 
+- id: trinh-hoang-trieu
+  name: Trịnh Hoàng Triều
+
 - id: tsukamoto-meiki
   name: Tsukamoto Meiki
   born: 1833
   died: 1885
+
+- id: tullio-levi-civita
+  name: Tullio Levi-Civita
+  born: 1873
+  died: 1941
+
+- id: tupaia-of-raiatea
+  name: Tupaia of Raiatea
+  born: 1725
+  died: 1770
+  years: c. 1725 to 1770

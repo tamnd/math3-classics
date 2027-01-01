@@ -4,6 +4,16 @@
   name: J. A. Sánchez Pérez
   died: 1958
 
+- id: j-barkley-rosser
+  name: J. Barkley Rosser
+  born: 1907
+  died: 1989
+
+- id: j-c-c-mckinsey
+  name: J. C. C. McKinsey
+  born: 1908
+  died: 1953
+
 - id: j-carlebach
   name: J. Carlebach
   died: 1942
@@ -13,9 +23,18 @@
   born: 1625
   died: 1712
 
+- id: j-e-littlewood
+  name: J. E. Littlewood
+  born: 1885
+  died: 1977
+
 - id: j-golius
   name: J. Golius
   died: 1667
+
+- id: j-h-graf
+  name: J. H. Graf
+  died: 1918
 
 - id: j-homai
   name: J. Homa'i
@@ -45,9 +64,55 @@
   name: J. Sesiano
   active: '1982'
 
+- id: j-w-l-glaisher
+  name: J. W. L. Glaisher
+  died: 1928
+
 - id: jabir-ibn-aflah
   name: Jabir ibn Aflah
   active: 12th century
+
+- id: jack-edmonds
+  name: Jack Edmonds
+  born: 1934
+
+- id: jacob-bernoulli
+  name: Jacob Bernoulli
+  born: 1655
+  died: 1705
+
+- id: jacob-tsimerman
+  name: Jacob Tsimerman
+  born: 1988
+
+- id: jacobus-de-sancto-martino
+  name: Jacobus de Sancto Martino
+  active: c. 1390
+
+- id: jacopo-da-firenze
+  name: Jacopo da Firenze
+  active: '1307'
+
+- id: jacques-charles-francois-sturm
+  name: Jacques Charles François Sturm
+  born: 1803
+  died: 1855
+
+- id: jacques-hadamard
+  name: Jacques Hadamard
+  born: 1865
+  died: 1963
+
+- id: jacques-herbrand
+  name: Jacques Herbrand
+  born: 1908
+  died: 1931
+
+- id: jacques-lefevre-detaples
+  name: Jacques Lefèvre d'Étaples
+  born: 1455
+  died: 1536
+  years: c. 1455 to 1536
 
 - id: jadav-chandra-chakravarti
   name: Jadav Chandra Chakravarti
@@ -58,9 +123,93 @@
   name: Jagannatha Samrat
   born: 1652
 
+- id: jakob-steiner
+  name: Jakob Steiner
+  born: 1796
+  died: 1863
+
+- id: james-clerk-maxwell
+  name: James Clerk Maxwell
+  born: 1831
+  died: 1879
+
+- id: james-gregory
+  name: James Gregory
+  born: 1638
+  died: 1675
+
+- id: james-joseph-sylvester
+  name: James Joseph Sylvester
+  born: 1814
+  died: 1897
+
+- id: james-maynard
+  name: James Maynard
+  born: 1987
+
+- id: james-mooney
+  name: James Mooney
+  born: 1861
+  died: 1921
+
+- id: james-o-c-ezeilo
+  name: James O. C. Ezeilo
+  born: 1930
+  died: 2013
+
+- id: james-orchard-halliwell
+  name: James Orchard Halliwell
+  born: 1820
+  died: 1889
+
+- id: james-stirling
+  name: James Stirling
+  born: 1692
+  died: 1770
+
+- id: james-w-alexander
+  name: James W. Alexander
+  born: 1888
+  died: 1971
+
+- id: james-w-cooley
+  name: James W. Cooley
+  born: 1926
+  died: 2016
+
 - id: jamshid-ghiyath-al-din-al-kashi
   name: Jamshid Ghiyath al-Din al-Kashi
   died: 1429
+
+- id: jan-hudde
+  name: Jan Hudde
+  born: 1628
+  died: 1704
+
+- id: jan-lukasiewicz
+  name: Jan Łukasiewicz
+  born: 1878
+  died: 1956
+
+- id: jan-sniadecki
+  name: Jan Śniadecki
+  born: 1756
+  died: 1830
+
+- id: janet-taylor
+  name: Janet Taylor
+  born: 1804
+  died: 1870
+
+- id: janos-bolyai
+  name: János Bolyai
+  born: 1802
+  died: 1860
+
+- id: jarl-w-lindeberg
+  name: Jarl W. Lindeberg
+  born: 1876
+  died: 1932
 
 - id: jayadeva
   name: Jayadeva
@@ -68,10 +217,62 @@
 - id: jayakirti
   name: Jayakirti
 
+- id: jean-antoine-bouthillier
+  name: Jean-Antoine Bouthillier
+  born: 1782
+  died: 1835
+
+- id: jean-charles-de-borda
+  name: Jean-Charles de Borda
+  born: 1733
+  died: 1799
+
+- id: jean-dieudonne
+  name: Jean Dieudonné
+  born: 1906
+  died: 1992
+
 - id: jean-francois-gerbillon
   name: Jean-François Gerbillon
   born: 1654
   died: 1707
+
+- id: jean-le-rond-dalembert
+  name: Jean le Rond d'Alembert
+  born: 1717
+  died: 1783
+
+- id: jean-leray
+  name: Jean Leray
+  born: 1906
+  died: 1998
+
+- id: jean-pierre-serre
+  name: Jean-Pierre Serre
+  born: 1926
+
+- id: jean-robert-argand
+  name: Jean-Robert Argand
+  born: 1768
+  died: 1822
+
+- id: jean-victor-poncelet
+  name: Jean-Victor Poncelet
+  born: 1788
+  died: 1867
+
+- id: jens-hoyrup
+  name: Jens Høyrup
+
+- id: jerzy-neyman
+  name: Jerzy Neyman
+  born: 1894
+  died: 1981
+
+- id: jesse-douglas
+  name: Jesse Douglas
+  born: 1897
+  died: 1965
 
 - id: jiao-xun
   name: Jiao Xun
@@ -83,6 +284,10 @@
   born: 1844
   died: 1910
 
+- id: jinyoung-park
+  name: Jinyoung Park
+  native: 박진영
+
 - id: jo-tae-gu
   name: Jo Tae-gu
   born: 1660
@@ -93,11 +298,49 @@
   born: 1656
   died: 1730
 
+- id: joakim-faergeman
+  name: Joakim Færgeman
+
+- id: joaquim-gomes-de-souza
+  name: Joaquim Gomes de Souza
+  born: 1829
+  died: 1864
+
 - id: jogesh-chandra-ray
   name: Jogesh Chandra Ray
   born: 1859
   died: 1956
   years: 1859 to 30 July 1956
+
+- id: johan-de-witt
+  name: Johan de Witt
+  born: 1625
+  died: 1672
+
+- id: johan-jensen
+  name: Johan Jensen
+  born: 1859
+  died: 1925
+
+- id: johann-benedict-listing
+  name: Johann Benedict Listing
+  born: 1808
+  died: 1882
+
+- id: johann-bernoulli
+  name: Johann Bernoulli
+  born: 1667
+  died: 1748
+
+- id: johann-heinrich-lambert
+  name: Johann Heinrich Lambert
+  born: 1728
+  died: 1777
+
+- id: johann-radon
+  name: Johann Radon
+  born: 1887
+  died: 1956
 
 - id: johann-schreck
   name: Johann Schreck
@@ -108,6 +351,43 @@
   name: Johann Wrobel
   died: 1956
   years: d. before 1957
+
+- id: johannes-de-sacrobosco
+  name: Johannes de Sacrobosco
+  born: 1195
+  died: 1256
+  years: c. 1195 to c. 1256
+
+- id: johannes-kepler
+  name: Johannes Kepler
+  born: 1571
+  died: 1630
+
+- id: johannes-regiomontanus
+  name: Johannes Regiomontanus
+  born: 1436
+  died: 1476
+
+- id: johannes-schoner
+  name: Johannes Schöner
+  born: 1477
+  died: 1547
+
+- id: johannes-widmann
+  name: Johannes Widmann
+  born: 1460
+  died: 1498
+  years: c. 1460 to after 1498
+
+- id: john-arbuthnott
+  name: John Arbuthnott
+  born: 1667
+  died: 1735
+
+- id: john-b-jones
+  name: John B. Jones
+  born: 1824
+  died: 1876
 
 - id: john-bonnycastle
   name: John Bonnycastle
@@ -121,15 +401,68 @@
   name: John Chamber
   died: 1604
 
+- id: john-colson
+  name: John Colson
+  born: 1680
+  died: 1760
+
+- id: john-couch-adams
+  name: John Couch Adams
+  born: 1819
+  died: 1892
+
+- id: john-dee
+  name: John Dee
+  born: 1527
+  died: 1609
+
+- id: john-f-nash-jr
+  name: John F. Nash Jr.
+  born: 1928
+  died: 2015
+
 - id: john-fryer
   name: John Fryer
   born: 1839
   died: 1928
 
+- id: john-g-thompson
+  name: John G. Thompson
+  born: 1932
+
+- id: john-graunt
+  name: John Graunt
+  born: 1620
+  died: 1674
+
+- id: john-hawkins
+  name: John Hawkins
+  active: 1678 to 1692
+
 - id: john-keill
   name: John Keill
   born: 1671
   died: 1721
+
+- id: john-martin
+  name: John Martin
+  born: 1789
+  died: 1869
+
+- id: john-maynard-keynes
+  name: John Maynard Keynes
+  born: 1883
+  died: 1946
+
+- id: john-napier
+  name: John Napier
+  born: 1550
+  died: 1617
+
+- id: john-pasta
+  name: John Pasta
+  born: 1918
+  died: 1981
 
 - id: john-pediasimus
   name: John Pediasimus
@@ -152,8 +485,28 @@
   born: 1787
   died: 1837
 
+- id: john-venn
+  name: John Venn
+  born: 1834
+  died: 1923
+
+- id: john-von-neumann
+  name: John von Neumann
+  born: 1903
+  died: 1957
+
+- id: john-w-milnor
+  name: John W. Milnor
+  born: 1931
+
+- id: john-w-tukey
+  name: John W. Tukey
+  born: 1915
+  died: 2000
+
 - id: john-wallis
   name: John Wallis
+  born: 1616
   died: 1703
 
 - id: john-warren
@@ -161,17 +514,189 @@
   born: 1769
   died: 1830
 
+- id: john-wesley-young
+  name: John Wesley Young
+  born: 1879
+  died: 1932
+
+- id: john-william-strutt-lord-rayleigh
+  name: John William Strutt, Lord Rayleigh
+  born: 1842
+  died: 1919
+
+- id: jonathan-pila
+  name: Jonathan Pila
+  born: 1962
+
+- id: jordanus-de-nemore
+  name: Jordanus de Nemore
+  active: c. 1220
+
+- id: jose-adem
+  name: José Adem
+  born: 1921
+  died: 1991
+
+- id: jose-anastacio-da-cunha
+  name: José Anastácio da Cunha
+  born: 1744
+  died: 1787
+
+- id: jose-fernandes-pinto-alpoim
+  name: José Fernandes Pinto Alpoim
+  born: 1700
+  died: 1765
+
+- id: jose-ignacio-bartolache
+  name: José Ignacio Bartolache
+  born: 1739
+  died: 1790
+
+- id: jose-luis-massera
+  name: José Luis Massera
+  born: 1915
+  died: 2002
+
+- id: joseph-alfred-serret
+  name: Joseph-Alfred Serret
+  born: 1819
+  died: 1885
+
+- id: joseph-bertrand
+  name: Joseph Bertrand
+  born: 1822
+  died: 1900
+
+- id: joseph-fourier
+  name: Joseph Fourier
+  born: 1768
+  died: 1830
+
+- id: joseph-l-doob
+  name: Joseph L. Doob
+  born: 1910
+  died: 2004
+
+- id: joseph-larmor
+  name: Joseph Larmor
+  died: 1942
+
+- id: joseph-liouville
+  name: Joseph Liouville
+  born: 1809
+  died: 1882
+
+- id: joseph-louis-lagrange
+  name: Joseph-Louis Lagrange
+  born: 1736
+  died: 1813
+
+- id: joseph-ray
+  name: Joseph Ray
+  born: 1807
+  died: 1855
+
+- id: joseph-samuel-myers
+  name: Joseph Samuel Myers
+
 - id: joseph-solomon-delmedigo
   name: Joseph Solomon Delmedigo
   born: 1591
   died: 1655
 
+- id: joseph-wedderburn
+  name: Joseph Wedderburn
+  born: 1882
+  died: 1948
+
+- id: joshua-zahl
+  name: Joshua Zahl
+
+- id: josiah-willard-gibbs
+  name: Josiah Willard Gibbs
+  born: 1839
+  died: 1903
+
+- id: jost-burgi
+  name: Jost Bürgi
+  born: 1552
+  died: 1632
+
+- id: jozef-puzyna
+  name: Józef Puzyna
+  born: 1856
+  died: 1919
+
+- id: jozsef-kurschak
+  name: József Kürschák
+  born: 1864
+  died: 1933
+
+- id: juan-de-belveder
+  name: Juan de Belveder
+  active: '1597'
+
+- id: juan-de-ortega
+  name: Juan de Ortega
+  born: 1480
+  died: 1568
+  years: c. 1480 to c. 1568
+
+- id: juan-diez-freyle
+  name: Juan Díez Freyle
+  active: '1556'
+
+- id: juan-perez-de-moya
+  name: Juan Pérez de Moya
+  born: 1512
+  died: 1596
+  years: c. 1512 to 1596
+
+- id: judah-ben-moses-ha-cohen
+  name: Judah ben Moses ha-Cohen
+  active: 1250 to 1276
+
 - id: jules-baillet
   name: Jules Baillet
   died: 1923
 
+- id: jules-houel
+  name: Jules Hoüel
+  born: 1823
+  died: 1886
+
+- id: julia-robinson
+  name: Julia Robinson
+  born: 1919
+  died: 1985
+
 - id: julian-of-ascalon
   name: Julian of Ascalon
+
+- id: julio-rey-pastor
+  name: Julio Rey Pastor
+  born: 1888
+  died: 1962
+
+- id: julius-petersen
+  name: Julius Petersen
+  born: 1839
+  died: 1910
+
+- id: julius-plucker
+  name: Julius Plücker
+  born: 1801
+  died: 1868
+
+- id: juliusz-schauder
+  name: Juliusz Schauder
+  born: 1899
+  died: 1943
+
+- id: jurgen-moser
+  name: Jürgen Moser
+  born: 1928
+  died: 1999
 
 - id: jyesthadeva
   name: Jyesthadeva

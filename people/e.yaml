@@ -20,14 +20,58 @@
 - id: e-stephanou
   name: E. Stéphanou
 
+- id: ebenezer-bailey
+  name: Ebenezer Bailey
+  born: 1795
+  died: 1839
+
 - id: edmond-halley
   name: Edmond Halley
   born: 1656
   died: 1742
 
+- id: edmund-landau
+  name: Edmund Landau
+  born: 1877
+  died: 1938
+
+- id: edmund-t-whittaker
+  name: Edmund T. Whittaker
+  born: 1873
+  died: 1956
+
+- id: edouard-lucas
+  name: Édouard Lucas
+  born: 1842
+  died: 1891
+
+- id: eduard-heine
+  name: Eduard Heine
+  born: 1821
+  died: 1881
+
 - id: eduard-hiller
   name: Eduard Hiller
   died: 1891
+
+- id: eduard-lottner
+  name: Eduard Lottner
+  died: 1887
+
+- id: eduard-stiefel
+  name: Eduard Stiefel
+  born: 1909
+  died: 1978
+
+- id: edward-cocker
+  name: Edward Cocker
+  born: 1631
+  died: 1676
+
+- id: edward-n-lorenz
+  name: Edward N. Lorenz
+  born: 1917
+  died: 2008
 
 - id: edward-steere
   name: Edward Steere
@@ -39,10 +83,45 @@
   born: 1774
   died: 1832
 
+- id: edward-teller
+  name: Edward Teller
+  born: 1908
+  died: 2003
+
+- id: edward-waring
+  name: Edward Waring
+  born: 1736
+  died: 1798
+  years: c. 1736 to 1798
+
+- id: edward-witten
+  name: Edward Witten
+  born: 1951
+
+- id: edwin-abbott-abbott
+  name: Edwin Abbott Abbott
+  born: 1838
+  died: 1926
+
+- id: egon-s-pearson
+  name: Egon S. Pearson
+  born: 1895
+  died: 1980
+
+- id: eirikur-jonsson
+  name: Eiríkur Jónsson
+  born: 1822
+  died: 1899
+
 - id: elias-loomis
   name: Elias Loomis
   born: 1811
   died: 1889
+
+- id: elie-cartan
+  name: Élie Cartan
+  born: 1869
+  died: 1951
 
 - id: elijah-mizrahi
   name: Elijah Mizrahi
@@ -54,10 +133,82 @@
   name: Eliyahu Olsvanger
   died: 1952
 
+- id: elwin-bruno-christoffel
+  name: Elwin Bruno Christoffel
+  born: 1829
+  died: 1900
+
+- id: emanuel-lasker
+  name: Emanuel Lasker
+  born: 1868
+  died: 1941
+
+- id: emelyan-ignatyev
+  name: Emelyan Ignatyev
+  born: 1869
+  died: 1923
+
+- id: emil-artin
+  name: Emil Artin
+  born: 1898
+  died: 1962
+
+- id: emil-l-post
+  name: Emil L. Post
+  born: 1897
+  died: 1954
+
+- id: emile-borel
+  name: Émile Borel
+  born: 1871
+  died: 1956
+
+- id: emile-mathieu
+  name: Émile Mathieu
+  born: 1835
+  died: 1890
+
+- id: emile-picard
+  name: Émile Picard
+  born: 1856
+  died: 1941
+
+- id: emilie-du-chatelet
+  name: Émilie du Châtelet
+  born: 1706
+  died: 1749
+
+- id: emmy-noether
+  name: Emmy Noether
+  born: 1882
+  died: 1935
+
 - id: endo-toshisada
   name: Endo Toshisada
   born: 1843
   died: 1915
+
+- id: endre-szemeredi
+  name: Endre Szemerédi
+  born: 1940
+
+- id: enrico-betti
+  name: Enrico Betti
+  born: 1823
+  died: 1892
+
+- id: enrico-fermi
+  name: Enrico Fermi
+  born: 1901
+  died: 1954
+
+- id: enrico-giordani
+  name: Enrico Giordani
+
+- id: enrico-persico
+  name: Enrico Persico
+  born: 1900
+  died: 1969
 
 - id: epaphroditus
   name: Epaphroditus
@@ -71,17 +222,87 @@
   died: -194
   years: c. 276 to 194 BCE
 
+- id: erhard-schmidt
+  name: Erhard Schmidt
+  born: 1876
+  died: 1959
+
+- id: erich-hecke
+  name: Erich Hecke
+  born: 1887
+  died: 1947
+
 - id: ermenegildo-pistelli
   name: Ermenegildo Pistelli
   died: 1927
+
+- id: ernst-forstemann
+  name: Ernst Förstemann
+  born: 1822
+  died: 1906
+
+- id: ernst-hellinger
+  name: Ernst Hellinger
+  born: 1883
+  died: 1950
+
+- id: ernst-kummer
+  name: Ernst Kummer
+  born: 1810
+  died: 1893
+
+- id: ernst-lindelof
+  name: Ernst Lindelöf
+  born: 1870
+  died: 1946
+
+- id: ernst-mach
+  name: Ernst Mach
+  born: 1838
+  died: 1916
+
+- id: ernst-schering
+  name: Ernst Schering
+  died: 1897
+
+- id: ernst-schroder
+  name: Ernst Schröder
+  born: 1841
+  died: 1902
+
+- id: ernst-steinitz
+  name: Ernst Steinitz
+  born: 1871
+  died: 1928
+
+- id: ernst-zermelo
+  name: Ernst Zermelo
+  born: 1871
+  died: 1953
 
 - id: erwin-schramm
   name: Erwin Schramm
   died: 1935
 
+- id: estienne-de-la-roche
+  name: Estienne de La Roche
+  born: 1470
+  died: 1530
+  years: c. 1470 to c. 1530
+
+- id: etienne-bezout
+  name: Étienne Bézout
+  born: 1730
+  died: 1783
+
 - id: euclid
   name: Euclid
   active: c. 300 BCE
+
+- id: euclides-roxo
+  name: Euclides Roxo
+  born: 1890
+  died: 1950
 
 - id: eudemus
   name: Eudemus
@@ -89,8 +310,38 @@
   died: -300
   years: c. 370 to 300 BCE
 
+- id: eugen-slutsky
+  name: Eugen Slutsky
+  born: 1880
+  died: 1948
+
+- id: eugene-wigner
+  name: Eugene Wigner
+  born: 1902
+  died: 1995
+
+- id: eugenio-beltrami
+  name: Eugenio Beltrami
+  born: 1835
+  died: 1900
+
 - id: eutocius-of-ascalon
   name: Eutocius of Ascalon
   born: 480
   died: 540
   years: c. 480 to 540 CE
+
+- id: evangelista-torricelli
+  name: Evangelista Torricelli
+  born: 1608
+  died: 1647
+
+- id: evariste-galois
+  name: Évariste Galois
+  born: 1811
+  died: 1832
+
+- id: evgraf-fedorov
+  name: Evgraf Fedorov
+  born: 1853
+  died: 1919

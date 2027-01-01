@@ -1,0 +1,2676 @@
+# The catalogue, area e17. The format is in docs/catalogue.md.
+
+- id: napier-descriptio
+  tier: A
+  title:
+    orig: Mirifici logarithmorum canonis descriptio
+    en: A description of the wonderful canon of logarithms
+  date: '1614'
+  years: [1614, 1614]
+  author: John Napier (1550 to 1617)
+  people:
+    - {who: john-napier, role: author}
+  lang: [lat]
+  why: The first printed account of logarithms, with the first table.
+  size: ~168p
+  pages: 168
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/mirificilogarit00napi
+  group: Logarithms, tables and the counting of people
+
+- id: napier-constructio
+  tier: B
+  title:
+    orig: Mirifici logarithmorum canonis constructio
+    en: The construction of the wonderful canon of logarithms
+  date: '1619'
+  years: [1619, 1619]
+  author: John Napier (1550 to 1617)
+  people:
+    - {who: john-napier, role: author}
+  lang: [lat]
+  why: It shows how Napier built the table and uses the decimal point with care; the scan is the Lyon printing of 1620.
+  size: ~62p
+  pages: 62
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_vgq2sG0g8BAC
+  group: Logarithms, tables and the counting of people
+
+- id: napier-rabdologiae
+  tier: B
+  title:
+    orig: Rabdologiae, seu numerationis per virgulas libri duo
+    en: Rabdology, or two books on counting with rods
+  date: '1617'
+  years: [1617, 1617]
+  author: John Napier (1550 to 1617)
+  people:
+    - {who: john-napier, role: author}
+  lang: [lat]
+  why: It gives Napier's rods, a box for products, and arithmetic on a board in base two.
+  size: ~186p
+  pages: 186
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/rabdologiae00napi
+  group: Logarithms, tables and the counting of people
+
+- id: burgi-progress-tabulen
+  tier: B
+  title:
+    orig: Aritmetische und Geometrische Progreß Tabulen
+    en: Arithmetical and geometrical progression tables
+  date: '1620'
+  years: [1620, 1620]
+  author: Jost Bürgi (1552 to 1632)
+  people:
+    - {who: jost-burgi, role: author}
+  lang: [deu]
+  why: An antilogarithm table made without knowledge of Napier's.
+  size: ~60p
+  pages: 60
+  claim: P
+  group: Logarithms, tables and the counting of people
+
+- id: briggs-arithmetica-logarithmica
+  tier: A
+  title:
+    orig: Arithmetica logarithmica
+    en: Logarithmic arithmetic
+  date: '1624'
+  years: [1624, 1624]
+  author: Henry Briggs (1561 to 1630)
+  people:
+    - {who: henry-briggs, role: author}
+  lang: [lat]
+  why: Base ten logarithms to 14 places for 30000 numbers, with the methods of differences used to compute them.
+  size: ~423p
+  pages: 423
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_L88WAAAAQAAJ
+  group: Logarithms, tables and the counting of people
+
+- id: cunitz-urania-propitia
+  tier: B
+  title:
+    orig: Urania propitia, sive tabulae astronomicae mire faciles
+    en: Kind Urania, or astronomical tables of wonderful ease
+  date: '1650'
+  years: [1650, 1650]
+  author: Maria Cunitz (1610 to 1664)
+  people:
+    - {who: maria-cunitz, role: author}
+  lang: [lat, deu]
+  why: The largest work of exact science by a woman in its century; it simplifies Kepler's tables and explains them in Latin and German.
+  size: ~550p
+  pages: 550
+  claim: P
+  sources:
+    - name: Wrocław University Library
+      url: https://www.bibliotekacyfrowa.pl/dlibra/publication/edition/18066
+  group: Logarithms, tables and the counting of people
+
+- id: graunt-bills-of-mortality
+  tier: A
+  title:
+    orig: Natural and Political Observations made upon the Bills of Mortality
+  date: '1662'
+  years: [1662, 1662]
+  author: John Graunt (1620 to 1674)
+  people:
+    - {who: john-graunt, role: author}
+  lang: [eng]
+  why: The first study that reasons from counts of births and deaths, with the first life table.
+  size: ~85p
+  pages: 85
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/2356014R.nlm.nih.gov
+  group: Logarithms, tables and the counting of people
+
+- id: halley-breslau-table
+  tier: B
+  title:
+    orig: An Estimate of the Degrees of the Mortality of Mankind, drawn from curious Tables of the Births and Funerals at the City of Breslaw
+  date: '1693'
+  years: [1693, 1693]
+  author: Edmond Halley (1656 to 1742)
+  people:
+    - {who: edmond-halley, role: author}
+  lang: [eng]
+  why: A life table from real data, used at once to price annuities.
+  size: 16p
+  pages: 16
+  claim: P
+  sources:
+    - name: JSTOR copy on archive.org
+      url: https://archive.org/details/jstor-101946
+  group: Logarithms, tables and the counting of people
+
+- id: kepler-astronomia-nova
+  tier: A
+  title:
+    orig: Astronomia nova
+    en: New astronomy
+  date: '1609'
+  years: [1609, 1609]
+  author: Johannes Kepler (1571 to 1630)
+  people:
+    - {who: johannes-kepler, role: author}
+  lang: [lat]
+  why: The ellipse and the area law, with a sum of radii that works as an integral.
+  size: ~388p
+  pages: 388
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/Astronomianovaa00Kepl
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: kepler-strena
+  tier: B
+  title:
+    orig: Strena, seu de nive sexangula
+    en: A New Year's gift, or on the six-cornered snowflake
+  date: '1611'
+  years: [1611, 1611]
+  author: Johannes Kepler (1571 to 1630)
+  people:
+    - {who: johannes-kepler, role: author}
+  lang: [lat]
+  why: It states what we now call the Kepler conjecture on the packing of spheres.
+  size: 24p
+  pages: 24
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/den-kbd-pil-21055000404F-001
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: kepler-nova-stereometria
+  tier: A
+  title:
+    orig: Nova stereometria doliorum vinariorum
+    en: New solid geometry of wine barrels
+  date: '1615'
+  years: [1615, 1615]
+  author: Johannes Kepler (1571 to 1630)
+  people:
+    - {who: johannes-kepler, role: author}
+  lang: [lat]
+  why: Volumes of 92 solids by infinitely small parts, and a first study of a maximum.
+  size: ~124p
+  pages: 124
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/den-kbd-pil-21009000066F-001
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: kepler-harmonices-mundi
+  tier: A
+  title:
+    orig: Harmonices mundi libri V
+    en: Five books on the harmony of the world
+  date: '1619'
+  years: [1619, 1619]
+  author: Johannes Kepler (1571 to 1630)
+  people:
+    - {who: johannes-kepler, role: author}
+  lang: [lat]
+  why: Tilings, star polygons and star solids, musical ratios, and the third law of the planets.
+  size: ~360p
+  pages: 360
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ioanniskepplerih00kepl
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: galileo-discorsi
+  tier: A
+  title:
+    orig: Discorsi e dimostrazioni matematiche intorno a due nuove scienze
+    en: Discourses and demonstrations on two new sciences
+  date: '1638'
+  years: [1638, 1638]
+  author: Galileo Galilei (1564 to 1642)
+  people:
+    - {who: galileo-galilei, role: author}
+  lang: [ita, lat]
+  why: The laws of falling bodies, and the remark that the squares are as many as the numbers.
+  size: ~334p
+  pages: 334
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_E9BhikF658wC
+    - name: Italian Wikisource
+      url: https://it.wikisource.org/wiki/Discorsi_e_dimostrazioni_matematiche_intorno_a_due_nuove_scienze
+      kind: text
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: cavalieri-geometria-indivisibilibus
+  tier: A
+  title:
+    orig: Geometria indivisibilibus continuorum nova quadam ratione promota
+    en: Geometry advanced in a new way by the indivisibles of continua
+  date: '1635'
+  years: [1635, 1635]
+  author: Bonaventura Cavalieri (1598 to 1647)
+  people:
+    - {who: bonaventura-cavalieri, role: author}
+  lang: [lat]
+  why: The first full theory of indivisibles, and the source of Cavalieri's principle.
+  size: ~722p
+  pages: 722
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ita-bnc-mag-00001345-001
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: torricelli-opera-geometrica
+  tier: A
+  title:
+    orig: Opera geometrica
+    en: Geometrical works
+  date: '1644'
+  years: [1644, 1644]
+  author: Evangelista Torricelli (1608 to 1647)
+  people:
+    - {who: evangelista-torricelli, role: author}
+  lang: [lat]
+  why: It gives the infinitely long solid of finite volume, and 21 proofs of the area of the parabola.
+  size: ~406p
+  pages: 406
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/operageometrica00torr
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: saint-vincent-opus-geometricum
+  tier: B
+  title:
+    orig: Opus geometricum quadraturae circuli et sectionum coni
+    en: Geometrical work on the squaring of the circle and the conic sections
+  date: '1647'
+  years: [1647, 1647]
+  author: Grégoire de Saint-Vincent (1584 to 1667)
+  people:
+    - {who: gregoire-de-saint-vincent, role: author}
+  lang: [lat]
+  why: Its areas under the hyperbola lead to the logarithm; its squaring of the circle is false.
+  size: ~1341p
+  pages: 1341
+  claim: P
+  sources:
+    - name: archive.org part 1
+      url: https://archive.org/details/bub_gb_a2CNnQIklsgC
+    - name: part 2
+      url: https://archive.org/details/bub_gb_Bk9vKVkq6mgC
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: roberval-indivisibles
+  tier: B
+  title:
+    orig: Traité des indivisibles
+    en: Treatise on indivisibles
+  date: '1693'
+  years: [1693, 1693]
+  author: Gilles Personne de Roberval (1602 to 1675)
+  people:
+    - {who: gilles-personne-de-roberval, role: author}
+  lang: [fra, lat]
+  why: In *Divers ouvrages de mathématique et de physique*. Taught in Paris from the 1630s, printed late; it has the area of the cycloid and tangents by motion.
+  size: ~60p
+  pages: 60
+  claim: P
+  sources:
+    - name: volume on archive.org
+      url: https://archive.org/details/bub_gb_KmiYwpSNOL8C
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: pascal-lettres-dettonville
+  tier: A
+  title:
+    orig: Lettres de A. Dettonville
+    en: Letters of A. Dettonville
+  date: 1658 to 1659
+  years: [1658, 1659]
+  author: Blaise Pascal (1623 to 1662), ed. L. Brunschvicg (d. 1944)
+  people:
+    - {who: blaise-pascal, role: author}
+    - {who: l-brunschvicg, role: editor}
+  lang: [fra]
+  why: Centres of gravity of the cycloid by sums over a small triangle, which Leibniz said gave him his idea.
+  size: ~250p
+  pages: 250
+  claim: P
+  sources:
+    - name: Oeuvres vol. 8
+      url: https://archive.org/details/uvresdeblaisepas08pasc
+    - name: vol. 9
+      url: https://archive.org/details/uvresdeblaisepas09pasc
+  edition: {year: 1925, note: archive.org record of the scan}
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: wallis-arithmetica-infinitorum
+  tier: A
+  title:
+    orig: Arithmetica infinitorum
+    en: Arithmetic of infinites
+  date: '1656'
+  years: [1656, 1656]
+  author: John Wallis (1616 to 1703)
+  people:
+    - {who: john-wallis, role: author}
+  lang: [lat]
+  why: Areas by patterns in numbers, the infinite product for pi, and the book that Newton read before his binomial series.
+  size: ~291p
+  pages: 291
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ArithmeticaInfinitorum
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: huygens-horologium
+  tier: A
+  title:
+    orig: Horologium oscillatorium
+    en: The pendulum clock
+  date: '1673'
+  years: [1673, 1673]
+  author: Christiaan Huygens (1629 to 1695)
+  people:
+    - {who: christiaan-huygens, role: author}
+  lang: [lat]
+  why: Evolutes, the equal-time property of the cycloid, and the physics of the pendulum.
+  size: ~184p
+  pages: 184
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_e_VXcl87u6AC
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: barrow-lectiones-geometricae
+  tier: B
+  title:
+    orig: Lectiones geometricae
+    en: Geometrical lectures
+  date: '1670'
+  years: [1670, 1670]
+  author: Isaac Barrow (1630 to 1677)
+  people:
+    - {who: isaac-barrow, role: author}
+  lang: [lat]
+  why: It proves in geometrical form that tangents and areas are inverse problems.
+  size: ~177p
+  pages: 177
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bim_early-english-books-1641-1700_lectiones-geometricae-_barrow-isaac_1670
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: gregory-vera-quadratura
+  tier: B
+  title:
+    orig: Vera circuli et hyperbolae quadratura
+    en: The true squaring of the circle and the hyperbola
+  date: '1667'
+  years: [1667, 1667]
+  author: James Gregory (1638 to 1675)
+  people:
+    - {who: james-gregory, role: author}
+  lang: [lat]
+  why: It uses the word convergent and tries to prove that the circle cannot be squared by algebra; the scan is the Padua issue.
+  size: ~247p
+  pages: 247
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ita-bnc-mag-00001357-001
+  group: Kepler, Galileo and the geometry of indivisibles
+
+- id: bachet-diophantus
+  tier: B
+  title:
+    orig: Diophanti Alexandrini Arithmeticorum libri sex
+    en: Six books of arithmetic by Diophantus of Alexandria
+  date: '1621'
+  years: [1621, 1621]
+  author: Claude-Gaspard Bachet de Méziriac (1581 to 1638)
+  people:
+    - {who: claude-gaspard-bachet-de-meziriac, role: author}
+  lang: [grc, lat]
+  why: The edition in which Fermat wrote his notes; it states that every number is a sum of four squares.
+  size: ~555p
+  pages: 555
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_62jsEVHjkfEC
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: girard-invention-nouvelle
+  tier: B
+  title:
+    orig: Invention nouvelle en l'algèbre
+    en: New discovery in algebra
+  date: '1629'
+  years: [1629, 1629]
+  author: Albert Girard (1595 to 1632)
+  people:
+    - {who: albert-girard, role: author}
+  lang: [fra]
+  why: It says that an equation has as many roots as its degree, counts impossible roots, and gives the area of a spherical triangle.
+  size: ~68p
+  pages: 68
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_JMQoAAAAcAAJ
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: harriot-praxis
+  tier: B
+  title:
+    orig: Artis analyticae praxis
+    en: The practice of the analytic art
+  date: '1631'
+  years: [1631, 1631]
+  author: Thomas Harriot (c. 1560 to 1621), ed. Walter Warner (d. 1643)
+  people:
+    - {who: thomas-harriot, role: author}
+    - {who: walter-warner, role: editor}
+  lang: [lat]
+  why: Equations written wholly in symbols, with the signs for greater and less; the editors cut out his negative and imaginary roots.
+  size: ~190p
+  pages: 190
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bim_early-english-books-1475-1640_artis-analyticae-praxis-_hariot-thomas_1631
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: crous-advis-dixmes
+  tier: B
+  title:
+    orig: Advis de Marie Crous aux filles exersantes l'arithmetique
+    en: Advice to girls who practise arithmetic
+  date: '1636'
+  years: [1636, 1636]
+  author: Marie Crous (active 1636 to 1641)
+  people:
+    - {who: marie-crous, role: author}
+  lang: [fra]
+  why: An early textbook of decimal fractions in French, by a woman teacher and for girls.
+  size: 76p
+  pages: 76
+  claim: P
+  sources:
+    - name: Bibliothèque Mazarine
+      url: https://bibnum.institutdefrance.fr/records/item/25104-advis-de-marie-crous-aux-filles-exersantes-l-arithmetique-sur-les-dixmes-ou-dixieme-du-sieur-stevin-contenant-plusieurs-advertissemens-demonstrations-propositions-esquelles-est-declare-comment-elles-se-peuvent-servir-de-la-partition-des-dixmes-sans-le-changement-des-divisions-des-monnoyes-poids-et-mesures-par-le-moyen-de-cinq-tables-y-contenues-le-tout-renvoye-a-mon-abrege-pour-y-estre-tres-utile
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: descartes-geometrie
+  tier: A
+  title:
+    orig: La Géométrie
+    en: Geometry
+  date: '1637'
+  years: [1637, 1637]
+  author: René Descartes (1596 to 1650)
+  people:
+    - {who: rene-descartes, role: author}
+  lang: [fra]
+  why: The last essay of the *Discours de la méthode*. It solves geometry by equations and fixes the notation we still use.
+  size: 117p
+  pages: 117
+  claim: P
+  sources:
+    - name: whole volume on archive.org
+      url: https://archive.org/details/discoursdelamet00desca
+    - name: French Wikisource
+      url: https://fr.wikisource.org/wiki/La_Géométrie_%28éd._1637%29
+      kind: text
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: schooten-geometria
+  tier: A
+  title:
+    orig: Geometria a Renato Des Cartes
+    en: The geometry of René Descartes
+  date: 1659 to 1661
+  years: [1659, 1661]
+  author: Frans van Schooten (1615 to 1660), Jan Hudde (1628 to 1704), Hendrik van Heuraet (1634 to c. 1660), Johan de Witt (1625 to 1672)
+  people:
+    - {who: frans-van-schooten, role: author}
+    - {who: jan-hudde, role: author}
+    - {who: hendrik-van-heuraet, role: author}
+    - {who: johan-de-witt, role: author}
+  lang: [lat]
+  why: Second Latin edition (Geometry by René Descartes). The version that Newton and Leibniz read, with Hudde on double roots, Heuraet on arc length, and de Witt's theory of conics by equations.
+  size: ~1000p
+  pages: 1000
+  claim: P
+  sources:
+    - name: archive.org vol. 1
+      url: https://archive.org/details/bub_gb_eslA5J_AJggC
+    - name: vol. 2
+      url: https://archive.org/details/bub_gb_n7TmjjpLEU0C
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: fermat-varia-opera
+  tier: A
+  title:
+    orig: Varia opera mathematica
+    en: Various mathematical works
+  date: 1636 to 1660, printed 1679
+  years: [1636, 1679]
+  author: Pierre de Fermat (1607 to 1665), ed. Samuel de Fermat (1630 to 1690)
+  people:
+    - {who: pierre-de-fermat, role: author}
+    - {who: samuel-de-fermat, role: editor}
+  lang: [lat, fra]
+  why: Maxima and minima, tangents, and plane and solid loci by equations in two unknowns.
+  size: ~262p
+  pages: 262
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/variaoperamathe00ferm
+    - name: Oeuvres on French Wikisource
+      url: https://fr.wikisource.org/wiki/Œuvres_de_Fermat
+      kind: text
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: fermat-observations-diophantus
+  tier: A
+  title:
+    orig: Observationes domini Petri de Fermat
+    en: Observations of Pierre de Fermat
+  date: c. 1637, printed 1670
+  years: [1637, 1670]
+  author: Pierre de Fermat (1607 to 1665), ed. Samuel de Fermat (1630 to 1690)
+  people:
+    - {who: pierre-de-fermat, role: author}
+    - {who: samuel-de-fermat, role: editor}
+  lang: [lat, grc]
+  why: In the 1670 Diophantus. 48 margin notes, among them the last theorem and the descent proof for right triangles.
+  size: ~40p
+  pages: 40
+  claim: P
+  sources:
+    - name: whole volume on archive.org
+      url: https://archive.org/details/bub_gb_6QIYIizG_v8C
+  edition: {year: 1670}
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: fermat-letters-numbers
+  tier: A
+  title:
+    orig: Correspondance
+    en: Letters
+  date: 1636 to 1662
+  years: [1636, 1662]
+  author: Pierre de Fermat (1607 to 1665), ed. Paul Tannery (d. 1904) and Charles Henry (d. 1926)
+  people:
+    - {who: pierre-de-fermat, role: author}
+    - {who: paul-tannery, role: editor}
+    - {who: charles-henry, role: editor}
+  lang: [fra, lat]
+  why: In *Oeuvres de Fermat*, vol. 2. Most of what we know of his number theory is here, with the letters to Mersenne, Frénicle and Carcavi.
+  size: ~542p
+  pages: 542
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/oeuvresdefermat02ferm
+  edition: {year: 1891, note: archive.org record of the scan}
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: pascal-fermat-letters
+  tier: A
+  title:
+    orig: Correspondance sur la règle des partis
+    en: Letters on the division of stakes
+  date: '1654'
+  years: [1654, 1654]
+  author: Blaise Pascal (1623 to 1662) and Pierre de Fermat (1607 to 1665), ed. Paul Tannery (d. 1904) and Charles Henry (d. 1926)
+  people:
+    - {who: blaise-pascal, role: author}
+    - {who: pierre-de-fermat, role: author}
+    - {who: paul-tannery, role: editor}
+    - {who: charles-henry, role: editor}
+  lang: [fra]
+  why: 'The start of probability as a theory: two ways to divide the stake of a broken game.'
+  size: 27p
+  pages: 27
+  claim: P
+  sources:
+    - name: Oeuvres de Fermat vol. 2
+      url: https://archive.org/details/oeuvresdefermat02ferm
+  edition: {year: 1891, note: archive.org record of the scan}
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: pascal-triangle
+  tier: A
+  title:
+    orig: Traité du triangle arithmétique
+    en: Treatise on the arithmetical triangle
+  date: 1654, printed 1665
+  years: [1654, 1665]
+  author: Blaise Pascal (1623 to 1662)
+  people:
+    - {who: blaise-pascal, role: author}
+  lang: [fra, lat]
+  why: Binomial numbers, their use in games, and a clear proof by induction.
+  size: ~177p
+  pages: 177
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_UqgUAAAAQAAJ
+    - name: French Wikisource
+      url: https://fr.wikisource.org/wiki/Traité_du_triangle_arithmétique
+      kind: text
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: huygens-ludo-aleae
+  tier: A
+  title:
+    orig: De ratiociniis in ludo aleae
+    en: On reasoning in games of chance
+  date: '1657'
+  years: [1657, 1657]
+  author: Christiaan Huygens (1629 to 1695)
+  people:
+    - {who: christiaan-huygens, role: author}
+  lang: [lat]
+  why: The first printed textbook of probability, built on expectation; it stood for half a century.
+  size: 18p
+  pages: 18
+  claim: P
+  sources:
+    - name: Schooten's volume on archive.org
+      url: https://archive.org/details/ita-bnc-mag-00001383-001
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: desargues-brouillon-project
+  tier: A
+  title:
+    orig: Brouillon project d'une atteinte aux événemens des rencontres du cone avec un plan
+    en: Rough draft on what happens when a cone meets a plane
+  date: '1639'
+  years: [1639, 1639]
+  author: Girard Desargues (1591 to 1661), ed. N. Poudra (d. 1894)
+  people:
+    - {who: girard-desargues, role: author}
+    - {who: n-poudra, role: editor}
+  lang: [fra]
+  why: The first projective theory of conics, with points at infinity and involution.
+  size: ~130p
+  pages: 130
+  claim: P
+  sources:
+    - name: Oeuvres vol. 1
+      url: https://archive.org/details/oeuvresruniese01desauoft
+  edition: {year: 1864, note: archive.org record of the scan}
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: pascal-essay-coniques
+  tier: A
+  title:
+    orig: Essay pour les coniques
+    en: Essay on conics
+  date: '1640'
+  years: [1640, 1640]
+  author: Blaise Pascal (1623 to 1662)
+  people:
+    - {who: blaise-pascal, role: author}
+  lang: [fra]
+  why: One printed sheet with the hexagon theorem, written at sixteen.
+  size: 1p
+  pages: 1
+  claim: P
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: ceva-de-lineis-rectis
+  tier: B
+  title:
+    orig: De lineis rectis se invicem secantibus statica constructio
+    en: A static construction on straight lines that cut one another
+  date: '1678'
+  years: [1678, 1678]
+  author: Giovanni Ceva (1647 to 1734)
+  people:
+    - {who: giovanni-ceva, role: author}
+  lang: [lat]
+  why: Ceva's theorem on the triangle, proved by weights.
+  size: ~126p
+  pages: 126
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ita-bnc-mag-00001346-001
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: stedman-tintinnalogia
+  tier: C
+  title:
+    orig: Tintinnalogia, or, the Art of Ringing
+  date: '1668'
+  years: [1668, 1668]
+  author: Richard Duckworth (d. 1706) and Fabian Stedman (1640 to 1713)
+  people:
+    - {who: richard-duckworth, role: author}
+    - {who: fabian-stedman, role: author}
+  lang: [eng]
+  why: Bell ringers list permutations by exact rules, a century before permutation groups.
+  size: ~147p
+  pages: 147
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bim_early-english-books-1641-1700_tintinnalogia-or-the-a_1668
+    - name: Project Gutenberg
+      url: https://www.gutenberg.org/ebooks/18567
+      kind: text
+  group: Algebra, coordinates, numbers, chance and perspective geometry, 1600 to 1700
+
+- id: newton-october-1666-tract
+  tier: A
+  title:
+    orig: To resolve problems by motion these following propositions are sufficient
+  date: '1666'
+  years: [1666, 1666]
+  author: Isaac Newton (1642 to 1727)
+  people:
+    - {who: isaac-newton, role: author}
+  lang: [eng]
+  why: The October 1666 tract. His first ordered account of the calculus, a manuscript of 29 pages.
+  size: 29p
+  pages: 29
+  claim: '?'
+  sources:
+    - name: Newton Project
+      url: https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00100
+  printed: false
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: newton-analysis-1711
+  tier: A
+  title:
+    orig: Analysis per quantitatum series, fluxiones, ac differentias
+    en: Analysis by series, fluxions and differences
+  date: 1669, printed 1711
+  years: [1669, 1711]
+  author: Isaac Newton (1642 to 1727), ed. William Jones (1675 to 1749)
+  people:
+    - {who: isaac-newton, role: author}
+    - {who: william-jones, role: editor}
+  lang: [lat]
+  why: It holds *De analysi* of 1669, the quadrature of curves, and the interpolation formula.
+  size: ~123p
+  pages: 123
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/analysisperquan00jonegoog
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: newton-fluxions
+  tier: A
+  title:
+    orig: The Method of Fluxions and Infinite Series
+  date: 1671, printed 1736
+  years: [1671, 1736]
+  author: Isaac Newton (1642 to 1727), tr. John Colson (1680 to 1760)
+  people:
+    - {who: isaac-newton, role: author}
+    - {who: john-colson, role: translator}
+  lang: [eng]
+  why: The full treatise of 1671, first printed in this English version from the Latin manuscript.
+  size: ~378p
+  pages: 378
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/methodoffluxions00newt
+  edition: {year: 1671}
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: newton-principia
+  tier: A
+  title:
+    orig: Philosophiae naturalis principia mathematica
+    en: Mathematical principles of natural philosophy
+  date: '1687'
+  years: [1687, 1687]
+  author: Isaac Newton (1642 to 1727)
+  people:
+    - {who: isaac-newton, role: author}
+  lang: [lat]
+  why: Mechanics and gravitation built as a chain of geometrical theorems on limits.
+  size: ~526p
+  pages: 526
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/philosophiaenatu00newt_0
+    - name: Project Gutenberg
+      url: https://www.gutenberg.org/ebooks/28233
+      kind: text
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: newton-opticks-tracts
+  tier: B
+  title:
+    orig: Enumeratio linearum tertii ordinis; Tractatus de quadratura curvarum
+    en: Enumeration of lines of the third order; Treatise on the quadrature of curves
+  date: '1704'
+  years: [1704, 1704]
+  author: Isaac Newton (1642 to 1727)
+  people:
+    - {who: isaac-newton, role: author}
+  lang: [lat]
+  why: Printed with the *Opticks*. 72 kinds of cubic curve, and the first fluxional tract he let out.
+  size: ~75p
+  pages: 75
+  claim: P
+  sources:
+    - name: whole volume on archive.org
+      url: https://archive.org/details/optickstreatise00newta
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: newton-arithmetica-universalis
+  tier: B
+  title:
+    orig: Arithmetica universalis
+    en: Universal arithmetic
+  date: '1707'
+  years: [1707, 1707]
+  author: Isaac Newton (1642 to 1727), ed. William Whiston (1667 to 1752)
+  people:
+    - {who: isaac-newton, role: author}
+    - {who: william-whiston, role: editor}
+  lang: [lat]
+  why: His algebra lectures, with the rule for imaginary roots and the sums of powers of roots.
+  size: ~353p
+  pages: 353
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bim_eighteenth-century_arithmetica-universalis_newton-sir-isaac_1707
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: leibniz-arte-combinatoria
+  tier: B
+  title:
+    orig: Dissertatio de arte combinatoria
+    en: Dissertation on the art of combinations
+  date: '1666'
+  years: [1666, 1666]
+  author: Gottfried Wilhelm Leibniz (1646 to 1716)
+  people:
+    - {who: gottfried-wilhelm-leibniz, role: author}
+  lang: [lat]
+  why: Counting as the key to a language of thought; the root of his logic.
+  size: ~104p
+  pages: 104
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ita-bnc-mag-00000844-001
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: leibniz-nova-methodus
+  tier: A
+  title:
+    orig: Nova methodus pro maximis et minimis
+    en: A new method for maxima and minima
+  date: '1684'
+  years: [1684, 1684]
+  author: Gottfried Wilhelm Leibniz (1646 to 1716)
+  people:
+    - {who: gottfried-wilhelm-leibniz, role: author}
+  lang: [lat]
+  why: '*Acta Eruditorum* 1684, pp. 467 to 473. The first printed paper on the differential calculus.'
+  size: 7p
+  pages: 7
+  claim: P
+  sources:
+    - name: Acta 1684 on archive.org
+      url: https://archive.org/details/s1id13206500
+  edition: {year: 1684}
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: leibniz-geometria-recondita
+  tier: A
+  title:
+    orig: De geometria recondita et analysi indivisibilium atque infinitorum
+    en: On hidden geometry and the analysis of indivisibles and infinites
+  date: '1686'
+  years: [1686, 1686]
+  author: Gottfried Wilhelm Leibniz (1646 to 1716)
+  people:
+    - {who: gottfried-wilhelm-leibniz, role: author}
+  lang: [lat]
+  why: '*Acta Eruditorum* 1686, pp. 292 to 300. The first printed integral sign.'
+  size: 9p
+  pages: 9
+  claim: P
+  sources:
+    - name: Acta 1686 on archive.org
+      url: https://archive.org/details/bub_gb_mDJkNTHAF10C
+  edition: {year: 1686}
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: leibniz-binary
+  tier: B
+  title:
+    orig: Explication de l'arithmétique binaire
+    en: Explanation of binary arithmetic
+  date: '1703'
+  years: [1703, 1703]
+  author: Gottfried Wilhelm Leibniz (1646 to 1716)
+  people:
+    - {who: gottfried-wilhelm-leibniz, role: author}
+  lang: [fra]
+  why: Paris Academy, pp. 85 to 89. Base two with tables and rules, and a link to the Chinese hexagrams.
+  size: 5p
+  pages: 5
+  claim: P
+  sources:
+    - name: HAL
+      url: https://hal.science/ads-00104781
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: leibniz-mathematical-letters
+  tier: B
+  title:
+    orig: Leibnizens mathematische Schriften
+    en: Mathematical writings
+  date: 1672 to 1716
+  years: [1672, 1716]
+  author: Gottfried Wilhelm Leibniz (1646 to 1716), ed. C. I. Gerhardt (d. 1899)
+  people:
+    - {who: gottfried-wilhelm-leibniz, role: author}
+    - {who: c-j-gerhardt, role: editor}
+  lang: [lat, fra, deu]
+  why: Letters with Oldenburg, Newton, Huygens, L'Hôpital and the Bernoullis, with determinants in 1693.
+  size: ~454p
+  pages: 454
+  claim: P
+  sources:
+    - name: one volume on archive.org
+      url: https://archive.org/details/bub_gb_SUkJAAAAQAAJ
+  edition: {year: 1858, note: archive.org record of the scan}
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: bernoulli-jacob-isochrone
+  tier: B
+  title:
+    orig: Analysis problematis antehac propositi, de inventione lineae descensus
+    en: Analysis of a problem set earlier, on finding the line of descent
+  date: '1690'
+  years: [1690, 1690]
+  author: Jacob Bernoulli (1655 to 1705)
+  people:
+    - {who: jacob-bernoulli, role: author}
+  lang: [lat]
+  why: '*Acta Eruditorum* 1690, pp. 217 to 219. He solves a differential equation and prints the word integral.'
+  size: 3p
+  pages: 3
+  claim: P
+  sources:
+    - name: Acta 1690 on archive.org
+      url: https://archive.org/details/bub_gb_QpeaBn6pXd8C
+  edition: {year: 1690}
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: bernoulli-johann-brachistochrone
+  tier: A
+  title:
+    orig: Problema novum; Curvatura radii
+    en: A new problem; The curvature of a ray
+  date: 1696 to 1697
+  years: [1696, 1697]
+  author: Johann Bernoulli (1667 to 1748)
+  people:
+    - {who: johann-bernoulli, role: author}
+  lang: [lat]
+  why: '*Acta Eruditorum* 1696, p. 269, and 1697, pp. 206 to 211. The curve of quickest descent, and the start of the calculus of variations.'
+  size: 7p
+  pages: 7
+  claim: P
+  sources:
+    - name: Acta 1696 on archive.org
+      url: https://archive.org/details/s1id13206630
+    - name: Acta 1697
+      url: https://archive.org/details/s1id13206640
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: lhopital-analyse
+  tier: A
+  title:
+    orig: Analyse des infiniment petits
+    en: Analysis of the infinitely small
+  date: '1696'
+  years: [1696, 1696]
+  author: Guillaume de L'Hôpital (1661 to 1704)
+  people:
+    - {who: guillaume-de-lhopital, role: author}
+  lang: [fra]
+  why: The first textbook of differential calculus, based on paid lessons from Johann Bernoulli.
+  size: ~200p
+  pages: 200
+  claim: P
+  sources:
+    - name: hist-math.fr PDF of 1696
+      url: https://www.hist-math.fr/textes/lHopital1696_InfinimentPetits.pdf
+  edition: {year: 1696}
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: bernoulli-ars-conjectandi
+  tier: A
+  title:
+    orig: Ars conjectandi
+    en: The art of conjecture
+  date: '1713'
+  years: [1713, 1713]
+  author: Jacob Bernoulli (1655 to 1705), ed. Nicolaus Bernoulli (1687 to 1759)
+  people:
+    - {who: jacob-bernoulli, role: author}
+    - {who: nicolaus-bernoulli, role: editor}
+  lang: [lat, fra]
+  why: The law of large numbers, the Bernoulli numbers, and a theory of counting.
+  size: ~372p
+  pages: 372
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/jacobibernoulli00bern
+  group: Newton, Leibniz and the first Bernoullis
+
+- id: arbuthnott-divine-providence
+  tier: B
+  title:
+    orig: An Argument for Divine Providence, taken from the constant Regularity observ'd in the Births of both Sexes; Philosophical Transactions
+  date: '1710'
+  years: [1710, 1710]
+  author: John Arbuthnott (1667 to 1735)
+  people:
+    - {who: john-arbuthnott, role: author}
+  lang: [eng]
+  why: 27, pp. 186 to 190. The first significance test, on 82 years of christenings.
+  size: 6p
+  pages: 6
+  claim: P
+  sources:
+    - name: JSTOR copy on archive.org
+      url: https://archive.org/details/jstor-103111
+  group: Britain after Newton
+
+- id: taylor-methodus-incrementorum
+  tier: A
+  title:
+    orig: Methodus incrementorum directa et inversa
+    en: The direct and inverse method of increments
+  date: '1715'
+  years: [1715, 1715]
+  author: Brook Taylor (1685 to 1731)
+  people:
+    - {who: brook-taylor, role: author}
+  lang: [lat]
+  why: Taylor's series, finite differences, and the vibrating string.
+  size: ~136p
+  pages: 136
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/UFIE003454_TO0324_PNI-2529_000000
+  group: Britain after Newton
+
+- id: demoivre-doctrine-of-chances
+  tier: A
+  title:
+    orig: The Doctrine of Chances
+  date: 1718, third edition 1756
+  years: [1718, 1756]
+  author: Abraham de Moivre (1667 to 1754)
+  people:
+    - {who: abraham-de-moivre, role: author}
+  lang: [eng]
+  why: The main book on probability of its century; the editions of 1738 and 1756 contain the normal curve as the limit of the binomial.
+  size: ~382p
+  pages: 382
+  claim: P
+  sources:
+    - name: 1756 on archive.org
+      url: https://archive.org/details/doctrineofchance00moiv
+    - name: '1718'
+      url: https://archive.org/details/doctrinechances00moivgoog
+  group: Britain after Newton
+
+- id: cotes-harmonia-mensurarum
+  tier: B
+  title:
+    orig: Harmonia mensurarum
+    en: The harmony of measures
+  date: '1722'
+  years: [1722, 1722]
+  author: Roger Cotes (1682 to 1716), ed. Robert Smith (1689 to 1768)
+  people:
+    - {who: roger-cotes, role: author}
+    - {who: robert-smith, role: editor}
+  lang: [lat]
+  why: Integrals by logarithms and angles, a rule close to Euler's formula, and an early weighting of observations.
+  size: ~413p
+  pages: 413
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/10525453bsb
+  group: Britain after Newton
+
+- id: stirling-methodus-differentialis
+  tier: B
+  title:
+    orig: Methodus differentialis
+    en: The differential method
+  date: '1730'
+  years: [1730, 1730]
+  author: James Stirling (1692 to 1770)
+  people:
+    - {who: james-stirling, role: author}
+  lang: [lat]
+  why: Faster sums of slow series, and the series for the logarithm of a factorial.
+  size: ~167p
+  pages: 167
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_71ZHAAAAYAAJ
+  group: Britain after Newton
+
+- id: berkeley-analyst
+  tier: A
+  title:
+    orig: The Analyst; or, a Discourse Addressed to an Infidel Mathematician
+  date: '1734'
+  years: [1734, 1734]
+  author: George Berkeley (1685 to 1753)
+  people:
+    - {who: george-berkeley, role: author}
+  lang: [eng]
+  why: It shows that the proofs of the calculus assume and then drop a quantity.
+  size: ~116p
+  pages: 116
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/theanalystoradis00berkuoft
+    - name: Wikisource
+      url: https://en.wikisource.org/wiki/The_Analyst:_a_Discourse_addressed_to_an_Infidel_Mathematician
+      kind: text
+  group: Britain after Newton
+
+- id: maclaurin-fluxions
+  tier: A
+  title:
+    orig: A Treatise of Fluxions
+  date: '1742'
+  years: [1742, 1742]
+  author: Colin Maclaurin (1698 to 1746)
+  people:
+    - {who: colin-maclaurin, role: author}
+  lang: [eng]
+  why: Proofs in the Greek manner, the series that bears his name, the integral test, and the attraction of ellipsoids.
+  size: ~884p
+  pages: 884
+  claim: P
+  sources:
+    - name: archive.org vol. 1
+      url: https://archive.org/details/10053650bsb
+    - name: vol. 2
+      url: https://archive.org/details/10053651bsb
+  group: Britain after Newton
+
+- id: bayes-essay
+  tier: A
+  title:
+    orig: An Essay towards solving a Problem in the Doctrine of Chances; Philosophical Transactions
+  date: '1763'
+  years: [1763, 1763]
+  author: Thomas Bayes (c. 1701 to 1761), ed. Richard Price (1723 to 1791)
+  people:
+    - {who: thomas-bayes, role: author}
+    - {who: richard-price, role: editor}
+  lang: [eng]
+  why: 53, pp. 370 to 418. It reasons from data back to an unknown chance.
+  size: 50p
+  pages: 50
+  claim: P
+  sources:
+    - name: JSTOR copy on archive.org
+      url: https://archive.org/details/jstor-105741
+  group: Britain after Newton
+
+- id: waring-meditationes-algebraicae
+  tier: B
+  title:
+    orig: Meditationes algebraicae
+    en: Algebraic meditations
+  date: '1770'
+  years: [1770, 1770]
+  author: Edward Waring (c. 1736 to 1798)
+  people:
+    - {who: edward-waring, role: author}
+  lang: [lat]
+  why: Symmetric functions, Waring's problem on sums of powers, and the first print of Wilson's theorem and of Goldbach's conjecture.
+  size: ~237p
+  pages: 237
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bim_eighteenth-century_meditationes-algebraic_waring-edward-lucasian_1770
+  group: Britain after Newton
+
+- id: ladies-diary-questions
+  tier: B
+  title:
+    orig: The Mathematical Questions proposed in the Ladies' Diary
+  date: 1704 to 1816
+  years: [1704, 1816]
+  author: readers of the *Ladies' Diary*, ed. Thomas Leybourn (1770 to 1840)
+  people:
+    - {who: thomas-leybourn, role: editor}
+  lang: [eng]
+  why: Problems and answers sent in by women and men outside the universities.
+  size: ~1650p
+  pages: 1650
+  claim: P
+  sources:
+    - name: one volume of four on archive.org
+      url: https://archive.org/details/mathematicalque01leybgoog
+  group: Britain after Newton
+
+- id: saccheri-euclides
+  tier: A
+  title:
+    orig: Euclides ab omni naevo vindicatus
+    en: Euclid freed of every flaw
+  date: '1733'
+  years: [1733, 1733]
+  author: Giovanni Girolamo Saccheri (1667 to 1733)
+  people:
+    - {who: giovanni-girolamo-saccheri, role: author}
+  lang: [lat]
+  why: He denies the parallel postulate, proves many theorems of non-Euclidean geometry, and then rejects them.
+  size: 158p
+  pages: 158
+  claim: P
+  sources:
+    - name: e-rara
+      url: https://doi.org/10.3931/e-rara-10433
+  group: The continent in the eighteenth century
+
+- id: bernoulli-daniel-sortis
+  tier: A
+  title:
+    orig: Specimen theoriae novae de mensura sortis
+    en: Exposition of a new theory on the measurement of risk
+  date: '1738'
+  years: [1738, 1738]
+  author: Daniel Bernoulli (1700 to 1782)
+  people:
+    - {who: daniel-bernoulli, role: author}
+  lang: [lat]
+  why: '*Commentarii* of St Petersburg 5, pp. 175 to 192. Utility in place of money, to answer the St Petersburg paradox.'
+  size: 18p
+  pages: 18
+  claim: P
+  sources:
+    - name: volume on archive.org
+      url: https://archive.org/details/commentariiacade05impe
+  group: The continent in the eighteenth century
+
+- id: du-chatelet-principes
+  tier: B
+  title:
+    orig: Principes mathématiques de la philosophie naturelle
+    en: Mathematical principles of natural philosophy
+  date: '1759'
+  years: [1759, 1759]
+  author: Émilie du Châtelet (1706 to 1749), after Isaac Newton (1642 to 1727)
+  people:
+    - {who: emilie-du-chatelet, role: author}
+    - {who: isaac-newton, role: related}
+  lang: [fra]
+  why: Still the standard French Principia, with her own analytical commentary.
+  size: ~970p
+  pages: 970
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/NewtonDuChastelletPrincipesMathmatiquesDeLaPhilosophieNaturelle
+  group: The continent in the eighteenth century
+
+- id: clairaut-elemens-geometrie
+  tier: B
+  title:
+    orig: Élémens de géométrie
+    en: Elements of geometry
+  date: '1741'
+  years: [1741, 1741]
+  author: Alexis Claude Clairaut (1713 to 1765)
+  people:
+    - {who: alexis-claude-clairaut, role: author}
+  lang: [fra]
+  why: It teaches by problems of land measure and not by axioms; reformers copied it for two centuries.
+  size: ~302p
+  pages: 302
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/elemensdegeometr00clai
+  group: The continent in the eighteenth century
+
+- id: dalembert-corde-tendue
+  tier: A
+  title:
+    orig: Recherches sur la courbe que forme une corde tendue mise en vibration
+    en: Researches on the curve formed by a stretched string set in vibration
+  date: 1747, printed 1749
+  years: [1747, 1749]
+  author: Jean le Rond d'Alembert (1717 to 1783)
+  people:
+    - {who: jean-le-rond-dalembert, role: author}
+  lang: [fra]
+  why: Berlin Academy, pp. 214 to 249. The wave equation and its general solution.
+  size: 36p
+  pages: 36
+  claim: P
+  sources:
+    - name: Berlin volume 3 on archive.org
+      url: https://archive.org/details/berlin-histoire-1747-pub1749_images
+  group: The continent in the eighteenth century
+
+- id: agnesi-instituzioni
+  tier: A
+  title:
+    orig: Instituzioni analitiche ad uso della gioventù italiana
+    en: Analytical institutions for the use of Italian youth
+  date: '1748'
+  years: [1748, 1748]
+  author: Maria Gaetana Agnesi (1718 to 1799)
+  people:
+    - {who: maria-gaetana-agnesi, role: author}
+  lang: [ita]
+  why: A complete course from algebra to differential equations, and the first large work on analysis by a woman.
+  size: ~1030p
+  pages: 1030
+  claim: P
+  sources:
+    - name: archive.org vol. 1
+      url: https://archive.org/details/A298183
+    - name: vol. 2
+      url: https://archive.org/details/A298184
+  group: The continent in the eighteenth century
+
+- id: cramer-courbes-algebriques
+  tier: B
+  title:
+    orig: Introduction à l'analyse des lignes courbes algébriques
+    en: Introduction to the analysis of algebraic curves
+  date: '1750'
+  years: [1750, 1750]
+  author: Gabriel Cramer (1704 to 1752)
+  people:
+    - {who: gabriel-cramer, role: author}
+  lang: [fra]
+  why: Cramer's rule, and a sorting of curves by order and singular points.
+  size: ~792p
+  pages: 792
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_HzcVAAAAQAAJ
+  group: The continent in the eighteenth century
+
+- id: fagnano-produzioni
+  tier: B
+  title:
+    orig: Produzioni matematiche
+    en: Mathematical works
+  date: '1750'
+  years: [1750, 1750]
+  author: Giulio Carlo Fagnano (1682 to 1766)
+  people:
+    - {who: giulio-carlo-fagnano, role: author}
+  lang: [ita, lat]
+  why: The doubling of an arc of the lemniscate, from which Euler built the addition theorem for elliptic integrals.
+  size: ~567p
+  pages: 567
+  claim: P
+  sources:
+    - name: archive.org vol. 1
+      url: https://archive.org/details/bub_gb_NA0NVGqz4V8C
+  group: The continent in the eighteenth century
+
+- id: lagrange-maxima-minima
+  tier: A
+  title:
+    orig: Essai d'une nouvelle méthode pour déterminer les maxima et les minima des formules intégrales indéfinies
+    en: Essay on a new method for the maxima and minima of indefinite integral formulas
+  date: 1760 to 1762
+  years: [1760, 1762]
+  author: Joseph-Louis Lagrange (1736 to 1813), ed. J.-A. Serret (d. 1885)
+  people:
+    - {who: joseph-louis-lagrange, role: author}
+    - {who: joseph-alfred-serret, role: editor}
+  lang: [fra]
+  why: '*Oeuvres* 1. The delta calculus, which replaced Euler''s geometrical method.'
+  size: 28p
+  pages: 28
+  claim: P
+  sources:
+    - name: Oeuvres vol. 1
+      url: https://archive.org/details/oeuvresdelagrang01lagr
+  edition: {year: 1867, note: archive.org record of the scan}
+  group: The continent in the eighteenth century
+
+- id: lambert-pi-irrational
+  tier: A
+  title:
+    orig: Mémoire sur quelques propriétés remarquables des quantités transcendentes circulaires et logarithmiques
+    en: Memoir on some properties of transcendental circular and logarithmic quantities
+  date: 1761, printed 1768
+  years: [1761, 1768]
+  author: Johann Heinrich Lambert (1728 to 1777)
+  people:
+    - {who: johann-heinrich-lambert, role: author}
+  lang: [fra]
+  why: Berlin Academy, pp. 265 to 322. The first proof that pi is irrational.
+  size: 58p
+  pages: 58
+  claim: P
+  sources:
+    - name: Berlin volume on archive.org
+      url: https://archive.org/details/berlin-histoire-1761-pub1768
+    - name: kuttaka.org
+      url: http://www.kuttaka.org/~JHL/L1768b.html
+      kind: text
+  group: The continent in the eighteenth century
+
+- id: lambert-parallellinien
+  tier: A
+  title:
+    orig: Theorie der Parallellinien
+    en: Theory of parallel lines
+  date: 1766, printed 1786
+  years: [1766, 1786]
+  author: Johann Heinrich Lambert (1728 to 1777), ed. Paul Stäckel (d. 1919) and Friedrich Engel (d. 1941)
+  people:
+    - {who: johann-heinrich-lambert, role: author}
+    - {who: paul-stackel, role: editor}
+    - {who: friedrich-engel, role: editor}
+  lang: [deu]
+  why: Area grows with the defect of the angles, as on a sphere of imaginary radius.
+  size: 74p
+  pages: 74
+  claim: P
+  sources:
+    - name: Stäckel and Engel 1895
+      url: https://archive.org/details/theoriederparall00stac
+  edition: {year: 1895}
+  group: The continent in the eighteenth century
+
+- id: lagrange-reflexions
+  tier: A
+  title:
+    orig: Réflexions sur la résolution algébrique des équations
+    en: Reflections on the algebraic solution of equations
+  date: 1770 to 1771
+  years: [1770, 1771]
+  author: Joseph-Louis Lagrange (1736 to 1813), ed. J.-A. Serret (d. 1885)
+  people:
+    - {who: joseph-louis-lagrange, role: author}
+    - {who: joseph-alfred-serret, role: editor}
+  lang: [fra]
+  why: '*Oeuvres* 3, pp. 205 to 421. He studies permutations of the roots, the step from which Ruffini, Abel and Galois start.'
+  size: 217p
+  pages: 217
+  claim: P
+  sources:
+    - name: Oeuvres vol. 3
+      url: https://archive.org/details/oeuvresdelagrang03lagr
+    - name: index on French Wikisource
+      url: https://fr.wikisource.org/wiki/Œuvres_de_Lagrange
+      kind: text
+  edition: {year: 1867, note: archive.org record of the scan}
+  group: The continent in the eighteenth century
+
+- id: vandermonde-resolution-equations
+  tier: B
+  title:
+    orig: Mémoire sur la résolution des équations
+    en: Memoir on the solution of equations
+  date: 1771, printed 1774
+  years: [1771, 1774]
+  author: Alexandre-Théophile Vandermonde (1735 to 1796)
+  people:
+    - {who: alexandre-theophile-vandermonde, role: author}
+  lang: [fra]
+  why: Paris Academy, pp. 365 to 416. Found beside Lagrange's theory; it solves the equation for the eleventh roots of unity by radicals.
+  size: 52p
+  pages: 52
+  claim: P
+  sources:
+    - name: Paris volume for 1771 on archive.org
+      url: https://archive.org/details/histoiredelacad71hist
+  group: The continent in the eighteenth century
+
+- id: laplace-causes
+  tier: A
+  title:
+    orig: Mémoire sur la probabilité des causes par les événements
+    en: Memoir on the probability of causes from events
+  date: '1774'
+  years: [1774, 1774]
+  author: Pierre-Simon Laplace (1749 to 1827)
+  people:
+    - {who: pierre-simon-laplace, role: author}
+  lang: [fra]
+  why: Paris Academy, *Savants étrangers* 6, pp. 621 to 656. Inverse probability in general form, found without Bayes.
+  size: 36p
+  pages: 36
+  claim: P
+  sources:
+    - name: volume on archive.org
+      url: https://archive.org/details/mmoiresdemath06acad
+    - name: PDF
+      url: https://www.hist-math.fr/textes/Laplace1774_ProbabiliteCauses.pdf
+  group: The continent in the eighteenth century
+
+- id: buffon-arithmetique-morale
+  tier: B
+  title:
+    orig: Essai d'arithmétique morale
+    en: Essay on moral arithmetic
+  date: '1777'
+  years: [1777, 1777]
+  author: Georges-Louis Leclerc de Buffon (1707 to 1788)
+  people:
+    - {who: georges-louis-leclerc-de-buffon, role: author}
+  lang: [fra]
+  why: Pp. 46 to 148 of the fourth supplement to the *Histoire naturelle*. The needle problem, the first geometrical probability.
+  size: 103p
+  pages: 103
+  claim: P
+  sources:
+    - name: hist-math.fr PDF
+      url: https://www.hist-math.fr/textes/Buffon1777_SupplementHistoire4.pdf
+  group: The continent in the eighteenth century
+
+- id: borda-elections
+  tier: B
+  title:
+    orig: Mémoire sur les élections au scrutin
+    en: Memoir on elections by ballot
+  date: 1781, printed 1784
+  years: [1781, 1784]
+  author: Jean-Charles de Borda (1733 to 1799)
+  people:
+    - {who: jean-charles-de-borda, role: author}
+  lang: [fra]
+  why: Paris Academy, pp. 657 to 665. It shows how plurality voting fails and proposes the count by ranks.
+  size: 9p
+  pages: 9
+  claim: P
+  sources:
+    - name: Paris volume for 1781 on archive.org
+      url: https://archive.org/details/histoiredelacad81hist
+  group: The continent in the eighteenth century
+
+- id: monge-deblais-remblais
+  tier: B
+  title:
+    orig: Mémoire sur la théorie des déblais et des remblais
+    en: Memoir on the theory of cuttings and fillings
+  date: 1781, printed 1784
+  years: [1781, 1784]
+  author: Gaspard Monge (1746 to 1818)
+  people:
+    - {who: gaspard-monge, role: author}
+  lang: [fra]
+  why: Paris Academy, pp. 666 to 704. The problem of moving earth at least cost, now called optimal transport.
+  size: 39p
+  pages: 39
+  claim: P
+  sources:
+    - name: Paris volume for 1781 on archive.org
+      url: https://archive.org/details/histoiredelacad81hist
+  group: The continent in the eighteenth century
+
+- id: condorcet-essai
+  tier: A
+  title:
+    orig: Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix
+    en: Essay on the use of analysis on the probability of decisions made by majority
+  date: '1785'
+  years: [1785, 1785]
+  author: Nicolas de Condorcet (1743 to 1794)
+  people:
+    - {who: nicolas-de-condorcet, role: author}
+  lang: [fra]
+  why: The jury theorem and the paradox of voting.
+  size: ~514p
+  pages: 514
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/essaisurlapplica00cond
+  group: The continent in the eighteenth century
+
+- id: legendre-analyse-indeterminee
+  tier: B
+  title:
+    orig: Recherches d'analyse indéterminée
+    en: Researches in indeterminate analysis
+  date: 1785, printed 1788
+  years: [1785, 1788]
+  author: Adrien-Marie Legendre (1752 to 1833)
+  people:
+    - {who: adrien-marie-legendre, role: author}
+  lang: [fra]
+  why: Paris Academy, pp. 465 to 559. The law of quadratic reciprocity with a partial proof, and primes in progressions.
+  size: 95p
+  pages: 95
+  claim: P
+  sources:
+    - name: Paris volume for 1785 on archive.org
+      url: https://archive.org/details/histoiredelacad85hist
+  group: The continent in the eighteenth century
+
+- id: lagrange-mechanique-analitique
+  tier: A
+  title:
+    orig: Méchanique analitique
+    en: Analytical mechanics
+  date: '1788'
+  years: [1788, 1788]
+  author: Joseph-Louis Lagrange (1736 to 1813)
+  people:
+    - {who: joseph-louis-lagrange, role: author}
+  lang: [fra]
+  why: Mechanics from one principle, with no figures at all.
+  size: 524p
+  pages: 524
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/meychaniqueanal00lagr
+  group: The continent in the eighteenth century
+
+- id: legendre-elements-geometrie
+  tier: A
+  title:
+    orig: Éléments de géométrie, avec des notes
+    en: Elements of geometry, with notes
+  date: '1794'
+  years: [1794, 1794]
+  author: Adrien-Marie Legendre (1752 to 1833)
+  people:
+    - {who: adrien-marie-legendre, role: author}
+  lang: [fra]
+  why: The geometry book of the nineteenth century in France, the United States and beyond; it holds a proof that pi squared is irrational.
+  size: 346p
+  pages: 346
+  claim: P
+  sources:
+    - name: Google Books record
+      url: https://books.google.com/books?id=Sx_WtPKsq98C
+    - name: 1806 on archive.org
+      url: https://archive.org/details/lmentsdegomtrie05legegoog
+  group: The continent in the eighteenth century
+
+- id: lagrange-fonctions-analytiques
+  tier: A
+  title:
+    orig: Théorie des fonctions analytiques
+    en: Theory of analytic functions
+  date: '1797'
+  years: [1797, 1797]
+  author: Joseph-Louis Lagrange (1736 to 1813)
+  people:
+    - {who: joseph-louis-lagrange, role: author}
+  lang: [fra]
+  why: Calculus founded on power series; it names the derived function and bounds the remainder.
+  size: ~285p
+  pages: 285
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_WLd0y_Dv_asC
+  group: The continent in the eighteenth century
+
+- id: legendre-theorie-des-nombres
+  tier: B
+  title:
+    orig: Essai sur la théorie des nombres
+    en: Essay on the theory of numbers
+  date: '1798'
+  years: [1798, 1798]
+  author: Adrien-Marie Legendre (1752 to 1833)
+  people:
+    - {who: adrien-marie-legendre, role: author}
+  lang: [fra]
+  why: The first book on number theory alone, with a guess at the count of primes.
+  size: ~566p
+  pages: 566
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/essaisurlathor00lege
+  group: The continent in the eighteenth century
+
+- id: monge-geometrie-descriptive
+  tier: A
+  title:
+    orig: Géométrie descriptive
+    en: Descriptive geometry
+  date: '1799'
+  years: [1799, 1799]
+  author: Gaspard Monge (1746 to 1818)
+  people:
+    - {who: gaspard-monge, role: author}
+  lang: [fra]
+  why: From the lessons of 1795. Solid objects on two planes, the basis of technical drawing.
+  size: ~197p
+  pages: 197
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_Tg-L1dslDaUC
+    - name: hist-math.fr PDF
+      url: https://www.hist-math.fr/textes/Monge1799_GeometrieDescriptive.pdf
+  group: The continent in the eighteenth century
+
+- id: wessel-directionens-betegning
+  tier: A
+  title:
+    orig: Om directionens analytiske betegning
+    en: On the analytical representation of direction
+  date: 1797, printed 1799
+  years: [1797, 1799]
+  author: Caspar Wessel (1745 to 1818)
+  people:
+    - {who: caspar-wessel, role: author}
+  lang: [dan]
+  why: Danish Academy, pp. 469 to 518. A surveyor gives the first plane picture of complex numbers; nobody noticed for a century.
+  size: 50p
+  pages: 50
+  claim: P
+  sources:
+    - name: Royal Danish Academy
+      url: https://publ.royalacademy.dk/books/702/5031
+    - name: archive.org
+      url: https://archive.org/details/nyesamlingafdetk5179kong
+  group: The continent in the eighteenth century
+
+- id: ruffini-teoria-equazioni
+  tier: A
+  title:
+    orig: Teoria generale delle equazioni
+    en: General theory of equations
+  date: '1799'
+  years: [1799, 1799]
+  author: Paolo Ruffini (1765 to 1822)
+  people:
+    - {who: paolo-ruffini, role: author}
+  lang: [ita]
+  why: The first claimed proof, with a gap, that the general equation of degree five has no solution by radicals.
+  size: ~542p
+  pages: 542
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/teoriageneraled00ruffgoog
+  group: The continent in the eighteenth century
+
+- id: laplace-mecanique-celeste
+  tier: A
+  title:
+    orig: Traité de mécanique céleste
+    en: Treatise on celestial mechanics
+  date: '1799'
+  years: [1799, 1799]
+  author: Pierre-Simon Laplace (1749 to 1827)
+  people:
+    - {who: pierre-simon-laplace, role: author}
+  lang: [fra]
+  why: Vols. 1 and 2. The solar system from one law, with the potential and spherical functions.
+  size: ~818p
+  pages: 818
+  claim: P
+  sources:
+    - name: archive.org vol. 1
+      url: https://archive.org/details/traitdemcani01lapl
+    - name: vol. 2
+      url: https://archive.org/details/traitdemcani02lapl
+  group: The continent in the eighteenth century
+
+- id: euler-e019-gamma
+  tier: B
+  title:
+    orig: De progressionibus transcendentibus
+    en: On transcendental progressions
+  date: 1729, printed 1738
+  years: [1729, 1738]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: 'E19. The factorial between the whole numbers: the gamma function.'
+  size: 22p
+  pages: 22
+  claim: P
+  sources:
+    - name: Euler Archive E19
+      url: https://scholarlycommons.pacific.edu/euler-works/19/
+  group: Euler
+
+- id: euler-e026-fermat-numbers
+  tier: B
+  title:
+    orig: Observationes de theoremate quodam Fermatiano
+    en: Observations on a theorem of Fermat
+  date: 1732, printed 1738
+  years: [1732, 1738]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E26. 641 divides the fifth Fermat number; a first paper that anyone can read.
+  size: 5p
+  pages: 5
+  claim: P
+  sources:
+    - name: Euler Archive E26
+      url: https://scholarlycommons.pacific.edu/euler-works/26/
+  group: Euler
+
+- id: euler-e041-basel
+  tier: A
+  title:
+    orig: De summis serierum reciprocarum
+    en: On the sums of series of reciprocals
+  date: 1735, printed 1740
+  years: [1735, 1740]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E41. The sum of the inverse squares is pi squared over six.
+  size: 12p
+  pages: 12
+  claim: P
+  sources:
+    - name: Euler Archive E41
+      url: https://scholarlycommons.pacific.edu/euler-works/41/
+  group: Euler
+
+- id: euler-e053-koenigsberg
+  tier: A
+  title:
+    orig: Solutio problematis ad geometriam situs pertinentis
+    en: Solution of a problem that belongs to the geometry of position
+  date: 1735, printed 1741
+  years: [1735, 1741]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E53. The seven bridges, the first theorem of graph theory.
+  size: 13p
+  pages: 13
+  claim: P
+  sources:
+    - name: Euler Archive E53
+      url: https://scholarlycommons.pacific.edu/euler-works/53/
+  group: Euler
+
+- id: euler-e054-fermat-little-theorem
+  tier: B
+  title:
+    orig: Theorematum quorundam ad numeros primos spectantium demonstratio
+    en: Proof of some theorems on prime numbers
+  date: 1736, printed 1741
+  years: [1736, 1741]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E54. The first printed proof of Fermat's little theorem.
+  size: 6p
+  pages: 6
+  claim: P
+  sources:
+    - name: Euler Archive E54
+      url: https://scholarlycommons.pacific.edu/euler-works/54/
+  group: Euler
+
+- id: euler-e065-methodus-inveniendi
+  tier: A
+  title:
+    orig: Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes
+    en: A method for finding curves with a property of maximum or minimum
+  date: '1744'
+  years: [1744, 1744]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E65. It makes the calculus of variations a subject and adds the elastic curves.
+  size: 322p
+  pages: 322
+  claim: P
+  sources:
+    - name: Euler Archive E65
+      url: https://scholarlycommons.pacific.edu/euler-works/65/
+  group: Euler
+
+- id: euler-e071-continued-fractions
+  tier: B
+  title:
+    orig: De fractionibus continuis dissertatio
+    en: Dissertation on continued fractions
+  date: 1737, printed 1744
+  years: [1737, 1744]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E71. The first theory of continued fractions, with a proof that e is irrational.
+  size: 40p
+  pages: 40
+  claim: P
+  sources:
+    - name: Euler Archive E71
+      url: https://scholarlycommons.pacific.edu/euler-works/71/
+  group: Euler
+
+- id: euler-e072-product-formula
+  tier: A
+  title:
+    orig: Variae observationes circa series infinitas
+    en: Various observations on infinite series
+  date: 1737, printed 1744
+  years: [1737, 1744]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E72. The product over the primes, where analytic number theory begins.
+  size: 29p
+  pages: 29
+  claim: P
+  sources:
+    - name: Euler Archive E72
+      url: https://scholarlycommons.pacific.edu/euler-works/72/
+  group: Euler
+
+- id: euler-e101-introductio
+  tier: A
+  title:
+    orig: Introductio in analysin infinitorum
+    en: Introduction to the analysis of the infinite
+  date: '1748'
+  years: [1748, 1748]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E101 and E102. Functions, exponentials, sines as ratios, and partitions; the model of later textbooks.
+  size: 718p
+  pages: 718
+  claim: P
+  sources:
+    - name: Euler Archive E101
+      url: https://scholarlycommons.pacific.edu/euler-works/101/
+    - name: Euler Archive E102
+      url: https://scholarlycommons.pacific.edu/euler-works/102/
+  group: Euler
+
+- id: euler-e158-partitions
+  tier: B
+  title:
+    orig: Observationes analyticae variae de combinationibus
+    en: Various analytical observations on combinations
+  date: 1741, printed 1751
+  years: [1741, 1751]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E158. Generating functions used to count partitions.
+  size: 30p
+  pages: 30
+  claim: P
+  sources:
+    - name: Euler Archive E158
+      url: https://scholarlycommons.pacific.edu/euler-works/158/
+  group: Euler
+
+- id: euler-e168-logarithms-negative
+  tier: B
+  title:
+    orig: De la controverse entre Mrs. Leibnitz et Bernoulli sur les logarithmes des nombres négatifs et imaginaires
+    en: On the dispute between Leibniz and Bernoulli on logarithms of negative and imaginary numbers
+  date: 1749, printed 1751
+  years: [1749, 1751]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [fra]
+  why: E168. A logarithm has infinitely many values.
+  size: 41p
+  pages: 41
+  claim: P
+  sources:
+    - name: Euler Archive E168
+      url: https://scholarlycommons.pacific.edu/euler-works/168/
+  group: Euler
+
+- id: euler-e170-imaginary-roots
+  tier: B
+  title:
+    orig: Recherches sur les racines imaginaires des équations
+    en: Researches on the imaginary roots of equations
+  date: 1749, printed 1751
+  years: [1749, 1751]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [fra]
+  why: E170. His attempt on the fundamental theorem of algebra.
+  size: 67p
+  pages: 67
+  claim: P
+  sources:
+    - name: Euler Archive E170
+      url: https://scholarlycommons.pacific.edu/euler-works/170/
+  group: Euler
+
+- id: euler-e175-divisor-sums
+  tier: B
+  title:
+    orig: Découverte d'une loi tout extraordinaire des nombres par rapport à la somme de leurs diviseurs
+    en: Discovery of a most extraordinary law of numbers on the sum of their divisors
+  date: 1747, printed 1751
+  years: [1747, 1751]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [fra]
+  why: E175. He reasons from cases to a law he cannot yet prove, and says so.
+  size: 22p
+  pages: 22
+  claim: P
+  sources:
+    - name: Euler Archive E175
+      url: https://scholarlycommons.pacific.edu/euler-works/175/
+  group: Euler
+
+- id: euler-e212-differential-calculus
+  tier: A
+  title:
+    orig: Institutiones calculi differentialis
+    en: Foundations of differential calculus
+  date: '1755'
+  years: [1755, 1755]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E212. Calculus as rules on functions and not on curves.
+  size: 880p
+  pages: 880
+  claim: P
+  sources:
+    - name: Euler Archive E212
+      url: https://scholarlycommons.pacific.edu/euler-works/212/
+  group: Euler
+
+- id: euler-e226-fluids
+  tier: A
+  title:
+    orig: Principes généraux du mouvement des fluides
+    en: General principles of the motion of fluids
+  date: 1755, printed 1757
+  years: [1755, 1757]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [fra]
+  why: E226. The equations of an ideal fluid.
+  size: 42p
+  pages: 42
+  claim: P
+  sources:
+    - name: Euler Archive E226
+      url: https://scholarlycommons.pacific.edu/euler-works/226/
+  group: Euler
+
+- id: euler-e228-two-squares
+  tier: B
+  title:
+    orig: De numeris, qui sunt aggregata duorum quadratorum; Demonstratio theorematis Fermatiani
+    en: On numbers that are sums of two squares; Proof of a theorem of Fermat
+  date: 1749, printed 1758 and 1760
+  years: [1749, 1760]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E228 and E241. The first proof that a prime of the form 4n + 1 is a sum of two squares.
+  size: 49p
+  pages: 49
+  claim: P
+  sources:
+    - name: Euler Archive E228
+      url: https://scholarlycommons.pacific.edu/euler-works/228/
+    - name: Euler Archive E241
+      url: https://scholarlycommons.pacific.edu/euler-works/241/
+  group: Euler
+
+- id: euler-e230-polyhedra
+  tier: A
+  title:
+    orig: Elementa doctrinae solidorum; Demonstratio nonnullarum insignium proprietatum
+    en: Elements of the doctrine of solids; Proof of some notable properties
+  date: 1750 to 1751, printed 1758
+  years: [1750, 1758]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: 'E230 and E231. Vertices, edges and faces: V + F = E + 2.'
+  size: 53p
+  pages: 53
+  claim: P
+  sources:
+    - name: Euler Archive E230
+      url: https://scholarlycommons.pacific.edu/euler-works/230/
+    - name: Euler Archive E231
+      url: https://scholarlycommons.pacific.edu/euler-works/231/
+  group: Euler
+
+- id: euler-e251-elliptic-addition
+  tier: B
+  title:
+    orig: De integratione aequationis differentialis
+    en: On the integration of a differential equation
+  date: 1753, printed 1761
+  years: [1753, 1761]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E251. The addition theorem for elliptic integrals.
+  size: 21p
+  pages: 21
+  claim: P
+  sources:
+    - name: Euler Archive E251
+      url: https://scholarlycommons.pacific.edu/euler-works/251/
+  group: Euler
+
+- id: euler-e309-knights-tour
+  tier: C
+  title:
+    orig: Solution d'une question curieuse que ne paroît soumise à aucune analyse
+    en: Solution of a curious question that seems open to no analysis
+  date: 1758, printed 1766
+  years: [1758, 1766]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [fra]
+  why: E309. The knight's tour of the chess board.
+  size: 28p
+  pages: 28
+  claim: P
+  sources:
+    - name: Euler Archive E309
+      url: https://scholarlycommons.pacific.edu/euler-works/309/
+  group: Euler
+
+- id: euler-e325-triangle-centres
+  tier: B
+  title:
+    orig: Solutio facilis problematum quorundam geometricorum difficillimorum
+    en: Easy solution of some very hard geometrical problems
+  date: 1763, printed 1767
+  years: [1763, 1767]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E325. The line through three centres of a triangle.
+  size: 21p
+  pages: 21
+  claim: P
+  sources:
+    - name: Euler Archive E325
+      url: https://scholarlycommons.pacific.edu/euler-works/325/
+  group: Euler
+
+- id: euler-e333-curvature
+  tier: B
+  title:
+    orig: Recherches sur la courbure des surfaces
+    en: Researches on the curvature of surfaces
+  date: 1760, printed 1767
+  years: [1760, 1767]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [fra]
+  why: E333. Principal curvatures, the start of the theory of surfaces.
+  size: 25p
+  pages: 25
+  claim: P
+  sources:
+    - name: Euler Archive E333
+      url: https://scholarlycommons.pacific.edu/euler-works/333/
+  group: Euler
+
+- id: euler-e342-integral-calculus
+  tier: A
+  title:
+    orig: Institutiones calculi integralis
+    en: Foundations of integral calculus
+  date: 1768 to 1770
+  years: [1768, 1770]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E342, E366 and E385. Three volumes on integrals and differential equations, still a mine of methods.
+  size: 1707p
+  pages: 1707
+  claim: P
+  sources:
+    - name: Euler Archive E342
+      url: https://scholarlycommons.pacific.edu/euler-works/342/
+    - name: Euler Archive E366
+      url: https://scholarlycommons.pacific.edu/euler-works/366/
+    - name: Euler Archive E385
+      url: https://scholarlycommons.pacific.edu/euler-works/385/
+  group: Euler
+
+- id: euler-e343-letters-princess
+  tier: B
+  title:
+    orig: Lettres à une princesse d'Allemagne
+    en: Letters to a princess of Germany
+  date: 1760 to 1762, printed 1768 to 1772
+  years: [1760, 1772]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [fra]
+  why: E343, E344 and E417. 234 letters on science for Friederike Charlotte of Brandenburg-Schwedt, with the circle diagrams of logic.
+  size: ~1000p
+  pages: 1000
+  claim: P
+  sources:
+    - name: Euler Archive E343
+      url: https://scholarlycommons.pacific.edu/euler-works/343/
+    - name: Euler Archive E344
+      url: https://scholarlycommons.pacific.edu/euler-works/344/
+    - name: Euler Archive E417
+      url: https://scholarlycommons.pacific.edu/euler-works/417/
+  group: Euler
+
+- id: euler-e352-zeta-functional
+  tier: B
+  title:
+    orig: Remarques sur un beau rapport entre les séries des puissances tant directes que réciproques
+    en: Remarks on a relation between series of direct and reciprocal powers
+  date: 1749, printed 1768
+  years: [1749, 1768]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [fra]
+  why: E352. The functional equation of the zeta function, by calculation with divergent series.
+  size: 24p
+  pages: 24
+  claim: P
+  sources:
+    - name: Euler Archive E352
+      url: https://scholarlycommons.pacific.edu/euler-works/352/
+  group: Euler
+
+- id: euler-e387-algebra
+  tier: A
+  title:
+    orig: Vollständige Anleitung zur Algebra
+    en: Complete guide to algebra
+  date: '1770'
+  years: [1770, 1770]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [deu]
+  why: E387 and E388. Dictated to a servant after he lost his sight; one of the most printed algebra books in history.
+  size: 888p
+  pages: 888
+  claim: P
+  sources:
+    - name: Euler Archive E387
+      url: https://scholarlycommons.pacific.edu/euler-works/387/
+    - name: Euler Archive E388
+      url: https://scholarlycommons.pacific.edu/euler-works/388/
+  group: Euler
+
+- id: euler-e530-latin-squares
+  tier: B
+  title:
+    orig: Recherches sur une nouvelle espèce de quarrés magiques
+    en: Researches on a new kind of magic square
+  date: 1779, printed 1782
+  years: [1779, 1782]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [fra]
+  why: E530. The thirty-six officers and Latin squares.
+  size: ~155p
+  pages: 155
+  claim: P
+  sources:
+    - name: Euler Archive E530
+      url: https://scholarlycommons.pacific.edu/euler-works/530/
+  group: Euler
+
+- id: euler-e552-reciprocity
+  tier: B
+  title:
+    orig: Observationes circa divisionem quadratorum per numeros primos
+    en: Observations on the division of squares by primes
+  date: 1772, printed 1783
+  years: [1772, 1783]
+  author: Leonhard Euler (1707 to 1783)
+  people:
+    - {who: leonhard-euler, role: author}
+  lang: [lat]
+  why: E552. The law of quadratic reciprocity, stated from tables.
+  size: 21p
+  pages: 21
+  claim: P
+  sources:
+    - name: Euler Archive E552
+      url: https://scholarlycommons.pacific.edu/euler-works/552/
+  group: Euler
+
+- id: goldbach-euler-letters
+  tier: A
+  title:
+    orig: Correspondance mathématique et physique de quelques célèbres géomètres
+    en: Mathematical and physical correspondence of some famous geometers
+  date: 1729 to 1764, printed 1843
+  years: [1729, 1843]
+  author: Christian Goldbach (1690 to 1764) and Leonhard Euler (1707 to 1783), ed. P. H. Fuss (d. 1855)
+  people:
+    - {who: christian-goldbach, role: author}
+    - {who: leonhard-euler, role: author}
+    - {who: p-h-fuss, role: editor}
+  lang: [deu, lat]
+  why: Vol. 1 (Mathematical and physical letters of some famous geometers). The letters that hold Goldbach's conjecture of 1742 and the birth of Euler's number theory.
+  size: ~767p
+  pages: 767
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_P2ThmkmB-UkC
+  group: Euler
+
+- id: magnitsky-arifmetika
+  tier: A
+  title:
+    orig: Арифметика
+    en: Arifmetika, Arithmetic
+  date: '1703'
+  years: [1703, 1703]
+  author: Leonty Magnitsky (1669 to 1739)
+  people:
+    - {who: leonty-magnitsky, role: author}
+  lang: [rus]
+  why: The first large printed textbook of mathematics in Russia, from counting to navigation; Lomonosov called it a gate of his learning.
+  size: ~680p
+  pages: 680
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/B-001-029-693-PDF
+    - name: second copy
+      url: https://archive.org/details/magnum_arifmetika
+  group: School books and works from the edges of the map
+
+- id: cocker-arithmetick
+  tier: B
+  title:
+    orig: Cocker's Arithmetick
+  date: '1678'
+  years: [1678, 1678]
+  author: Edward Cocker (1631 to 1676), ed. John Hawkins (active 1678 to 1692)
+  people:
+    - {who: edward-cocker, role: author}
+    - {who: john-hawkins, role: editor}
+  lang: [eng]
+  why: More than a hundred editions; the phrase according to Cocker meant correct; the scan is the issue of 1688.
+  size: ~349p
+  pages: 349
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bim_early-english-books-1641-1700_cockers-arithmetick_cocker-edward_1688
+  edition: {year: 1688}
+  group: School books and works from the edges of the map
+
+- id: wolff-elementa-matheseos
+  tier: B
+  title:
+    orig: Elementa matheseos universae
+    en: Elements of all mathematics
+  date: 1713 to 1715, later 1730
+  years: [1713, 1730]
+  author: Christian Wolff (1679 to 1754)
+  people:
+    - {who: christian-wolff, role: author}
+  lang: [lat]
+  why: The university course of the German, Polish and Scandinavian lands for fifty years.
+  size: ~581p
+  pages: 581
+  claim: P
+  sources:
+    - name: one volume on archive.org
+      url: https://archive.org/details/elementamathese01wolfgoog
+  group: School books and works from the edges of the map
+
+- id: bezout-cours
+  tier: B
+  title:
+    orig: Cours de mathématiques
+    en: Course of mathematics
+  date: 1764 to 1772
+  years: [1764, 1772]
+  author: Étienne Bézout (1730 to 1783)
+  people:
+    - {who: etienne-bezout, role: author}
+  lang: [fra]
+  why: For the navy and the artillery. French officers learned from it, and parts were later used in America in translation; the scan is from the issue of 1788.
+  size: ~1600p
+  pages: 1600
+  claim: P
+  sources:
+    - name: one volume on archive.org
+      url: https://archive.org/details/coursdemathmati09bzgoog
+  group: School books and works from the edges of the map
+
+- id: marothi-arithmetica
+  tier: B
+  title:
+    orig: Arithmetica, vagy számvetésnek mestersége
+    en: Arithmetic, or the art of reckoning
+  date: 1743, third edition 1782
+  years: [1743, 1782]
+  author: György Maróthi (1715 to 1744)
+  people:
+    - {who: gyorgy-marothi, role: author}
+  lang: [hun]
+  why: It fixed the Hungarian words of arithmetic and taught mental methods.
+  size: ~336p
+  pages: 336
+  claim: P
+  sources:
+    - name: 1782 on archive.org
+      url: https://archive.org/details/arithmetica00margoog
+  group: School books and works from the edges of the map
+
+- id: silobod-arithmetika
+  tier: B
+  title:
+    orig: Arithmetika horvatszka
+    en: Croatian arithmetic
+  date: '1758'
+  years: [1758, 1758]
+  author: Mihalj Šilobod Bolšić (1724 to 1787)
+  people:
+    - {who: mihalj-silobod-bolsic, role: author}
+  lang: [hrv]
+  why: The first arithmetic in Croatian, in the Kajkavian speech.
+  size: ~436p
+  pages: 436
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/arithmetika_horvatszka_1758-sillobod_bolssich
+  group: School books and works from the edges of the map
+
+- id: damjanovic-aritmetika
+  tier: B
+  title:
+    orig: Новая сербская аритметика
+    en: Novaja serbskaja aritmetika, New Serbian arithmetic
+  date: '1767'
+  years: [1767, 1767]
+  author: Vasilije Damjanović (c. 1735 to 1792)
+  people:
+    - {who: vasilije-damjanovic, role: author}
+  lang: [srp, chu]
+  why: The first Serbian arithmetic, printed in Venice for merchants.
+  size: 376p
+  pages: 376
+  claim: P
+  sources:
+    - name: Matica srpska
+      url: http://digital.bms.rs/ebiblioteka/publications/view/59
+  group: School books and works from the edges of the map
+
+- id: sniadecki-rachunku
+  tier: B
+  title:
+    orig: Rachunku algebraicznego teorya
+    en: Theory of the algebraic calculus
+  date: '1783'
+  years: [1783, 1783]
+  author: Jan Śniadecki (1756 to 1830)
+  people:
+    - {who: jan-sniadecki, role: author}
+  lang: [pol]
+  why: Written for the reform of Polish schools, it set the Polish words of algebra and analysis.
+  size: ~700p
+  pages: 700
+  claim: P
+  sources:
+    - name: vol. 1 on archive.org
+      url: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR022056
+    - name: vol. 2 in Warsaw
+      url: https://bcpw.bg.pw.edu.pl/dlibra/publication/1206/edition/1342
+  group: School books and works from the edges of the map
+
+- id: olavius-vegleidsla
+  tier: C
+  title:
+    orig: Greinilig vegleiðsla til talnalistarinnar
+    en: A clear guide to the art of numbers
+  date: '1780'
+  years: [1780, 1780]
+  author: Ólafur Olavius (c. 1741 to 1788)
+  people:
+    - {who: olafur-olavius, role: author}
+  lang: [isl]
+  why: The first large arithmetic in Icelandic, with the local prices of fish and wool.
+  size: 402p
+  pages: 402
+  claim: P
+  group: School books and works from the edges of the map
+
+- id: theotokis-stoicheia
+  tier: B
+  title:
+    orig: Στοιχεία μαθηματικών
+    en: Stoicheia mathematikon, Elements of mathematics
+  date: 1798 to 1799
+  years: [1798, 1799]
+  author: Nikephoros Theotokis (1731 to 1800)
+  people:
+    - {who: nikephoros-theotokis, role: author}
+  lang: [ell]
+  why: A course for the Greek schools under Ottoman rule, printed in Moscow.
+  size: ~900p
+  pages: 900
+  claim: P
+  sources:
+    - name: Anemi
+      url: https://anemi.lib.uoc.gr/metadata/1/4/0/metadata-04-0000013.tkl
+  group: School books and works from the edges of the map
+
+- id: cunha-principios
+  tier: B
+  title:
+    orig: Principios mathematicos
+    en: Mathematical principles
+  date: '1790'
+  years: [1790, 1790]
+  author: José Anastácio da Cunha (1744 to 1787)
+  people:
+    - {who: jose-anastacio-da-cunha, role: author}
+  lang: [por]
+  why: Written by a former prisoner of the Inquisition; it has a convergence test and a definition of the differential that look forward to Cauchy.
+  size: 315p
+  pages: 315
+  claim: P
+  sources:
+    - name: National Library of Portugal
+      url: https://purl.pt/13843
+  group: School books and works from the edges of the map

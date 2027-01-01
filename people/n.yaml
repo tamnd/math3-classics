@@ -1,5 +1,9 @@
 # People, letter n. The format is in docs/catalogue.md.
 
+- id: n-poudra
+  name: N. Poudra
+  died: 1894
+
 - id: nakane-genjun
   name: Nakane Genjun
   born: 1701
@@ -25,16 +29,33 @@
   born: 1201
   died: 1274
 
+- id: nathaniel-bowditch
+  name: Nathaniel Bowditch
+  born: 1773
+  died: 1838
+
 - id: navili-perumal
   name: Navili Perumal
 
+- id: neeraj-kayal
+  name: Neeraj Kayal
+  born: 1979
+
 - id: nemicandra
   name: Nemicandra
+
+- id: ngo-bao-chau
+  name: Ngô Bảo Châu
+  born: 1972
 
 - id: ngo-the-vinh
   name: Ngô Thế Vinh
   born: 1802
   died: 1856
+
+- id: ngo-viet-trung
+  name: Ngô Việt Trung
+  born: 1953
 
 - id: nguyen-can
   name: Nguyễn Cẩn
@@ -53,6 +74,9 @@
   born: 1756
   died: 1831
 
+- id: nguyen-huu-viet-hung
+  name: Nguyễn Hữu Việt Hưng
+
 - id: nguyen-ngoc-quan
   name: Nguyễn Ngọc Quân
 
@@ -66,24 +90,73 @@
   born: 1671
   died: 1738
 
+- id: niccolo-tartaglia
+  name: Niccolò Tartaglia
+  born: 1499
+  died: 1557
+  years: c. 1499 to 1557
+
 - id: nicephorus-gregoras
   name: Nicephorus Gregoras
   born: 1295
   died: 1360
   years: c. 1295 to 1360
 
+- id: nicholas-metropolis
+  name: Nicholas Metropolis
+  born: 1915
+  died: 1999
+
 - id: nicholas-rhabdas
   name: Nicholas Rhabdas
   active: '1341'
+
+- id: nick-rozenblyum
+  name: Nick Rozenblyum
 
 - id: nicola-festa
   name: Nicola Festa
   died: 1940
   years: d. c. 1940
 
+- id: nicolas-bourbaki
+  name: Nicolas Bourbaki
+
+- id: nicolas-chuquet
+  name: Nicolas Chuquet
+  born: 1445
+  died: 1488
+  years: c. 1445 to 1488
+
+- id: nicolas-de-condorcet
+  name: Nicolas de Condorcet
+  born: 1743
+  died: 1794
+
 - id: nicolas-halma
   name: Nicolas Halma
   died: 1828
+
+- id: nicolas-pike
+  name: Nicolas Pike
+  born: 1743
+  died: 1819
+
+- id: nicolaus-bernoulli
+  name: Nicolaus Bernoulli
+  born: 1687
+  died: 1759
+
+- id: nicolaus-copernicus
+  name: Nicolaus Copernicus
+  born: 1473
+  died: 1543
+
+- id: nicole-oresme
+  name: Nicole Oresme
+  born: 1320
+  died: 1382
+  years: c. 1320 to 1382
 
 - id: nicomachus-of-gerasa
   name: Nicomachus of Gerasa
@@ -91,10 +164,40 @@
   died: 120
   years: c. 60 to 120 CE
 
+- id: niels-henrik-abel
+  name: Niels Henrik Abel
+  born: 1802
+  died: 1829
+
+- id: nikephoros-theotokis
+  name: Nikephoros Theotokis
+  born: 1731
+  died: 1800
+
 - id: nikolai-bubnov
   name: Nikolai Bubnov
+  born: 1858
   died: 1943
   years: d. c. 1943
+
+- id: nikolai-chebotarev
+  name: Nikolai Chebotarev
+  born: 1894
+  died: 1947
+
+- id: nikolai-lobachevsky
+  name: Nikolai Lobachevsky
+  born: 1792
+  died: 1856
+
+- id: nikolai-luzin
+  name: Nikolai Luzin
+  born: 1883
+  died: 1950
+
+- id: nikolai-sonin
+  name: Nikolai Sonin
+  died: 1915
 
 - id: nilakantha-somayaji
   name: Nilakantha Somayaji
@@ -102,5 +205,23 @@
   died: 1544
   years: 1444 to after 1544
 
+- id: nina-bari
+  name: Nina Bari
+  born: 1901
+  died: 1961
+
 - id: nipsus
   name: Nipsus
+
+- id: nitin-saxena
+  name: Nitin Saxena
+  born: 1981
+
+- id: noga-alon
+  name: Noga Alon
+  born: 1956
+
+- id: norbert-wiener
+  name: Norbert Wiener
+  born: 1894
+  died: 1964

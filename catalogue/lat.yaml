@@ -1,0 +1,1734 @@
+# The catalogue, area lat. The format is in docs/catalogue.md.
+
+- id: bede-temporum-ratione
+  tier: A
+  title:
+    orig: De temporum ratione
+    en: The reckoning of time
+  date: '725'
+  years: [725, 725]
+  author: Bede (c. 673 to 735)
+  people:
+    - {who: bede, role: author}
+  lang: [lat]
+  why: The handbook of calendar arithmetic for five centuries, with a full account of counting on the fingers.
+  size: ~200p
+  pages: 200
+  claim: P
+  sources:
+    - name: archive.org, Migne PL 90
+      url: https://archive.org/details/bim_early-english-books-1641-1700_1850_90
+  edition: {year: 1850, note: archive.org record of the scan}
+  group: 'Reckoning the year: from Bede to Kirik, 700 to 1140'
+
+- id: alcuin-propositiones
+  tier: A
+  title:
+    orig: Propositiones ad acuendos iuvenes
+    en: Problems to sharpen the young
+  date: c. 800
+  years: [800, 800]
+  author: Attributed to Alcuin of York (c. 735 to 804)
+  people:
+    - {who: attributed-to-alcuin-of-york, role: author}
+  lang: [lat]
+  why: The oldest Latin collection of puzzles, with the wolf, the goat and the cabbage at the river.
+  size: ~10p
+  pages: 10
+  claim: P
+  sources:
+    - name: archive.org, Migne PL 101
+      url: https://archive.org/details/bim_early-english-books-1641-1700_1860_101
+    - name: text
+      url: https://www.archimedes-lab.org/earlymathpuzzlers/alcuin_propositiones.html
+      kind: text
+  edition: {year: 1860, note: archive.org record of the scan}
+  group: 'Reckoning the year: from Bede to Kirik, 700 to 1140'
+
+- id: hrotsvit-sapientia
+  tier: B
+  title:
+    orig: Sapientia
+    en: Sapientia
+  date: c. 970
+  years: [970, 970]
+  author: Hrotsvit of Gandersheim (c. 935 to c. 1000)
+  people:
+    - {who: hrotsvit-of-gandersheim, role: author}
+  lang: [lat]
+  why: Also called *Passio sanctarum virginum Fidei, Spei et Karitatis* (Wisdom, or the passion of the holy maidens Faith, Hope and Charity). A play by a canoness in which a mother answers the emperor with a lesson on perfect, abundant and deficient numbers.
+  size: ~20p
+  pages: 20
+  claim: P
+  sources:
+    - name: la.wikisource
+      url: https://la.wikisource.org/wiki/Sapientia_(Hrotsvitha
+      kind: text
+  source_note: la.wikisource) (text)
+  group: 'Reckoning the year: from Bede to Kirik, 700 to 1140'
+
+- id: gerbert-opera-mathematica
+  tier: A
+  title:
+    orig: Opera mathematica
+    en: Mathematical works
+  date: 972 to 1003
+  years: [972, 1003]
+  author: Gerbert of Aurillac, Pope Sylvester II (c. 946 to 1003), ed. Nikolai Bubnov (1858 to 1943)
+  people:
+    - {who: gerbert-of-aurillac, role: author}
+    - {who: pope-sylvester-ii, role: author}
+    - {who: nikolai-bubnov, role: editor}
+  lang: [lat]
+  why: Letters and rules for the abacus with marked counters, the first Latin use of the western Arabic number signs, in the edition of 1899.
+  size: ~750p
+  pages: 750
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/operamathematic00bubngoog
+  edition: {year: 1899, note: archive.org record of the scan}
+  group: 'Reckoning the year: from Bede to Kirik, 700 to 1140'
+
+- id: kirik-uchenie
+  tier: A
+  title:
+    orig: Учение имже ведати человеку числа всех лет
+    en: Uchenie imzhe vedati cheloveku chisla vsekh let, Teaching by which a person may know the numbers of all years
+  date: '1136'
+  years: [1136, 1136]
+  author: Kirik of Novgorod (1110 to after 1136)
+  people:
+    - {who: kirik-of-novgorod, role: author}
+  lang: [orv]
+  why: The oldest dated mathematical work of Rus; it counts months, days and hours since the Creation and divides the hour by fives.
+  size: ~10p
+  pages: 10
+  claim: P
+  group: 'Reckoning the year: from Bede to Kirik, 700 to 1140'
+
+- id: adelard-regule-abaci
+  tier: B
+  title:
+    orig: Regule abaci
+    en: Rules of the abacus
+  date: c. 1110
+  years: [1110, 1110]
+  author: Adelard of Bath (c. 1080 to c. 1152), ed. Baldassarre Boncompagni (1821 to 1894)
+  people:
+    - {who: adelard-of-bath, role: author}
+    - {who: baldassarre-boncompagni, role: editor}
+  lang: [lat]
+  why: The last state of the old counting board, by the man who later translated Euclid and the tables of al-Khwarizmi from Arabic.
+  size: ~44p
+  pages: 44
+  claim: P
+  sources:
+    - name: archive.org, Bullettino 14
+      url: https://archive.org/details/bullebiblistoriamatema14
+  edition: {year: 1881, note: archive.org record of the scan}
+  group: 'From Arabic into Latin: the twelfth century'
+
+- id: euclid-campanus-1482
+  tier: A
+  title:
+    orig: Preclarissimus liber elementorum Euclidis
+    en: The most famous book of the Elements of Euclid
+  date: c. 1255, printed 1482
+  years: [1255, 1482]
+  author: Euclid, in the version of Campanus of Novara (c. 1220 to 1296)
+  people:
+    - {who: euclid, role: author}
+    - {who: campanus-of-novara, role: copyist}
+  lang: [lat]
+  why: The Latin Euclid of the universities, made from the twelfth century translations, and the first printed book with geometric diagrams in quantity.
+  size: ~276p
+  pages: 276
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/OEXV231RES
+  group: 'From Arabic into Latin: the twelfth century'
+
+- id: robert-chester-algebra
+  tier: A
+  title:
+    orig: Liber algebrae et almucabola
+    en: The book of algebra and almucabala
+  date: '1145'
+  years: [1145, 1145]
+  author: Robert of Chester (active 1141 to 1150), ed. Louis Charles Karpinski (1878 to 1956)
+  people:
+    - {who: robert-of-chester, role: author}
+    - {who: louis-charles-karpinski, role: editor}
+  lang: [lat, eng]
+  why: The first algebra in Latin, set beside an English version in the edition of 1915.
+  size: ~202p
+  pages: 202
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/robertofchesters0000unse
+  edition: {year: 1915, note: archive.org record of the scan}
+  group: 'From Arabic into Latin: the twelfth century'
+
+- id: gerard-cremona-algebra
+  tier: A
+  title:
+    orig: Liber Maumeti filii Moysi Alchoarismi de algebra et almuchabala
+    en: The book of Muhammad son of Moses al-Khwarizmi on algebra and almucabala
+  date: c. 1170
+  years: [1170, 1170]
+  author: Gerard of Cremona (c. 1114 to 1187), ed. Guglielmo Libri (1803 to 1869)
+  people:
+    - {who: gerard-of-cremona, role: author}
+    - {who: guglielmo-libri, role: editor}
+  lang: [lat]
+  why: The better of the two Latin versions and close to the Arabic; it is an appendix to volume 1 of the history by Libri.
+  size: ~45p
+  pages: 45
+  claim: P
+  sources:
+    - name: archive.org, Libri vol. 1
+      url: https://archive.org/details/histoiredesscien01libr
+  edition: {year: 1838, note: archive.org record of the scan}
+  group: 'From Arabic into Latin: the twelfth century'
+
+- id: fibonacci-liber-abbaci
+  tier: A
+  title:
+    orig: Liber abbaci
+    en: The book of calculation
+  date: 1202, revised 1228
+  years: [1202, 1228]
+  author: Leonardo of Pisa, called Fibonacci (c. 1170 to after 1240), ed. Baldassarre Boncompagni (1821 to 1894)
+  people:
+    - {who: leonardo-of-pisa-called-fibonacci, role: author}
+    - {who: baldassarre-boncompagni, role: editor}
+  lang: [lat]
+  why: Arabic numerals, commerce, false position, algebra and the rabbits; the source of European commercial arithmetic.
+  size: ~469p
+  pages: 469
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_CrdUBgtAZFoC
+  edition: {year: 1857, note: archive.org record of the scan}
+  group: The thirteenth century
+
+- id: fibonacci-practica-geometriae
+  tier: B
+  title:
+    orig: Practica geometriae
+    en: The practice of geometry
+  date: '1220'
+  years: [1220, 1220]
+  author: Leonardo of Pisa, called Fibonacci (c. 1170 to after 1240), ed. Baldassarre Boncompagni (1821 to 1894)
+  people:
+    - {who: leonardo-of-pisa-called-fibonacci, role: author}
+    - {who: baldassarre-boncompagni, role: editor}
+  lang: [lat]
+  why: Measurement, cube roots and the division of figures, with much of a lost book of Euclid.
+  size: ~291p
+  pages: 291
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_JYb-VYM12ocC
+  edition: {year: 1862, note: archive.org record of the scan}
+  group: The thirteenth century
+
+- id: fibonacci-liber-quadratorum
+  tier: A
+  title:
+    orig: Tre scritti inediti
+    en: Three unpublished writings
+  date: '1225'
+  years: [1225, 1225]
+  author: Leonardo of Pisa, called Fibonacci (c. 1170 to after 1240), ed. Baldassarre Boncompagni (1821 to 1894)
+  people:
+    - {who: leonardo-of-pisa-called-fibonacci, role: author}
+    - {who: baldassarre-boncompagni, role: editor}
+  lang: [lat]
+  why: '*Flos*, *Epistola ad magistrum Theodorum*, *Liber quadratorum* (Three writings: The flower, Letter to Master Theodore, The book of squares). The best number theory in Europe between Diophantus and Fermat, and a cubic root to nine places.'
+  size: ~140p
+  pages: 140
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_jdhMAAAAMAAJ
+  edition: {year: 1854, note: archive.org record of the scan}
+  group: The thirteenth century
+
+- id: jordanus-numeris-datis
+  tier: A
+  title:
+    orig: De numeris datis
+    en: On given numbers
+  date: c. 1225
+  years: [1225, 1225]
+  author: Jordanus de Nemore (active c. 1220), ed. Peter Treutlein (1845 to 1912)
+  people:
+    - {who: jordanus-de-nemore, role: author}
+    - {who: peter-treutlein, role: editor}
+  lang: [lat]
+  why: Equations solved in general form with letters in place of numbers, more than three centuries before Viète.
+  size: ~40p
+  pages: 40
+  claim: P
+  sources:
+    - name: archive.org, Abhandlungen 2
+      url: https://archive.org/details/abhandlungenzur06servgoog
+  edition: {year: 1877, note: archive.org record of the scan}
+  group: The thirteenth century
+
+- id: jordanus-arithmetica
+  tier: B
+  title:
+    orig: Arithmetica decem libris demonstrata
+    en: Arithmetic demonstrated in ten books
+  date: c. 1225, printed 1496
+  years: [1225, 1496]
+  author: Jordanus de Nemore (active c. 1220), ed. Jacques Lefèvre d'Étaples (c. 1455 to 1536)
+  people:
+    - {who: jordanus-de-nemore, role: author}
+    - {who: jacques-lefevre-detaples, role: editor}
+  lang: [lat]
+  why: Number theory built like Euclid from definitions and proofs, with the additive triangle used as a tool.
+  size: ~144p
+  pages: 144
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/inhocopereconten00jord
+  group: The thirteenth century
+
+- id: sacrobosco-algorismus
+  tier: A
+  title:
+    orig: Algorismus vulgaris
+    en: The common algorism
+  date: c. 1230
+  years: [1230, 1230]
+  author: Johannes de Sacrobosco (c. 1195 to c. 1256), ed. Maximilian Curtze (1837 to 1903)
+  people:
+    - {who: johannes-de-sacrobosco, role: author}
+    - {who: maximilian-curtze, role: editor}
+  lang: [lat]
+  why: With the commentary of Petrus de Dacia (active c. 1290). The arithmetic text of the medieval university, in a careful edition of 1897.
+  size: ~110p
+  pages: 110
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/petriphilomenid00curtgoog
+  edition: {year: 1897, note: archive.org record of the scan}
+  group: The thirteenth century
+
+- id: sacrobosco-sphaera
+  tier: B
+  title:
+    orig: Tractatus de sphaera
+    en: Treatise on the sphere
+  date: c. 1230, printed 1485
+  years: [1230, 1485]
+  author: Johannes de Sacrobosco (c. 1195 to c. 1256)
+  people:
+    - {who: johannes-de-sacrobosco, role: author}
+  lang: [lat]
+  why: Every student of four centuries learned the round Earth and the heavens here.
+  size: ~128p
+  pages: 128
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ita-bnc-in1-00000266-001
+  group: The thirteenth century
+
+- id: villedieu-carmen
+  tier: B
+  title:
+    orig: Carmen de algorismo
+    en: The song of algorism
+  date: c. 1200
+  years: [1200, 1200]
+  author: Alexander de Villa Dei (c. 1170 to c. 1250), ed. James Orchard Halliwell (1820 to 1889)
+  people:
+    - {who: alexander-de-villa-dei, role: author}
+    - {who: james-orchard-halliwell, role: editor}
+  lang: [lat]
+  why: The new arithmetic in hexameters to learn by heart; it lies behind the English and Icelandic texts.
+  size: ~11p
+  pages: 11
+  claim: P
+  sources:
+    - name: archive.org, Rara Mathematica
+      url: https://archive.org/details/raramathematicao00halluoft
+  edition: {year: 1839, note: archive.org record of the scan}
+  group: The thirteenth century
+
+- id: de-vetula
+  tier: B
+  title:
+    orig: De vetula
+    en: On the old woman
+  date: c. 1250
+  years: [1250, 1250]
+  author: Attributed to Richard de Fournival (1201 to 1260)
+  people:
+    - {who: attributed-to-richard-de-fournival, role: author}
+  lang: [lat]
+  why: A poem passed off as Ovid. It lists all 216 falls of three dice and their 56 kinds, the oldest correct count of chances now known.
+  size: ~118p
+  pages: 118
+  claim: P
+  sources:
+    - name: archive.org, print of 1534
+      url: https://archive.org/details/povidiinasonispelignensis
+  edition: {year: 1534}
+  group: The thirteenth century
+
+- id: lull-ars-magna
+  tier: B
+  title:
+    orig: Ars generalis ultima; Ars brevis
+    en: The last general art and The brief art
+  date: 1305 to 1308
+  years: [1305, 1308]
+  author: Ramon Llull (c. 1232 to 1316)
+  people:
+    - {who: ramon-llull, role: author}
+  lang: [lat]
+  why: All pairs and triples of a set of terms, made with turning wheels; Leibniz took his combinatorics from here.
+  size: ~604p
+  pages: 604
+  claim: P
+  sources:
+    - name: archive.org, print of 1596
+      url: https://archive.org/details/bub_gb_k334cEAvl5gC
+  edition: {year: 1596}
+  group: The thirteenth century
+
+- id: lull-voting
+  tier: B
+  title:
+    orig: Artificium electionis personarum
+    en: The method for the election of persons
+  date: c. 1274 to 1299
+  years: [1274, 1299]
+  author: Ramon Llull (c. 1232 to 1316)
+  people:
+    - {who: ramon-llull, role: author}
+  lang: [lat, cat]
+  why: A chapter of *Blanquerna*, and *De arte eleccionis* (The method for electing persons, How Natana was made abbess, and On the art of election). Three election rules by pairwise vote, five centuries before Borda and Condorcet.
+  size: ~12p
+  pages: 12
+  claim: '?'
+  group: The thirteenth century
+
+- id: grosseteste-de-lineis
+  tier: B
+  title:
+    orig: De luce; De lineis, angulis et figuris
+    en: On light, and On lines, angles and figures
+  date: c. 1230
+  years: [1230, 1230]
+  author: Robert Grosseteste (c. 1170 to 1253), ed. Ludwig Baur (1871 to 1943)
+  people:
+    - {who: robert-grosseteste, role: author}
+    - {who: ludwig-baur, role: editor}
+  lang: [lat]
+  why: The claim that nature must be studied by geometry, and an argument with infinite sums of different size.
+  size: ~15p
+  pages: 15
+  claim: P
+  sources:
+    - name: archive.org, Philosophische Werke
+      url: https://archive.org/details/ldpd_7395671_000
+  edition: {year: 1912, note: archive.org record of the scan}
+  group: The thirteenth century
+
+- id: icelandic-algorismus
+  tier: A
+  title:
+    orig: Algorismus
+    en: Algorism
+  date: c. 1306
+  years: [1306, 1306]
+  author: Anonymous; copy of Haukr Erlendsson (d. 1334), ed. Finnur Jónsson (1858 to 1934) and Eiríkur Jónsson (1822 to 1899)
+  people:
+    - {who: haukr-erlendsson, role: copyist}
+    - {who: finnur-jonsson, role: editor}
+    - {who: eirikur-jonsson, role: editor}
+  lang: [non]
+  why: In *Hauksbók* (Algorism, in the Book of Haukr). The first arithmetic with Arabic numerals in a Nordic language, and one of the first in any vernacular of northern Europe.
+  size: ~8p
+  pages: 8
+  claim: P
+  sources:
+    - name: archive.org, Hauksbók
+      url: https://archive.org/details/hauksbokudgivene00kobeuoft
+  group: The thirteenth century
+
+- id: alfonsine-tables
+  tier: B
+  title:
+    orig: Tabulae astronomicae Alfontii regis
+    en: The astronomical tables of King Alfonso
+  date: c. 1272, printed 1483
+  years: [1272, 1483]
+  author: Isaac ben Sid and Judah ben Moses ha-Cohen (active 1250 to 1276) for Alfonso X of Castile (1221 to 1284)
+  people:
+    - {who: isaac-ben-sid, role: author}
+    - {who: judah-ben-moses-ha-cohen, role: author}
+    - {who: alfonso-x-of-castile, role: author}
+  lang: [lat]
+  why: The tables used in all Europe until Copernicus, started by two Jewish astronomers at Toledo.
+  size: ~194p
+  pages: 194
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ita-bnc-in2-00001885-001
+  group: The thirteenth century
+
+- id: bradwardine-proportionibus
+  tier: A
+  title:
+    orig: Tractatus de proportionibus velocitatum
+    en: Treatise on the ratios of speeds
+  date: 1328, printed 1505
+  years: [1328, 1505]
+  author: Thomas Bradwardine (c. 1300 to 1349)
+  people:
+    - {who: thomas-bradwardine, role: author}
+  lang: [lat]
+  why: Speed follows the power of a ratio, the first use of a law of exponents in physics; the print also holds texts by Oresme and Blasius of Parma.
+  size: ~156p
+  pages: 156
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_A_wa-fKNyG0C
+  group: 'Oxford, Paris and the English tongue: the fourteenth century'
+
+- id: swineshead-calculationes
+  tier: B
+  title:
+    orig: Calculationes
+    en: Calculations
+  date: c. 1350, printed 1520
+  years: [1350, 1520]
+  author: Richard Swineshead, called the Calculator (active 1340 to 1354)
+  people:
+    - {who: richard-swineshead, role: author}
+  lang: [lat]
+  why: The far point of the Oxford school, with sums of infinite series in words; Leibniz asked for a new edition.
+  size: ~150p
+  pages: 150
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_4d4indYqI80C
+  group: 'Oxford, Paris and the English tongue: the fourteenth century'
+
+- id: oresme-algorismus-proportionum
+  tier: A
+  title:
+    orig: Algorismus proportionum
+    en: Algorism of ratios
+  date: c. 1355
+  years: [1355, 1355]
+  author: Nicole Oresme (c. 1320 to 1382), ed. Maximilian Curtze (1837 to 1903)
+  people:
+    - {who: nicole-oresme, role: related}
+    - {who: maximilian-curtze, role: editor}
+  lang: [lat]
+  why: Rules for fractional exponents with their own notation, the first known.
+  size: ~30p
+  pages: 30
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/AlgorismusProportionumCurtze
+  edition: {year: 1868, note: archive.org record of the scan}
+  group: 'Oxford, Paris and the English tongue: the fourteenth century'
+
+- id: oresme-configurationibus
+  tier: A
+  title:
+    orig: Tractatus de configurationibus qualitatum et motuum
+    en: Treatise on the configurations of qualities and motions
+  date: c. 1355
+  years: [1355, 1355]
+  author: Nicole Oresme (c. 1320 to 1382), ed. Marshall Clagett (1916 to 2005)
+  people:
+    - {who: nicole-oresme, role: related}
+    - {who: marshall-clagett, role: editor}
+  lang: [lat]
+  why: It draws a changing quantity as a figure, proves the mean speed rule by area; his questions on Euclid, close in date, show that the harmonic series has no finite sum.
+  size: ~200p
+  pages: 200
+  claim: C
+  group: 'Oxford, Paris and the English tongue: the fourteenth century'
+
+- id: latitudinibus-formarum
+  tier: B
+  title:
+    orig: Tractatus de latitudinibus formarum
+    en: Treatise on the widths of forms
+  date: c. 1390, printed 1482
+  years: [1390, 1482]
+  author: After Nicole Oresme, perhaps by Jacobus de Sancto Martino (active c. 1390)
+  people:
+    - {who: nicole-oresme, role: related}
+    - {who: jacobus-de-sancto-martino, role: author}
+  lang: [lat]
+  why: The short school version, and the form in which print spread the graphs of Oresme.
+  size: ~49p
+  pages: 49
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ita-bnc-in2-00001198-003
+  group: 'Oxford, Paris and the English tongue: the fourteenth century'
+
+- id: chaucer-astrolabe
+  tier: B
+  title:
+    orig: A Treatise on the Astrolabe
+  date: '1391'
+  years: [1391, 1391]
+  author: Geoffrey Chaucer (c. 1343 to 1400), ed. Walter William Skeat (1835 to 1912)
+  people:
+    - {who: geoffrey-chaucer, role: author}
+    - {who: walter-william-skeat, role: editor}
+  lang: [enm]
+  why: The oldest technical manual in English about an instrument, written for a ten year old boy.
+  size: ~224p
+  pages: 224
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/onastrol00chautreatiserich
+    - name: text
+      url: https://archive.org/details/chaucersworksvol45027gut
+      kind: text
+  edition: {year: 1872, note: archive.org record of the scan}
+  group: 'Oxford, Paris and the English tongue: the fourteenth century'
+
+- id: crafte-of-nombrynge
+  tier: B
+  title:
+    orig: The Crafte of Nombrynge
+  date: c. 1430
+  years: [1430, 1430]
+  author: Anonymous, ed. Robert Steele (1860 to 1944)
+  people:
+    - {who: robert-steele, role: editor}
+  lang: [enm]
+  why: With *The Art of Nombryng* and other tracts. The first arithmetic in English, a gloss on the poem of Villedieu.
+  size: ~122p
+  pages: 122
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/earliestarithmet00steeuoft
+    - name: text
+      url: https://archive.org/details/theearliestarith25664gut
+      kind: text
+  edition: {year: 1922, note: archive.org record of the scan}
+  group: 'Oxford, Paris and the English tongue: the fourteenth century'
+
+- id: prachatice-algorismus
+  tier: C
+  title:
+    orig: Algorismus prosaycus
+    en: Algorism in prose
+  date: c. 1400
+  years: [1400, 1400]
+  author: Christian of Prachatice (c. 1360 to 1439), ed. František Josef Studnička (1836 to 1903)
+  people:
+    - {who: christian-of-prachatice, role: author}
+    - {who: frantisek-josef-studnicka, role: editor}
+  lang: [lat, ces]
+  why: The arithmetic taught at Prague, by a teacher and friend of Jan Hus.
+  size: ~16p
+  pages: 16
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/algorismusprosa00pracgoog
+  edition: {year: 1893, note: archive.org record of the scan}
+  group: 'Oxford, Paris and the English tongue: the fourteenth century'
+
+- id: jacopo-tractatus-algorismi
+  tier: B
+  title:
+    orig: Tractatus algorismi
+    en: Treatise on algorism
+  date: '1307'
+  years: [1307, 1307]
+  author: Jacopo da Firenze (active 1307), ed. Jens Høyrup
+  people:
+    - {who: jacopo-da-firenze, role: author}
+    - {who: jens-hoyrup, role: editor}
+  lang: [ita]
+  why: One of the first abbacus books, written at Montpellier; one copy holds the oldest algebra in Italian.
+  size: ~150p
+  pages: 150
+  claim: C
+  group: Abbacus schools, merchants and the first printed arithmetics
+
+- id: dardi-aliabraa
+  tier: B
+  title:
+    orig: Aliabraa argibra
+    en: Algebra
+  date: '1344'
+  years: [1344, 1344]
+  author: Dardi of Pisa (active 1344), ed. Raffaella Franci
+  people:
+    - {who: dardi-of-pisa, role: author}
+    - {who: raffaella-franci, role: editor}
+  lang: [ita]
+  why: The first book in a European language given wholly to algebra, with 198 types of equation.
+  size: ~300p
+  pages: 300
+  claim: C
+  group: Abbacus schools, merchants and the first printed arithmetics
+
+- id: chuquet-triparty
+  tier: A
+  title:
+    orig: Triparty en la science des nombres
+    en: The science of numbers in three parts
+  date: 1484, printed 1880
+  years: [1484, 1880]
+  author: Nicolas Chuquet (c. 1445 to 1488), ed. Aristide Marre (1823 to 1918)
+  people:
+    - {who: nicolas-chuquet, role: author}
+    - {who: aristide-marre, role: editor}
+  lang: [frm]
+  why: Zero and negative exponents, negative roots, and the words billion and trillion; it lay unread for four centuries.
+  size: ~260p
+  pages: 260
+  claim: P
+  sources:
+    - name: archive.org, Bullettino 13
+      url: https://archive.org/details/bullebiblistoriamatema13
+  group: Abbacus schools, merchants and the first printed arithmetics
+
+- id: treviso-arithmetic
+  tier: A
+  title:
+    orig: Larte de labbacho
+    en: The art of the abbacus
+  date: '1478'
+  years: [1478, 1478]
+  author: Anonymous, perhaps printed by Gerardus de Lisa (d. 1499)
+  people:
+    - {who: gerardus-de-lisa, role: author}
+  lang: [vec]
+  why: The Treviso Arithmetic. The first dated printed arithmetic, a small book for young merchants in the speech of the Veneto.
+  size: ~124p
+  pages: 124
+  claim: P
+  sources:
+    - name: Centro Morin
+      url: https://www.centromorin.it/info/abacho/abacho.htm
+    - name: text
+      url: https://vec.wikisource.org/wiki/Larte_de_labbacho
+      kind: text
+  group: Abbacus schools, merchants and the first printed arithmetics
+
+- id: calandri-aritmetica
+  tier: B
+  title:
+    orig: De arimethrica opusculum
+    en: A little work on arithmetic
+  date: '1491'
+  years: [1491, 1491]
+  author: Filippo Calandri (active 1491)
+  people:
+    - {who: filippo-calandri, role: author}
+  lang: [ita]
+  why: In Italian. The first printed arithmetic with pictures for its problems and the first to print long division in the modern layout.
+  size: ~208p
+  pages: 208
+  claim: P
+  group: Abbacus schools, merchants and the first printed arithmetics
+
+- id: santcliment-aritmetica
+  tier: B
+  title:
+    orig: Summa de l'art d'aritmètica
+    en: Summa of the art of arithmetic
+  date: '1482'
+  years: [1482, 1482]
+  author: Francesc Santcliment (active 1482)
+  people:
+    - {who: francesc-santcliment, role: author}
+  lang: [cat]
+  why: Barcelona. The second dated arithmetic in print and the first in Catalan.
+  size: ~280p
+  pages: 280
+  claim: P
+  group: Abbacus schools, merchants and the first printed arithmetics
+
+- id: pellos-compendion
+  tier: C
+  title:
+    orig: Compendion de lo abaco
+    en: Compendium of the abbacus
+  date: '1492'
+  years: [1492, 1492]
+  author: Francés Pellos (active 1492)
+  people:
+    - {who: frances-pellos, role: author}
+  lang: [oci]
+  why: Turin. The arithmetic of Nice in Occitan, with an early use of a point before the last figures.
+  size: ~160p
+  pages: 160
+  claim: P
+  group: Abbacus schools, merchants and the first printed arithmetics
+
+- id: bamberg-rechenbuch
+  tier: B
+  title:
+    orig: Rechenbuch
+    en: Reckoning book
+  date: 1482 to 1483
+  years: [1482, 1483]
+  author: Ulrich Wagner (d. 1489 or 1490)
+  people:
+    - {who: ulrich-wagner, role: author}
+  lang: [deu]
+  why: Bamberg. The first printed commercial arithmetic in German.
+  size: ~150p
+  pages: 150
+  claim: P
+  sources:
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-29197
+  group: Abbacus schools, merchants and the first printed arithmetics
+
+- id: widmann-behende-rechenung
+  tier: A
+  title:
+    orig: Behende und hubsche Rechenung auff allen Kauffmanschafft
+    en: Quick and neat reckoning for all trade
+  date: '1489'
+  years: [1489, 1489]
+  author: Johannes Widmann (c. 1460 to after 1498)
+  people:
+    - {who: johannes-widmann, role: author}
+  lang: [deu]
+  why: The first printed `+` and `-`; the scan is the edition of 1519.
+  size: ~400p
+  pages: 400
+  claim: P
+  sources:
+    - name: Elbląg Digital Library on archive.org
+      url: https://archive.org/details/dlibra.bibliotekaelblaska.pl.383.160762377
+  group: Abbacus schools, merchants and the first printed arithmetics
+
+- id: pacioli-summa
+  tier: A
+  title:
+    orig: Summa de arithmetica, geometria, proportioni et proportionalita
+    en: Summa of arithmetic, geometry, ratio and proportion
+  date: '1494'
+  years: [1494, 1494]
+  author: Luca Pacioli (c. 1447 to 1517)
+  people:
+    - {who: luca-pacioli, role: author}
+  lang: [ita]
+  why: The encyclopedia from which the algebraists of the next century started, with the first printed account of double entry bookkeeping.
+  size: ~626p
+  pages: 626
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/summadearithmeti00paci
+  group: Abbacus schools, merchants and the first printed arithmetics
+
+- id: alberti-ludi
+  tier: B
+  title:
+    orig: Ludi matematici
+    en: Mathematical games
+  date: c. 1450
+  years: [1450, 1450]
+  author: Leon Battista Alberti (1404 to 1472), ed. Cosimo Bartoli (1503 to 1572)
+  people:
+    - {who: leon-battista-alberti, role: author}
+    - {who: cosimo-bartoli, role: editor}
+  lang: [ita]
+  why: Or *Piacevolezze matematiche* (Mathematical games). Twenty problems of measuring at a distance, by sight, water and shadow, for a prince.
+  size: ~30p
+  pages: 30
+  claim: P
+  sources:
+    - name: archive.org, Opuscoli morali 1568
+      url: https://archive.org/details/bub_gb_Xju09GVJL6YC
+  edition: {year: 1568}
+  group: Triangles, perspective and measure in the fifteenth century
+
+- id: piero-prospectiva-pingendi
+  tier: A
+  title:
+    orig: De prospectiva pingendi
+    en: On perspective for painting
+  date: c. 1475, printed 1899
+  years: [1475, 1899]
+  author: Piero della Francesca (c. 1415 to 1492), ed. Constantin Winterberg
+  people:
+    - {who: piero-della-francesca, role: author}
+    - {who: constantin-winterberg, role: editor}
+  lang: [ita, deu]
+  why: Perspective as proved geometry, worked point by point on heads and columns.
+  size: ~396p
+  pages: 396
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/petruspictorbur00wintgoog
+  group: Triangles, perspective and measure in the fifteenth century
+
+- id: piero-corporibus-regularibus
+  tier: B
+  title:
+    orig: Libellus de quinque corporibus regularibus
+    en: Little book on the five regular bodies
+  date: c. 1485
+  years: [1485, 1485]
+  author: Piero della Francesca (c. 1415 to 1492), ed. Girolamo Mancini (1832 to 1924)
+  people:
+    - {who: piero-della-francesca, role: author}
+    - {who: girolamo-mancini, role: editor}
+  lang: [lat, ita]
+  why: With the *Trattato d'abaco* (Abbacus treatise) behind it. It brings back several solids of Archimedes, and Pacioli printed it as his own.
+  size: ~130p
+  pages: 130
+  claim: P
+  group: Triangles, perspective and measure in the fifteenth century
+
+- id: pacioli-divina-proportione
+  tier: B
+  title:
+    orig: Divina proportione
+    en: Divine proportion
+  date: '1509'
+  years: [1509, 1509]
+  author: Luca Pacioli (c. 1447 to 1517)
+  people:
+    - {who: luca-pacioli, role: author}
+  lang: [ita]
+  why: The golden section and the solids, with plates after Leonardo da Vinci (1452 to 1519).
+  size: ~320p
+  pages: 320
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/divinaproportion00paci
+  group: Triangles, perspective and measure in the fifteenth century
+
+- id: durer-underweysung
+  tier: A
+  title:
+    orig: Underweysung der Messung
+    en: Instruction in measurement
+  date: '1525'
+  years: [1525, 1525]
+  author: Albrecht Dürer (1471 to 1528)
+  people:
+    - {who: albrecht-durer, role: author}
+  lang: [deu]
+  why: The first geometry for artists printed in German, with nets of solids, spirals and drawing machines.
+  size: ~192p
+  pages: 192
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/vnderweysungderm00drer
+    - name: e-rara, 1538
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-8271
+  edition: {year: 1538}
+  group: Triangles, perspective and measure in the fifteenth century
+
+- id: regiomontanus-triangulis
+  tier: A
+  title:
+    orig: De triangulis omnimodis
+    en: On triangles of every kind
+  date: 1464, printed 1533
+  years: [1464, 1533]
+  author: Johannes Regiomontanus (1436 to 1476), ed. Johannes Schöner (1477 to 1547)
+  people:
+    - {who: johannes-regiomontanus, role: author}
+    - {who: johannes-schoner, role: editor}
+  lang: [lat]
+  why: The book that made trigonometry a science of its own in Europe.
+  size: ~239p
+  pages: 239
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ARes352131
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-79845
+  group: Triangles, perspective and measure in the fifteenth century
+
+- id: regiomontanus-epytoma
+  tier: B
+  title:
+    orig: Epytoma in Almagestum Ptolemaei
+    en: Epitome of the Almagest of Ptolemy
+  date: 1462, printed 1496
+  years: [1462, 1496]
+  author: Georg von Peuerbach (1423 to 1461) and Johannes Regiomontanus (1436 to 1476)
+  people:
+    - {who: georg-von-peuerbach, role: author}
+    - {who: johannes-regiomontanus, role: author}
+  lang: [lat]
+  why: Copernicus learned Ptolemy from this shorter and clearer account.
+  size: ~222p
+  pages: 222
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/EpytomaIoannisd00Regi
+  group: Triangles, perspective and measure in the fifteenth century
+
+- id: grammateus-rechenbuch
+  tier: B
+  title:
+    orig: Behend unnd khunstlich Rechnung
+    en: Quick and skilful reckoning
+  date: '1521'
+  years: [1521, 1521]
+  author: Heinrich Schreyber, called Grammateus (c. 1495 to 1525)
+  people:
+    - {who: heinrich-schreyber-called-grammateus, role: author}
+  lang: [deu]
+  why: Algebra with plus and minus as signs of operation, and the first German bookkeeping in print.
+  size: ~240p
+  pages: 240
+  claim: P
+  sources:
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-16906
+  group: Reckoning masters and cossists in German lands
+
+- id: ries-rechnung
+  tier: A
+  title:
+    orig: Rechnung auff der Linihen und Federn
+    en: Reckoning on the lines and with the pen
+  date: '1522'
+  years: [1522, 1522]
+  author: Adam Ries (1492 to 1559)
+  people:
+    - {who: adam-ries, role: author}
+  lang: [deu]
+  why: The school book that took Germany from counters to written figures; the scan is the edition of 1525.
+  size: ~100p
+  pages: 100
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ldpd_13272232_000
+    - name: e-rara, 1558
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-10672
+  edition: {year: 1558}
+  group: Reckoning masters and cossists in German lands
+
+- id: rudolff-coss
+  tier: A
+  title:
+    orig: Behend und hubsch Rechnung durch die kunstreichen Regeln Algebre
+    en: Quick and neat reckoning by the skilful rules of algebra
+  date: '1525'
+  years: [1525, 1525]
+  author: Christoff Rudolff (c. 1500 to before 1543)
+  people:
+    - {who: christoff-rudolff, role: author}
+  lang: [deu]
+  why: Called *Die Coss*. The first German algebra book and the first print of the root sign; the scan is the enlarged edition by Stifel of 1553.
+  size: ~990p
+  pages: 990
+  claim: P
+  sources:
+    - name: e-rara, ed. Stifel
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-4047
+  edition: {year: 1553}
+  group: Reckoning masters and cossists in German lands
+
+- id: stifel-arithmetica-integra
+  tier: A
+  title:
+    orig: Arithmetica integra
+    en: Complete arithmetic
+  date: '1544'
+  years: [1544, 1544]
+  author: Michael Stifel (c. 1487 to 1567)
+  people:
+    - {who: michael-stifel, role: author}
+  lang: [lat]
+  why: Negative exponents, binomial coefficients and the pairing of two series that leads to logarithms; the word exponent starts here.
+  size: ~672p
+  pages: 672
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_fndPsRv08R0C
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-10418
+  group: Reckoning masters and cossists in German lands
+
+- id: clavius-calendarii-apologia
+  tier: B
+  title:
+    orig: Novi calendarii Romani apologia
+    en: Defence of the new Roman calendar
+  date: '1588'
+  years: [1588, 1588]
+  author: Christoph Clavius (1538 to 1612)
+  people:
+    - {who: christoph-clavius, role: author}
+  lang: [lat]
+  why: The arithmetic of the calendar that the world now uses, set out by the man who did the sums.
+  size: ~488p
+  pages: 488
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ARes44413
+  group: Reckoning masters and cossists in German lands
+
+- id: cardano-ars-magna
+  tier: A
+  title:
+    orig: Artis magnae, sive de regulis algebraicis, liber unus
+    en: The great art, or the rules of algebra
+  date: '1545'
+  years: [1545, 1545]
+  author: Girolamo Cardano (1501 to 1576), with Lodovico Ferrari (1522 to 1565)
+  people:
+    - {who: girolamo-cardano, role: author}
+    - {who: lodovico-ferrari, role: author}
+  lang: [lat]
+  why: The cubic and the quartic in print, with negative and, once, imaginary roots.
+  size: ~164p
+  pages: 164
+  claim: P
+  sources:
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-9159
+  group: Algebra and Archimedes in Italy
+
+- id: cardano-ludo-aleae
+  tier: A
+  title:
+    orig: Liber de ludo aleae
+    en: The book on games of chance
+  date: c. 1564, printed 1663
+  years: [1564, 1663]
+  author: Girolamo Cardano (1501 to 1576)
+  people:
+    - {who: girolamo-cardano, role: author}
+  lang: [lat]
+  why: The first work on probability, by a gambler; volume 1 of his collected works.
+  size: ~15p
+  pages: 15
+  claim: P
+  sources:
+    - name: archive.org, Opera 1
+      url: https://archive.org/details/imgmar3940MiscellaneaOpal
+  group: Algebra and Archimedes in Italy
+
+- id: tartaglia-quesiti
+  tier: A
+  title:
+    orig: Quesiti et inventioni diverse
+    en: Various questions and inventions
+  date: '1546'
+  years: [1546, 1546]
+  author: Niccolò Tartaglia (c. 1499 to 1557)
+  people:
+    - {who: niccolo-tartaglia, role: author}
+  lang: [ita]
+  why: Gunnery, statics and his side of the quarrel over the cubic, with the rule in verse; the scan is the edition of 1554.
+  size: ~256p
+  pages: 256
+  claim: P
+  sources:
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-9183
+  group: Algebra and Archimedes in Italy
+
+- id: tartaglia-nova-scientia
+  tier: B
+  title:
+    orig: Nova scientia
+    en: The new science
+  date: '1537'
+  years: [1537, 1537]
+  author: Niccolò Tartaglia (c. 1499 to 1557)
+  people:
+    - {who: niccolo-tartaglia, role: author}
+  lang: [ita]
+  why: The first attempt at a mathematical theory of the flight of a shot, and the source of the title that Galileo took up.
+  size: ~104p
+  pages: 104
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/novascientiainve00tart
+  group: Algebra and Archimedes in Italy
+
+- id: ferrari-tartaglia-cartelli
+  tier: B
+  title:
+    orig: I sei cartelli di matematica disfida
+    en: The six placards of mathematical challenge
+  date: 1547 to 1548
+  years: [1547, 1548]
+  author: Lodovico Ferrari (1522 to 1565) and Niccolò Tartaglia (c. 1499 to 1557), ed. Enrico Giordani
+  people:
+    - {who: lodovico-ferrari, role: author}
+    - {who: niccolo-tartaglia, role: author}
+    - {who: enrico-giordani, role: editor}
+  lang: [ita, lat]
+  why: With the answers. The public contest over the cubic, with problems of construction by a compass of fixed opening.
+  size: ~230p
+  pages: 230
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/iseicartellidim00tartgoog
+  group: Algebra and Archimedes in Italy
+
+- id: bombelli-algebra
+  tier: A
+  title:
+    orig: L'algebra
+    en: Algebra
+  date: '1572'
+  years: [1572, 1572]
+  author: Rafael Bombelli (1526 to 1572)
+  people:
+    - {who: rafael-bombelli, role: author}
+  lang: [ita]
+  why: Rules for imaginary numbers that make the cubic formula work in every case, and problems from a manuscript of Diophantus.
+  size: ~650p
+  pages: 650
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sucho-id-l-algebra-parte-maggiore-dellarimetica
+    - name: e-rara, 1579
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-3918
+  edition: {year: 1579}
+  group: Algebra and Archimedes in Italy
+
+- id: maurolico-opuscula
+  tier: B
+  title:
+    orig: Opuscula mathematica
+    en: Short mathematical works
+  date: '1575'
+  years: [1575, 1575]
+  author: Francesco Maurolico (1494 to 1575)
+  people:
+    - {who: francesco-maurolico, role: author}
+  lang: [lat]
+  why: With *Arithmeticorum libri duo* (Mathematical tracts, and two books of arithmetic). The sum of odd numbers proved step by step, an early clear use of induction, by a Sicilian abbot of Greek family.
+  size: ~531p
+  pages: 531
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_Mk-MNxHKSdAC
+    - name: text
+      url: https://people.dm.unipi.it/maurolic/edizioni/arithmet/introfr.htm
+      kind: text
+  group: Algebra and Archimedes in Italy
+
+- id: commandino-pappus
+  tier: B
+  title:
+    orig: Mathematicae collectiones
+    en: Mathematical collections
+  date: '1588'
+  years: [1588, 1588]
+  author: Pappus of Alexandria (4th century), tr. Federico Commandino (1509 to 1575)
+  people:
+    - {who: pappus-of-alexandria, role: author}
+    - {who: federico-commandino, role: translator}
+  lang: [lat]
+  why: The Latin Pappus that Descartes, Fermat and Newton read.
+  size: ~676p
+  pages: 676
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ARes69313
+  group: Algebra and Archimedes in Italy
+
+- id: recorde-ground-of-artes
+  tier: B
+  title:
+    orig: The Ground of Artes
+  date: '1543'
+  years: [1543, 1543]
+  author: Robert Recorde (c. 1512 to 1558)
+  people:
+    - {who: robert-recorde, role: author}
+  lang: [eng]
+  why: Arithmetic as a talk between a master and a scholar; more than forty editions in 150 years, here that of 1614.
+  size: ~777p
+  pages: 777
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bim_early-english-books-1475-1640_the-ground-of-arts-teac_record-robert_1614
+  edition: {year: 1614}
+  group: England learns mathematics in English
+
+- id: recorde-whetstone
+  tier: A
+  title:
+    orig: The Whetstone of Witte
+  date: '1557'
+  years: [1557, 1557]
+  author: Robert Recorde (c. 1512 to 1558)
+  people:
+    - {who: robert-recorde, role: author}
+  lang: [eng]
+  why: The first algebra in English and the birth of the sign `=`.
+  size: ~350p
+  pages: 350
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/b30333179
+  group: England learns mathematics in English
+
+- id: billingsley-euclid
+  tier: A
+  title:
+    orig: The Elements of Geometrie of the most auncient Philosopher Euclide of Megara
+  date: '1570'
+  years: [1570, 1570]
+  author: Henry Billingsley (d. 1606) and John Dee (1527 to 1609)
+  people:
+    - {who: henry-billingsley, role: author}
+    - {who: john-dee, role: author}
+  lang: [eng]
+  why: With a *Mathematicall Praeface*. The first English Euclid, with pop up solids and Dee's map of all the mathematical arts.
+  size: ~1098p
+  pages: 1098
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/elementsgeometr00eucl
+    - name: text of the preface
+      url: https://www.gutenberg.org/ebooks/22062
+      kind: text
+  group: England learns mathematics in English
+
+- id: la-roche-larismethique
+  tier: B
+  title:
+    orig: Larismethique nouellement composee
+    en: Arithmetic newly composed
+  date: '1520'
+  years: [1520, 1520]
+  author: Estienne de La Roche (c. 1470 to c. 1530)
+  people:
+    - {who: estienne-de-la-roche, role: author}
+  lang: [frm]
+  why: Lyon. The first printed algebra in French, in good part taken from Chuquet.
+  size: ~491p
+  pages: 491
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_9xg8AAAAcAAJ
+  group: France and the Low Countries
+
+- id: viete-isagoge
+  tier: A
+  title:
+    orig: In artem analyticem isagoge
+    en: Introduction to the analytic art
+  date: '1591'
+  years: [1591, 1591]
+  author: François Viète (1540 to 1603)
+  people:
+    - {who: francois-viete, role: author}
+  lang: [lat]
+  why: Letters for all quantities, known and unknown; symbolic algebra starts here.
+  size: ~38p
+  pages: 38
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_BWTyywN39KEC
+  group: France and the Low Countries
+
+- id: viete-variorum
+  tier: B
+  title:
+    orig: Variorum de rebus mathematicis responsorum liber VIII
+    en: Book 8 of answers on various mathematical matters
+  date: '1593'
+  years: [1593, 1593]
+  author: François Viète (1540 to 1603)
+  people:
+    - {who: francois-viete, role: author}
+  lang: [lat]
+  why: The first infinite product, an exact formula for pi.
+  size: ~102p
+  pages: 102
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_SM2Az-oKgoEC
+  group: France and the Low Countries
+
+- id: viete-opera
+  tier: B
+  title:
+    orig: Opera mathematica
+    en: Mathematical works
+  date: '1646'
+  years: [1646, 1646]
+  author: François Viète (1540 to 1603), ed. Frans van Schooten (1615 to 1660)
+  people:
+    - {who: francois-viete, role: author}
+    - {who: frans-van-schooten, role: editor}
+  lang: [lat]
+  why: The edition that the seventeenth century read, with the theory of equations and the numerical solution of powers.
+  size: ~560p
+  pages: 560
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_25iHrtJpy9oC
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-9151
+  group: France and the Low Countries
+
+- id: stevin-thiende
+  tier: A
+  title:
+    orig: De Thiende; La Disme
+    en: The tenth
+  date: '1585'
+  years: [1585, 1585]
+  author: Simon Stevin (1548 to 1620)
+  people:
+    - {who: simon-stevin, role: author}
+  lang: [nld, fra]
+  why: Decimal fractions for everyday use, with a call for decimal coins and measures; the scan is the French version.
+  size: ~36p
+  pages: 36
+  claim: P
+  sources:
+    - name: e-rara, in La pratique d'arithmétique
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-50544
+  group: France and the Low Countries
+
+- id: stevin-arithmetique
+  tier: B
+  title:
+    orig: L'Arithmétique
+    en: Arithmetic
+  date: '1585'
+  years: [1585, 1585]
+  author: Simon Stevin (1548 to 1620)
+  people:
+    - {who: simon-stevin, role: author}
+  lang: [fra]
+  why: One is a number, roots are numbers, and equations can be solved by closing in on the root.
+  size: ~640p
+  pages: 640
+  claim: P
+  sources:
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-50442
+  group: France and the Low Countries
+
+- id: stevin-weeghconst
+  tier: B
+  title:
+    orig: De Beghinselen der Weeghconst
+    en: The elements of the art of weighing
+  date: '1586'
+  years: [1586, 1586]
+  author: Simon Stevin (1548 to 1620)
+  people:
+    - {who: simon-stevin, role: author}
+  lang: [nld]
+  why: The inclined plane from a wreath of spheres, in a Dutch whose new words for mathematics are still in use.
+  size: ~139p
+  pages: 139
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/ned-kbn-all-00011058-001
+  group: France and the Low Countries
+
+- id: van-ceulen-circkel
+  tier: B
+  title:
+    orig: Vanden Circkel
+    en: On the circle
+  date: '1596'
+  years: [1596, 1596]
+  author: Ludolph van Ceulen (1540 to 1610)
+  people:
+    - {who: ludolph-van-ceulen, role: author}
+  lang: [nld]
+  why: Pi to 20 places by polygons with more than 32 thousand million sides, and tables for interest.
+  size: ~150p
+  pages: 150
+  claim: P
+  sources:
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-11417
+  group: France and the Low Countries
+
+- id: ortega-conpusicion
+  tier: B
+  title:
+    orig: Conpusicion de la arte de la arismetica y juntamente de geometria
+    en: Treatise on the art of arithmetic together with geometry
+  date: '1512'
+  years: [1512, 1512]
+  author: Juan de Ortega (c. 1480 to c. 1568)
+  people:
+    - {who: juan-de-ortega, role: author}
+  lang: [spa]
+  why: The first widely read arithmetic in Spanish; later editions hold square roots of great accuracy by a method he never explained.
+  size: ~418p
+  pages: 418
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/siguesevnaconpusiciondela
+  group: Spain and Portugal
+
+- id: nicolas-pratica-darismetica
+  tier: B
+  title:
+    orig: Tratado da pratica darismetyca
+    en: Treatise on the practice of arithmetic
+  date: '1519'
+  years: [1519, 1519]
+  author: Gaspar Nicolas (active 1519)
+  people:
+    - {who: gaspar-nicolas, role: author}
+  lang: [por]
+  why: Lisbon. The first arithmetic printed in Portuguese, with exchange problems of the India trade.
+  size: ~200p
+  pages: 200
+  claim: P
+  group: Spain and Portugal
+
+- id: aurel-arithmetica-algebratica
+  tier: B
+  title:
+    orig: Libro primero de arithmetica algebratica
+    en: First book of algebraic arithmetic
+  date: '1552'
+  years: [1552, 1552]
+  author: Marco Aurel (active 1541 to 1552)
+  people:
+    - {who: marco-aurel, role: author}
+  lang: [spa]
+  why: Valencia. The first algebra in Spanish, by a German teacher who used the signs of Rudolff.
+  size: ~280p
+  pages: 280
+  claim: P
+  group: Spain and Portugal
+
+- id: perez-de-moya-arithmetica
+  tier: B
+  title:
+    orig: Arithmetica practica y speculativa
+    en: Practical and speculative arithmetic
+  date: '1562'
+  years: [1562, 1562]
+  author: Juan Pérez de Moya (c. 1512 to 1596)
+  people:
+    - {who: juan-perez-de-moya, role: author}
+  lang: [spa]
+  why: The arithmetic of Spain and its colonies through more than twenty printings; the scan is the edition of 1631.
+  size: ~774p
+  pages: 774
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_RrM2AAAAMAAJ
+  group: Spain and Portugal
+
+- id: nunes-tratado-da-sphera
+  tier: A
+  title:
+    orig: Tratado da sphera
+    en: Treatise on the sphere
+  date: '1537'
+  years: [1537, 1537]
+  author: Pedro Nunes (1502 to 1578)
+  people:
+    - {who: pedro-nunes, role: author}
+  lang: [por]
+  why: With two tracts on navigation. The first statement of the rhumb line problem, for pilots, in Portuguese.
+  size: ~180p
+  pages: 180
+  claim: P
+  sources:
+    - name: Biblioteca Nacional de Portugal
+      url: https://purl.pt/14445
+  group: Spain and Portugal
+
+- id: nunes-libro-de-algebra
+  tier: A
+  title:
+    orig: Libro de algebra en arithmetica y geometria
+    en: Book of algebra in arithmetic and geometry
+  date: '1567'
+  years: [1567, 1567]
+  author: Pedro Nunes (1502 to 1578)
+  people:
+    - {who: pedro-nunes, role: author}
+  lang: [spa]
+  why: Algebra with proofs, written in Portuguese and put into Spanish by the author, who wanted the widest public.
+  size: ~711p
+  pages: 711
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_EU3zLI18WXUC
+  group: Spain and Portugal
+
+- id: copernicus-de-revolutionibus
+  tier: A
+  title:
+    orig: De revolutionibus orbium coelestium
+    en: On the revolutions of the heavenly spheres
+  date: '1543'
+  years: [1543, 1543]
+  author: Nicolaus Copernicus (1473 to 1543)
+  people:
+    - {who: nicolaus-copernicus, role: author}
+  lang: [lat]
+  why: The Earth moves, and the mathematics is worked out in full.
+  size: ~424p
+  pages: 424
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/nicolaicopernici00cope_1
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-420
+  group: Copernicus, Rheticus and the presses of Central Europe
+
+- id: rheticus-narratio-prima
+  tier: B
+  title:
+    orig: Narratio prima
+    en: First account
+  date: '1540'
+  years: [1540, 1540]
+  author: Georg Joachim Rheticus (1514 to 1574)
+  people:
+    - {who: georg-joachim-rheticus, role: author}
+  lang: [lat]
+  why: The first printed report of the theory of Copernicus, by his only pupil.
+  size: ~76p
+  pages: 76
+  claim: P
+  sources:
+    - name: e-rara
+      url: https://www.e-rara.ch/doi/10.3931/e-rara-1297
+  group: Copernicus, Rheticus and the presses of Central Europe
+
+- id: klos-algoritmus
+  tier: A
+  title:
+    orig: Algoritmus, to jest nauka liczby
+    en: Algorism, that is the science of number
+  date: '1538'
+  years: [1538, 1538]
+  author: Tomasz Kłos (active 1538)
+  people:
+    - {who: tomasz-klos, role: author}
+  lang: [pol]
+  why: Kraków. The first arithmetic in Polish, in the reprint of 1889.
+  size: ~91p
+  pages: 91
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/algoritmustojes00kogoog
+  edition: {year: 1889}
+  group: Copernicus, Rheticus and the presses of Central Europe
+
+- id: grzepski-geometria
+  tier: B
+  title:
+    orig: Geometria, to jest miernicka nauka
+    en: Geometry, that is the science of measuring
+  date: '1566'
+  years: [1566, 1566]
+  author: Stanisław Grzepski (1524 to 1570)
+  people:
+    - {who: stanislaw-grzepski, role: author}
+  lang: [pol]
+  why: The first technical book in Polish; it made the words for point, line and angle.
+  size: ~120p
+  pages: 120
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR001975
+  group: Copernicus, Rheticus and the presses of Central Europe
+
+- id: klatovsky-pocty
+  tier: B
+  title:
+    orig: Nové knížky vo počtech na cifry a na liny
+    en: New book of sums with figures and on the lines
+  date: '1530'
+  years: [1530, 1530]
+  author: Ondřej Klatovský (active 1530)
+  people:
+    - {who: ondrej-klatovsky, role: author}
+  lang: [ces]
+  why: Nuremberg. The first printed arithmetic in Czech.
+  size: ~190p
+  pages: 190
+  claim: P
+  group: Copernicus, Rheticus and the presses of Central Europe
+
+- id: debrecen-aritmetica
+  tier: B
+  title:
+    orig: Aritmetica, az az a számvetésnek tudománya
+    en: Arithmetic, that is the science of reckoning
+  date: '1577'
+  years: [1577, 1577]
+  author: Anonymous, after Gemma Frisius (1508 to 1555)
+  people:
+    - {who: gemma-frisius, role: related}
+  lang: [hun]
+  why: Debrecen. The first printed arithmetic in Hungarian.
+  size: ~140p
+  pages: 140
+  claim: P
+  group: Copernicus, Rheticus and the presses of Central Europe

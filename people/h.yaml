@@ -4,6 +4,10 @@
   name: H. D. Velankar
   died: 1967
 
+- id: h-f-baker
+  name: H. F. Baker
+  died: 1956
+
 - id: h-h-dhruva
   name: H. H. Dhruva
   born: 1856
@@ -19,6 +23,9 @@
 - id: h-p-manning
   name: H. P. Manning
   died: 1956
+
+- id: h-r-harvey
+  name: H. R. Harvey
 
 - id: h-r-kapadia
   name: H. R. Kapadia
@@ -44,12 +51,37 @@
   name: Halayudha
   active: 10th century
 
+- id: hans-hahn
+  name: Hans Hahn
+  born: 1879
+  died: 1934
+
+- id: hans-lewy
+  name: Hans Lewy
+  born: 1904
+  died: 1988
+
 - id: hans-schack-schackenburg
   name: Hans Schack-Schackenburg
 
 - id: hans-von-arnim
   name: Hans von Arnim
   died: 1931
+
+- id: harald-bohr
+  name: Harald Bohr
+  born: 1887
+  died: 1951
+
+- id: harish-chandra
+  name: Harish-Chandra
+  born: 1923
+  died: 1983
+
+- id: harold-hotelling
+  name: Harold Hotelling
+  born: 1895
+  died: 1973
 
 - id: hasegawa-hiroshi
   name: Hasegawa Hiroshi
@@ -61,28 +93,141 @@
   born: 1810
   died: 1887
 
+- id: hassler-whitney
+  name: Hassler Whitney
+  born: 1907
+  died: 1989
+
+- id: haukr-erlendsson
+  name: Haukr Erlendsson
+  died: 1334
+
+- id: hayyim-selig-slonimski
+  name: Ḥayyim Selig Slonimski
+  born: 1810
+  died: 1904
+
 - id: he-guozong
   name: He Guozong
   died: 1766
+
+- id: he-he
+  name: He He
+
+- id: heinrich-behmann
+  name: Heinrich Behmann
+  born: 1891
+  died: 1970
+
+- id: heinrich-hertz
+  name: Heinrich Hertz
+  born: 1857
+  died: 1894
+
+- id: heinrich-liebmann
+  name: Heinrich Liebmann
+  born: 1874
+  died: 1939
 
 - id: heinrich-menge
   name: Heinrich Menge
   died: 1956
   years: d. before 1957
 
+- id: heinrich-schreyber-called-grammateus
+  name: Heinrich Schreyber, called Grammateus
+  born: 1495
+  died: 1525
+  years: c. 1495 to 1525
+
+- id: heinrich-weber
+  name: Heinrich Weber
+  born: 1842
+  died: 1913
+
+- id: heinz-hopf
+  name: Heinz Hopf
+  born: 1894
+  died: 1971
+
+- id: helge-von-koch
+  name: Helge von Koch
+  born: 1870
+  died: 1924
+
+- id: helmut-hasse
+  name: Helmut Hasse
+  born: 1898
+  died: 1979
+
 - id: hemacandra
   name: Hemacandra
   born: 1089
   died: 1172
+
+- id: henare-wiremu-taratoa
+  name: Henare Wiremu Taratoa
+  born: 1830
+  died: 1864
+  years: c. 1830 to 1864
 
 - id: hendrik-kern
   name: Hendrik Kern
   born: 1833
   died: 1917
 
+- id: hendrik-van-heuraet
+  name: Hendrik van Heuraet
+  born: 1634
+  died: 1660
+  years: 1634 to c. 1660
+
+- id: henri-cartan
+  name: Henri Cartan
+  born: 1904
+  died: 2008
+
+- id: henri-hogbe-nlend
+  name: Henri Hogbe-Nlend
+  born: 1939
+
+- id: henri-lebesgue
+  name: Henri Lebesgue
+  born: 1875
+  died: 1941
+
+- id: henri-poincare
+  name: Henri Poincaré
+  born: 1854
+  died: 1912
+
+- id: henry-billingsley
+  name: Henry Billingsley
+  died: 1606
+
+- id: henry-briggs
+  name: Henry Briggs
+  born: 1561
+  died: 1630
+
+- id: henry-e-dudeney
+  name: Henry E. Dudeney
+  born: 1857
+  died: 1930
+
+- id: henry-john-stephen-smith
+  name: Henry John Stephen Smith
+  born: 1826
+  died: 1883
+
 - id: henry-s-macran
   name: Henry S. Macran
   died: 1937
+
+- id: henry-sinclair-hall
+  name: Henry Sinclair Hall
+  born: 1848
+  died: 1934
 
 - id: henry-thomas-colebrooke
   name: Henry Thomas Colebrooke
@@ -98,13 +243,38 @@
   name: Herbert Hunger
   died: 2000
 
+- id: herbert-robbins
+  name: Herbert Robbins
+  born: 1915
+  died: 2001
+
+- id: hermann-amandus-schwarz
+  name: Hermann Amandus Schwarz
+  born: 1843
+  died: 1921
+
 - id: hermann-diels
   name: Hermann Diels
   died: 1922
 
+- id: hermann-grassmann
+  name: Hermann Grassmann
+  born: 1809
+  died: 1877
+
+- id: hermann-minkowski
+  name: Hermann Minkowski
+  born: 1864
+  died: 1909
+
 - id: hermann-schone
   name: Hermann Schöne
   died: 1941
+
+- id: hermann-schubert
+  name: Hermann Schubert
+  born: 1848
+  died: 1911
 
 - id: hermann-usener
   name: Hermann Usener
@@ -114,6 +284,16 @@
   name: Hermann V. Hilprecht
   died: 1925
 
+- id: hermann-von-helmholtz
+  name: Hermann von Helmholtz
+  born: 1821
+  died: 1894
+
+- id: hermann-weyl
+  name: Hermann Weyl
+  born: 1885
+  died: 1955
+
 - id: hermann-ziegler
   name: Hermann Ziegler
   died: 1956
@@ -122,6 +302,11 @@
 - id: hero-of-alexandria
   name: Hero of Alexandria
   active: 62 CE
+
+- id: hilary-putnam
+  name: Hilary Putnam
+  born: 1926
+  died: 2016
 
 - id: hipparchus-of-nicaea
   name: Hipparchus of Nicaea
@@ -137,9 +322,19 @@
   born: 1898
   died: 1973
 
+- id: hironaka-heisuke
+  name: Hironaka Heisuke
+  native: 広中平祐
+  born: 1931
+
 - id: hoang-phong-du
   name: Hoàng Phong Dụ
   active: '1850'
+
+- id: hoang-tuy
+  name: Hoàng Tụy
+  born: 1927
+  died: 2019
 
 - id: hoang-xuan-han
   name: Hoàng Xuân Hãn
@@ -166,6 +361,11 @@
   born: 1684
   years: 1684 to ?
 
+- id: hong-wang
+  name: Hong Wang
+  native: 王虹
+  born: 1991
+
 - id: hori
   name: Hori
 
@@ -173,10 +373,25 @@
   name: Hovhan Palagashean
   active: 19th century
 
+- id: hrotsvit-of-gandersheim
+  name: Hrotsvit of Gandersheim
+  born: 935
+  died: 1000
+  years: c. 935 to c. 1000
+
+- id: hu-minfu
+  name: Hu Minfu
+
 - id: hua-hengfang
   name: Hua Hengfang
   born: 1833
   died: 1902
+
+- id: hua-luogeng
+  name: Hua Luogeng
+  native: 華羅庚
+  born: 1910
+  died: 1985
 
 - id: huang-zongxian
   name: Huang Zongxian
@@ -185,6 +400,11 @@
 - id: hugo-berger
   name: Hugo Berger
   died: 1904
+
+- id: hugo-steinhaus
+  name: Hugo Steinhaus
+  born: 1887
+  died: 1972
 
 - id: huinh-tinh-paulus-cua
   name: Huình Tịnh Paulus Của

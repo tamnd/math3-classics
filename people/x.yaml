@@ -5,6 +5,10 @@
   born: 1789
   died: 1850
 
+- id: xiao-ma
+  name: Xiao Ma
+  native: 马骁
+
 - id: xie-jin
   name: Xie Jin
   born: 1369

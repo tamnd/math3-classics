@@ -4,14 +4,38 @@
   name: Valentin Rose
   died: 1916
 
+- id: vannevar-bush
+  name: Vannevar Bush
+  born: 1890
+  died: 1974
+
 - id: varahamihira
   name: Varahamihira
   born: 505
   died: 587
   years: c. 505 to 587
 
+- id: vasilije-damjanovic
+  name: Vasilije Damjanović
+  born: 1735
+  died: 1792
+  years: c. 1735 to 1792
+
+- id: vaughan-f-r-jones
+  name: Vaughan F. R. Jones
+  born: 1952
+  died: 2020
+
 - id: venisankara
   name: Venisankara
+
+- id: vera-myller-lebedeff
+  name: Vera Myller-Lebedeff
+  born: 1880
+  died: 1970
+
+- id: vesselin-dimitrov
+  name: Vesselin Dimitrov
 
 - id: vettius-valens
   name: Vettius Valens
@@ -24,9 +48,25 @@
   born: 1888
   died: 1950
 
+- id: victor-puiseux
+  name: Victor Puiseux
+  born: 1820
+  died: 1883
+
+- id: victor-wang
+  name: Victor Wang
+
 - id: victorius-of-aquitaine
   name: Victorius of Aquitaine
   active: 457 CE
+
+- id: viktor-bunyakovsky
+  name: Viktor Bunyakovsky
+  born: 1804
+  died: 1889
+
+- id: vincent-pilloni
+  name: Vincent Pilloni
 
 - id: virahanka
   name: Virahanka
@@ -37,6 +77,11 @@
 - id: visvanatha-sastri
   name: Visvanatha Sastri
 
+- id: vito-volterra
+  name: Vito Volterra
+  born: 1860
+  died: 1940
+
 - id: vitruvius
   name: Vitruvius
   born: -80
@@ -46,7 +91,27 @@
 - id: vitruvius-rufus
   name: Vitruvius Rufus
 
+- id: vladimir-arnold
+  name: Vladimir Arnold
+  native: Владимир Арнольд
+  born: 1937
+  died: 2010
+
+- id: vladimir-varicak
+  name: Vladimir Varićak
+  born: 1865
+  died: 1942
+
+- id: vladimir-voevodsky
+  name: Vladimir Voevodsky
+  born: 1966
+  died: 2017
+
 - id: vu-dinh-long
   name: Vũ Đình Long
   born: 1896
   died: 1960
+
+- id: vu-ha-van
+  name: Vũ Hà Văn
+  born: 1970

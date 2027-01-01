@@ -26,6 +26,11 @@
 - id: m-rutten
   name: M. Rutten
 
+- id: m-s-narasimhan
+  name: M. S. Narasimhan
+  born: 1932
+  died: 2021
+
 - id: m-silberberg
   name: M. Silberberg
   active: 20th century
@@ -35,6 +40,11 @@
   born: 1340
   died: 1425
   years: c. 1340 to 1425
+
+- id: magnus-r-hestenes
+  name: Magnus R. Hestenes
+  born: 1906
+  died: 1991
 
 - id: mahavira
   name: Mahavira
@@ -46,6 +56,11 @@
   name: Mahidhara
   active: '1587'
 
+- id: mahmud-al-falaki
+  name: Mahmud al-Falaki
+  born: 1815
+  died: 1885
+
 - id: makkibhatta
   name: Makkibhatta
   active: '1377'
@@ -53,8 +68,17 @@
 - id: manava
   name: Manava
 
+- id: manindra-agrawal
+  name: Manindra Agrawal
+  born: 1966
+
 - id: manoharlal-sastri
   name: Manoharlal Sastri
+
+- id: manuel-amoroso-costa
+  name: Manuel Amoroso Costa
+  born: 1885
+  died: 1928
 
 - id: manuel-moschopoulos
   name: Manuel Moschopoulos
@@ -62,17 +86,107 @@
   died: 1316
   years: c. 1265 to 1316
 
+- id: marc-cabanes
+  name: Marc Cabanes
+
+- id: marcia-ascher
+  name: Marcia Ascher
+  born: 1935
+  died: 2013
+
+- id: marco-aurel
+  name: Marco Aurel
+  active: 1541 to 1552
+
 - id: marcus-meibom
   name: Marcus Meibom
   died: 1710
+
+- id: maria-cunitz
+  name: Maria Cunitz
+  born: 1610
+  died: 1664
+
+- id: maria-gaetana-agnesi
+  name: Maria Gaetana Agnesi
+  born: 1718
+  died: 1799
+
+- id: marie-crous
+  name: Marie Crous
+  active: 1636 to 1641
 
 - id: marinus
   name: Marinus
   active: 5th century
 
+- id: mark-kac
+  name: Mark Kac
+  born: 1914
+  died: 1984
+
+- id: marshall-clagett
+  name: Marshall Clagett
+  born: 1916
+  died: 2005
+
+- id: marshall-h-stone
+  name: Marshall H. Stone
+  born: 1903
+  died: 1989
+
+- id: marshall-n-rosenbluth
+  name: Marshall N. Rosenbluth
+  born: 1927
+  died: 2003
+
+- id: marston-morse
+  name: Marston Morse
+  born: 1892
+  died: 1977
+
 - id: martianus-capella
   name: Martianus Capella
   active: c. 420 CE
+
+- id: martin-davis
+  name: Martin Davis
+  born: 1928
+  died: 2023
+
+- id: martin-e-hellman
+  name: Martin E. Hellman
+  born: 1945
+
+- id: mary-cartwright
+  name: Mary Cartwright
+  born: 1900
+  died: 1998
+
+- id: mary-everest-boole
+  name: Mary Everest Boole
+  born: 1832
+  died: 1916
+
+- id: mary-somerville
+  name: Mary Somerville
+  born: 1780
+  died: 1872
+
+- id: mary-tsingou
+  name: Mary Tsingou
+  born: 1928
+
+- id: maryam-mirzakhani
+  name: Maryam Mirzakhani
+  native: مریم میرزاخانی
+  born: 1977
+  died: 2017
+
+- id: maryna-viazovska
+  name: Maryna Viazovska
+  native: Марина Вязовська
+  born: 1984
 
 - id: maslama-al-majriti
   name: Maslama al-Majriti
@@ -88,13 +202,37 @@
   born: 1690
   died: 1744
 
+- id: matsusaburo-fujiwara
+  name: Matsusaburo Fujiwara
+  born: 1881
+  died: 1946
+
 - id: matteo-ricci
   name: Matteo Ricci
   born: 1552
   died: 1610
 
+- id: matthew-bolan
+  name: Matthew Bolan
+
+- id: maurice-frechet
+  name: Maurice Fréchet
+  born: 1878
+  died: 1973
+
+- id: mauricio-peixoto
+  name: Maurício Peixoto
+  born: 1921
+  died: 2019
+
+- id: max-dehn
+  name: Max Dehn
+  born: 1878
+  died: 1952
+
 - id: maximilian-curtze
   name: Maximilian Curtze
+  born: 1837
   died: 1903
 
 - id: maximus-planudes
@@ -113,6 +251,9 @@
   born: 1633
   died: 1721
 
+- id: melanie-matchett-wood
+  name: Melanie Matchett Wood
+
 - id: menelaus-of-alexandria
   name: Menelaus of Alexandria
   active: 98 CE
@@ -121,20 +262,94 @@
   name: Metrodorus
   active: c. 500 CE
 
+- id: michael-atiyah
+  name: Michael Atiyah
+  born: 1929
+  died: 2019
+
+- id: michael-d-coe
+  name: Michael D. Coe
+  born: 1929
+  died: 2019
+
+- id: michael-o-rabin
+  name: Michael O. Rabin
+  born: 1931
+
+- id: michael-stifel
+  name: Michael Stifel
+  born: 1487
+  died: 1567
+  years: c. 1487 to 1567
+
+- id: michel-a-kervaire
+  name: Michel A. Kervaire
+  born: 1927
+  died: 2007
+
+- id: michel-chasles
+  name: Michel Chasles
+  born: 1793
+  died: 1880
+
+- id: mihailo-petrovic
+  name: Mihailo Petrović
+  born: 1868
+  died: 1943
+
+- id: mihalj-silobod-bolsic
+  name: Mihalj Šilobod Bolšić
+  born: 1724
+  died: 1787
+
 - id: mikami-yoshio
   name: Mikami Yoshio
   born: 1875
   died: 1950
 
+- id: mikhael-gromov
+  name: Mikhael Gromov
+  native: Михаил Громов
+  born: 1943
+
+- id: mikhail-suslin
+  name: Mikhail Suslin
+  born: 1894
+  died: 1919
+
+- id: mildred-sanderson
+  name: Mildred Sanderson
+  born: 1889
+  died: 1914
+
+- id: milton-abramowitz
+  name: Milton Abramowitz
+  born: 1915
+  died: 1958
+
 - id: minamoto-no-tamenori
   name: Minamoto no Tamenori
   died: 1011
+
+- id: minfu-tah-hu
+  name: Minfu Tah Hu
+  born: 1891
+  died: 1927
 
 - id: minggatu
   name: Minggatu
   born: 1692
   died: 1763
   years: c. 1692 to c. 1763
+
+- id: mohamed-morsi-ahmed
+  name: Mohamed Morsi Ahmed
+
+- id: mojzesz-presburger
+  name: Mojżesz Presburger
+  born: 1904
+  died: 1943
+  years: 1904 to about 1943
 
 - id: momokawa-jihei
   name: Momokawa Jihei
@@ -148,6 +363,11 @@
   name: Mori Shigeyoshi
   active: 1600 to 1628
 
+- id: moritz-pasch
+  name: Moritz Pasch
+  born: 1843
+  died: 1930
+
 - id: moses-ibn-tibbon
   name: Moses ibn Tibbon
   active: 1240 to 1283
@@ -156,6 +376,12 @@
   name: Moses Maimonides
   born: 1138
   died: 1204
+
+- id: moses-schonfinkel
+  name: Moses Schönfinkel
+  born: 1888
+  died: 1942
+  years: about 1888 to 1942
 
 - id: muhammad-ibn-ahmad-al-khwarizmi-al-katib
   name: Muhammad ibn Ahmad al-Khwarizmi al-Katib
@@ -181,3 +407,12 @@
   name: Murai Masahiro
   born: 1693
   died: 1759
+
+- id: murakami-jun
+  name: Murakami Jun
+  native: 村上順
+
+- id: mykhailo-kravchuk
+  name: Mykhailo Kravchuk
+  born: 1892
+  died: 1942
