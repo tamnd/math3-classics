@@ -91,7 +91,7 @@ A letter without a font stops the build. Then add a font to `tools/mcl/scripts.p
 
 ## Rules for the original
 
-- Keep the spelling, the signs and the misprints of the source. Put each misprint into `errata.yaml` with the block, the printed form, the correct form and the reason. The key `page` has the page number. If the source has no pages, for example a tablet, write the place in words: `Column I, line 2`.
+- Keep the spelling, the signs and the misprints of the source. Put each misprint into `errata.yaml` with the block, the printed form, the correct form and the reason. The key `page` has the page number. If the source has no pages, for example a tablet, write a short sign that is the same in both languages, such as `I 2` for column I, line 2, and explain the sign in a note.
 - Change only the long s, the joined letters and the line breaks to the usual form of today.
 - Write a text that runs from right to left in the order in which a person reads it. Do not put hidden marks for the direction into the file.
 - Put the old notation into the text and the modern notation into a note.

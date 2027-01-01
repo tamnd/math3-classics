@@ -85,10 +85,10 @@ def test_the_page_about_the_text_names_the_source_and_the_maker(library):
         assert "$m$" in text
 
 
-def test_the_place_of_an_error_is_a_page_or_words():
+def test_the_place_of_an_error_is_a_page_or_a_sign():
     assert book.place("674", "Page") == "Page 674"
     assert book.place("xiv", "Page") == "Page xiv"
-    assert book.place("Column I, line 2", "Page") == "Column I, line 2"
+    assert book.place("I 2", "Page") == "I 2"
 
 
 def test_the_notes_of_a_table_are_in_its_head():

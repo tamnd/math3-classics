@@ -174,7 +174,7 @@ def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[st
 
 
 def place(where: str, page: str) -> str:
-    """Where an error of the source is: a page number, or the words of errata.yaml for a tablet or an inscription."""
+    """Where an error of the source is: a page number, or a sign such as I 2 for column I, line 2 of a tablet."""
     return f"{page} {where}" if NUMBER.match(where) else where
 
 
