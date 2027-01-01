@@ -24,6 +24,18 @@ A reader who did not make the text does this step. If a model does it, it starts
 
 Correct all errors, write into the log how many there were, and set the states to `checked`.
 
+## Test the reader
+
+A second reading that finds few errors does not prove that the text is good. Perhaps the reader was bad. So we test the reader with errors that we know.
+
+1. `uv run mcl plant <work> --part orig --count 20` writes a copy of the text with 20 errors to `build/plant/copy` and the list of these errors to `build/plant/key`. An error is a letter that looks the same, a lost word, a lost "not" or "only", two words that changed places, or a changed sign in a formula. The option `--seed` gives other errors.
+2. Give a new reader the copy and the images of the source, or the copy of a translation and the original. Do not say that the errors are planted, how many there are, or where the key is. If the reader is a person, tell them after the test.
+3. The reader writes a YAML list. Each entry has the block in `at` and the wrong words in `text`, as they are in the copy, with one more word on each side.
+4. `uv run mcl score <report>` counts the planted errors that the reader found and shows the others. It also counts the other places in the report. They can be real errors of the text, so look at each of them.
+5. Write the result into `log.yaml` with the step `score`.
+
+The test needs a reader who has not seen the text before. It measures these five kinds of errors only. It does not measure a wrong meaning in a translation.
+
 ## Errors that came back again and again
 
 - Small words that carry the logic. In Vietnamese *sao cho* gives a condition and *khi đó* or *do đó* gives a result. In English "so that" can mean both.
