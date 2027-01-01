@@ -13,6 +13,7 @@ from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any
 
+from mcl import figure
 from mcl.catalogue import Catalogue
 from mcl.text import FOOTNOTE, PARTS, Block, load_yaml, parse, sections, works
 from mcl.words import LANGUAGE, SHORT, STATE, STEP, WORDS
@@ -141,6 +142,8 @@ def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[st
             if page and block.kind == "prose":
                 block, page = replace(block, text=page + block.text), ""
             text = block_text(block, prefix, mark)
+            if block.kind == "figure" and (image := figure.IMAGE.fullmatch(block.text)):
+                text = f"[]{{#{prefix}{block.name}}}{mark}\n\n{figure.block(book.folder / image[2], image[1])}"
         if joined and out and (block.kind == "formula" or "cont" in block.classes):
             # No space after a formula, because LaTeX would start the next line with it.
             out[-1] += text if after_formula or mark else f"\n{text}"

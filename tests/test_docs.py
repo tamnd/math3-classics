@@ -37,7 +37,7 @@ def test_accepts_good_text(text):
 def test_dead_link(tmp_path):
     (tmp_path / "there.md").write_text("x", encoding="utf-8")
     page = tmp_path / "a.md"
-    text = "[good](there.md#part) [bad](not-there.md) [web](https://example.org)"
+    text = "[good](there.md#part) [bad](not-there.md) [web](https://example.org) `[code](no.md)`"
     assert docs.check_links(page, text, "a.md") == ["a.md:1: dead link not-there.md"]
 
 

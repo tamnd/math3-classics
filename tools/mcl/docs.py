@@ -7,6 +7,7 @@ import subprocess
 from pathlib import Path
 
 DASHES = {"\u2014": "em dash", "\u2013": "en dash", "\u2026": "ellipsis character"}
+CODE = re.compile(r"`[^`]*`")
 LINK = re.compile(r"\]\((?!https?:|mailto:|#)([^)\s]+)\)")
 FENCE = re.compile(r"^\s*(```|~~~)")
 # A line that starts a block of its own, so it may follow another line directly.
@@ -45,7 +46,7 @@ def check_links(path: Path, text: str, where: str) -> list[str]:
     """The relative links that lead to no file."""
     faults: list[str] = []
     for number, line in enumerate(text.splitlines(), 1):
-        for match in LINK.finditer(line):
+        for match in LINK.finditer(CODE.sub("", line)):
             target = match[1].split("#")[0]
             if target and not (path.parent / target).exists():
                 faults.append(f"{where}:{number}: dead link {match[1]}")

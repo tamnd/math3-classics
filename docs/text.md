@@ -52,8 +52,15 @@ Each block stands between empty lines and has a name. A name never changes, beca
 | Heading | `## Title {#h1}` |
 | Verse | `[]{#v1}`, then one line for each line of the verse |
 | Table | `[]{#t1}`, then a Markdown table |
+| Figure | `[]{#g1}`, then `![What the figure shows](figures/g1.svg)` on the next line |
 | Commentary inside the old text | `::: {.comm by="liu-hui"}`, the blocks, and `:::` |
 | Note of the author | `[^1]` in the text and `[^1]: Text` at the end of the file |
+
+## Figures
+
+We draw each figure again as lines and do not use the image of the scan. The file is in the folder `figures` of the work. Keep the letters, and the shape, of the source. All languages use the same file, and the words in the square brackets are in the language of the text. For an original they are in English. A person who cannot see the figure hears these words, so say what the figure shows.
+
+The file is SVG with few parts, because a web page, an EPUB and LaTeX must all show it. The root is `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">`. Inside it only `line`, `polyline`, `polygon`, `circle`, `ellipse`, `path` and `text` are permitted, with `fill`, `stroke`, `stroke-width`, `stroke-dasharray`, `text-anchor`, `font-style` and `font-size`. The colours are `none`, `currentColor`, `#888` and `#ddd`. A width of 300 is a good size.
 
 ## Marks inside a paragraph
 
