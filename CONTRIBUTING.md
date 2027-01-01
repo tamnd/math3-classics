@@ -12,6 +12,10 @@ Thank you for your help. You do not need to know how the tools work. An issue ab
 
 The work that we need most is a person who reads. Take one page of a text in a language that you know, compare it with the page of the source, and write what you found in [the issue for readers](https://github.com/tamnd/math3-classics/issues/9). "I found no error on this page" is a useful report too.
 
+## Make a text
+
+The steps from a scan to a book in three languages are in [docs/make-a-text.md](docs/make-a-text.md). Say in the issue of the milestone which work you take, so that two persons do not do the same one.
+
 ## Change something
 
 1. Make a branch.
