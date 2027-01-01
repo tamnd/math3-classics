@@ -214,6 +214,10 @@
   sources:
     - name: Yale photograph on Commons
       url: https://commons.wikimedia.org/wiki/File:YBC-7289-OBV-REV.jpg
+    - name: ORACC P255048, record without a transliteration
+      url: https://oracc.museum.upenn.edu/dccmt/P255048
+    - name: photographs by Bill Casselman, only for reading
+      url: https://personal.math.ubc.ca/~cass/Euclid/ybc/ybc.html
   group: 'Mesopotamia: school tables and lists'
 
 - id: susa-coefficient-list
@@ -249,7 +253,9 @@
   licence: CC0-1.0
   sources:
     - name: ORACC P254790
-      url: https://build-oracc.museum.upenn.edu/dccmt/P254790
+      url: https://oracc.museum.upenn.edu/dccmt/P254790
+    - name: ORACC, data file of the project dccmt with the licence CC0
+      url: https://oracc.museum.upenn.edu/json/dccmt.zip
     - name: photograph
       url: https://commons.wikimedia.org/wiki/File:Plimpton_322.jpg
   group: 'Mesopotamia: Old Babylonian problem texts'

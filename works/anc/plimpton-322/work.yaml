@@ -1,0 +1,18 @@
+id: plimpton-322
+title:
+  orig: Plimpton 322
+  en: Table of 15 right triangles in whole numbers
+  vi: Bảng 15 tam giác vuông có cạnh là số nguyên
+why:
+  en: When the errors of the scribe are corrected, each of the 15 lines gives a right triangle with whole numbers as sides. The tablet was written around 1800 BCE.
+  vi: Sau khi sửa các lỗi của người viết, mỗi dòng trong 15 dòng cho một tam giác vuông có các cạnh là số nguyên. Tấm đất sét được viết vào khoảng năm 1800 trước Công nguyên.
+edition:
+  what: Clay tablet Plimpton 322, Rare Book and Manuscript Library, Columbia University, New York (CDLI P254790). Transliteration from the data file of ORACC, project dccmt, which has the licence CC0. We compared the text with a photograph that is in the public domain. Some damaged signs cannot be seen on it.
+  vi: Tấm đất sét Plimpton 322, Rare Book and Manuscript Library, Đại học Columbia, New York (CDLI P254790). Bản chuyển tự lấy từ tệp dữ liệu của ORACC, dự án dccmt, có giấy phép CC0. Chúng tôi đã so văn bản với một bức ảnh thuộc phạm vi công cộng. Trên ảnh không thấy được một số dấu đã hỏng.
+  url: https://oracc.museum.upenn.edu/dccmt/P254790
+route: import
+licence: CC0-1.0
+state:
+  orig: checked
+  en: checked
+  vi: checked
