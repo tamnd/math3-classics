@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Installs pandoc, Tectonic and epubcheck on an x86_64 Linux host, at the versions and checksums of the file EDITION.
-# Usage: scripts/install-tools.sh pandoc tectonic epubcheck
+# Installs pandoc, Tectonic, epubcheck and the Chinese font on an x86_64 Linux host, at the versions and checksums of the file EDITION.
+# Usage: scripts/install-tools.sh pandoc tectonic epubcheck noto_serif_tc
 # The variable PREFIX gives a different folder, for example PREFIX=$HOME/classics-tools. The default is /usr/local.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -37,6 +37,11 @@ for name in "$@"; do
       "${as[@]}" mkdir -p "$prefix/lib"
       "${as[@]}" unzip -q -o "$work/epubcheck.zip" -d "$prefix/lib"
       "${as[@]}" ln -sfn "epubcheck-${version}" "$prefix/lib/epubcheck"
+      ;;
+    noto_serif_tc)
+      file=NotoSerifCJKtc-Regular.otf
+      fetch "https://raw.githubusercontent.com/notofonts/noto-cjk/Serif${version}/Serif/OTF/TraditionalChinese/${file}" "$sum" "$work/$file"
+      "${as[@]}" install -D -m 644 "$work/$file" "$prefix/share/classics-fonts/$file"
       ;;
     *)
       echo "install-tools: unknown tool: $name" >&2

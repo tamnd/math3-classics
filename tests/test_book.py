@@ -74,7 +74,7 @@ def test_a_long_work_finds_the_notes_of_its_section(library):
 def test_the_state_stands_under_the_first_heading(library):
     lines = book.whole(first(library)).split("\n")
     assert lines[0].startswith("# ")
-    assert lines[2:4] == ["::: state", book.STATE["en"]["draft"]]
+    assert lines[2:4] == ["::: {.state lang=en}", book.STATE["en"]["draft"]]
 
 
 def test_the_page_about_the_text_names_the_source_and_the_maker(library):

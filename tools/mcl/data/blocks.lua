@@ -2,6 +2,8 @@
 local latex = FORMAT:match('latex') ~= nil
 local word = { page = 'Page' }
 
+local scripts = { 'arab', 'deva', 'hani', 'abbr' }
+
 local function raw(text) return pandoc.RawInline(latex and 'latex' or 'html', text) end
 local function escape(text) return (text:gsub('&', '&amp;'):gsub('<', '&lt;'):gsub('"', '&quot;')) end
 
@@ -29,11 +31,21 @@ local function span(el)
     for class, command in pairs({ sc = 'textsc', doubt = 'classicsdoubt', supplied = 'classicssupplied', note = 'classicsnote' }) do
       if el.classes:includes(class) then return wrap(command, el.content) end
     end
+    for _, script in ipairs(scripts) do
+      if el.classes:includes(script) then return wrap('classics' .. script, el.content) end
+    end
+    if el.attributes.lang then return el.content end
   end
 end
 
 local function div(el)
   if not latex then return nil end
+  if el.classes:includes('body') then
+    local out = pandoc.List({ pandoc.RawBlock('latex', '\\begin{classicsbody}{' .. el.classes[2] .. '}') })
+    out:extend(el.content)
+    out:insert(pandoc.RawBlock('latex', '\\end{classicsbody}'))
+    return out
+  end
   for _, class in ipairs({ 'comm', 'state', 'notes', 'imprint', 'centered' }) do
     if el.classes:includes(class) then
       local out = pandoc.List({ pandoc.RawBlock('latex', '\\begin{classics' .. class .. '}') })
