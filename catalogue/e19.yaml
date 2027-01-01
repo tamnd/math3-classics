@@ -306,12 +306,14 @@
   people:
     - {who: bernhard-riemann, role: author}
   lang: [deu]
-  why: Ten pages that tie the primes to the zeros of the zeta function and state the Riemann hypothesis; the scan is the *Werke* of 1876.
+  why: Ten pages that tie the primes to the zeros of the zeta function and state the Riemann hypothesis. The first print is in the *Monatsberichte* of the Berlin Academy, November 1859, pages 671 to 680.
   size: ~10p
   pages: 10
   claim: P
   sources:
-    - name: archive.org
+    - name: archive.org, first print of 1859
+      url: https://archive.org/details/monatsberichted02unkngoog
+    - name: archive.org, Werke of 1876
       url: https://archive.org/details/bernardrgesamm00riemrich
     - name: EMIS, TeX
       url: https://www.emis.de/classics/Riemann/

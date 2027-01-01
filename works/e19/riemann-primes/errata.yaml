@@ -1,0 +1,10 @@
+- at: f12
+  page: 673
+  printed: $(x)\psi$
+  correct: $\psi(x)$
+  why: The printer put the letter after its argument. The same function is correct in the line above and in the Werke of 1876.
+- at: f28
+  page: 676
+  printed: $\log\bigl(1+\frac{(s-\frac{1}{2})^2}{\alpha\alpha}\bigr)$
+  correct: $\sum\log\bigl(1+\frac{(s-\frac{1}{2})^2}{\alpha\alpha}\bigr)$
+  why: The formula on page 675 has the sum, and the integral on page 678 has it again. The sum takes one root of each pair $\alpha$ and $-\alpha$.

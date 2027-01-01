@@ -1,0 +1,42 @@
+- at: b1
+  en: This sentence is from the report of the meeting of 3 November 1859 and not from Riemann. The paper has no title of its own there. The title that we use is the one of the Werke of 1876.
+  vi: Câu này là của biên bản phiên họp ngày 3 tháng 11 năm 1859, không phải của Riemann. Ở đó bài báo không có nhan đề riêng. Nhan đề chúng tôi dùng là nhan đề trong tập Werke năm 1876.
+- at: f2
+  en: $\Pi$ is the notation of Gauss. Today we write $\Pi(s-1)=\Gamma(s)$.
+  vi: $\Pi$ là ký hiệu của Gauss. Ngày nay ta viết $\Pi(s-1)=\Gamma(s)$.
+- at: f6
+  en: The path of this integral starts at $+\infty$, goes once around the point 0 in the positive sense, and returns to $+\infty$. So the integral can be different from zero, although its two limits are the same.
+  vi: Đường lấy tích phân bắt đầu từ $+\infty$, đi một vòng quanh điểm 0 theo chiều dương rồi trở về $+\infty$. Vì vậy tích phân có thể khác không, dù hai cận giống nhau.
+- at: b18
+  en: The scan of page 674 that we have is cut at the top, on the right and at the bottom. We read this page from the Werke of 1876, pages 138 and 139, and we compared it with the parts of the first print that can be seen. These parts start at "oder auch". The first print has the formula for the number of roots in the line of the text, and the Werke has it on its own line.
+  vi: Bản quét trang 674 mà chúng tôi có bị mất phần trên, phần bên phải và phần dưới. Chúng tôi đọc trang này từ tập Werke năm 1876, trang 138 và 139, rồi đối chiếu với những phần còn thấy được của bản in đầu, bắt đầu từ chữ "oder auch". Trong bản in đầu, công thức về số nghiệm nằm ngay trong dòng chữ, còn trong tập Werke nó nằm ở dòng riêng.
+- at: f13
+  en: This $\xi(t)$ is a function of $t$. The function that books of today call $\xi(s)$ has the same value at $s=\frac{1}{2}+ti$. Riemann writes $tt$ for $t^2$.
+  vi: Hàm $\xi(t)$ này là hàm của $t$. Hàm mà sách ngày nay ký hiệu $\xi(s)$ có cùng giá trị tại $s=\frac{1}{2}+ti$. Riemann viết $tt$ thay cho $t^2$.
+- at: f16
+  en: H. von Mangoldt gave a full proof of this formula in 1905 (Mathematische Annalen, volume 60, pages 1 to 19).
+  vi: H. von Mangoldt đưa ra chứng minh đầy đủ cho công thức này năm 1905 (Mathematische Annalen, tập 60, trang 1 đến 19).
+- at: b22
+  en: The sentence "it is very probable that all roots are real" is the Riemann hypothesis. A real root $t$ is a zero $s=\frac{1}{2}+ti$ of $\zeta(s)$ with the real part $\frac{1}{2}$. There is no accepted proof.
+  vi: Câu "rất có khả năng là mọi nghiệm đều thực" chính là giả thuyết Riemann. Một nghiệm thực $t$ ứng với một không điểm $s=\frac{1}{2}+ti$ của $\zeta(s)$ có phần thực $\frac{1}{2}$. Đến nay chưa có chứng minh nào được công nhận.
+- at: b24
+  en: J. Hadamard proved this product formula in 1893 (Journal de mathématiques pures et appliquées, series 4, volume 9, pages 171 to 215).
+  vi: J. Hadamard chứng minh công thức tích này năm 1893 (Journal de mathématiques pures et appliquées, loạt 4, tập 9, trang 171 đến 215).
+- at: b26
+  en: Today we write $\pi(x)$ for the number of primes up to $x$. This $F(x)$ is the same function, except at a prime, where it has the mean of the two values on each side.
+  vi: Ngày nay ta viết $\pi(x)$ cho số các số nguyên tố không vượt quá $x$. Hàm $F(x)$ này cũng là hàm ấy, trừ tại các số nguyên tố, nơi nó lấy trung bình cộng của hai giá trị ở hai bên.
+- at: b34
+  en: The two right sides are equal to $\pi h(y)y^{-a}$ only if $h(\frac{1}{y})=0$. This is true for the function $f$ of this paper when $y>1$, because $f(x)=0$ for $x<1$. The sum of the two equations, which is the next formula, is correct without this condition.
+  vi: Hai vế phải chỉ bằng $\pi h(y)y^{-a}$ khi $h(\frac{1}{y})=0$. Điều này đúng với hàm $f$ của bài này khi $y>1$, vì $f(x)=0$ với $x<1$. Tổng của hai đẳng thức, tức là công thức tiếp theo, đúng mà không cần điều kiện này.
+- at: f35
+  en: The sign is not correct. For $x>1$ the integral has the value $-\frac{x^\beta}{\beta}$. We calculated it with numbers for one value of $\beta$ too. The next formula has a minus sign in front of its integral, and its result is correct.
+  vi: Dấu ở đây không đúng. Với $x>1$, tích phân này có giá trị $-\frac{x^\beta}{\beta}$. Chúng tôi cũng đã tính thử bằng số với một giá trị của $\beta$. Công thức tiếp theo có dấu trừ trước tích phân, và kết quả của nó đúng.
+- at: f37
+  en: The constant must be $-\log 2$ and not $\log\xi(0)$. The product over $1-\frac{s}{\beta}$ has the value 1 at $s=0$, so the constant is the logarithm of $\xi$ at $t=\frac{i}{2}$, and this value is $\frac{1}{2}$. The two numbers are near to each other, $-0.6931$ and $-0.6989$. H. von Mangoldt proved the formula with the correct constant in 1895 (Journal für die reine und angewandte Mathematik, volume 114, pages 255 to 305). The last sentence of the paper has the same constant.
+  vi: Hằng số phải là $-\log 2$ chứ không phải $\log\xi(0)$. Tích theo $1-\frac{s}{\beta}$ có giá trị 1 tại $s=0$, nên hằng số là lôgarit của $\xi$ tại $t=\frac{i}{2}$, và giá trị ấy là $\frac{1}{2}$. Hai số này gần nhau, $-0.6931$ và $-0.6989$. H. von Mangoldt chứng minh công thức với hằng số đúng năm 1895 (Journal für die reine und angewandte Mathematik, tập 114, trang 255 đến 305). Câu cuối của bài cũng có hằng số này.
+- at: f41
+  en: For a number $m$ that no square except 1 divides, $(-1)^\mu$ is the function that we now call the Möbius function.
+  vi: Với số $m$ không chia hết cho số chính phương nào ngoài 1, $(-1)^\mu$ là hàm mà ngày nay gọi là hàm Möbius.
+- at: b58
+  en: J. E. Littlewood proved in 1914 that the difference changes its sign infinitely often (Comptes rendus de l'Académie des sciences, volume 158, pages 1869 to 1872). So the number of primes is not always smaller than $Li(x)$.
+  vi: Năm 1914, J. E. Littlewood chứng minh rằng hiệu số này đổi dấu vô hạn lần (Comptes rendus de l'Académie des sciences, tập 158, trang 1869 đến 1872). Vậy số các số nguyên tố không phải lúc nào cũng nhỏ hơn $Li(x)$.
