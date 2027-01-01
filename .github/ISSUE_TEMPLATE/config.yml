@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: The handbook
+    url: https://github.com/tamnd/math3-handbook/issues
+    about: Report an error in a definition, a theorem or a proof of the handbook.
+  - name: Readers
+    url: https://github.com/tamnd/math3-classics/issues/9
+    about: Offer to read a page in a language that you know.

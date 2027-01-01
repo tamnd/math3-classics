@@ -1,0 +1,19 @@
+name: Rights
+description: Tell us that a text or an image here is not free.
+title: "Rights: <work>"
+labels: ["kind/rights"]
+body:
+  - type: input
+    id: work
+    attributes:
+      label: Work
+      description: The identifier of the work or the address of the page.
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Reason
+      description: Who holds the rights, and why the text or the image is not free. Do not put private data here. This issue is public.
+    validations:
+      required: true

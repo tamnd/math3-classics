@@ -1,0 +1,32 @@
+name: Work
+description: Propose a work for the catalogue, or give a scan or a fact for a work that is there.
+title: "Work: <author, title, year>"
+labels: ["kind/catalogue"]
+body:
+  - type: input
+    id: work
+    attributes:
+      label: Work
+      description: The author, the original title, the year and the language. If the work is in the catalogue, give its identifier.
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason
+      options:
+        - It has the first statement or proof of an important result
+        - It started a field, a method or a notation
+        - It was the textbook of a region or a period
+        - It is a rare witness of the mathematics of a people
+        - Two or more histories discuss it at length
+        - The work is in the catalogue, and I have a scan or a fact for it
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link to a scan, a library record or a book that supports the reason.
+    validations:
+      required: true
