@@ -1,0 +1,2867 @@
+# The catalogue, area eas. The format is in docs/catalogue.md.
+
+- id: mohist-canon
+  tier: B
+  title:
+    orig: 墨經
+    roman: Mo jing
+    en: Mohist Canon
+  date: c. 300 BCE
+  years: [-300, -300]
+  author: Mohist school
+  lang: [lzh]
+  why: The only early Chinese definitions of point, line, circle and equal length.
+  size: ~20p
+  pages: 20
+  claim: P
+  sources:
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E5%A2%A8%E5%AD%90/%E7%B6%93%E4%B8%8A
+      kind: text
+  source_note: text, scan to find
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: tsinghua-calculation-table
+  tier: A
+  title:
+    orig: 算表
+    roman: Suan biao
+    en: Calculation Table
+  date: c. 305 BCE
+  years: [-305, -305]
+  author: anonymous, Tsinghua University slips, published by Li Xueqin (1933 to 2019) and others, 2013
+  people:
+    - {who: li-xueqin, role: editor}
+  lang: [lzh]
+  why: A decimal multiplication table on 21 slips, the oldest such tool known anywhere.
+  size: ~20p
+  pages: 20
+  claim: C
+  edition: {year: 2013, note: year in the field author}
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: peking-university-qin-suan-shu
+  tier: B
+  title:
+    orig: 算書
+    roman: Suan shu
+    en: Book of Calculation
+  date: c. 220 BCE
+  years: [-220, -220]
+  author: anonymous, Peking University Qin slips
+  lang: [lzh]
+  why: With the talk of Lu Jiuci and Chen Qi. Says why numbers matter for every craft and office.
+  size: ~100p
+  pages: 100
+  claim: C
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: yuelu-shu
+  tier: B
+  title:
+    orig: 數
+    roman: Shu
+    en: Numbers
+  date: c. 212 BCE
+  years: [-212, -212]
+  author: anonymous, Yuelu Academy slips, ed. Zhu Hanmin and Chen Songchang, 2011
+  lang: [lzh]
+  why: A Qin handbook on fields, grain, interest and volumes, older than the *Nine Chapters*.
+  size: ~150p
+  pages: 150
+  claim: C
+  edition: {year: 2011, note: year in the field author}
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: zhangjiashan-suan-shu-shu
+  tier: A
+  title:
+    orig: 筭數書
+    roman: Suan shu shu
+    en: Writings on Reckoning
+  date: before 186 BCE
+  years: [-186, -186]
+  author: anonymous, Zhangjiashan tomb 247, ed. and tr. Christopher Cullen, 2004
+  lang: [lzh]
+  why: The first long Chinese mathematical text found in a dated tomb, about 69 sections.
+  size: 145p
+  pages: 145
+  claim: C
+  sources:
+    - name: Needham Research Institute PDF, Chinese and English
+      url: https://www.nri.cam.ac.uk/wp-content/uploads/2026/01/SuanshushuC.Cullen2004.pdf
+  edition: {year: 2004, note: year in the field author}
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: zhoubi-suanjing
+  tier: A
+  title:
+    orig: 周髀算經
+    roman: Zhoubi suanjing
+    en: Gnomon of Zhou
+  date: c. 100 BCE to 100 CE
+  years: [-100, 100]
+  author: anonymous, commentary by Zhao Shuang (3rd century)
+  people:
+    - {who: zhao-shuang, role: commentator}
+  lang: [lzh]
+  why: The right triangle theorem with its diagram, and a flat heaven measured by shadows.
+  size: 153p
+  pages: 153
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02093859.cn
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E5%91%A8%E9%AB%80%E7%AE%97%E7%B6%93
+      kind: text
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: nine-chapters-liu-hui
+  tier: A
+  title:
+    orig: 九章算術
+    roman: Jiuzhang suanshu
+    en: Nine Chapters on the Mathematical Procedures
+  date: c. 100 BCE to 50 CE; commentary 263
+  years: [-100, 263]
+  author: anonymous, commentary by Liu Hui (fl. 263) and Li Chunfeng (602 to 670)
+  people:
+    - {who: liu-hui, role: commentator}
+    - {who: li-chunfeng, role: commentator}
+  lang: [lzh]
+  why: 'The central book of East Asian mathematics: fractions, elimination with negative numbers, roots, and Liu Hui''s proofs.'
+  size: 528p
+  pages: 528
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/06057481.cn
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E4%B9%9D%E7%AB%A0%E7%AE%97%E8%A1%93
+      kind: text
+  source_note: archive.org scan (Siku copy, 06057481 to 06057483; Song print of chapters 1 to 5 at 02094022 and 02094023) + text
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: liu-hui-haidao
+  tier: A
+  title:
+    orig: 海島算經
+    roman: Haidao suanjing
+    en: Sea Island Mathematical Manual
+  date: '263'
+  years: [263, 263]
+  author: Liu Hui (fl. 263)
+  people:
+    - {who: liu-hui, role: author}
+  lang: [lzh]
+  why: Nine problems of sighting at a distance with two, three and four observations.
+  size: 61p
+  pages: 61
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094033.cn
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E6%B5%B7%E5%B3%B6%E7%AE%97%E7%B6%93
+      kind: text
+  source_note: archive.org scan (with the notes of Li Huang) + text
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: sunzi-suanjing
+  tier: A
+  title:
+    orig: 孫子算經
+    roman: Sunzi suanjing
+    en: Mathematical Classic of Sunzi
+  date: c. 400
+  years: [400, 400]
+  author: Sunzi (c. 400)
+  people:
+    - {who: sunzi, role: author}
+  lang: [lzh]
+  why: Rules for counting rods and the first remainder problem of the Chinese theorem.
+  size: 86p
+  pages: 86
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094034.cn
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E7%AE%97%E7%B6%93
+      kind: text
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: zhang-qiujian-suanjing
+  tier: B
+  title:
+    orig: 張丘建算經
+    roman: Zhang Qiujian suanjing
+    en: Mathematical Classic of Zhang Qiujian
+  date: c. 470
+  years: [470, 470]
+  author: Zhang Qiujian (5th century)
+  people:
+    - {who: zhang-qiujian, role: author}
+  lang: [lzh]
+  why: Arithmetic progressions and the problem of the hundred fowls.
+  size: 92p
+  pages: 92
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:Shanghai_%E5%BC%B5%E4%B8%98%E5%BB%BA%E7%AE%97%E7%B6%93%E4%B8%89%E5%8D%B7.pdf
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: xiahou-yang-suanjing
+  tier: C
+  title:
+    orig: 夏侯陽算經
+    roman: Xiahou Yang suanjing
+    en: Mathematical Classic of Xiahou Yang
+  date: c. 770, under an older name
+  years: [770, 770]
+  author: anonymous, under the name of Xiahou Yang
+  lang: [lzh]
+  why: Tang office arithmetic with early decimal fractions.
+  size: 100p
+  pages: 100
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094036.cn
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: wucao-suanjing
+  tier: C
+  title:
+    orig: 五曹算經
+    roman: Wucao suanjing
+    en: Mathematical Classic of the Five Offices
+  date: 6th century
+  years: [501, 600]
+  author: Zhen Luan (fl. 570)
+  people:
+    - {who: zhen-luan, role: author}
+  lang: [lzh]
+  why: What a clerk in each of five offices had to compute.
+  size: 87p
+  pages: 87
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094035.cn
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E4%BA%94%E6%9B%B9%E7%AE%97%E7%B6%93
+      kind: text
+  source_note: archive.org scan (one volume with the next row) + text
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: shushu-jiyi
+  tier: C
+  title:
+    orig: 數術記遺
+    roman: Shushu jiyi
+    en: Notes on the Traditions of Calculation
+  date: 6th century, under an older name
+  years: [501, 600]
+  author: under the name of Xu Yue, with notes by Zhen Luan (fl. 570)
+  people:
+    - {who: zhen-luan, role: commentator}
+  lang: [lzh]
+  why: Lists fourteen ways of reckoning, one of them with beads.
+  size: ~20p
+  pages: 20
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094035.cn
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E6%95%B8%E8%A1%93%E8%A8%98%E9%81%BA
+      kind: text
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: wang-xiaotong-jigu
+  tier: B
+  title:
+    orig: 緝古算經
+    roman: Jigu suanjing
+    en: Continuation of Ancient Mathematics
+  date: c. 626
+  years: [626, 626]
+  author: Wang Xiaotong (fl. 626)
+  people:
+    - {who: wang-xiaotong, role: author}
+  lang: [lzh]
+  why: First Chinese book with cubic equations, set up for dykes and granaries.
+  size: 80p
+  pages: 80
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:CADAL06057491_%E7%B7%9D%E5%8F%A4%E7%AE%97%E7%B6%93.djvu
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E7%B7%9D%E5%8F%A4%E7%AE%97%E7%B6%93
+      kind: text
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: zu-chongzhi-daming-li
+  tier: A
+  title:
+    orig: 大明曆
+    roman: Daming li
+    en: Daming Calendar
+  date: 462; reports c. 488 and 636
+  years: [462, 636]
+  author: Zu Chongzhi (429 to 500), in *Song shu* 13 and *Sui shu* 16
+  people:
+    - {who: zu-chongzhi, role: author}
+  lang: [lzh]
+  why: And the report on pi. The bounds 3.1415926 and 3.1415927 and the ratio 355/113, all that is left of his mathematics.
+  size: ~60p
+  pages: 60
+  claim: P
+  sources:
+    - name: text of Song shu 13
+      url: https://zh.wikisource.org/wiki/%E5%AE%8B%E6%9B%B8_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B713
+      kind: text
+    - name: text of Sui shu 16
+      url: https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B716
+      kind: text
+  source_note: text of Song shu 13 + text of Sui shu 16, scan to find
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: gautama-siddha-jiuzhi-li
+  tier: B
+  title:
+    orig: 九執曆
+    roman: Jiuzhi li
+    en: Navagraha Calendar
+  date: '718'
+  years: [718, 718]
+  author: Gautama Siddha (fl. 718)
+  people:
+    - {who: gautama-siddha, role: author}
+  lang: [lzh]
+  why: Book 104 of *開元占經*. Brings Indian sine tables, written zero and place value to China.
+  size: ~40p
+  pages: 40
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:Shanghai_%E5%A4%A7%E5%94%90%E9%96%8B%E5%85%83%E5%8D%A0%E7%B6%93%E4%B8%80%E7%99%BE%E4%BA%8C%E5%8D%81%E5%8D%B7.pdf
+  source_note: Commons scan (book 104 of 120, whole file 1246p)
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: yi-xing-dayan-li
+  tier: B
+  title:
+    orig: 大衍曆
+    roman: Dayan li
+    en: Dayan Calendar
+  date: '727'
+  years: [727, 727]
+  author: Yi Xing (683 to 727), in *Xin Tang shu* 27 and 28
+  people:
+    - {who: yi-xing, role: author}
+  lang: [lzh]
+  why: Interpolation at unequal steps, and a table close to tangents.
+  size: ~100p
+  pages: 100
+  claim: P
+  sources:
+    - name: text of Xin Tang shu 28
+      url: https://zh.wikisource.org/wiki/%E6%96%B0%E5%94%90%E6%9B%B8_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7028%E4%B8%8A
+      kind: text
+  source_note: text of Xin Tang shu 28, scan to find
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: dunhuang-arithmetics
+  tier: B
+  title:
+    orig: 立成算經
+    roman: Licheng suanjing
+    en: Ready Reckoning Classic
+  date: 9th to 10th century
+  years: [801, 1000]
+  author: anonymous, Dunhuang manuscripts
+  lang: [lzh]
+  why: And other rolls. The oldest Chinese mathematics on paper, with rod numerals written by a Tang hand.
+  size: ~30p
+  pages: 30
+  claim: P
+  source_note: to find (British Library S.930 and BnF Pelliot chinois 3349, as cited in the literature)
+  group: 'China 1: bamboo slips, the Ten Canons and the Tang'
+
+- id: shen-kuo-mengxi-bitan
+  tier: B
+  title:
+    orig: 夢溪筆談
+    roman: Mengxi bitan
+    en: Dream Brook Essays
+  date: c. 1088
+  years: [1088, 1088]
+  author: Shen Kuo (1031 to 1095)
+  people:
+    - {who: shen-kuo, role: author}
+  lang: [lzh]
+  why: First sum of a pile of finite layers, and a rule for the arc of a circle.
+  size: 593p
+  pages: 593
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/06061734.cn
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E5%A4%A2%E6%BA%AA%E7%AD%86%E8%AB%87
+      kind: text
+  group: 'China 2: Song and Yuan'
+
+- id: yang-hui-xiangjie
+  tier: A
+  title:
+    orig: 詳解九章算法
+    roman: Xiangjie jiuzhang suanfa
+    en: Detailed Explanation of the Nine Chapters
+  date: '1261'
+  years: [1261, 1261]
+  author: Yang Hui (fl. 1261 to 1275)
+  people:
+    - {who: yang-hui, role: author}
+  lang: [lzh]
+  why: Keeps part of the lost work of Jia Xian (11th century) on root extraction; his triangle survives only in the next row.
+  size: 379p
+  pages: 379
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094041.cn
+  group: 'China 2: Song and Yuan'
+
+- id: yongle-dadian-suan
+  tier: A
+  title:
+    orig: 永樂大典
+    en: The Yongle Encyclopedia, chapters on mathematics
+  date: '1408'
+  years: [1408, 1408]
+  author: compiled by Xie Jin (1369 to 1415) and others
+  people:
+    - {who: xie-jin, role: editor}
+  lang: [lzh]
+  why: Books 16343 and 16344 (Yongle Encyclopedia, section on Calculation). The one surviving volume of 36 books on mathematics, with the oldest picture of the Jia Xian triangle.
+  size: 113p
+  pages: 113
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:%E6%B0%B8%E6%A8%82%E5%A4%A7%E5%85%B8_%E5%8D%B716343-16344.pdf
+  source_note: Commons scan (Cambridge University Library FH.20.71)
+  edition: {manuscript: 'Cambridge University Library, FH.20.71'}
+  group: 'China 2: Song and Yuan'
+
+- id: qin-jiushao-shushu-jiuzhang
+  tier: A
+  title:
+    orig: 數書九章
+    roman: Shushu jiuzhang
+    en: Mathematical Treatise in Nine Sections
+  date: '1247'
+  years: [1247, 1247]
+  author: Qin Jiushao (c. 1202 to 1261)
+  people:
+    - {who: qin-jiushao, role: author}
+  lang: [lzh]
+  why: General solution of remainder problems and numerical equations up to degree ten.
+  size: 1147p
+  pages: 1147
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/06057492.cn
+    - name: Shushu jiuzhang text, Commons
+      url: https://commons.wikimedia.org/wiki/File:SSID-12633484_%E6%95%B8%E6%9B%B8%E4%B9%9D%E7%AB%A0_1.pdf
+      kind: text
+  source_note: archive.org scan (Siku copy, 06057492 to 06057498) + *Shushu jiuzhang* text, Commons
+  group: 'China 2: Song and Yuan'
+
+- id: li-ye-ceyuan-haijing
+  tier: A
+  title:
+    orig: 測圓海鏡
+    roman: Ceyuan haijing
+    en: Sea Mirror of Circle Measurements
+  date: '1248'
+  years: [1248, 1248]
+  author: Li Ye (1192 to 1279)
+  people:
+    - {who: li-ye, role: author}
+  lang: [lzh]
+  why: 'First surviving book on the method of the celestial unknown: 170 problems on one circle and its triangles.'
+  size: 547p
+  pages: 547
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094049.cn
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E6%B8%AC%E5%9C%93%E6%B5%B7%E9%8F%A1
+      kind: text
+  source_note: archive.org scan (02094049 to 02094054, notes by Li Rui) + text
+  group: 'China 2: Song and Yuan'
+
+- id: li-ye-yigu-yanduan
+  tier: B
+  title:
+    orig: 益古演段
+    roman: Yigu yanduan
+    en: Development of Pieces from the Collection of Old Mathematics
+  date: '1259'
+  years: [1259, 1259]
+  author: Li Ye (1192 to 1279)
+  people:
+    - {who: li-ye, role: author}
+  lang: [lzh]
+  why: Teaches the same algebra with cut and paste figures.
+  size: 277p
+  pages: 277
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094046.cn
+  group: 'China 2: Song and Yuan'
+
+- id: yang-hui-suanfa
+  tier: A
+  title:
+    orig: 楊輝算法
+    roman: Yang Hui suanfa
+    en: Yang Hui's Methods of Computation
+  date: 1274 to 1275
+  years: [1274, 1275]
+  author: Yang Hui (fl. 1261 to 1275)
+  people:
+    - {who: yang-hui, role: author}
+  lang: [lzh]
+  why: Magic squares up to order ten, short multiplication, and a study plan for pupils; saved by the Korean print of 1433.
+  size: 260p
+  pages: 260
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094039.cn
+    - name: Korean print of 1433
+      url: https://kokusho.nijl.ac.jp/biblio/100222487/
+      kind: text
+  source_note: archive.org scan (02094039 and 02094040) + Korean print of 1433
+  group: 'China 2: Song and Yuan'
+
+- id: zhu-shijie-suanxue-qimeng
+  tier: A
+  title:
+    orig: 算學啟蒙
+    roman: Suanxue qimeng
+    en: Introduction to Mathematical Studies
+  date: '1299'
+  years: [1299, 1299]
+  author: Zhu Shijie (fl. 1299 to 1303)
+  people:
+    - {who: zhu-shijie, role: author}
+  lang: [lzh]
+  why: A full course from tables to algebra; lost in China, it taught Korea and Japan the celestial unknown.
+  size: 302p
+  pages: 302
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094060.cn
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E6%96%B0%E7%B7%A8%E7%AD%AD%E5%AD%B8%E5%95%93%E8%92%99
+      kind: text
+  source_note: archive.org scan (02094060 and 02094061) + text
+  group: 'China 2: Song and Yuan'
+
+- id: zhu-shijie-siyuan-yujian
+  tier: A
+  title:
+    orig: 四元玉鑑
+    roman: Siyuan yujian
+    en: Jade Mirror of the Four Unknowns
+  date: '1303'
+  years: [1303, 1303]
+  author: Zhu Shijie (fl. 1299 to 1303), notes by Luo Shilin (1789 to 1853)
+  people:
+    - {who: zhu-shijie, role: author}
+    - {who: luo-shilin, role: commentator}
+  lang: [lzh]
+  why: Systems with up to four unknowns, elimination, and sums of higher order piles.
+  size: 578p
+  pages: 578
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094055.cn
+  group: 'China 2: Song and Yuan'
+
+- id: guo-shoujing-shoushi-li
+  tier: A
+  title:
+    orig: 授時曆
+    roman: Shoushi li
+    en: Season Granting Calendar
+  date: '1280'
+  years: [1280, 1280]
+  author: Guo Shoujing (1231 to 1316) and Wang Xun (1235 to 1281), in *Yuan shi* 52 to 55
+  people:
+    - {who: guo-shoujing, role: author}
+    - {who: wang-xun, role: author}
+  lang: [lzh]
+  why: Cubic interpolation and arcs of the sphere; the base of calendars in Korea, Japan and Vietnam.
+  size: ~300p
+  pages: 300
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:WUL-ni05_02159_%E6%8E%88%E6%99%82%E6%9B%86%E7%B6%93.pdf
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7054
+      kind: text
+  source_note: Commons scan (Waseda copy) + text
+  group: 'China 2: Song and Yuan'
+
+- id: an-zhizhai-xiangming
+  tier: C
+  title:
+    orig: 詳明算法
+    roman: Xiangming suanfa
+    en: Clear Methods of Calculation
+  date: 14th century
+  years: [1301, 1400]
+  author: An Zhizhai (Yuan)
+  people:
+    - {who: an-zhizhai, role: author}
+  lang: [lzh]
+  why: Market arithmetic in verse; one of the three set books of the Korean examination.
+  size: 196p
+  pages: 196
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094044.cn
+    - name: Korean manuscript, NLK
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00047979277#viewKey=CNTS-00047979277&viewType=C
+      kind: text
+  source_note: archive.org scan (02094044 and 02094045) + Korean manuscript, NLK
+  group: 'China 2: Song and Yuan'
+
+- id: wu-jing-jiuzhang-bilei
+  tier: B
+  title:
+    orig: 九章詳註比類算法大全
+    roman: Jiuzhang xiangzhu bilei suanfa daquan
+    en: Complete Nine Chapters with Notes and Analogues
+  date: '1450'
+  years: [1450, 1450]
+  author: Wu Jing (fl. 1450)
+  people:
+    - {who: wu-jing, role: author}
+  lang: [lzh]
+  why: Over 1,300 problems, and an early lattice multiplication.
+  size: 1053p
+  pages: 1053
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094064.cn
+  group: 'China 3: Ming books and the abacus'
+
+- id: wang-wensu-suanxue-baojian
+  tier: B
+  title:
+    orig: 算學寶鑑
+    roman: Suanxue baojian
+    en: Precious Mirror of Mathematics
+  date: '1524'
+  years: [1524, 1524]
+  author: Wang Wensu (c. 1465 to ?)
+  people:
+    - {who: wang-wensu, role: author}
+  lang: [lzh]
+  why: A merchant's manuscript, unknown until the 1930s, with the best equation solving of the Ming.
+  size: ~1400p
+  pages: 1400
+  claim: P
+  sources:
+    - name: archive.org scan, volume 1 of 12
+      url: https://archive.org/details/nlc-892-412000001548-383405
+  source_note: archive.org scan, volume 1 of 12 (National Library of China copy)
+  edition: {manuscript: copy on archive.org}
+  group: 'China 3: Ming books and the abacus'
+
+- id: cheng-dawei-suanfa-tongzong
+  tier: A
+  title:
+    orig: 直指算法統宗
+    roman: Zhizhi suanfa tongzong
+    en: Systematic Treatise on Arithmetic
+  date: '1592'
+  years: [1592, 1592]
+  author: Cheng Dawei (1533 to 1606)
+  people:
+    - {who: cheng-dawei, role: author}
+  lang: [lzh]
+  why: The abacus book of East Asia, in print for three centuries and source of most Vietnamese arithmetics.
+  size: 821p
+  pages: 821
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094083.cn
+  group: 'China 3: Ming books and the abacus'
+
+- id: zhu-zaiyu-lulu-jingyi
+  tier: B
+  title:
+    orig: 樂律全書
+    roman: Yuelü quanshu
+    en: Complete Works on Music and Pitch
+  date: 1584 to 1606
+  years: [1584, 1606]
+  author: Zhu Zaiyu (1536 to 1611)
+  people:
+    - {who: zhu-zaiyu, role: author}
+  lang: [lzh]
+  why: Equal temperament by twelfth roots of two to 25 digits, taken on an abacus.
+  size: 5093p
+  pages: 5093
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/06055243.cn
+    - name: text index
+      url: https://zh.wikisource.org/wiki/%E6%A8%82%E5%BE%8B%E5%85%A8%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29
+      kind: text
+  source_note: archive.org scan (06055243 to 06055271; the two treatises on pitch are about 900p) + text index
+  group: 'China 3: Ming books and the abacus'
+
+- id: bei-lin-qizheng-tuibu
+  tier: C
+  title:
+    orig: 七政推步
+    roman: Qizheng tuibu
+    en: Motions of the Seven Regulators
+  date: 1477, from tables of 1385
+  years: [1385, 1477]
+  author: Bei Lin (15th century)
+  people:
+    - {who: bei-lin, role: author}
+  lang: [lzh]
+  why: Islamic planetary tables in Chinese, the source of the Korean *Chiljeongsan oepyeon*.
+  size: 487p
+  pages: 487
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:CADAL06054854_%E4%B8%83%E6%94%BF%E6%8E%A8%E6%AD%A5%C2%B7%E5%8D%B7%E4%B8%80~%E5%8D%B7%E4%BA%8C.djvu
+    - name: text index
+      url: https://zh.wikisource.org/wiki/%E4%B8%83%E6%94%BF%E6%8E%A8%E6%AD%A5_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29
+      kind: text
+  source_note: Commons scan (first of four files) + text index
+  group: 'China 3: Ming books and the abacus'
+
+- id: ricci-xu-jihe-yuanben
+  tier: A
+  title:
+    orig: 幾何原本
+    roman: Jihe yuanben
+    en: Elements of Geometry
+  date: '1607'
+  years: [1607, 1607]
+  author: Matteo Ricci (1552 to 1610) and Xu Guangqi (1562 to 1633), from Clavius (1538 to 1612)
+  people:
+    - {who: matteo-ricci, role: author}
+    - {who: xu-guangqi, role: author}
+    - {who: christoph-clavius, role: related}
+  lang: [lzh]
+  why: Books 1 to 6. First Euclid in an East Asian language, and the birth of the modern terms.
+  size: 313p
+  pages: 313
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:Shanghai_%E5%B9%BE%E4%BD%95%E5%8E%9F%E6%9C%AC%E5%85%AD%E5%8D%B7.pdf
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E5%B9%BE%E4%BD%95%E5%8E%9F%E6%9C%AC
+      kind: text
+  source_note: Commons scan (Ming print) + text
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: li-zhizao-tongwen-suanzhi
+  tier: B
+  title:
+    orig: 同文算指
+    roman: Tongwen suanzhi
+    en: Rules of Arithmetic Common to Cultures
+  date: '1614'
+  years: [1614, 1614]
+  author: Li Zhizao (1565 to 1630) and Matteo Ricci (1552 to 1610)
+  people:
+    - {who: li-zhizao, role: author}
+    - {who: matteo-ricci, role: author}
+  lang: [lzh]
+  why: Brings written European arithmetic to China and sets it beside Chinese problems.
+  size: 830p
+  pages: 830
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:CADAL06057508_%E5%90%8C%E6%96%87%E7%AE%97%E6%8C%87%E5%89%8D%E7%B7%A8%C2%B7%E5%8D%B7%E4%B8%8A~%E5%8D%B7%E4%B8%8B.djvu
+    - name: second part, archive.org
+      url: https://archive.org/details/06057509.cn
+      kind: text
+  source_note: Commons scan (first part, 162p) + second part, archive.org (06057509 to 06057512)
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: xu-guangqi-celiang-gougu
+  tier: B
+  title:
+    orig: 測量法義; 測量異同; 句股義; Celiang fayi; Celiang yitong; Gougu yi
+    en: Surveying and Right Triangles
+  date: 1607 to 1609
+  years: [1607, 1609]
+  author: Xu Guangqi (1562 to 1633) and Matteo Ricci (1552 to 1610)
+  people:
+    - {who: xu-guangqi, role: author}
+    - {who: matteo-ricci, role: author}
+  lang: [lzh]
+  why: First Chinese work that proves old rules in the manner of Euclid.
+  size: 186p
+  pages: 186
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:CADAL01020761_%E6%B5%B7%E5%B1%B1%E4%BB%99%E9%A4%A8%E5%8F%A2%E6%9B%B8%C2%B7%E5%9C%9C%E5%AE%B9%E8%BC%83%E7%BE%A9%E6%B5%B7%E5%B1%B1%E4%BB%99%E9%A4%A8%E5%8F%A2%E6%9B%B8%C2%B7%E6%B8%AC%E9%87%8F%E6%B3%95%E7%BE%A9%E6%B5%B7%E5%B1%B1%E4%BB%99%E9%A4%A8%E5%8F%A2%E6%9B%B8%C2%B7%E6%B8%AC%E9%87%8F%E7%95%B0%E5%90%8C%E6%B5%B7%E5%B1%B1%E4%BB%99%E9%A4%A8%E5%8F%A2%E6%9B%B8%C2%B7%E5%8F%A5%E8%82%A1%E7%BE%A9.djvu
+  source_note: Commons scan (one file, which also holds *圜容較義*, 1614)
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: xinfa-lishu
+  tier: B
+  title:
+    orig: 西洋新法曆書
+    roman: Xiyang xinfa lishu
+    en: Calendar Books by the New Western Method
+  date: 1631 to 1645
+  years: [1631, 1645]
+  author: Xu Guangqi (1562 to 1633), Johann Schreck (1576 to 1630), Adam Schall (1592 to 1666), Giacomo Rho (1593 to 1638)
+  people:
+    - {who: xu-guangqi, role: author}
+    - {who: johann-schreck, role: author}
+    - {who: adam-schall, role: author}
+    - {who: giacomo-rho, role: author}
+  lang: [lzh]
+  why: Plane and spherical trigonometry, tables of sines, and the system of Tycho.
+  size: 3585p
+  pages: 3585
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:ZHSY100301_%E8%A5%BF%E6%B4%8B%E6%96%B0%E6%B3%95%E6%9B%86%E6%9B%B8%E2%96%A1%E7%A8%AE_%E6%98%8E%E5%BE%90%E5%85%89%E5%95%93%E6%9D%8E%E5%A4%A9%E7%B6%93%E7%B7%A8_%E6%98%8E%E5%B4%87%E7%A6%8E%E6%B8%85%E9%A0%86%E6%B2%BB%E9%96%93%E5%88%BB%E6%9C%AC.pdf
+    - name: text index
+      url: https://zh.wikisource.org/wiki/%E6%96%B0%E6%B3%95%E7%AE%97%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29
+      kind: text
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: rho-celiang-quanyi
+  tier: B
+  title:
+    orig: 測量全義
+    roman: Celiang quanyi
+    en: Complete Theory of Measurement
+  date: '1631'
+  years: [1631, 1631]
+  author: Giacomo Rho (1593 to 1638)
+  people:
+    - {who: giacomo-rho, role: author}
+  lang: [lzh]
+  why: First Chinese proof of the value of pi in the way of Archimedes, and the law of tangents.
+  size: 375p
+  pages: 375
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:Shanghai_%E6%B8%AC%E9%87%8F%E5%85%A8%E7%BE%A9%E5%8D%81%E5%8D%B7_%E6%AF%94%E4%BE%8B%E8%A6%8F%E8%A7%A3%E4%B8%80%E5%8D%B7.pdf
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: aleni-jihe-yaofa
+  tier: C
+  title:
+    orig: 幾何要法
+    roman: Jihe yaofa
+    en: Essential Methods of Geometry
+  date: '1631'
+  years: [1631, 1631]
+  author: Giulio Aleni (1582 to 1649)
+  people:
+    - {who: giulio-aleni, role: author}
+  lang: [lzh]
+  why: Constructions only, for craftsmen and instrument makers.
+  size: ~158p
+  pages: 158
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:WUL-i16_01175_%E5%B9%BE%E4%BD%95%E8%A6%81%E6%B3%95_1.pdf
+  source_note: Commons scan (two files)
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: fang-zhongtong-shuduyan
+  tier: B
+  title:
+    orig: 數度衍
+    roman: Shudu yan
+    en: Development of Numbers and Measures
+  date: 1661, printed 1687
+  years: [1661, 1687]
+  author: Fang Zhongtong (1634 to 1698)
+  people:
+    - {who: fang-zhongtong, role: author}
+  lang: [lzh]
+  why: Compares abacus, rods, written reckoning and the sector; also treats logarithms.
+  size: 1184p
+  pages: 1184
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/06071539.cn
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: mei-wending-lisuan-quanshu
+  tier: A
+  title:
+    orig: 歷算全書
+    roman: Lisuan quanshu
+    en: Complete Works on Calendar and Mathematics
+  date: 1680 to 1721, printed 1723
+  years: [1680, 1723]
+  author: Mei Wending (1633 to 1721)
+  people:
+    - {who: mei-wending, role: author}
+  lang: [lzh]
+  why: About 30 works that prove Western results with right triangles and give new solids.
+  size: ~5300p
+  pages: 5300
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/06052440.cn
+  source_note: archive.org scan (06052440 to 06052468 and 06054952 to 06054963)
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: mei-juecheng-chishui-yizhen
+  tier: B
+  title:
+    orig: 赤水遺珍
+    roman: Chishui yizhen
+    en: Pearls Left in the Red River
+  date: '1761'
+  years: [1761, 1761]
+  author: Mei Juecheng (1681 to 1763)
+  people:
+    - {who: mei-juecheng, role: author}
+  lang: [lzh]
+  why: Prints the three series for sine and pi of Jartoux, and says that Western algebra is the old celestial unknown.
+  size: 125p
+  pages: 125
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:SSID-12340867_%E6%A2%85%E6%B0%8F%E5%8F%A2%E6%9B%B8%E8%BC%AF%E8%A6%81_%E5%8D%B761-62.pdf
+  source_note: Commons scan (last books of the family collection, place of the work in the file not checked)
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: shuli-jingyun
+  tier: A
+  title:
+    orig: 御製數理精蘊
+    roman: Yuzhi shuli jingyun
+    en: Essential Principles of Mathematics, by Imperial Order
+  date: '1723'
+  years: [1723, 1723]
+  author: the Kangxi emperor (1654 to 1722), ed. Mei Juecheng (1681 to 1763), He Guozong (d. 1766) and others
+  people:
+    - {who: kangxi-emperor, role: author}
+    - {who: mei-juecheng, role: editor}
+    - {who: he-guozong, role: editor}
+  lang: [lzh]
+  why: 'The textbook of Qing East Asia: Pardies, algebra of *jiegenfang*, and large tables of logarithms.'
+  size: ~7600p
+  pages: 7600
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/06076284.cn
+    - name: text index
+      url: https://zh.wikisource.org/wiki/%E5%BE%A1%E8%A3%BD%E6%95%B8%E7%90%86%E7%B2%BE%E8%98%8A_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29
+      kind: text
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: manchu-geometry
+  tier: B
+  title:
+    orig: Gi ho yuwan ben
+    en: Elements of Geometry
+  date: c. 1690
+  years: [1690, 1690]
+  author: Jean-François Gerbillon (1654 to 1707) and Joachim Bouvet (1656 to 1730)
+  people:
+    - {who: jean-francois-gerbillon, role: author}
+    - {who: joachim-bouvet, role: author}
+  lang: [mnc]
+  why: After Pardies, in Manchu. Lessons given to the Kangxi emperor, and the only body of mathematics in Manchu.
+  size: ~250p
+  pages: 250
+  claim: P
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: chen-houyao-cuozong-fayi
+  tier: C
+  title:
+    orig: 錯綜法義
+    roman: Cuozong fayi
+    en: Meaning of the Method of Combinations
+  date: c. 1710
+  years: [1710, 1710]
+  author: Chen Houyao (1648 to 1722)
+  people:
+    - {who: chen-houyao, role: author}
+  lang: [lzh]
+  why: First Chinese text given wholly to permutations and combinations.
+  size: ~60p
+  pages: 60
+  claim: P
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: nian-xiyao-shixue
+  tier: B
+  title:
+    orig: 視學
+    roman: Shixue
+    en: Study of Vision
+  date: 1729, revised 1735
+  years: [1729, 1735]
+  author: Nian Xiyao (1671 to 1738), with Giuseppe Castiglione (1688 to 1766)
+  people:
+    - {who: nian-xiyao, role: author}
+    - {who: giuseppe-castiglione, role: author}
+  lang: [lzh]
+  why: First Chinese book on linear perspective, with large plates after Pozzo.
+  size: 72p
+  pages: 72
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:Shanghai_%E8%A6%96%E5%AD%B8%E4%BA%8C%E5%8D%B7.pdf
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: minggatu-geyuan-milu
+  tier: A
+  title:
+    orig: 割圜密率捷法
+    roman: Geyuan milü jiefa
+    en: Quick Methods for Trigonometry and Exact Ratio
+  date: before 1763, printed 1839
+  years: [1763, 1839]
+  author: Minggatu (c. 1692 to c. 1763), finished by Chen Jixin (fl. 1774)
+  people:
+    - {who: minggatu, role: author}
+    - {who: chen-jixin, role: related}
+  lang: [lzh]
+  why: A Mongol astronomer proves nine series for the circle with continued proportions.
+  size: 317p
+  pages: 317
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094101.cn
+  group: 'China 4: Euclid, the Jesuits and the Kangxi court'
+
+- id: dai-zhen-gougu-geyuan
+  tier: C
+  title:
+    orig: 句股割圜記
+    roman: Gougu geyuan ji
+    en: Right Triangles and Circle Division
+  date: '1755'
+  years: [1755, 1755]
+  author: Dai Zhen (1724 to 1777)
+  people:
+    - {who: dai-zhen, role: author}
+  lang: [lzh]
+  why: Rewrites trigonometry in classical prose; its author restored the Ten Canons.
+  size: 174p
+  pages: 174
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094104.cn
+  source_note: archive.org scan (02094104 and 02094105)
+  group: 'China 5: the Qian-Jia scholars and the last old school'
+
+- id: wang-zhenyi-defengting
+  tier: B
+  title:
+    orig: 德風亭初集
+    roman: Defeng ting chuji
+    en: First Collection of the Defeng Pavilion
+  date: c. 1797
+  years: [1797, 1797]
+  author: Wang Zhenyi (1768 to 1797)
+  people:
+    - {who: wang-zhenyi, role: author}
+  lang: [lzh]
+  why: Essays by a woman on the right triangle, trigonometry and the calendar.
+  size: 409p
+  pages: 409
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:Harvard_drs_2574793_%E5%BE%B7%E9%A2%A8%E4%BA%AD%E5%88%9D%E9%9B%86_Fasc._1_%28v.30%29.pdf
+  source_note: Commons scan (two files; the mathematics is a small part)
+  group: 'China 5: the Qian-Jia scholars and the last old school'
+
+- id: jiao-xun-litang-xuesuan
+  tier: B
+  title:
+    orig: 里堂學算記
+    roman: Litang xuesuan ji
+    en: Litang's Notes on Mathematics
+  date: 1797 to 1801
+  years: [1797, 1801]
+  author: Jiao Xun (1763 to 1820)
+  people:
+    - {who: jiao-xun, role: author}
+  lang: [lzh]
+  why: States the laws of addition and multiplication in general, with signs for unknown numbers.
+  size: 904p
+  pages: 904
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094107.cn
+  group: 'China 5: the Qian-Jia scholars and the last old school'
+
+- id: ruan-yuan-chouren-zhuan
+  tier: B
+  title:
+    orig: 疇人傳
+    roman: Chouren zhuan
+    en: Biographies of Astronomers and Mathematicians
+  date: '1799'
+  years: [1799, 1799]
+  author: Ruan Yuan (1764 to 1849), with Li Rui (1769 to 1817)
+  people:
+    - {who: ruan-yuan, role: author}
+    - {who: li-rui, role: author}
+  lang: [lzh]
+  why: The first history of mathematics written in China, with about 280 lives.
+  size: 1885p
+  pages: 1885
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02083717.cn
+  source_note: archive.org scan (first of 32 files)
+  group: 'China 5: the Qian-Jia scholars and the last old school'
+
+- id: wang-lai-hengzhai
+  tier: B
+  title:
+    orig: 衡齋算學
+    roman: Hengzhai suanxue
+    en: Mathematics of Hengzhai
+  date: 1796 to 1805
+  years: [1796, 1805]
+  author: Wang Lai (1768 to 1813)
+  people:
+    - {who: wang-lai, role: author}
+  lang: [lzh]
+  why: Finds that an equation can have several positive roots; also work on bases and combinations.
+  size: 228p
+  pages: 228
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094116.cn
+  source_note: archive.org scan (02094116 and 02094117)
+  group: 'China 5: the Qian-Jia scholars and the last old school'
+
+- id: li-rui-yishu
+  tier: B
+  title:
+    orig: 李氏遺書
+    roman: Li shi yishu
+    en: Collected Works of Mr Li
+  date: 1799 to 1817, printed 1823
+  years: [1799, 1823]
+  author: Li Rui (1769 to 1817)
+  people:
+    - {who: li-rui, role: author}
+  lang: [lzh]
+  why: Holds *Kaifang shuo*, a rule of signs for the number of positive roots.
+  size: 848p
+  pages: 848
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094118.cn
+  group: 'China 5: the Qian-Jia scholars and the last old school'
+
+- id: xiang-mingda-xiangshu-yiyuan
+  tier: B
+  title:
+    orig: 象數一原
+    roman: Xiangshu yiyuan
+    en: Common Source of Figures and Numbers
+  date: 1843 to 1849
+  years: [1843, 1849]
+  author: Xiang Mingda (1789 to 1850), finished by Dai Xu (1805 to 1860)
+  people:
+    - {who: xiang-mingda, role: author}
+    - {who: dai-xu, role: related}
+  lang: [lzh]
+  why: Joins the series in two general formulas and finds the length of the ellipse.
+  size: 522p
+  pages: 522
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094128.cn
+  group: 'China 5: the Qian-Jia scholars and the last old school'
+
+- id: dai-xu-qiubiao-jieshu
+  tier: B
+  title:
+    orig: 求表捷術
+    roman: Qiubiao jieshu
+    en: Quick Methods for Making Tables
+  date: 1845 to 1852
+  years: [1845, 1852]
+  author: Dai Xu (1805 to 1860)
+  people:
+    - {who: dai-xu, role: author}
+  lang: [lzh]
+  why: Series for logarithms and tangents, including the general binomial series.
+  size: 622p
+  pages: 622
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094134.cn
+  group: 'China 5: the Qian-Jia scholars and the last old school'
+
+- id: xu-youren-wuminyizhai
+  tier: C
+  title:
+    orig: 務民義齋算學
+    roman: Wuminyizhai suanxue
+    en: Mathematics of the Wuminyi Studio
+  date: before 1860, printed 1872
+  years: [1860, 1872]
+  author: Xu Youren (1800 to 1860)
+  people:
+    - {who: xu-youren, role: author}
+  lang: [lzh]
+  why: New tangent series and the ellipse, by a governor who died in the Taiping war.
+  size: 221p
+  pages: 221
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301014443-271836_%E5%8B%99%E6%B0%91%E7%BE%A9%E9%BD%8B%E7%AE%97%E5%AD%B8%E4%B9%9D%E7%A8%AE_%E5%8D%81%E5%85%AD%E5%8D%B7_%E7%AC%AC1%E5%86%8A.pdf
+  source_note: Commons scan (first of four files)
+  group: 'China 5: the Qian-Jia scholars and the last old school'
+
+- id: li-shanlan-zeguxi
+  tier: A
+  title:
+    orig: 則古昔齋算學
+    roman: Zeguxizhai suanxue
+    en: Mathematics from the Zeguxi Studio
+  date: 1845 to 1867
+  years: [1845, 1867]
+  author: Li Shanlan (1811 to 1882)
+  people:
+    - {who: li-shanlan, role: author}
+  lang: [lzh]
+  why: 'Thirteen works: cone method for areas, logarithms, series, and ballistics.'
+  size: 797p
+  pages: 797
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094141.cn
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: li-shanlan-duoji-bilei
+  tier: A
+  title:
+    orig: 垛積比類
+    roman: Duoji bilei
+    en: Heaps and Sums by Analogy
+  date: c. 1859, printed 1867
+  years: [1859, 1867]
+  author: Li Shanlan (1811 to 1882)
+  people:
+    - {who: li-shanlan, role: author}
+  lang: [lzh]
+  why: Higher sums and the binomial identity that carries his name.
+  size: ~120p
+  pages: 120
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:CADAL01020154_%E5%8F%A4%E4%BB%8A%E7%AE%97%E5%AD%B8%E5%8F%A2%E6%9B%B8%E7%AC%AC%E4%B8%89%C2%B7%E9%81%9E%E5%85%BC%E6%95%B8%E7%90%86%E5%8F%A4%E4%BB%8A%E7%AE%97%E5%AD%B8%E5%8F%A2%E6%9B%B8%E7%AC%AC%E4%B8%89%C2%B7%E5%9E%9B%E7%A9%8D%E6%AF%94%E9%A1%9E.djvu
+  source_note: Commons scan (one file of 172p with another work)
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: wylie-shuxue-qimeng
+  tier: C
+  title:
+    orig: 數學啟蒙
+    roman: Shuxue qimeng
+    en: Compendium of Arithmetic
+  date: '1853'
+  years: [1853, 1853]
+  author: Alexander Wylie (1815 to 1887)
+  people:
+    - {who: alexander-wylie, role: author}
+  lang: [lzh]
+  why: Missionary arithmetic that reached Japan and began the age of translation.
+  size: ~260p
+  pages: 260
+  claim: P
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: wylie-li-jihe-yuanben
+  tier: B
+  title:
+    orig: 幾何原本
+    roman: Jihe yuanben
+    en: Elements
+  date: '1857'
+  years: [1857, 1857]
+  author: Alexander Wylie (1815 to 1887) and Li Shanlan (1811 to 1882)
+  people:
+    - {who: alexander-wylie, role: author}
+    - {who: li-shanlan, role: author}
+  lang: [lzh]
+  why: Books 7 to 15. Finished Euclid 250 years after Ricci.
+  size: ~600p
+  pages: 600
+  claim: P
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: demorgan-daishuxue
+  tier: B
+  title:
+    orig: 代數學
+    roman: Daishuxue
+    en: Elements of Algebra
+  date: '1859'
+  years: [1859, 1859]
+  author: Augustus De Morgan (1806 to 1871), tr. Alexander Wylie (1815 to 1887) and Li Shanlan (1811 to 1882)
+  people:
+    - {who: augustus-de-morgan, role: author}
+    - {who: alexander-wylie, role: translator}
+    - {who: li-shanlan, role: translator}
+  lang: [lzh]
+  why: First symbolic algebra in Chinese, with the word *daishu* for algebra.
+  size: ~400p
+  pages: 400
+  claim: P
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: loomis-daiweiji-shiji
+  tier: A
+  title:
+    orig: 代微積拾級
+    roman: Daiweiji shiji
+    en: Analytical Geometry and Calculus Step by Step
+  date: '1859'
+  years: [1859, 1859]
+  author: Elias Loomis (1811 to 1889), tr. Alexander Wylie (1815 to 1887) and Li Shanlan (1811 to 1882)
+  people:
+    - {who: elias-loomis, role: author}
+    - {who: alexander-wylie, role: translator}
+    - {who: li-shanlan, role: translator}
+  lang: [lzh]
+  why: First calculus in an East Asian language.
+  size: ~400p
+  pages: 400
+  claim: P
+  sources:
+    - name: title page and notes only
+      url: https://zh.wikisource.org/wiki/%E4%BB%A3%E5%BE%AE%E7%A9%8D%E6%8B%BE%E7%B4%9A
+      kind: text
+  source_note: scan to find, title page and notes only
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: wallace-daishushu
+  tier: B
+  title:
+    orig: 代數術
+    roman: Daishu shu
+    en: Algebra
+  date: '1872'
+  years: [1872, 1872]
+  author: William Wallace (1768 to 1843), tr. John Fryer (1839 to 1928) and Hua Hengfang (1833 to 1902)
+  people:
+    - {who: william-wallace, role: author}
+    - {who: john-fryer, role: translator}
+    - {who: hua-hengfang, role: translator}
+  lang: [lzh]
+  why: The algebra that late Qing students learned from.
+  size: 823p
+  pages: 823
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:SSID-12340792_%E4%BB%A3%E6%95%B8%E8%A1%93_1-4.pdf
+  source_note: Commons scan (first of six files)
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: wallace-weiji-suyuan
+  tier: B
+  title:
+    orig: 微積溯源
+    roman: Weiji suyuan
+    en: Origins of the Calculus
+  date: '1874'
+  years: [1874, 1874]
+  author: William Wallace (1768 to 1843), tr. John Fryer (1839 to 1928) and Hua Hengfang (1833 to 1902)
+  people:
+    - {who: william-wallace, role: author}
+    - {who: john-fryer, role: translator}
+    - {who: hua-hengfang, role: translator}
+  lang: [lzh]
+  why: Second and fuller calculus, from the *Encyclopaedia Britannica*.
+  size: 758p
+  pages: 758
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:Harvard_drs_430973417_%E5%BE%AE%E7%A9%8D%E6%BA%AF%E6%BA%90_v.1.pdf
+  source_note: Commons scan (first of six files)
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: galloway-jueyi-shuxue
+  tier: B
+  title:
+    orig: 決疑數學
+    roman: Jueyi shuxue
+    en: Mathematics for Deciding Doubts
+  date: 1880, printed 1897
+  years: [1880, 1897]
+  author: Thomas Galloway (1796 to 1851) and others, tr. John Fryer (1839 to 1928) and Hua Hengfang (1833 to 1902)
+  people:
+    - {who: thomas-galloway, role: author}
+    - {who: john-fryer, role: translator}
+    - {who: hua-hengfang, role: translator}
+  lang: [lzh]
+  why: First book on probability in Chinese.
+  size: 265p
+  pages: 265
+  claim: P
+  sources:
+    - name: archive.org scan, first of four
+      url: https://archive.org/details/nlc-892-312001033308-404710
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: huang-zongxian-qiuyi
+  tier: C
+  title:
+    orig: 求一術通解
+    roman: Qiuyi shu tongjie
+    en: Full Explanation of the Art of Finding One
+  date: '1874'
+  years: [1874, 1874]
+  author: Huang Zongxian (fl. 1874)
+  people:
+    - {who: huang-zongxian, role: author}
+  lang: [lzh]
+  why: Settles the remainder method with prime factors.
+  size: 105p
+  pages: 105
+  claim: P
+  sources:
+    - name: archive.org scan
+      url: https://archive.org/details/02094148.cn
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: mateer-bisuan-shuxue
+  tier: B
+  title:
+    orig: 筆算數學
+    roman: Bisuan shuxue
+    en: Written Arithmetic
+  date: '1892'
+  years: [1892, 1892]
+  author: Calvin Mateer (1836 to 1908) and Zou Liwen (fl. 1892)
+  people:
+    - {who: calvin-mateer, role: author}
+    - {who: zou-liwen, role: author}
+  lang: [zho]
+  why: The school arithmetic of late Qing China, in spoken Mandarin; it gave many pupils the signs + and = and Arabic figures.
+  size: ~500p
+  pages: 500
+  claim: P
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: liuyang-xingsuan-ji
+  tier: C
+  title:
+    orig: 瀏陽興算記
+    roman: Liuyang xingsuan ji
+    en: How Mathematics Began in Liuyang
+  date: '1897'
+  years: [1897, 1897]
+  author: Tan Sitong (1865 to 1898)
+  people:
+    - {who: tan-sitong, role: author}
+  lang: [lzh]
+  why: The reformer who died in 1898 tells how he opened a school of mathematics.
+  size: ~30p
+  pages: 30
+  claim: P
+  sources:
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E7%80%8F%E9%99%BD%E8%88%88%E7%AE%97%E8%A8%98
+      kind: text
+  source_note: scan to find, text
+  group: 'China 6: Li Shanlan, the new translations and the schools, 1845 to 1911'
+
+- id: tamenori-kuchizusami
+  tier: C
+  title:
+    orig: 口遊
+    roman: Kuchizusami
+    en: Humming to Oneself
+  date: '970'
+  years: [970, 970]
+  author: Minamoto no Tamenori (d. 1011)
+  people:
+    - {who: minamoto-no-tamenori, role: author}
+  lang: [lzh]
+  why: A primer for a noble child, with the oldest Japanese multiplication table.
+  size: ~80p
+  pages: 80
+  claim: P
+  sources:
+    - name: Kokusho 100122425
+      url: https://kokusho.nijl.ac.jp/biblio/100122425/
+  source_note: Kokusho 100122425 (print of 1807)
+  edition: {year: 1807, note: print of 1807}
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: mori-warizansho
+  tier: B
+  title:
+    orig: 割算書
+    roman: Warizansho
+    en: Book on Division
+  date: '1622'
+  years: [1622, 1622]
+  author: Mori Shigeyoshi (fl. 1600 to 1628)
+  people:
+    - {who: mori-shigeyoshi, role: author}
+  lang: [jpn]
+  why: Among the oldest printed Japanese mathematics books, all about division on the abacus.
+  size: ~58p
+  pages: 58
+  claim: P
+  sources:
+    - name: Kokusho 100237716
+      url: https://kokusho.nijl.ac.jp/biblio/100237716/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: momokawa-shokanbumono
+  tier: C
+  title:
+    orig: 諸勘分物
+    roman: Shokanbumono
+    en: Various Kinds of Calculation
+  date: '1622'
+  years: [1622, 1622]
+  author: Momokawa Jihei (fl. 1622)
+  people:
+    - {who: momokawa-jihei, role: author}
+  lang: [jpn]
+  why: Measures land, piles and buildings; the other early survivor.
+  size: ~134p
+  pages: 134
+  claim: P
+  sources:
+    - name: Kokusho 100318986
+      url: https://kokusho.nijl.ac.jp/biblio/100318986/
+  source_note: Kokusho 100318986 (Japan Academy manuscript)
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: yoshida-jinkoki
+  tier: A
+  title:
+    orig: 塵劫記
+    roman: Jinkoki
+    en: Inalterable Treatise
+  date: '1627'
+  years: [1627, 1627]
+  author: Yoshida Mitsuyoshi (1598 to 1672)
+  people:
+    - {who: yoshida-mitsuyoshi, role: author}
+  lang: [jpn]
+  why: The book that taught Edo Japan to count, printed in hundreds of versions for 250 years.
+  size: ~166p
+  pages: 166
+  claim: P
+  sources:
+    - name: Commons scan
+      url: https://commons.wikimedia.org/wiki/File:NDL3511858_%E6%96%B0%E7%B7%A8%E5%A1%B5%E5%8A%AB%E8%A8%98_3%E5%B7%BB.pdf
+    - name: NDL 3508170
+      url: https://dl.ndl.go.jp/pid/3508170
+      kind: text
+  source_note: Commons scan (3 volumes, from NDL) + NDL 3508170 (another copy)
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: imamura-jugairoku
+  tier: B
+  title:
+    orig: 竪亥録
+    roman: Jugairoku
+    en: Records of Jugai
+  date: '1639'
+  years: [1639, 1639]
+  author: Imamura Tomoaki (d. 1668)
+  people:
+    - {who: imamura-tomoaki, role: author}
+  lang: [lzh]
+  why: First learned Japanese mathematics in Chinese, with a rule for arc and chord.
+  size: ~220p
+  pages: 220
+  claim: P
+  sources:
+    - name: Kokusho 100248220
+      url: https://kokusho.nijl.ac.jp/biblio/100248220/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: isomura-ketsugisho
+  tier: B
+  title:
+    orig: 算法闕疑抄
+    roman: Sanpo ketsugisho
+    en: Calculations to Resolve Doubts
+  date: 1659, edition of 1661
+  years: [1659, 1661]
+  author: Isomura Yoshinori (d. 1710)
+  people:
+    - {who: isomura-yoshinori, role: author}
+  lang: [jpn]
+  why: Full textbook and a set of 100 open problems.
+  size: ~560p
+  pages: 560
+  claim: P
+  sources:
+    - name: Kokusho 100228295
+      url: https://kokusho.nijl.ac.jp/biblio/100228295/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: sawaguchi-kokon-sanpoki
+  tier: B
+  title:
+    orig: 古今算法記
+    roman: Kokon sanpoki
+    en: Old and New Mathematics
+  date: '1671'
+  years: [1671, 1671]
+  author: Sawaguchi Kazuyuki (fl. 1671)
+  people:
+    - {who: sawaguchi-kazuyuki, role: author}
+  lang: [lzh, jpn]
+  why: First Japanese mastery of the celestial unknown; its 15 open problems called up Seki's book.
+  size: ~528p
+  pages: 528
+  claim: P
+  sources:
+    - name: Kokusho 100229124
+      url: https://kokusho.nijl.ac.jp/biblio/100229124/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: seki-hatsubi-sanpo
+  tier: A
+  title:
+    orig: 発微算法
+    roman: Hatsubi sanpo
+    en: Mathematics that Clarifies the Subtle
+  date: '1674'
+  years: [1674, 1674]
+  author: Seki Takakazu (c. 1642 to 1708)
+  people:
+    - {who: seki-takakazu, role: author}
+  lang: [lzh]
+  why: 'The only book that he printed: answers to the 15 problems by elimination.'
+  size: ~50p
+  pages: 50
+  claim: P
+  sources:
+    - name: Kokusho 100318900
+      url: https://kokusho.nijl.ac.jp/biblio/100318900/
+  source_note: Kokusho 100318900 (Japan Academy copy)
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: seki-kaifukudai
+  tier: A
+  title:
+    orig: 解伏題之法
+    roman: Kaifukudai no ho
+    en: Method of Solving Hidden Problems
+  date: '1683'
+  years: [1683, 1683]
+  author: Seki Takakazu (c. 1642 to 1708)
+  people:
+    - {who: seki-takakazu, role: author}
+  lang: [lzh]
+  why: First determinants anywhere, used to eliminate an unknown.
+  size: ~46p
+  pages: 46
+  claim: P
+  sources:
+    - name: Kokusho 100244723
+      url: https://kokusho.nijl.ac.jp/biblio/100244723/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: seki-byodai
+  tier: B
+  title:
+    orig: 病題明致之法
+    roman: Byodai meichi no ho
+    en: Method to Settle Faulty Problems
+  date: '1685'
+  years: [1685, 1685]
+  author: Seki Takakazu (c. 1642 to 1708)
+  people:
+    - {who: seki-takakazu, role: author}
+  lang: [lzh]
+  why: What to do when an equation has no root or too many.
+  size: ~42p
+  pages: 42
+  claim: P
+  sources:
+    - name: Kokusho 100246101
+      url: https://kokusho.nijl.ac.jp/biblio/100246101/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: seki-katsuyo-sanpo
+  tier: A
+  title:
+    orig: 括要算法
+    roman: Katsuyo sanpo
+    en: Compendium of Mathematics
+  date: '1712'
+  years: [1712, 1712]
+  author: Seki Takakazu (c. 1642 to 1708), ed. Araki Murahide (1640 to 1718)
+  people:
+    - {who: seki-takakazu, role: author}
+    - {who: araki-murahide, role: editor}
+  lang: [lzh]
+  why: Bernoulli numbers in the year before Bernoulli's book, remainders, and pi to eleven places.
+  size: ~250p
+  pages: 250
+  claim: P
+  sources:
+    - name: Kokusho 100234076
+      url: https://kokusho.nijl.ac.jp/biblio/100234076/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: seki-takebe-taisei-sankei
+  tier: A
+  title:
+    orig: 大成算経
+    roman: Taisei sankei
+    en: Great Accomplished Mathematical Treatise
+  date: 1683 to 1711
+  years: [1683, 1711]
+  author: Seki Takakazu (c. 1642 to 1708), Takebe Kataaki (1661 to 1716), Takebe Katahiro (1664 to 1739)
+  people:
+    - {who: seki-takakazu, role: author}
+    - {who: takebe-kataaki, role: author}
+    - {who: takebe-katahiro, role: author}
+  lang: [lzh]
+  why: Twenty books that put the whole of the school in order; never printed in its time.
+  size: ~1898p
+  pages: 1898
+  claim: P
+  sources:
+    - name: Kokusho 100236550
+      url: https://kokusho.nijl.ac.jp/biblio/100236550/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: takebe-hatsubi-endan-genkai
+  tier: B
+  title:
+    orig: 発微算法演段諺解
+    roman: Hatsubi sanpo endan genkai
+    en: Hatsubi sanpo in Plain Japanese
+  date: '1685'
+  years: [1685, 1685]
+  author: Takebe Katahiro (1664 to 1739)
+  people:
+    - {who: takebe-katahiro, role: author}
+  lang: [jpn, lzh]
+  why: Shows step by step the algebra that Seki's print hides.
+  size: ~248p
+  pages: 248
+  claim: P
+  sources:
+    - name: Kokusho 100234136
+      url: https://kokusho.nijl.ac.jp/biblio/100234136/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: takebe-keimo-genkai
+  tier: B
+  title:
+    orig: 算学啓蒙諺解大成
+    roman: Sangaku keimo genkai taisei
+    en: Full Vernacular Explanation of the Introduction to Mathematics
+  date: '1690'
+  years: [1690, 1690]
+  author: Takebe Katahiro (1664 to 1739), on Zhu Shijie (fl. 1299)
+  people:
+    - {who: takebe-katahiro, role: author}
+    - {who: zhu-shijie, role: related}
+  lang: [jpn, lzh]
+  why: How Japan learned Yuan algebra.
+  size: ~490p
+  pages: 490
+  claim: P
+  sources:
+    - name: Kokusho 100248310
+      url: https://kokusho.nijl.ac.jp/biblio/100248310/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: takebe-tetsujutsu-sankei
+  tier: A
+  title:
+    orig: 綴術算経
+    roman: Tetsujutsu sankei
+    en: Classic of the Art of Binding
+  date: '1722'
+  years: [1722, 1722]
+  author: Takebe Katahiro (1664 to 1739)
+  people:
+    - {who: takebe-katahiro, role: author}
+  lang: [lzh]
+  why: Infinite series for the square of the arcsine, and a rare essay on how discovery works.
+  size: ~90p
+  pages: 90
+  claim: P
+  sources:
+    - name: Kokusho 100236527
+      url: https://kokusho.nijl.ac.jp/biblio/100236527/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: enri-tetsujutsu
+  tier: B
+  title:
+    orig: 円理綴術
+    roman: Enri tetsujutsu
+    en: Binding Art in Circle Theory
+  date: c. 1720s
+  years: [1720, 1720]
+  author: Takebe Katahiro (1664 to 1739), under his name Hikojiro; authorship disputed
+  people:
+    - {who: takebe-katahiro, role: author}
+  lang: [lzh]
+  why: Derives the arc series by algebra alone.
+  size: ~192p
+  pages: 192
+  claim: P
+  sources:
+    - name: Kokusho 100234795
+      url: https://kokusho.nijl.ac.jp/biblio/100234795/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: tanaka-rakusho-kikan
+  tier: C
+  title:
+    orig: 洛書亀鑑
+    roman: Rakusho kikan
+    en: Mirror of the Luo Writing
+  date: '1683'
+  years: [1683, 1683]
+  author: Tanaka Yoshizane (1651 to 1719)
+  people:
+    - {who: tanaka-yoshizane, role: author}
+  lang: [lzh]
+  why: Magic squares by a rival of Seki.
+  size: ~40p
+  pages: 40
+  claim: P
+  sources:
+    - name: Kokusho 100235916
+      url: https://kokusho.nijl.ac.jp/biblio/100235916/
+  group: 'Japan 1: from the abacus books to Seki, 970 to 1722'
+
+- id: murai-ryochi-shinan
+  tier: C
+  title:
+    orig: 量地指南
+    roman: Ryochi shinan
+    en: Guide to Land Measurement
+  date: '1733'
+  years: [1733, 1733]
+  author: Murai Masahiro (1693 to 1759)
+  people:
+    - {who: murai-masahiro, role: author}
+  lang: [jpn]
+  why: Plane table and sighting methods brought by the Dutch.
+  size: ~186p
+  pages: 186
+  claim: P
+  sources:
+    - name: Kokusho 100454522
+      url: https://kokusho.nijl.ac.jp/biblio/100454522/
+  source_note: Kokusho 100454522 (images CC BY-SA 4.0, Edo-Tokyo Museum)
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: matsunaga-hoen-sankei
+  tier: B
+  title:
+    orig: 方円算経
+    roman: Hoen sankei
+    en: Classic of Square and Circle
+  date: '1739'
+  years: [1739, 1739]
+  author: Matsunaga Yoshisuke (1690 to 1744)
+  people:
+    - {who: matsunaga-yoshisuke, role: author}
+  lang: [lzh]
+  why: Pi to 49 correct places and series for sine and versed sine.
+  size: ~176p
+  pages: 176
+  claim: P
+  sources:
+    - name: Kokusho 100247292
+      url: https://kokusho.nijl.ac.jp/biblio/100247292/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: nakane-kanja-otogi-zoshi
+  tier: C
+  title:
+    orig: 勘者御伽双紙
+    roman: Kanja otogi zoshi
+    en: Storybook for Calculators
+  date: '1743'
+  years: [1743, 1743]
+  author: Nakane Genjun (1701 to 1761)
+  people:
+    - {who: nakane-genjun, role: author}
+  lang: [jpn]
+  why: Number games for the general reader.
+  size: ~204p
+  pages: 204
+  claim: P
+  sources:
+    - name: Kokusho 100234197
+      url: https://kokusho.nijl.ac.jp/biblio/100234197/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: kurushima-iko
+  tier: B
+  title:
+    orig: 久氏遺稿
+    roman: Kyushi iko
+    en: Papers Left by Kurushima
+  date: before 1757
+  years: [1757, 1757]
+  author: Kurushima Yoshihiro (d. 1757)
+  people:
+    - {who: kurushima-yoshihiro, role: author}
+  lang: [lzh]
+  why: Loose notes that hold an early form of the expansion of determinants and the count of numbers prime to n.
+  size: ~146p
+  pages: 146
+  claim: P
+  sources:
+    - name: Kokusho 100228278
+      url: https://kokusho.nijl.ac.jp/biblio/100228278/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: arima-shuki-sanpo
+  tier: B
+  title:
+    orig: 拾璣算法
+    roman: Shuki sanpo
+    en: Collected Gems of Mathematics
+  date: '1769'
+  years: [1769, 1769]
+  author: Arima Yoriyuki (1714 to 1783)
+  people:
+    - {who: arima-yoriyuki, role: author}
+  lang: [lzh]
+  why: A feudal lord prints the secret algebra and series of the Seki school.
+  size: ~476p
+  pages: 476
+  claim: P
+  sources:
+    - name: Kokusho 100234411
+      url: https://kokusho.nijl.ac.jp/biblio/100234411/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: chiba-sanpo-shojo
+  tier: B
+  title:
+    orig: 算法少女
+    roman: Sanpo shojo
+    en: Girl of Mathematics
+  date: '1775'
+  years: [1775, 1775]
+  author: Chiba Momoto (fl. 1775) and his daughter Chiba Tose
+  people:
+    - {who: chiba-momoto, role: author}
+    - {who: chiba-tose, role: author}
+  lang: [jpn]
+  why: The only wasan book known to name a woman among its authors.
+  size: ~76p
+  pages: 76
+  claim: P
+  sources:
+    - name: Kokusho 100234352
+      url: https://kokusho.nijl.ac.jp/biblio/100234352/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: fujita-seiyo-sanpo
+  tier: B
+  title:
+    orig: 精要算法
+    roman: Seiyo sanpo
+    en: Essential Mathematics
+  date: '1781'
+  years: [1781, 1781]
+  author: Fujita Sadasuke (1734 to 1807)
+  people:
+    - {who: fujita-sadasuke, role: author}
+  lang: [lzh]
+  why: Sorted problems into useful, useless and uselessly useful, and became the standard text.
+  size: ~194p
+  pages: 194
+  claim: P
+  sources:
+    - name: Kokusho 100234370
+      url: https://kokusho.nijl.ac.jp/biblio/100234370/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: fujita-shinpeki-sanpo
+  tier: A
+  title:
+    orig: 神壁算法
+    roman: Shinpeki sanpo
+    en: Mathematics of the Sacred Walls
+  date: '1789'
+  years: [1789, 1789]
+  author: Fujita Yoshitoki (1772 to 1828), ed. Fujita Sadasuke (1734 to 1807)
+  people:
+    - {who: fujita-yoshitoki, role: author}
+    - {who: fujita-sadasuke, role: editor}
+  lang: [lzh]
+  why: First printed collection of *sangaku*.
+  size: ~148p
+  pages: 148
+  claim: P
+  sources:
+    - name: Kokusho 100234400
+      url: https://kokusho.nijl.ac.jp/biblio/100234400/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: sangaku-tablets
+  tier: A
+  title:
+    orig: 算額
+    roman: Sangaku
+    en: Votive Tablets of Mathematics
+  date: 1683 to 1900s
+  years: [1683, 1900]
+  author: many authors
+  lang: [lzh, jpn]
+  why: About 900 tablets remain in shrines and temples; the mathematics of farmers, merchants, samurai, women and children.
+  size: ~900p
+  pages: 900
+  claim: '?'
+  sources:
+    - name: wasan.jp, photographs by prefecture
+      url: http://www.wasan.jp/
+    - name: Osaka tablets, manuscript of 1814
+      url: https://kokusho.nijl.ac.jp/biblio/100236379/
+      kind: text
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: shizuki-rekisho-shinsho
+  tier: B
+  title:
+    orig: 暦象新書
+    roman: Rekisho shinsho
+    en: New Treatise on Calendrical Phenomena
+  date: 1798 to 1802
+  years: [1798, 1802]
+  author: Shizuki Tadao (1760 to 1806), after John Keill (1671 to 1721)
+  people:
+    - {who: shizuki-tadao, role: author}
+    - {who: john-keill, role: related}
+  lang: [jpn]
+  why: First Newtonian mechanics in Japanese; coined the words for gravity and centripetal force.
+  size: ~558p
+  pages: 558
+  claim: P
+  sources:
+    - name: Kokusho 100256756
+      url: https://kokusho.nijl.ac.jp/biblio/100256756/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: ajima-fukyu-sanpo
+  tier: B
+  title:
+    orig: 不朽算法
+    roman: Fukyu sanpo
+    en: Undying Mathematics
+  date: '1799'
+  years: [1799, 1799]
+  author: Ajima Naonobu (1732 to 1798), ed. Kusaka Makoto (1764 to 1839)
+  people:
+    - {who: ajima-naonobu, role: author}
+    - {who: kusaka-makoto, role: editor}
+  lang: [lzh]
+  why: Holds the circle problem later called Malfatti's, and the step to double integration.
+  size: ~88p
+  pages: 88
+  claim: P
+  sources:
+    - name: Kokusho 100246105
+      url: https://kokusho.nijl.ac.jp/biblio/100246105/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: aida-tenseiho-shinan
+  tier: B
+  title:
+    orig: 算法天生法指南
+    roman: Sanpo tenseiho shinan
+    en: Guide to the Algebra of Tensei
+  date: '1810'
+  years: [1810, 1810]
+  author: Aida Yasuaki (1747 to 1817)
+  people:
+    - {who: aida-yasuaki, role: author}
+  lang: [lzh]
+  why: Brings in a sign for equality and opens the algebra of the rival Saijo school.
+  size: ~360p
+  pages: 360
+  claim: P
+  sources:
+    - name: Kokusho 100245081
+      url: https://kokusho.nijl.ac.jp/biblio/100245081/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: sakabe-tenzan-shinan-roku
+  tier: B
+  title:
+    orig: 算法点竄指南録
+    roman: Sanpo tenzan shinanroku
+    en: Guide to Written Algebra
+  date: '1815'
+  years: [1815, 1815]
+  author: Sakabe Kohan (1759 to 1824)
+  people:
+    - {who: sakabe-kohan, role: author}
+  lang: [jpn]
+  why: Self-teaching course with first use of logarithms in a wasan book.
+  size: ~1090p
+  pages: 1090
+  claim: P
+  sources:
+    - name: Kokusho 100234356
+      url: https://kokusho.nijl.ac.jp/biblio/100234356/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: wada-enri-katsujutsu
+  tier: B
+  title:
+    orig: 円理豁術解
+    roman: Enri katsujutsu kai
+    en: Explanation of the Open Method in Circle Theory
+  date: c. 1825
+  years: [1825, 1825]
+  author: Wada Yasushi (1787 to 1840), written down by Iwai Shigeto (1804 to 1878)
+  people:
+    - {who: wada-yasushi, role: author}
+    - {who: iwai-shigeto, role: copyist}
+  lang: [lzh]
+  why: Tables of definite integrals, the top of the Japanese calculus.
+  size: ~92p
+  pages: 92
+  claim: P
+  sources:
+    - name: Kokusho 100330145
+      url: https://kokusho.nijl.ac.jp/biblio/100330145/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: chiba-sanpo-shinsho
+  tier: B
+  title:
+    orig: 算法新書
+    roman: Sanpo shinsho
+    en: New Book of Mathematics
+  date: '1830'
+  years: [1830, 1830]
+  author: Chiba Tanehide (1775 to 1849), under Hasegawa Hiroshi (1782 to 1838)
+  people:
+    - {who: chiba-tanehide, role: author}
+    - {who: hasegawa-hiroshi, role: related}
+  lang: [jpn]
+  why: 'By a farmer from the north: leads from the abacus to the calculus, and the best seller of its kind.'
+  size: ~448p
+  pages: 448
+  claim: P
+  sources:
+    - name: Kokusho 100234319
+      url: https://kokusho.nijl.ac.jp/biblio/100234319/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: uchida-kokon-sankan
+  tier: B
+  title:
+    orig: 古今算鑑
+    roman: Kokon sankan
+    en: Mirror of Old and New Mathematics
+  date: '1832'
+  years: [1832, 1832]
+  author: Uchida Itsumi (1805 to 1882)
+  people:
+    - {who: uchida-itsumi, role: author}
+  lang: [lzh]
+  why: Tablets including the one of 1822 with the hexlet of six spheres, over a century before Soddy.
+  size: ~152p
+  pages: 152
+  claim: P
+  sources:
+    - name: Kokusho 100234212
+      url: https://kokusho.nijl.ac.jp/biblio/100234212/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: akita-jikata-taisei
+  tier: C
+  title:
+    orig: 算法地方大成
+    roman: Sanpo jikata taisei
+    en: Great Book of Calculation for Land Affairs
+  date: '1837'
+  years: [1837, 1837]
+  author: Akita Giichi (fl. 1837), under Hasegawa Hiroshi (1782 to 1838)
+  people:
+    - {who: akita-giichi, role: author}
+    - {who: hasegawa-hiroshi, role: related}
+  lang: [jpn]
+  why: 'Taxes, dykes and surveys: mathematics for village heads.'
+  size: ~356p
+  pages: 356
+  claim: P
+  sources:
+    - name: Kokusho 100113360
+      url: https://kokusho.nijl.ac.jp/biblio/100113360/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: hasegawa-sanpo-jojutsu
+  tier: B
+  title:
+    orig: 算法助術
+    roman: Sanpo jojutsu
+    en: Auxiliary Rules of Mathematics
+  date: '1841'
+  years: [1841, 1841]
+  author: Yamamoto Gazen (fl. 1841), ed. Hasegawa Hiroshi the younger (1810 to 1887)
+  people:
+    - {who: yamamoto-gazen, role: author}
+    - {who: hasegawa-hiroshi-the-younger, role: editor}
+  lang: [lzh]
+  why: A book of 105 formulas with figures that solves most tablets.
+  size: ~78p
+  pages: 78
+  claim: P
+  sources:
+    - name: Kokusho 100234298
+      url: https://kokusho.nijl.ac.jp/biblio/100234298/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: uchida-kyuseki-tsuko
+  tier: B
+  title:
+    orig: 算法求積通考
+    roman: Sanpo kyuseki tsuko
+    en: General Study of Finding Areas and Volumes
+  date: '1844'
+  years: [1844, 1844]
+  author: Uchida Kyumei (fl. 1844), ed. Hasegawa Hiroshi the younger (1810 to 1887)
+  people:
+    - {who: uchida-kyumei, role: author}
+    - {who: hasegawa-hiroshi-the-younger, role: editor}
+  lang: [lzh]
+  why: First printed textbook of integration in Japan.
+  size: ~390p
+  pages: 390
+  claim: P
+  sources:
+    - name: Kokusho 100234477
+      url: https://kokusho.nijl.ac.jp/biblio/100234477/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: hodoji-kanshin-ko-sanpen
+  tier: B
+  title:
+    orig: 観新考算変
+    roman: Kanshin ko sanpen
+    en: Looking Anew at Changes in Mathematics
+  date: '1860'
+  years: [1860, 1860]
+  author: Hodoji Zen (1820 to 1868)
+  people:
+    - {who: hodoji-zen, role: author}
+  lang: [lzh]
+  why: Inversion, found inside the old tradition and used on tangent circles.
+  size: ~64p
+  pages: 64
+  claim: P
+  sources:
+    - name: Kokusho 100235969
+      url: https://kokusho.nijl.ac.jp/biblio/100235969/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: yanagawa-yosan-yoho
+  tier: B
+  title:
+    orig: 洋算用法
+    roman: Yosan yoho
+    en: Use of Western Arithmetic
+  date: '1857'
+  years: [1857, 1857]
+  author: Yanagawa Shunsan (1832 to 1870)
+  people:
+    - {who: yanagawa-shunsan, role: author}
+  lang: [jpn]
+  why: First printed Japanese book of written Western arithmetic.
+  size: ~146p
+  pages: 146
+  claim: P
+  sources:
+    - name: Kokusho 100236566
+      url: https://kokusho.nijl.ac.jp/biblio/100236566/
+  group: 'Japan 2: schools, votive tablets and teachers, 1733 to 1860'
+
+- id: tsukamoto-hissan-kunmo
+  tier: B
+  title:
+    orig: 筆算訓蒙
+    roman: Hissan kunmo
+    en: Written Arithmetic for Beginners
+  date: '1869'
+  years: [1869, 1869]
+  author: Tsukamoto Meiki (1833 to 1885)
+  people:
+    - {who: tsukamoto-meiki, role: author}
+  lang: [jpn]
+  why: The model textbook of the new schools, with problems from Japanese life.
+  size: ~468p
+  pages: 468
+  claim: P
+  sources:
+    - name: NDL 827631
+      url: https://dl.ndl.go.jp/pid/827631
+  source_note: NDL 827631 (parts 827631 to 827634)
+  group: 'Japan 3: Western mathematics in the Meiji period'
+
+- id: fukuda-daibi-shakkyu
+  tier: B
+  title:
+    orig: 代微積拾級訳解
+    roman: Daibiseki shukyu yakkai
+    en: Analytical Geometry and Calculus, Translated and Explained
+  date: '1872'
+  years: [1872, 1872]
+  author: Fukuda Han (1849 to 1888), ed. Fukuda Riken (1815 to 1889), after Elias Loomis (1811 to 1889)
+  people:
+    - {who: fukuda-han, role: author}
+    - {who: fukuda-riken, role: editor}
+    - {who: elias-loomis, role: related}
+  lang: [jpn]
+  why: First printed calculus in Japan, made from the Chinese one.
+  size: ~110p
+  pages: 110
+  claim: P
+  sources:
+    - name: NDL 828793
+      url: https://dl.ndl.go.jp/pid/828793
+  source_note: NDL 828793 (part 1)
+  group: 'Japan 3: Western mathematics in the Meiji period'
+
+- id: tokyo-sugaku-kaisha-zasshi
+  tier: B
+  title:
+    orig: 東京数学会社雑誌
+    roman: Tokyo sugaku kaisha zasshi
+    en: Journal of the Tokyo Mathematical Society
+  date: 1877 to 1884
+  years: [1877, 1884]
+  author: Tokyo Mathematical Society
+  lang: [jpn]
+  why: First mathematics journal in East Asia; old and new mathematicians in one place.
+  size: ~2000p
+  pages: 2000
+  claim: P
+  source_note: to find (J-STAGE did not answer us)
+  group: 'Japan 3: Western mathematics in the Meiji period'
+
+- id: fujisawa-vocabulary
+  tier: B
+  title:
+    orig: 数学用語英和対訳字書
+    en: Vocabulary of Mathematical Terms in English and Japanese
+  date: '1889'
+  years: [1889, 1889]
+  author: Fujisawa Rikitaro (1861 to 1933)
+  people:
+    - {who: fujisawa-rikitaro, role: author}
+  lang: [jpn, eng]
+  why: Fixed the words that Japan, Korea and partly China and Vietnam use.
+  size: ~50p
+  pages: 50
+  claim: P
+  sources:
+    - name: NDL 826493
+      url: https://dl.ndl.go.jp/pid/826493
+  group: 'Japan 3: Western mathematics in the Meiji period'
+
+- id: kikuchi-shoto-kikagaku
+  tier: A
+  title:
+    orig: 初等幾何学教科書
+    roman: Shoto kikagaku kyokasho
+    en: Textbook of Elementary Geometry
+  date: 1888, 10th edition 1898
+  years: [1888, 1888]
+  author: Kikuchi Dairoku (1855 to 1917)
+  people:
+    - {who: kikuchi-dairoku, role: author}
+  lang: [jpn]
+  why: Brought strict proof into Japanese schools, and wrote it in a new horizontal style.
+  size: ~544p
+  pages: 544
+  claim: P
+  sources:
+    - name: NDL 828700
+      url: https://dl.ndl.go.jp/pid/828700
+  source_note: NDL 828700 (plane part; solid part is 828701)
+  group: 'Japan 3: Western mathematics in the Meiji period'
+
+- id: fujisawa-sanjutsu-jomoku
+  tier: C
+  title:
+    orig: 算術条目及教授法
+    roman: Sanjutsu jomoku oyobi kyojuho
+    en: 'Arithmetic: Items and How to Teach Them'
+  date: '1895'
+  years: [1895, 1895]
+  author: Fujisawa Rikitaro (1861 to 1933)
+  people:
+    - {who: fujisawa-rikitaro, role: author}
+  lang: [jpn]
+  why: Theory behind the national reader.
+  size: ~266p
+  pages: 266
+  claim: P
+  sources:
+    - name: NDL 811540
+      url: https://dl.ndl.go.jp/pid/811540
+  group: 'Japan 3: Western mathematics in the Meiji period'
+
+- id: endo-dainihon-sugakushi
+  tier: B
+  title:
+    orig: 増修日本数学史
+    roman: Zoshu Nihon sugakushi
+    en: History of Japanese Mathematics, Enlarged
+  date: 1896, enlarged 1918
+  years: [1896, 1918]
+  author: Endo Toshisada (1843 to 1915), ed. Mikami Yoshio (1875 to 1950)
+  people:
+    - {who: endo-toshisada, role: author}
+    - {who: mikami-yoshio, role: editor}
+  lang: [jpn]
+  why: The first history, by a man trained in the old school.
+  size: ~840p
+  pages: 840
+  claim: P
+  sources:
+    - name: NDL 980952
+      url: https://dl.ndl.go.jp/pid/980952
+  source_note: NDL 980952 (edition of 1918)
+  group: 'Japan 3: Western mathematics in the Meiji period'
+
+- id: monbusho-jinjo-sanjutsusho
+  tier: B
+  title:
+    orig: 尋常小学算術書
+    roman: Jinjo shogaku sanjutsusho
+    en: Primary School Arithmetic
+  date: 1905, edition of 1912
+  years: [1905, 1912]
+  author: Japanese Ministry of Education
+  lang: [jpn]
+  why: The black-cover reader. One book for every child in Japan, and in Korea and Taiwan under Japanese rule.
+  size: ~114p
+  pages: 114
+  claim: P
+  sources:
+    - name: NDL 909314
+      url: https://dl.ndl.go.jp/pid/909314
+  source_note: NDL 909314 (grade 4; grade 5 is 909315)
+  group: 'Japan 3: Western mathematics in the Meiji period'
+
+- id: yi-sunji-chiljeongsan-naepyeon
+  tier: B
+  title:
+    orig: 七政算內篇
+    roman: Chiljeongsan naepyeon
+    en: Calculation of the Seven Regulators, Inner Part
+  date: '1442'
+  years: [1442, 1442]
+  author: Yi Sun-ji (1406 to 1465) and Kim Dam (1416 to 1464)
+  people:
+    - {who: yi-sun-ji, role: author}
+    - {who: kim-dam, role: author}
+  lang: [lzh]
+  why: First calendar computed for the latitude of Seoul.
+  size: 490p
+  pages: 490
+  claim: P
+  sources:
+    - name: NLK CNTS-00047841467
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00047841467#viewKey=CNTS-00047841467&viewType=C
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E6%9C%9D%E9%AE%AE%E7%8E%8B%E6%9C%9D%E5%AF%A6%E9%8C%84/%E4%B8%96%E5%AE%97%E5%AF%A6%E9%8C%84/%E4%B8%83%E6%94%BF%E7%AE%97%E5%85%A7%E5%A4%96%E7%AF%87
+      kind: text
+  source_note: NLK CNTS-00047841467 (1986 facsimile, reading room only) + text
+  group: Korea
+
+- id: yi-sunji-chiljeongsan-oepyeon
+  tier: B
+  title:
+    orig: 七政算外篇
+    roman: Chiljeongsan oepyeon
+    en: Calculation of the Seven Regulators, Outer Part
+  date: '1442'
+  years: [1442, 1442]
+  author: Yi Sun-ji (1406 to 1465) and Kim Dam (1416 to 1464)
+  people:
+    - {who: yi-sun-ji, role: author}
+    - {who: kim-dam, role: author}
+  lang: [lzh]
+  why: Arabic astronomy with degrees of 60 minutes, worked out again in Korea.
+  size: 870p
+  pages: 870
+  claim: P
+  sources:
+    - name: NLK CNTS-00047841468
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00047841468#viewKey=CNTS-00047841468&viewType=C
+    - name: text
+      url: https://zh.wikisource.org/wiki/%E6%9C%9D%E9%AE%AE%E7%8E%8B%E6%9C%9D%E5%AF%A6%E9%8C%84/%E4%B8%96%E5%AE%97%E5%AF%A6%E9%8C%84/%E4%B8%83%E6%94%BF%E7%AE%97%E5%85%A7%E5%A4%96%E7%AF%87
+      kind: text
+  source_note: NLK CNTS-00047841468 (1986 facsimile, reading room only) + text
+  group: Korea
+
+- id: gyeong-seonjing-muksa
+  tier: A
+  title:
+    orig: 默思集算法
+    roman: Muksa jipsanbeop
+    en: Calculation from Silent Thought
+  date: c. 1670
+  years: [1670, 1670]
+  author: Gyeong Seon-jing (1616 to ?)
+  people:
+    - {who: gyeong-seon-jing, role: author}
+  lang: [lzh]
+  why: The oldest Korean mathematical book that survives.
+  size: 368p
+  pages: 368
+  claim: P
+  sources:
+    - name: NLK CNTS-00118216035
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00118216035#viewKey=CNTS-00118216035&viewType=C
+  source_note: NLK CNTS-00118216035 (1985 facsimile, reading room only)
+  group: Korea
+
+- id: pak-yul-sanhak-wonbon
+  tier: B
+  title:
+    orig: 算學原本
+    roman: Sanhak wonbon
+    en: Origin of Mathematics
+  date: '1700'
+  years: [1700, 1700]
+  author: Pak Yul (1621 to 1668)
+  people:
+    - {who: pak-yul, role: author}
+  lang: [lzh]
+  why: First Korean book on the celestial unknown.
+  size: ~80p
+  pages: 80
+  claim: P
+  group: Korea
+
+- id: choe-seokjeong-gusuryak
+  tier: A
+  title:
+    orig: 九數略
+    roman: Gusuryak
+    en: Summary of the Nine Numbers
+  date: c. 1700
+  years: [1700, 1700]
+  author: Choe Seok-jeong (1646 to 1715)
+  people:
+    - {who: choe-seok-jeong, role: author}
+  lang: [lzh]
+  why: Orthogonal Latin squares of order nine, long before Euler, inside a philosophy of number.
+  size: ~240p
+  pages: 240
+  claim: P
+  sources:
+    - name: NLK CNTS-00089712122
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00089712122#viewKey=CNTS-00089712122&viewType=C
+    - name: text, CC0
+      url: https://github.com/KokunoYumeto/gusuryak
+      kind: text
+  source_note: NLK CNTS-00089712122 (free to view) + text, CC0
+  group: Korea
+
+- id: jo-taegu-juseo-gwangyeon
+  tier: B
+  title:
+    orig: 籌書管見
+    roman: Juseo gwangyeon
+    en: Narrow View of the Books of Calculation
+  date: '1718'
+  years: [1718, 1718]
+  author: Jo Tae-gu (1660 to 1723)
+  people:
+    - {who: jo-tae-gu, role: author}
+  lang: [lzh]
+  why: A minister gives proofs in the style of Euclid and uses the Jesuit books.
+  size: 200p
+  pages: 200
+  claim: P
+  sources:
+    - name: NLK CNTS-00047841475
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00047841475#viewKey=CNTS-00047841475&viewType=C
+  source_note: NLK CNTS-00047841475 (1985 facsimile, reading room only, p. 1 to 200)
+  group: Korea
+
+- id: hong-jeongha-guiljip
+  tier: A
+  title:
+    orig: 九一集
+    roman: Guiljip
+    en: Nine and One Collection
+  date: 1713 to 1724
+  years: [1713, 1724]
+  author: Hong Jeong-ha (1684 to ?)
+  people:
+    - {who: hong-jeong-ha, role: author}
+  lang: [lzh]
+  why: Best algebra of the professional calculators, with equations up to degree ten and his contest with a Chinese envoy in 1713.
+  size: ~493p
+  pages: 493
+  claim: P
+  sources:
+    - name: Jangseogak record with images, K3-412
+      url: https://jsg.aks.ac.kr/dir/view?dataId=JSG_K3-412
+  group: Korea
+
+- id: hong-daeyong-juhae-suyong
+  tier: B
+  title:
+    orig: 籌解需用
+    roman: Juhae suyong
+    en: Calculation Explained for Use
+  date: c. 1770
+  years: [1770, 1770]
+  author: Hong Dae-yong (1731 to 1783)
+  people:
+    - {who: hong-dae-yong, role: author}
+  lang: [lzh]
+  why: The thinker of the turning earth on pi, trigonometry and instruments.
+  size: ~200p
+  pages: 200
+  claim: P
+  sources:
+    - name: NLK CNTS-00047841476
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00047841476#viewKey=CNTS-00047841476&viewType=C
+    - name: index of his works
+      url: https://zh.wikisource.org/wiki/%E6%B9%9B%E8%BB%92%E6%9B%B8
+      kind: text
+  source_note: NLK CNTS-00047841476 (1985 facsimile, reading room only) + index of his works
+  group: Korea
+
+- id: hong-giljoo-jip
+  tier: C
+  title:
+    orig: 幾何新說
+    en: New explanation of geometry
+  date: before 1841
+  years: [1841, 1841]
+  author: Hong Gil-ju (1786 to 1841)
+  people:
+    - {who: hong-gil-ju, role: author}
+  lang: [lzh]
+  why: And related essays (New Account of Geometry). A new way to extract square roots by subtraction, by a prose writer whose mother, Yeongsuhap Seo, also did mathematics.
+  size: ~60p
+  pages: 60
+  claim: P
+  group: Korea
+
+- id: yi-sanghyeok-chageunbang
+  tier: C
+  title:
+    orig: 借根方蒙求
+    roman: Chageunbang monggu
+    en: Borrowed Root Method for Beginners
+  date: '1854'
+  years: [1854, 1854]
+  author: Yi Sang-hyeok (1810 to ?)
+  people:
+    - {who: yi-sang-hyeok, role: author}
+  lang: [lzh]
+  why: Teaches the Western algebra of the *Shuli jingyun*.
+  size: ~150p
+  pages: 150
+  claim: P
+  sources:
+    - name: NLK CNTS-00082399918
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00082399918#viewKey=CNTS-00082399918&viewType=C
+  source_note: NLK CNTS-00082399918 (free to view)
+  group: Korea
+
+- id: yi-sanghyeok-sansul-gwangyeon
+  tier: B
+  title:
+    orig: 算術管見
+    roman: Sansul gwangyeon
+    en: Narrow View of Arithmetic
+  date: '1855'
+  years: [1855, 1855]
+  author: Yi Sang-hyeok (1810 to ?)
+  people:
+    - {who: yi-sang-hyeok, role: author}
+  lang: [lzh]
+  why: Polygons and the sine without tables.
+  size: 108p
+  pages: 108
+  claim: P
+  sources:
+    - name: NLK CNTS-00047980250
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00047980250#viewKey=CNTS-00047980250&viewType=C
+  source_note: NLK CNTS-00047980250 (free to view)
+  group: Korea
+
+- id: nam-byeonggil-muihae
+  tier: B
+  title:
+    orig: 無異解
+    roman: Muihae
+    en: Solution without Difference
+  date: '1855'
+  years: [1855, 1855]
+  author: Nam Byeong-gil (1820 to 1869)
+  people:
+    - {who: nam-byeong-gil, role: author}
+  lang: [lzh]
+  why: Argues that the celestial unknown and Western algebra are one method.
+  size: 76p
+  pages: 76
+  claim: P
+  sources:
+    - name: NLK CNTS-00047979268
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00047979268#viewKey=CNTS-00047979268&viewType=C
+  source_note: NLK CNTS-00047979268 (free to view)
+  group: Korea
+
+- id: nam-byeonggil-sanhak-jeongeui
+  tier: A
+  title:
+    orig: 算學正義
+    roman: Sanhak jeongeui
+    en: Right Meaning of Mathematics
+  date: '1867'
+  years: [1867, 1867]
+  author: Nam Byeong-gil (1820 to 1869) with Yi Sang-hyeok (1810 to ?)
+  people:
+    - {who: nam-byeong-gil, role: author}
+    - {who: yi-sang-hyeok, role: author}
+  lang: [lzh]
+  why: The last full textbook of the old Korean school.
+  size: ~400p
+  pages: 400
+  claim: P
+  sources:
+    - name: NLK CNTS-00047978325
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00047978325#viewKey=CNTS-00047978325&viewType=C
+  source_note: NLK CNTS-00047978325 (free to view)
+  group: Korea
+
+- id: yi-sanghyeok-iksan
+  tier: A
+  title:
+    orig: 翼算
+    roman: Iksan
+    en: Wings for Calculation
+  date: '1868'
+  years: [1868, 1868]
+  author: Yi Sang-hyeok (1810 to ?)
+  people:
+    - {who: yi-sang-hyeok, role: author}
+  lang: [lzh]
+  why: 'Own theory of equations and new formulas for sums of piles: the strongest original work in Korea.'
+  size: ~128p
+  pages: 128
+  claim: P
+  sources:
+    - name: NLK CNTS-00047979269
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00047979269#viewKey=CNTS-00047979269&viewType=C
+  source_note: NLK CNTS-00047979269 (free to view)
+  group: Korea
+
+- id: yi-sangseol-sansul-sinseo
+  tier: B
+  title:
+    orig: 算術新書
+    roman: Sansul sinseo
+    en: New Book of Arithmetic
+  date: '1900'
+  years: [1900, 1900]
+  author: Yi Sang-seol (1870 to 1917), after Ueno Kiyoshi (1854 to 1924)
+  people:
+    - {who: yi-sang-seol, role: author}
+    - {who: ueno-kiyoshi, role: related}
+  lang: [kor]
+  why: First large modern textbook in Korean mixed script, by a leader of the independence movement.
+  size: ~300p
+  pages: 300
+  claim: P
+  sources:
+    - name: NLK CNTS-00047980266
+      url: https://www.nl.go.kr/NL/contents/search.do?srchTarget=total&kwd=CNTS-00047980266#viewKey=CNTS-00047980266&viewType=C
+  source_note: NLK CNTS-00047980266 (2 volumes)
+  group: Korea

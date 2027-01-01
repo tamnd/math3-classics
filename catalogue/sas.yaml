@@ -1,0 +1,2840 @@
+# The catalogue, area sas. The format is in docs/catalogue.md.
+
+- id: baudhayana-sulbasutra
+  tier: A
+  title:
+    orig: बौधायनशुल्बसूत्रम्
+    roman: Baudhāyana Śulbasūtra
+    en: Cord Rules of Baudhayana
+  date: c. 800 to 500 BCE
+  years: [-800, -500]
+  author: Baudhayana; ed. W. Caland (1859 to 1932)
+  people:
+    - {who: baudhayana, role: author}
+    - {who: w-caland, role: editor}
+  lang: [san]
+  why: In the third volume of the Srauta Sutra, 1913. The oldest of the group; states the diagonal rule in general form.
+  size: 581p
+  pages: 581
+  claim: P
+  sources:
+    - name: Bibliotheca Indica, 1913
+      url: https://archive.org/details/in.ernet.dli.2015.311948
+  edition: {year: 1913}
+  group: Vedic geometry, calendar and reckoning
+
+- id: apastamba-sulbasutra
+  tier: A
+  title:
+    orig: आपस्तम्बशुल्बसूत्रम्
+    roman: Āpastamba Śulbasūtra
+    en: Cord Rules of Apastamba
+  date: c. 600 to 400 BCE
+  years: [-600, -400]
+  author: Apastamba; ed. D. Srinivasachar and S. Narasimhachar
+  people:
+    - {who: apastamba, role: author}
+    - {who: d-srinivasachar, role: editor}
+    - {who: s-narasimhachar, role: editor}
+  lang: [san]
+  why: Mysore 1931, with the commentaries of Kapardin, Karavinda and Sundararaja. The commentaries show how later readers proved and repaired the rules.
+  size: 335p
+  pages: 335
+  claim: '?'
+  sources:
+    - name: Mysore 1931
+      url: https://archive.org/details/in.ernet.dli.2015.407459
+    - name: text
+      url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ApastambazulbasUtra.xml
+      kind: text
+  edition: {year: 1931}
+  group: Vedic geometry, calendar and reckoning
+
+- id: katyayana-sulbasutra
+  tier: B
+  title:
+    orig: कात्यायनशुल्बसूत्रम्
+    roman: Kātyāyana Śulbasūtra
+    en: Cord Rules of Katyayana
+  date: c. 300 BCE
+  years: [-300, -300]
+  author: Katyayana; ed. S. D. Khadilkar
+  people:
+    - {who: katyayana, role: author}
+    - {who: s-d-khadilkar, role: editor}
+  lang: [san, eng]
+  why: Poona 1974. The most orderly of the four, close to a geometry text.
+  size: 153p
+  pages: 153
+  claim: C
+  sources:
+    - name: Poona 1974
+      url: https://archive.org/details/pows-katyayana-sulba-sutra-by-katyayana-editor-s-d-khad
+  edition: {year: 1974}
+  group: Vedic geometry, calendar and reckoning
+
+- id: manava-sulbasutra
+  tier: B
+  title:
+    orig: मानवशुल्बसूत्रम्
+    roman: Mānava Śulbasūtra
+    en: Cord Rules of the Manavas
+  date: c. 750 to 300 BCE
+  years: [-750, -300]
+  author: Manava; ed. Satya Prakash
+  people:
+    - {who: manava, role: author}
+    - {who: satya-prakash, role: editor}
+  lang: [san, eng]
+  why: In a 1979 volume with all four texts. Gives circle and square rules that the others lack.
+  size: 265p
+  pages: 265
+  claim: C
+  sources:
+    - name: Allahabad 1979
+      url: https://archive.org/details/dqmv_the-sulba-sutra-texts-on-the-vedic-geometry-the-baudhyana-apastamaba-katyayana-a
+  edition: {year: 1979}
+  group: Vedic geometry, calendar and reckoning
+
+- id: thibaut-on-the-sulvasutras
+  tier: B
+  title:
+    orig: On the Śulvasútras
+  date: '1875'
+  years: [1875, 1875]
+  author: George Thibaut (1848 to 1914)
+  people:
+    - {who: george-thibaut, role: author}
+  lang: [eng, san]
+  why: The paper that made the cord rules known outside India, still a sound guide to their content.
+  size: 49p
+  pages: 49
+  claim: P
+  sources:
+    - name: Journal of the Asiatic Society of Bengal 1875
+      url: https://archive.org/details/biostor-281230
+  group: Vedic geometry, calendar and reckoning
+
+- id: lagadha-vedanga-jyotisha
+  tier: A
+  title:
+    orig: याजुषज्यौतिषम्
+    roman: Vedāṅga Jyotiṣa
+    en: Calendar Limb of the Veda
+  date: c. 1200 to 400 BCE
+  years: [-1200, -400]
+  author: Lagadha; ed. Sudhakara Dvivedi (1855 to 1910)
+  people:
+    - {who: lagadha, role: author}
+    - {who: sudhakara-dvivedi, role: editor}
+  lang: [san]
+  why: Yajus version with the commentary of Somakara, 1908. The earliest Indian text that computes time by rule of three.
+  size: 108p
+  pages: 108
+  claim: P
+  sources:
+    - name: Benares 1908
+      url: https://archive.org/details/in.ernet.dli.2015.486672
+    - name: text of the Rig version
+      url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_lagadha-RgvedavedAGgajyotiSa.xml
+      kind: text
+  edition: {year: 1908}
+  group: Vedic geometry, calendar and reckoning
+
+- id: lalitavistara-number-contest
+  tier: C
+  title:
+    orig: ललितविस्तर
+    roman: Lalitavistara
+    en: The Play in Full
+  date: c. 200 to 300
+  years: [200, 300]
+  author: Anonymous; ed. Salomon Lefmann (1843 to 1912)
+  people:
+    - {who: salomon-lefmann, role: editor}
+  lang: [san]
+  why: Chapter 12, where the Buddha to be names powers of ten up to very large values and counts atoms. The best known Buddhist text on large numbers.
+  size: 298p
+  pages: 298
+  claim: P
+  sources:
+    - name: Halle 1902
+      url: https://archive.org/details/lalitavistaraleb02lefm
+  edition: {year: 1902}
+  group: Vedic geometry, calendar and reckoning
+
+- id: pingala-chandahsutra
+  tier: A
+  title:
+    orig: पिङ्गलच्छन्दःसूत्रम्
+    roman: Chandaḥsūtra
+    en: Aphorisms on Metre
+  date: c. 300 to 200 BCE
+  years: [-300, -200]
+  author: Pingala, with Halayudha (10th century); ed. Visvanatha Sastri
+  people:
+    - {who: pingala, role: author}
+    - {who: halayudha, role: author}
+    - {who: visvanatha-sastri, role: editor}
+  lang: [san]
+  why: With the *Mṛtasañjīvanī* of Halayudha, 1871 to 1874. Binary listing, repeated squaring, and in Halayudha the number triangle.
+  size: 254p
+  pages: 254
+  claim: P
+  sources:
+    - name: Bibliotheca Indica 1871 to 1874
+      url: https://archive.org/details/in.ernet.dli.2015.313102
+  edition: {year: 1871, note: archive.org record of the scan}
+  group: Prosody and combinatorics
+
+- id: virahanka-vrttajatisamuccaya
+  tier: A
+  title:
+    orig: वृत्तजातिसमुच्चय
+    roman: Vṛttajātisamuccaya
+    en: Collection of Metres
+  date: c. 600 to 800
+  years: [600, 800]
+  author: Virahanka, with Gopala (before 1135); ed. H. D. Velankar (d. 1967)
+  people:
+    - {who: virahanka, role: author}
+    - {who: gopala, role: author}
+    - {who: h-d-velankar, role: editor}
+  lang: [pra, san]
+  why: The first clear statement that each count is the sum of the two before it.
+  size: ~180p
+  pages: 180
+  claim: C
+  group: Prosody and combinatorics
+
+- id: kedara-vrttaratnakara
+  tier: B
+  title:
+    orig: वृत्तरत्नाकर
+    roman: Vṛttaratnākara
+    en: Ocean of Metres
+  date: c. 1000 to 1100
+  years: [1000, 1100]
+  author: Kedara Bhatta
+  people:
+    - {who: kedara-bhatta, role: author}
+  lang: [san]
+  why: The standard school book; its sixth chapter gives the six counting operations in a dozen verses.
+  size: 122p
+  pages: 122
+  claim: '?'
+  sources:
+    - name: edition of 1926
+      url: https://archive.org/details/ksu.p2858.vrittaratnakara0000pand
+    - name: text
+      url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kedArabhaTTa-vRttaratnAkara.xml
+      kind: text
+  edition: {year: 1926}
+  group: Prosody and combinatorics
+
+- id: hemacandra-chandonusasana
+  tier: B
+  title:
+    orig: छन्दोनुशासनम्
+    roman: Chandonuśāsana
+    en: Teaching on Metre
+  date: c. 1150
+  years: [1150, 1150]
+  author: Hemacandra (1089 to 1172), with Jayadeva, Jayakirti and Kedara; ed. H. D. Velankar (d. 1967)
+  people:
+    - {who: hemacandra, role: author}
+    - {who: jayadeva, role: author}
+    - {who: jayakirti, role: author}
+    - {who: kedara, role: author}
+    - {who: h-d-velankar, role: editor}
+  lang: [san, pra]
+  why: In *Jayadāman*, 1949. States the additive rule for metres by duration, some fifty years before Fibonacci.
+  size: 258p
+  pages: 258
+  claim: C
+  sources:
+    - name: Jayadaman, Bombay 1949
+      url: https://archive.org/details/in.ernet.dli.2015.318664
+  edition: {year: 1949}
+  group: Prosody and combinatorics
+
+- id: prakrta-paingala
+  tier: B
+  title:
+    orig: प्राकृतपैङ्गलम्
+    roman: Prākṛta Paiṅgala
+    en: Prakrit Metres after Pingala
+  date: c. 1300 to 1400
+  years: [1300, 1400]
+  author: Anonymous; ed. Chandra Mohana Ghosha
+  people:
+    - {who: chandra-mohana-ghosha, role: editor}
+  lang: [pra, san]
+  why: 1902. Uses number tables and flag diagrams for metres, in the late Prakrit of everyday verse.
+  size: 734p
+  pages: 734
+  claim: '?'
+  sources:
+    - name: Bibliotheca Indica 1902
+      url: https://archive.org/details/in.ernet.dli.2015.345192
+  edition: {year: 1902}
+  group: Prosody and combinatorics
+
+- id: sarngadeva-sangitaratnakara
+  tier: B
+  title:
+    orig: सङ्गीतरत्नाकर
+    roman: Saṅgītaratnākara
+    en: Ocean of Music
+  date: c. 1230
+  years: [1230, 1230]
+  author: Sarngadeva; ed. S. Subrahmanya Sastri
+  people:
+    - {who: sarngadeva, role: author}
+    - {who: s-subrahmanya-sastri, role: editor}
+  lang: [san]
+  why: Lists and ranks all orders of seven notes, and all rhythms of a given length, with tables.
+  size: 454p
+  pages: 454
+  claim: '?'
+  sources:
+    - name: Adyar 1943, volume 1
+      url: https://archive.org/details/in.ernet.dli.2015.424410
+  edition: {year: 1943}
+  group: Prosody and combinatorics
+
+- id: suryaprajnapti
+  tier: B
+  title:
+    orig: सूर्यप्रज्ञप्ति
+    roman: Sūriyapannatti
+    en: Information on the Sun
+  date: c. 400 to 200 BCE, later redaction
+  years: [-400, -200]
+  author: Svetambara canon
+  lang: [pra]
+  why: The oldest Jaina astronomy, with two suns, and the value root ten for the circle.
+  size: 330p
+  pages: 330
+  claim: '?'
+  sources:
+    - name: edition of 1954
+      url: https://archive.org/details/in.ernet.dli.2015.545926
+  edition: {year: 1954}
+  group: Jaina mathematics
+
+- id: jambudvipaprajnapti
+  tier: B
+  title:
+    orig: जम्बूद्वीपप्रज्ञप्ति
+    roman: Jambuddīvapannatti
+    en: Information on the Rose Apple Continent
+  date: c. 300 BCE to 300 CE, later redaction
+  years: [-300, 300]
+  author: Svetambara canon, with Santicandra (1595); publ. Dhanpat Singh
+  people:
+    - {who: santicandra, role: author}
+    - {who: dhanpat-singh, role: editor}
+  lang: [pra, san, guj]
+  why: 1888 to 1890. Full set of rules for chord, arrow, arc and area of a circle segment.
+  size: 452p
+  pages: 452
+  claim: P
+  sources:
+    - name: Calcutta 1888 to 1890
+      url: https://archive.org/details/in.ernet.dli.2015.313992
+  edition: {year: 1888, note: archive.org record of the scan}
+  group: Jaina mathematics
+
+- id: anuyogadvara-sutra
+  tier: B
+  title:
+    orig: अनुयोगद्वारसूत्रम्
+    roman: Aṇuogaddārāiṃ
+    en: Doors of Inquiry
+  date: c. 100 to 400
+  years: [100, 400]
+  author: Aryaraksita (attributed)
+  people:
+    - {who: aryaraksita, role: author}
+  lang: [pra, san]
+  why: Sorts numbers into countable, uncountable and infinite, and counts people by repeated squares of two.
+  size: 768p
+  pages: 768
+  claim: '?'
+  sources:
+    - name: edition of 1967
+      url: https://archive.org/details/in.ernet.dli.2015.327537
+  edition: {year: 1967}
+  group: Jaina mathematics
+
+- id: yativrsabha-tiloyapannatti
+  tier: A
+  title:
+    orig: तिलोयपण्णत्ती
+    roman: Tiloyapaṇṇattī
+    en: Information on the Three Worlds
+  date: c. 500 to 600
+  years: [500, 600]
+  author: Yativrsabha; ed. A. N. Upadhye (1906 to 1975) and Hiralal Jain (1898 to 1973)
+  people:
+    - {who: yativrsabha, role: author}
+    - {who: a-n-upadhye, role: editor}
+    - {who: hiralal-jain, role: editor}
+  lang: [pra, hin]
+  why: Volumes of solids, series, and a ladder of named large numbers.
+  size: 1175p
+  pages: 1175
+  claim: C
+  sources:
+    - name: Sholapur 1943, part 1
+      url: https://archive.org/details/in.ernet.dli.2015.486681
+    - name: part 2, 1951
+      url: https://archive.org/details/in.ernet.dli.2015.486682
+  source_note: Sholapur 1943, part 1 and part 2, 1951
+  edition: {year: 1951, note: archive.org record of the scan}
+  group: Jaina mathematics
+
+- id: virasena-dhavala
+  tier: A
+  title:
+    orig: धवला
+    roman: Dhavalā
+    en: The Luminous
+  date: '816'
+  years: [816, 816]
+  author: Virasena; ed. Hiralal Jain (1898 to 1973)
+  people:
+    - {who: virasena, role: author}
+    - {who: hiralal-jain, role: editor}
+  lang: [pra, san, hin]
+  why: Commentary on the *Ṣaṭkhaṇḍāgama*, book 3 on number. Laws of exponents, logarithms to several bases, kinds of infinity, and a value of pi as 355/113.
+  size: 866p
+  pages: 866
+  claim: C
+  sources:
+    - name: Amraoti 1941, volume 3
+      url: https://archive.org/details/in.ernet.dli.2015.314127
+  edition: {year: 1941}
+  group: Jaina mathematics
+
+- id: mahavira-ganitasarasangraha
+  tier: A
+  title:
+    orig: गणितसारसंग्रह
+    roman: Gaṇitasārasaṅgraha
+    en: Compendium of the Essence of Mathematics
+  date: c. 850
+  years: [850, 850]
+  author: Mahavira; ed. and trans. M. Rangacarya (1861 to 1916), foreword D. E. Smith (1860 to 1944)
+  people:
+    - {who: mahavira, role: author}
+    - {who: m-rangacarya, role: editor and translator}
+    - {who: david-eugene-smith, role: commentator}
+  lang: [san, eng]
+  why: 'Text and English, 1912. The largest early book on pure mathematics in Sanskrit: fractions, combinations, equations, ellipse.'
+  size: 530p
+  pages: 530
+  claim: P
+  sources:
+    - name: Madras 1912
+      url: https://archive.org/details/in.ernet.dli.2015.196163
+  edition: {year: 1912}
+  group: Jaina mathematics
+
+- id: nemicandra-trilokasara
+  tier: B
+  title:
+    orig: तिलोयसार
+    roman: Trilokasāra
+    en: Essence of the Three Worlds
+  date: c. 980
+  years: [980, 980]
+  author: Nemicandra; ed. Manoharlal Sastri
+  people:
+    - {who: nemicandra, role: author}
+    - {who: manoharlal-sastri, role: editor}
+  lang: [pra, san]
+  why: Names fourteen kinds of sequences and gives rules for series and circles.
+  size: 225p
+  pages: 225
+  claim: '?'
+  sources:
+    - name: Manikchandra Jaina series 12
+      url: https://archive.org/details/mdjg-12-trilokasara
+  group: Jaina mathematics
+
+- id: todaramala-samyagjnanacandrika
+  tier: B
+  title:
+    orig: सम्यग्ज्ञानचन्द्रिका
+    roman: Samyagjñānacandrikā
+    en: Moonlight of Right Knowledge
+  date: c. 1761
+  years: [1761, 1761]
+  author: Todaramala (c. 1720 to 1767) on Nemicandra
+  people:
+    - {who: todaramala, role: author}
+  lang: [hin, pra, san]
+  why: Here with the *Labdhisāra*. A long explanation in the Hindi of Jaipur, with a notation for huge numbers set out step by step.
+  size: 745p
+  pages: 745
+  claim: C
+  sources:
+    - name: Agas 1980
+      url: https://archive.org/details/eknp_labdhi-sara-kshapana-sara-garbhita-samyag-gyana-chandrika-todarmal-by-nemic
+  printed: false
+  group: Jaina mathematics
+
+- id: simhasuri-lokavibhaga
+  tier: B
+  title:
+    orig: लोकविभाग
+    roman: Lokavibhāga
+    en: Division of the World
+  date: c. 1000, after a text of 458
+  years: [458, 1000]
+  author: Simhasuri; ed. Balchandra Sastri
+  people:
+    - {who: simhasuri, role: author}
+    - {who: balchandra-sastri, role: editor}
+  lang: [san, hin]
+  why: Names the date of its source, 458, with a decimal place value number in words, one of the first.
+  size: 312p
+  pages: 312
+  claim: C
+  sources:
+    - name: Sholapur 1962
+      url: https://archive.org/details/in.ernet.dli.2015.327650
+  edition: {year: 1962}
+  group: Jaina mathematics
+
+- id: bakhshali-manuscript
+  tier: A
+  title:
+    orig: The Bakhshālī Manuscript
+  date: c. 300 to 1000 (disputed)
+  years: [300, 1000]
+  author: Anonymous; ed. G. R. Kaye (1866 to 1929)
+  people:
+    - {who: g-r-kaye, role: editor}
+  lang: [san]
+  why: Parts 1 and 2, 1927, with photographs of all leaves and a transcript. Problems with fractions, series, root approximations and a dot for zero.
+  size: 282p
+  pages: 282
+  claim: P
+  sources:
+    - name: Calcutta 1927
+      url: https://archive.org/details/mpl.091.kay.1105
+  edition: {year: 1927}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: hoernle-bakhshali
+  tier: B
+  title:
+    orig: On the Bakhshālī Manuscript
+  date: '1887'
+  years: [1887, 1887]
+  author: A. F. Rudolf Hoernle (1841 to 1918)
+  people:
+    - {who: a-f-rudolf-hoernle, role: author}
+  lang: [eng, san]
+  why: First study, with a partial edition and translation by the man who put the leaves in order.
+  size: 32p
+  pages: 32
+  claim: P
+  sources:
+    - name: Vienna 1887
+      url: https://archive.org/details/bakhshalimanuscripthoernle1887_487_c
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: aryabhata-aryabhatiya
+  tier: A
+  title:
+    orig: आर्यभटीयम्
+    roman: Āryabhaṭīya
+    en: The book of Aryabhata
+  date: '499'
+  years: [499, 499]
+  author: Aryabhata (b. 476); ed. Hendrik Kern (1833 to 1917)
+  people:
+    - {who: aryabhata, role: author}
+    - {who: hendrik-kern, role: editor}
+  lang: [san]
+  why: With the *Bhaṭadīpikā* of Paramesvara, 1874. Place value, sine differences, series, and linear equations in whole numbers, in 121 verses.
+  size: 126p
+  pages: 126
+  claim: P
+  sources:
+    - name: Leiden 1874
+      url: https://archive.org/details/aryabhatiyaamanualofastronomycommentarybhatadipikaofparamadishvarakernh.1874_545_B
+    - name: text
+      url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryabhaTa-AryabhaTIya.xml
+      kind: text
+  edition: {year: 1874}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: bhaskara1-aryabhatiyabhasya
+  tier: A
+  title:
+    orig: आर्यभटीयभाष्यम्
+    roman: Āryabhaṭīyabhāṣya
+    en: Commentary on the Aryabhatiya
+  date: '629'
+  years: [629, 629]
+  author: Bhaskara I, and Somesvara; ed. K. S. Shukla (1918 to 2007)
+  people:
+    - {who: bhaskara-i, role: author}
+    - {who: somesvara, role: author}
+    - {who: k-s-shukla, role: editor}
+  lang: [san]
+  why: 1976. The oldest surviving Sanskrit prose on mathematics, with many worked examples.
+  size: ~450p
+  pages: 450
+  claim: C
+  sources:
+    - name: Shukla's Aryabhatiya, Delhi 1976
+      url: https://archive.org/details/aryabhatiya-of-aryabhata-by-kripa-shankar-shukla
+    - name: text
+      url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryabhaTa-AryabhaTIya-comm.xml
+      kind: text
+  edition: {year: 1976}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: bhaskara1-mahabhaskariya
+  tier: B
+  title:
+    orig: महाभास्करीयम्
+    roman: Mahābhāskarīya
+    en: Large Book of Bhaskara
+  date: c. 629
+  years: [629, 629]
+  author: Bhaskara I, with Govindasvamin (c. 830) and Paramesvara; ed. T. S. Kuppanna Sastri
+  people:
+    - {who: bhaskara-i, role: author}
+    - {who: govindasvamin, role: author}
+    - {who: paramesvara, role: author}
+    - {who: t-s-kuppanna-sastri, role: editor}
+  lang: [san]
+  why: 1957. Gives a rational formula for the sine; Govindasvamin adds second order interpolation.
+  size: 586p
+  pages: 586
+  claim: C
+  sources:
+    - name: Madras 1957
+      url: https://archive.org/details/hDJj_mahabhaskariya-of-bhaskaracharya-with-bhashya-of-govinda-swami-and-siddhanta-dip
+  edition: {year: 1957}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: surya-siddhanta
+  tier: A
+  title:
+    orig: सूर्यसिद्धान्त
+    roman: Sūrya Siddhānta
+    en: Treatise of the Sun
+  date: c. 400 to 1000, in layers
+  years: [400, 1000]
+  author: Anonymous, with Ranganatha (1603); ed. Fitzedward Hall (1825 to 1901) and Bapudeva Sastri (1821 to 1890)
+  people:
+    - {who: ranganatha, role: author}
+    - {who: fitzedward-hall, role: editor}
+    - {who: bapudeva-sastri, role: editor}
+  lang: [san]
+  why: With the *Gūḍhārthaprakāśikā*, 1859. The best known astronomy of India, with its table of sines; also known in Java, Siam and Cambodia in adapted form.
+  size: 418p
+  pages: 418
+  claim: P
+  sources:
+    - name: Calcutta 1859
+      url: https://archive.org/details/india.history.resource.41007
+    - name: text
+      url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sUryasiddhAnta.xml
+      kind: text
+  edition: {year: 1859}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: varahamihira-pancasiddhantika
+  tier: A
+  title:
+    orig: पञ्चसिद्धान्तिका
+    roman: Pañcasiddhāntikā
+    en: Five Astronomical Systems
+  date: c. 550
+  years: [550, 550]
+  author: Varahamihira (c. 505 to 587); ed. G. Thibaut (1848 to 1914) and S. Dvivedi (1855 to 1910)
+  people:
+    - {who: varahamihira, role: author}
+    - {who: george-thibaut, role: editor}
+    - {who: sudhakara-dvivedi, role: editor}
+  lang: [san, eng]
+  why: Text, commentary and English, 1889. Preserves older systems, two of them with Greek and Babylonian methods.
+  size: 350p
+  pages: 350
+  claim: P
+  sources:
+    - name: Benares 1889
+      url: https://archive.org/details/in.ernet.dli.2015.110157
+  edition: {year: 1889}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: varahamihira-brhatsamhita
+  tier: C
+  title:
+    orig: बृहत्संहिता
+    roman: Bṛhatsaṃhitā
+    en: Great Collection
+  date: c. 550
+  years: [550, 550]
+  author: Varahamihira (c. 505 to 587); ed. Hendrik Kern (1833 to 1917)
+  people:
+    - {who: varahamihira, role: author}
+    - {who: hendrik-kern, role: editor}
+  lang: [san]
+  why: 1865. Chapter 76 on perfumes counts mixtures with a triangle of binomial numbers and a magic square.
+  size: 665p
+  pages: 665
+  claim: P
+  sources:
+    - name: Bibliotheca Indica 1865
+      url: https://archive.org/details/wg1077
+    - name: text
+      url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_varAhamihira-bRhatsaMhitA.xml
+      kind: text
+  edition: {year: 1865}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: brahmagupta-brahmasphutasiddhanta
+  tier: A
+  title:
+    orig: ब्राह्मस्फुटसिद्धान्त
+    roman: Brāhmasphuṭasiddhānta
+    en: Corrected Treatise of Brahma
+  date: '628'
+  years: [628, 628]
+  author: Brahmagupta (598 to after 665); ed. S. Dvivedi (1855 to 1910)
+  people:
+    - {who: brahmagupta, role: author}
+    - {who: sudhakara-dvivedi, role: editor}
+  lang: [san]
+  why: 1902. Chapters 12 and 18 give arithmetic with zero and debts, cyclic quadrilaterals, and the composition rule for Nx squared plus k.
+  size: 463p
+  pages: 463
+  claim: P
+  sources:
+    - name: Benares 1902
+      url: https://archive.org/details/in.ernet.dli.2015.312393
+    - name: text of the mathematical chapters
+      url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_brahmagupta-brAhmasphuTasiddhAnta.xml
+      kind: text
+  edition: {year: 1902}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: brahmagupta-khandakhadyaka
+  tier: B
+  title:
+    orig: खण्डखाद्यकम्
+    roman: Khaṇḍakhādyaka
+    en: A Piece Eatable
+  date: '665'
+  years: [665, 665]
+  author: Brahmagupta (598 to after 665), with Amaraja (c. 1180); ed. Babuaji Misra
+  people:
+    - {who: brahmagupta, role: author}
+    - {who: amaraja, role: author}
+    - {who: babuaji-misra, role: editor}
+  lang: [san]
+  why: 1925. Second difference interpolation of sines; the book was translated into Arabic early on.
+  size: ~230p
+  pages: 230
+  claim: '?'
+  edition: {year: 1925}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: prthudaka-on-brahmagupta
+  tier: B
+  title:
+    orig: वासनाभाष्यम्
+    roman: Vāsanābhāṣya
+    en: Commentary on the work of Brahmagupta
+  date: '864'
+  years: [864, 864]
+  author: Prthudakasvamin
+  people:
+    - {who: prthudakasvamin, role: author}
+  lang: [san]
+  why: Commentary on the *Brāhmasphuṭasiddhānta*. Colebrooke's notes rest on it, but the Sanskrit of the algebra chapters has no full print.
+  size: ~300p
+  pages: 300
+  claim: C
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: sridhara-trisatika
+  tier: A
+  title:
+    orig: त्रिशतिका
+    roman: Triśatikā
+    en: Three Hundred Verses
+  date: c. 750 to 800
+  years: [750, 800]
+  author: Sridhara; ed. S. Dvivedi (1855 to 1910)
+  people:
+    - {who: sridhara, role: author}
+    - {who: sudhakara-dvivedi, role: editor}
+  lang: [san]
+  why: 1899. The short arithmetic that schools used before the *Līlāvatī*.
+  size: 64p
+  pages: 64
+  claim: P
+  sources:
+    - name: Benares 1899
+      url: https://archive.org/details/india.history.resource.110785
+  edition: {year: 1899}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: sridhara-patiganita
+  tier: A
+  title:
+    orig: पाटीगणितम्
+    roman: Pāṭīgaṇita
+    en: Board Arithmetic
+  date: c. 750 to 800
+  years: [750, 800]
+  author: Sridhara; ed. and trans. K. S. Shukla (1918 to 2007)
+  people:
+    - {who: sridhara, role: author}
+    - {who: k-s-shukla, role: editor and translator}
+  lang: [san, eng]
+  why: With an old commentary, 1959. The fuller text, with interest, mixtures and series with fractional terms.
+  size: 333p
+  pages: 333
+  claim: C
+  sources:
+    - name: Lucknow 1959
+      url: https://archive.org/details/Patiganita
+  edition: {year: 1959}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: aryabhata2-mahasiddhanta
+  tier: B
+  title:
+    orig: महासिद्धान्त
+    roman: Mahāsiddhānta
+    en: Great Treatise
+  date: c. 950 to 1100
+  years: [950, 1100]
+  author: Aryabhata II; ed. S. Dvivedi (1855 to 1910)
+  people:
+    - {who: aryabhata-ii, role: author}
+    - {who: sudhakara-dvivedi, role: editor}
+  lang: [san]
+  why: 1910. Detailed rules for linear equations in whole numbers and a second letter code for digits.
+  size: 326p
+  pages: 326
+  claim: P
+  sources:
+    - name: Benares 1910
+      url: https://archive.org/details/mahasiddhantah00ryabuoft
+  edition: {year: 1910}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: sripati-ganitatilaka
+  tier: B
+  title:
+    orig: गणिततिलक
+    roman: Gaṇitatilaka
+    en: Ornament of Mathematics
+  date: c. 1040
+  years: [1040, 1040]
+  author: Sripati, with Simhatilaka Suri (13th century); ed. H. R. Kapadia (1894 to 1979)
+  people:
+    - {who: sripati, role: author}
+    - {who: simhatilaka-suri, role: author}
+    - {who: h-r-kapadia, role: editor}
+  lang: [san, eng]
+  why: 1937. Arithmetic with a Jaina commentary that works every example in full.
+  size: 216p
+  pages: 216
+  claim: C
+  sources:
+    - name: Baroda 1937
+      url: https://archive.org/details/in.ernet.dli.2015.14168
+  edition: {year: 1937}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: sripati-siddhantasekhara
+  tier: B
+  title:
+    orig: सिद्धान्तशेखर
+    roman: Siddhāntaśekhara
+    en: Crest of Treatises
+  date: c. 1040
+  years: [1040, 1040]
+  author: Sripati, with Makkibhatta (1377); ed. Babuaji Misra
+  people:
+    - {who: sripati, role: author}
+    - {who: makkibhatta, role: author}
+    - {who: babuaji-misra, role: editor}
+  lang: [san]
+  why: 1932. Chapters 13 and 14 carry arithmetic and algebra between Brahmagupta and Bhaskara II.
+  size: 1058p
+  pages: 1058
+  claim: '?'
+  sources:
+    - name: Calcutta 1932, part 1
+      url: https://archive.org/details/in.ernet.dli.2015.281109
+    - name: part 2, 1947
+      url: https://archive.org/details/in.ernet.dli.2015.281110
+  source_note: Calcutta 1932, part 1 and part 2, 1947
+  edition: {year: 1947, note: archive.org record of the scan}
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: udayadivakara-sundari
+  tier: B
+  title:
+    orig: सुन्दरी
+    roman: Sundarī
+    en: The Fair One
+  date: '1073'
+  years: [1073, 1073]
+  author: Udayadivakara, quoting Jayadeva
+  people:
+    - {who: udayadivakara, role: author}
+  lang: [san]
+  why: Commentary on the *Laghubhāskarīya*. Quotes twenty verses of Jayadeva with the first known cyclic method for quadratic equations in whole numbers.
+  size: ~20p
+  pages: 20
+  claim: C
+  group: Bakhshali and the classical authors, to about 1100
+
+- id: bhaskara2-lilavati
+  tier: A
+  title:
+    orig: लीलावती
+    roman: Līlāvatī
+    en: The Playful One
+  date: '1150'
+  years: [1150, 1150]
+  author: Bhaskara II (1114 to c. 1185)
+  people:
+    - {who: bhaskara-ii, role: author}
+  lang: [san]
+  why: Calcutta 1832. The most copied mathematics book of India, addressed in part to a girl.
+  size: 157p
+  pages: 157
+  claim: P
+  sources:
+    - name: Calcutta 1832
+      url: https://archive.org/details/10250883bsb
+    - name: text
+      url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhAskara-lIlAvatI.xml
+      kind: text
+  edition: {year: 1832}
+  group: Bhaskara II and his commentators
+
+- id: ganesa-buddhivilasini
+  tier: A
+  title:
+    orig: बुद्धिविलासिनी
+    roman: Buddhivilāsinī
+    en: Play of the Mind
+  date: '1545'
+  years: [1545, 1545]
+  author: Ganesa Daivajna (b. 1507), with Mahidhara (1587); ed. D. V. Apte (1881 to 1943) and others
+  people:
+    - {who: ganesa-daivajna, role: author}
+    - {who: mahidhara, role: author}
+    - {who: d-v-apte, role: editor}
+  lang: [san]
+  why: On the *Līlāvatī*, 1937. Gives demonstrations for the rules, with figures.
+  size: 348p
+  pages: 348
+  claim: '?'
+  sources:
+    - name: Poona 1937, part 1
+      url: https://archive.org/details/in.ernet.dli.2015.262998
+    - name: part 2
+      url: https://archive.org/details/in.ernet.dli.2015.312420
+  source_note: Poona 1937, part 1 and part 2
+  edition: {year: 1937}
+  group: Bhaskara II and his commentators
+
+- id: bhaskara2-bijaganita
+  tier: A
+  title:
+    orig: बीजगणितम्
+    roman: Bījagaṇita
+    en: Seed Counting, that is, Algebra
+  date: '1150'
+  years: [1150, 1150]
+  author: Bhaskara II (1114 to c. 1185)
+  people:
+    - {who: bhaskara-ii, role: author}
+  lang: [san]
+  why: 1853. Unknowns named by colours, surds, the cyclic method, equations of higher degree.
+  size: 182p
+  pages: 182
+  claim: P
+  sources:
+    - name: edition of 1853
+      url: https://archive.org/details/siddhantasiroman00bhas
+    - name: text
+      url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhAskara-bIjagaNita.xml
+      kind: text
+  edition: {year: 1853}
+  group: Bhaskara II and his commentators
+
+- id: krsna-navankura
+  tier: B
+  title:
+    orig: नवाङ्कुर
+    roman: Navāṅkura
+    en: New Sprout
+  date: c. 1600
+  years: [1600, 1600]
+  author: Krsna Daivajna; ed. D. V. Apte (1881 to 1943) and others
+  people:
+    - {who: krsna-daivajna, role: author}
+    - {who: d-v-apte, role: editor}
+  lang: [san]
+  why: Also called *Bījapallava*, on the *Bījagaṇita*, 1930. Proof of the sign rules on a line, and reasons for the cyclic method.
+  size: 216p
+  pages: 216
+  claim: '?'
+  sources:
+    - name: Poona 1930
+      url: https://archive.org/details/in.ernet.dli.2015.312418
+  edition: {year: 1930}
+  group: Bhaskara II and his commentators
+
+- id: bhaskara2-grahaganita
+  tier: A
+  title:
+    orig: गणिताध्याय
+    roman: Gaṇitādhyāya
+    en: Chapter on Planets
+  date: '1150'
+  years: [1150, 1150]
+  author: Bhaskara II (1114 to c. 1185); publ. Jibananda Vidyasagara (1844 to 1910)
+  people:
+    - {who: bhaskara-ii, role: author}
+    - {who: jibananda-vidyasagara, role: editor}
+  lang: [san]
+  why: With his own *Vāsanābhāṣya*, 1881. Uses the instantaneous motion of a planet, close to a derivative of the sine.
+  size: 316p
+  pages: 316
+  claim: P
+  sources:
+    - name: Calcutta 1881
+      url: https://archive.org/details/fiqm_ganitadhyaya-of-bhaskaracharya-jibananda-vidyasagara-1881-jivananda-vidyasagar-calcutta
+  edition: {year: 1881}
+  group: Bhaskara II and his commentators
+
+- id: bhaskara2-goladhyaya
+  tier: A
+  title:
+    orig: गोलाध्याय
+    roman: Golādhyāya
+    en: Chapter on the Sphere
+  date: '1150'
+  years: [1150, 1150]
+  author: Bhaskara II (1114 to c. 1185); publ. Jibananda Vidyasagara (1844 to 1910)
+  people:
+    - {who: bhaskara-ii, role: author}
+    - {who: jibananda-vidyasagara, role: editor}
+  lang: [san]
+  why: 1899. Area and volume of the sphere by slices, and a small book of sine rules at the end.
+  size: 155p
+  pages: 155
+  claim: P
+  sources:
+    - name: Calcutta 1899
+      url: https://archive.org/details/goladhyaya-of-bhaskaracharya-jibananda-vidyasagara-1899
+  edition: {year: 1899}
+  group: Bhaskara II and his commentators
+
+- id: gwalior-zero-inscription
+  tier: B
+  title:
+    orig: Chaturbhuja temple inscription at Gwalior, in Epigraphia Indica 1, 1892
+  date: '876'
+  years: [876, 876]
+  author: Temple inscription; ed. E. Hultzsch (1857 to 1927)
+  people:
+    - {who: e-hultzsch, role: editor}
+  lang: [san]
+  why: Writes 270 and 50 with a round zero, in a record of a garden and daily garlands.
+  size: ~9p
+  pages: 9
+  claim: P
+  sources:
+    - name: Epigraphia Indica, volume 1
+      url: https://archive.org/details/dli.bengal.10689.15888
+  edition: {year: 1892}
+  group: From the Gwalior zero to Kamalakara and Jagannatha
+
+- id: pheru-ganitasarakaumudi
+  tier: A
+  title:
+    orig: गणितसारकौमुदी
+    roman: Gaṇitasārakaumudī
+    en: Moonlight of the Essence of Mathematics
+  date: c. 1315
+  years: [1315, 1315]
+  author: Thakkura Pheru; ed. SaKHYa group (2009)
+  people:
+    - {who: thakkura-pheru, role: author}
+    - {who: sakhya-group, role: editor}
+  lang: [pra, eng]
+  why: Prakrit arithmetic with cloth, masonry, magic squares and crop yields.
+  size: 305p
+  pages: 305
+  claim: C
+  sources:
+    - name: Delhi 2009
+      url: https://archive.org/details/ganitasarakaumudithakkurapherumoonlightofessenseofmathematicsed.sakhyaetallmanohar_189_h
+  edition: {year: 2009, note: year in the field author}
+  group: From the Gwalior zero to Kamalakara and Jagannatha
+
+- id: narayana-ganitakaumudi
+  tier: A
+  title:
+    orig: गणितकौमुदी
+    roman: Gaṇitakaumudī
+    en: Moonlight of Mathematics
+  date: '1356'
+  years: [1356, 1356]
+  author: Narayana Pandita; ed. Padmakara Dvivedi, foreword Gopinath Kaviraj (1887 to 1976)
+  people:
+    - {who: narayana-pandita, role: author}
+    - {who: padmakara-dvivedi, role: editor}
+    - {who: gopinath-kaviraj, role: commentator}
+  lang: [san]
+  why: 1936 and 1942. Generates permutations in order, extends the additive sequences, and gives a theory of magic squares.
+  size: 600p
+  pages: 600
+  claim: C
+  sources:
+    - name: Benares 1936, part 1
+      url: https://archive.org/details/pamt_ganita-kaumudi-part-i-by-narayana-pandita-edited-by-gopi-nath-kaviraj-sansk
+    - name: part 2, 1942
+      url: https://archive.org/details/in.ernet.dli.2015.326039
+  source_note: Benares 1936, part 1 and part 2, 1942
+  edition: {year: 1942, note: archive.org record of the scan}
+  group: From the Gwalior zero to Kamalakara and Jagannatha
+
+- id: narayana-bijaganitavatamsa
+  tier: B
+  title:
+    orig: बीजगणितावतंस
+    roman: Bījagaṇitāvataṃsa
+    en: Garland of Algebra
+  date: c. 1350
+  years: [1350, 1350]
+  author: Narayana Pandita; ed. K. S. Shukla (1918 to 2007)
+  people:
+    - {who: narayana-pandita, role: author}
+    - {who: k-s-shukla, role: editor}
+  lang: [san]
+  why: First part only. Algebra after Bhaskara with root approximation by the cyclic method.
+  size: 50p
+  pages: 50
+  claim: C
+  sources:
+    - name: Lucknow 1970
+      url: https://archive.org/details/bijaganitaganitavatamsaofnarayanapanditakripashankarashuklavol1incompletevolumes_888_H
+  edition: {year: 1970}
+  group: From the Gwalior zero to Kamalakara and Jagannatha
+
+- id: mahendra-yantraraja
+  tier: C
+  title:
+    orig: यन्त्रराज
+    roman: Yantrarāja
+    en: King of Instruments
+  date: '1370'
+  years: [1370, 1370]
+  author: Mahendra Suri, with Malayendu
+  people:
+    - {who: mahendra-suri, role: author}
+  lang: [san]
+  why: The first Sanskrit book on the astrolabe, written at the court of Firuz Shah from Islamic sources.
+  size: 49p
+  pages: 49
+  claim: P
+  sources:
+    - name: manuscript, Asiatic Society
+      url: https://archive.org/details/wg1207
+  group: From the Gwalior zero to Kamalakara and Jagannatha
+
+- id: ganesa-grahalaghava
+  tier: C
+  title:
+    orig: ग्रहलाघवम्
+    roman: Grahalāghava
+    en: Ease in the Planets
+  date: '1520'
+  years: [1520, 1520]
+  author: Ganesa Daivajna (b. 1507)
+  people:
+    - {who: ganesa-daivajna, role: author}
+  lang: [san, hin]
+  why: 1899. Replaces sines by rational rules, and is still used by almanac makers.
+  size: 272p
+  pages: 272
+  claim: '?'
+  sources:
+    - name: edition of 1899
+      url: https://archive.org/details/india.history.resource.110657
+  edition: {year: 1899}
+  group: From the Gwalior zero to Kamalakara and Jagannatha
+
+- id: devaraja-kuttakarasiromani
+  tier: B
+  title:
+    orig: कुट्टाकारशिरोमणि
+    roman: Kuṭṭākāraśiromaṇi
+    en: Crest Jewel of the Pulveriser
+  date: c. 1100 to 1700 (not settled)
+  years: [1100, 1700]
+  author: Devaraja; ed. B. D. Apte
+  people:
+    - {who: devaraja, role: author}
+    - {who: b-d-apte, role: editor}
+  lang: [san]
+  why: A whole book on one topic, linear equations in whole numbers.
+  size: 59p
+  pages: 59
+  claim: '?'
+  sources:
+    - name: Poona, Anandasrama series
+      url: https://archive.org/details/kuttakarasiromanidevarajaganitamahalakshmimuktavalitikadattatreyabalavantraiapte_505_n
+  printed: false
+  group: From the Gwalior zero to Kamalakara and Jagannatha
+
+- id: kamalakara-siddhantatattvaviveka
+  tier: A
+  title:
+    orig: सिद्धान्ततत्त्वविवेक
+    roman: Siddhāntatattvaviveka
+    en: Discernment of the Truth of the Treatises
+  date: '1658'
+  years: [1658, 1658]
+  author: Kamalakara (b. c. 1610); ed. S. Dvivedi (1855 to 1910)
+  people:
+    - {who: kamalakara, role: author}
+    - {who: sudhakara-dvivedi, role: editor}
+  lang: [san]
+  why: 1885. Addition rules for sines with proofs, sine of thirds and fifths of an arc, and optics from Arabic sources.
+  size: 487p
+  pages: 487
+  claim: P
+  sources:
+    - name: Benares 1885
+      url: https://archive.org/details/siddhantatattvavivekabhattakamalakarahisownsheshavasanaed.sudhakardubechowkambha1885_673_
+  edition: {year: 1885}
+  group: From the Gwalior zero to Kamalakara and Jagannatha
+
+- id: jagannatha-rekhaganita
+  tier: A
+  title:
+    orig: रेखागणितम्
+    roman: Rekhāgaṇita
+    en: Geometry of Lines
+  date: c. 1718
+  years: [1718, 1718]
+  author: Jagannatha Samrat (b. 1652); ed. H. H. Dhruva (1856 to 1896) and K. P. Trivedi (1857 to 1925)
+  people:
+    - {who: jagannatha-samrat, role: author}
+    - {who: h-h-dhruva, role: editor}
+    - {who: k-p-trivedi, role: editor}
+  lang: [san, eng]
+  why: 1901 and 1902. Euclid's fifteen books in Sanskrit from the Arabic of Nasir al-Din al-Tusi.
+  size: 932p
+  pages: 932
+  claim: P
+  sources:
+    - name: Bombay 1901, volume 1
+      url: https://archive.org/details/in.ernet.dli.2015.134171
+    - name: volume 2, 1902
+      url: https://archive.org/details/in.ernet.dli.2015.326935
+  source_note: Bombay 1901, volume 1 and volume 2, 1902
+  edition: {year: 1902, note: archive.org record of the scan}
+  group: From the Gwalior zero to Kamalakara and Jagannatha
+
+- id: jagannatha-samratsiddhanta
+  tier: B
+  title:
+    orig: सम्राट्सिद्धान्त
+    roman: Samrāṭsiddhānta
+    en: Emperor's Treatise
+  date: c. 1732
+  years: [1732, 1732]
+  author: Jagannatha Samrat (b. 1652); ed. Ramasvarupa Sharma
+  people:
+    - {who: jagannatha-samrat, role: author}
+    - {who: ramasvarupa-sharma, role: editor}
+  lang: [san, hin]
+  why: 1967. Ptolemy's *Almagest* in Sanskrit from Arabic, with new observations at Delhi.
+  size: 300p
+  pages: 300
+  claim: C
+  sources:
+    - name: Delhi 1967
+      url: https://archive.org/details/dli.ministry.22319
+  edition: {year: 1967}
+  group: From the Gwalior zero to Kamalakara and Jagannatha
+
+- id: madhava-venvaroha
+  tier: B
+  title:
+    orig: वेण्वारोह
+    roman: Veṇvāroha
+    en: Climbing the Bamboo
+  date: c. 1400
+  years: [1400, 1400]
+  author: Madhava of Sangamagrama (c. 1340 to 1425), with Acyuta Pisarati; ed. K. V. Sarma (1919 to 2005)
+  people:
+    - {who: madhava-of-sangamagrama, role: author}
+    - {who: acyuta-pisarati, role: author}
+    - {who: k-v-sarma, role: editor}
+  lang: [san, mal]
+  why: One of the few whole works by the founder; gives the true moon every half hour from a few numbers.
+  size: ~60p
+  pages: 60
+  claim: C
+  group: The Kerala school
+
+- id: paramesvara-goladipika
+  tier: B
+  title:
+    orig: गोलदीपिका
+    roman: Goladīpikā
+    en: Lamp on the Sphere
+  date: '1443'
+  years: [1443, 1443]
+  author: Paramesvara (c. 1380 to 1460); ed. T. Ganapati Sastri (1860 to 1926)
+  people:
+    - {who: paramesvara, role: author}
+    - {who: t-ganapati-sastri, role: editor}
+  lang: [san]
+  why: 1916. Spherical geometry by the observer whose fifty years of eclipses changed the constants.
+  size: 58p
+  pages: 58
+  claim: P
+  sources:
+    - name: Trivandrum 1916
+      url: https://archive.org/details/b31362540
+  edition: {year: 1916}
+  group: The Kerala school
+
+- id: nilakantha-tantrasangraha
+  tier: A
+  title:
+    orig: तन्त्रसंग्रह
+    roman: Tantrasaṅgraha
+    en: Collection of the System
+  date: '1501'
+  years: [1501, 1501]
+  author: Nilakantha Somayaji (1444 to after 1544); ed. S. K. Pillai
+  people:
+    - {who: nilakantha-somayaji, role: author}
+    - {who: s-k-pillai, role: editor}
+  lang: [san]
+  why: 1958. The main astronomy of the school, with exact spherical formulas and a new planetary model.
+  size: 171p
+  pages: 171
+  claim: C
+  sources:
+    - name: Trivandrum 1958
+      url: https://archive.org/details/in.ernet.dli.2015.485530
+  edition: {year: 1958}
+  group: The Kerala school
+
+- id: nilakantha-aryabhatiyabhasya
+  tier: A
+  title:
+    orig: आर्यभटीयभाष्यम्
+    roman: Āryabhaṭīyabhāṣya
+    en: Commentary on the Aryabhatiya
+  date: c. 1510
+  years: [1510, 1510]
+  author: Nilakantha Somayaji (1444 to after 1544); ed. K. Sambasiva Sastri
+  people:
+    - {who: nilakantha-somayaji, role: author}
+    - {who: k-sambasiva-sastri, role: editor}
+  lang: [san]
+  why: Part 1 on mathematics, 1930. Says why pi cannot be written as a ratio, sums an infinite geometric series, and proves the sum rules with blocks.
+  size: 310p
+  pages: 310
+  claim: '?'
+  sources:
+    - name: Trivandrum 1930, part 1
+      url: https://archive.org/details/aryabhatiya-bhashya-of-gargyakerala-nilakantha-somasutvan-ed.-samabasiva-sastri-
+    - name: part 2, 1931
+      url: https://archive.org/details/in.ernet.dli.2015.312685
+  source_note: Trivandrum 1930, part 1 and part 2, 1931
+  edition: {year: 1931, note: 'Trivandrum, part 1 1930, part 2 1931'}
+  group: The Kerala school
+
+- id: nilakantha-jyotirmimamsa
+  tier: B
+  title:
+    orig: ज्योतिर्मीमांसा
+    roman: Jyotirmīmāṃsā
+    en: Inquiry into Astronomy
+  date: '1504'
+  years: [1504, 1504]
+  author: Nilakantha Somayaji (1444 to after 1544); ed. K. V. Sarma (1919 to 2005)
+  people:
+    - {who: nilakantha-somayaji, role: author}
+    - {who: k-v-sarma, role: editor}
+  lang: [san]
+  why: 1977. Argues that constants must be corrected by observation, a rare text on method.
+  size: ~80p
+  pages: 80
+  claim: C
+  edition: {year: 1977}
+  group: The Kerala school
+
+- id: jyesthadeva-yuktibhasa
+  tier: A
+  title:
+    orig: യുക്തിഭാഷ
+    roman: Yuktibhāṣā
+    en: Reasons in the Common Tongue
+  date: c. 1530
+  years: [1530, 1530]
+  author: Jyesthadeva (c. 1500 to 1575); notes by Rama Varma Maru Thampuran and A. R. Akhileswara Iyer
+  people:
+    - {who: jyesthadeva, role: author}
+    - {who: rama-varma-maru-thampuran, role: commentator}
+    - {who: a-r-akhileswara-iyer, role: commentator}
+  lang: [mal]
+  why: Part 1 on mathematics, text of 1948 in the open edition of 2020. Full proofs of the series for pi, sine and cosine, in Malayalam prose.
+  size: 360p
+  pages: 360
+  claim: O
+  licence: CC-BY-SA
+  sources:
+    - name: Sayahna Foundation 2020
+      url: https://books.sayahna.org/ml/pdf/yukthibhasha.pdf
+  group: The Kerala school
+
+- id: jyesthadeva-yuktibhasa-whish-ms
+  tier: B
+  title:
+    orig: യുക്തിഭാഷ
+    roman: Yuktibhāṣā
+    en: Rationale in the common language
+  date: c. 1530, copy before 1833
+  years: [1530, 1833]
+  author: Jyesthadeva (c. 1500 to 1575); collected by C. M. Whish (d. 1833)
+  people:
+    - {who: jyesthadeva, role: author}
+    - {who: charles-matthew-whish, role: editor}
+  lang: [mal]
+  why: Palm leaf copy. Whish's own label points to "the demonstration of the authors infinite series".
+  size: 102p
+  pages: 102
+  claim: P
+  sources:
+    - name: Royal Asiatic Society manuscript
+      url: https://archive.org/details/raswhishNA-124
+    - name: second copy
+      url: https://archive.org/details/raswhishNA-138
+  source_note: Royal Asiatic Society manuscript and second copy
+  edition: {manuscript: Royal Asiatic Society}
+  group: The Kerala school
+
+- id: tantrasangraha-malayalam-ms
+  tier: C
+  title:
+    orig: Malayalam commentary on the Tantrasaṅgraha, palm leaf copy
+  date: c. 1550 to 1700, copy before 1833
+  years: [1550, 1833]
+  author: Anonymous, on Nilakantha
+  lang: [mal, san]
+  why: Shows the school teaching astronomy in the language of the region.
+  size: 209p
+  pages: 209
+  claim: P
+  sources:
+    - name: Royal Asiatic Society manuscript
+      url: https://archive.org/details/raswhishNA-131
+  edition: {manuscript: Royal Asiatic Society}
+  group: The Kerala school
+
+- id: sankara-kriyakramakari
+  tier: A
+  title:
+    orig: क्रियाक्रमकरी
+    roman: Kriyākramakarī
+    en: Showing the Steps
+  date: c. 1535 to 1560
+  years: [1535, 1560]
+  author: Sankara Variyar (c. 1500 to 1560) and Narayana; ed. K. V. Sarma (1919 to 2005)
+  people:
+    - {who: sankara-variyar, role: author}
+    - {who: narayana, role: author}
+    - {who: k-v-sarma, role: editor}
+  lang: [san]
+  why: On the *Līlāvatī*, 1975. Quotes Madhava's verses on pi and the correction terms, and has the 21 cubic problems of Citrabhanu.
+  size: ~500p
+  pages: 500
+  claim: C
+  edition: {year: 1975}
+  group: The Kerala school
+
+- id: sankara-yuktidipika
+  tier: A
+  title:
+    orig: युक्तिदीपिका
+    roman: Yuktidīpikā
+    en: Lamp of Reasons
+  date: c. 1556
+  years: [1556, 1556]
+  author: Sankara Variyar (c. 1500 to 1560); ed. K. V. Sarma (1919 to 2005)
+  people:
+    - {who: sankara-variyar, role: author}
+    - {who: k-v-sarma, role: editor}
+  lang: [san]
+  why: On the *Tantrasaṅgraha*, 1977. The Sanskrit verse partner of the *Yuktibhāṣā*, with the same proofs.
+  size: 478p
+  pages: 478
+  claim: C
+  sources:
+    - name: Hoshiarpur 1977
+      url: https://archive.org/details/aivA_tantra-sangraha-with-yukti-dipika-and-laghu-vivriti-edited-by-k.-v.-sharma-1977-
+  edition: {year: 1977}
+  group: The Kerala school
+
+- id: putumana-karanapaddhati
+  tier: B
+  title:
+    orig: करणपद्धति
+    roman: Karaṇapaddhati
+    en: Method of Calculation
+  date: c. 1732 (disputed)
+  years: [1732, 1732]
+  author: Putumana Somayaji; ed. K. Sambasiva Sastri
+  people:
+    - {who: putumana-somayaji, role: author}
+    - {who: k-sambasiva-sastri, role: editor}
+  lang: [san]
+  why: 1937. Uses continued fractions to find good ratios, and states series for pi not found elsewhere.
+  size: 52p
+  pages: 52
+  claim: '?'
+  sources:
+    - name: Trivandrum 1937
+      url: https://archive.org/details/in.ernet.dli.2015.312497
+  edition: {year: 1937}
+  group: The Kerala school
+
+- id: sankaravarman-sadratnamala
+  tier: B
+  title:
+    orig: सद्रत्नमाला
+    roman: Sadratnamālā
+    en: Garland of Good Jewels
+  date: 1819 to 1823
+  years: [1819, 1823]
+  author: Sankara Varman (1774 to 1839); ed. K. V. Sarma (1919 to 2005)
+  people:
+    - {who: sankara-varman, role: author}
+    - {who: k-v-sarma, role: editor}
+  lang: [san]
+  why: The last work of the school, with pi to 17 decimal places, by a prince who talked with Whish.
+  size: 64p
+  pages: 64
+  claim: C
+  sources:
+    - name: Indian Journal of History of Science
+      url: https://archive.org/details/sadratnamalaofsankaravarmaed.sarmak.v.ijhsvol3634_123_S
+  group: The Kerala school
+
+- id: whish-hindu-quadrature
+  tier: A
+  title:
+    orig: On the Hindu Quadrature of the Circle
+  date: '1834'
+  years: [1834, 1834]
+  author: Charles Matthew Whish (d. 1833)
+  people:
+    - {who: charles-matthew-whish, role: author}
+  lang: [eng, san]
+  why: The first report in Europe of the Kerala series, naming four books that contain them.
+  size: 16p
+  pages: 16
+  claim: P
+  sources:
+    - name: Transactions of the Royal Asiatic Society 1834
+      url: https://archive.org/details/jstor-25581775
+  group: The Kerala school
+
+- id: faizi-lilavati-persian
+  tier: A
+  title:
+    orig: لیلاوتی
+    roman: Līlāvatī
+    en: The Lilavati in Persian
+  date: '1587'
+  years: [1587, 1587]
+  author: Abu al-Faiz Faizi (1547 to 1595)
+  people:
+    - {who: abu-al-fayz-faizi, role: author}
+  lang: [fas]
+  why: Persian version made for Akbar, printed 1827. Carried Indian arithmetic to Persian readers, and tells the story of Bhaskara's daughter.
+  size: 173p
+  pages: 173
+  claim: P
+  sources:
+    - name: Calcutta 1827
+      url: https://archive.org/details/10996674bsb
+  edition: {year: 1827}
+  group: Persian, Arabic and Urdu works written in India
+
+- id: rashidi-bijganit-persian
+  tier: B
+  title:
+    orig: ترجمهٔ بیج گنت
+    roman: Tarjuma-yi Bīj Ganit
+    en: Translation of the Bijaganita
+  date: '1634'
+  years: [1634, 1634]
+  author: Ata Allah Rashidi
+  people:
+    - {who: ata-allah-rashidi, role: author}
+  lang: [fas]
+  why: For Shah Jahan. The source that Strachey used for the first English version.
+  size: ~150p
+  pages: 150
+  claim: P
+  group: Persian, Arabic and Urdu works written in India
+
+- id: jaisingh-zij-muhammad-shahi
+  tier: B
+  title:
+    orig: زیج محمد شاهی
+    roman: Zīj-i Muḥammad Shāhī
+    en: Tables for Muhammad Shah
+  date: c. 1732
+  years: [1732, 1732]
+  author: Sawai Jai Singh (1688 to 1743) and staff
+  people:
+    - {who: sawai-jai-singh, role: author}
+  lang: [fas]
+  why: Tables from the stone observatories, with a preface that compares Indian, Islamic and European work.
+  size: ~400p
+  pages: 400
+  claim: P
+  group: Persian, Arabic and Urdu works written in India
+
+- id: ghulam-husain-jami-bahadurkhani
+  tier: A
+  title:
+    orig: جامع بهادرخانی
+    roman: Jāmiʿ-i Bahādur Khānī
+    en: Bahadur Khan's Compendium
+  date: '1835'
+  years: [1835, 1835]
+  author: Ghulam Husain Jaunpuri (1790 to 1862)
+  people:
+    - {who: ghulam-husain-jaunpuri, role: author}
+  lang: [fas]
+  why: An encyclopaedia of arithmetic, geometry, optics and astronomy that joins Islamic, Indian and European methods.
+  size: 728p
+  pages: 728
+  claim: P
+  sources:
+    - name: Rekhta
+      url: https://www.rekhta.org/ebooks/detail/jame-bahadur-khani-unknown-author-ebooks
+  group: Persian, Arabic and Urdu works written in India
+
+- id: kanpi-khizanat-al-ilm
+  tier: B
+  title:
+    orig: خزانة العلم
+    roman: Khizānat al-ʿilm
+    en: Treasury of Science
+  date: '1837'
+  years: [1837, 1837]
+  author: Diwan Kanh Ji (Kanpi)
+  people:
+    - {who: diwan-kanh-ji, role: author}
+  lang: [fas]
+  why: Large Persian arithmetic and algebra by a Hindu official of Patna, with European methods.
+  size: ~600p
+  pages: 600
+  claim: P
+  group: Persian, Arabic and Urdu works written in India
+
+- id: tytler-jawami-riyadi
+  tier: C
+  title:
+    orig: جوامع العلم الرياضي
+    roman: Jawāmiʿ al-ʿilm al-riyāḍī
+    en: Compendium of Mathematics
+  date: '1835'
+  years: [1835, 1835]
+  author: John Tytler (1787 to 1837), after Charles Hutton (1737 to 1823)
+  people:
+    - {who: john-tytler, role: author}
+    - {who: charles-hutton, role: related}
+  lang: [ara]
+  why: Hutton's course in Arabic for Indian students, in the year when the state dropped such teaching.
+  size: 170p
+  pages: 170
+  claim: P
+  sources:
+    - name: Calcutta 1835
+      url: https://archive.org/details/in.ernet.dli.2015.360953
+  group: Persian, Arabic and Urdu works written in India
+
+- id: ramchandra-usul-jabr
+  tier: B
+  title:
+    orig: اصول جبر و مقابلہ
+    roman: Uṣūl-i jabr o muqābala
+    en: Principles of Algebra
+  date: '1845'
+  years: [1845, 1845]
+  author: Ramchundra (1821 to 1880)
+  people:
+    - {who: ramchundra, role: author}
+  lang: [urd]
+  why: Algebra in Urdu for the Delhi College by the author of section 11.
+  size: ~200p
+  pages: 200
+  claim: P
+  sources:
+    - name: Rekhta, list of his books
+      url: https://www.rekhta.org/authors/master-ramchundra/ebooks
+  group: Persian, Arabic and Urdu works written in India
+
+- id: zakaullah-jabr-o-muqabala
+  tier: B
+  title:
+    orig: جبر و مقابلہ
+    roman: Jabr o muqābala
+    en: Algebra
+  date: '1871'
+  years: [1871, 1871]
+  author: Zakaullah Dehlavi (1832 to 1910)
+  people:
+    - {who: zakaullah-dehlavi, role: author}
+  lang: [urd]
+  why: The main volume of the Urdu series by the most productive translator of mathematics in nineteenth century India.
+  size: 420p
+  pages: 420
+  claim: P
+  sources:
+    - name: Delhi 1871
+      url: https://archive.org/details/in.ernet.dli.2015.449850
+  group: Persian, Arabic and Urdu works written in India
+
+- id: zakaullah-musallas-mustavi
+  tier: C
+  title:
+    orig: علم مثلث مستوی
+    roman: ʿIlm-i musallas-i mustavī
+    en: Plane Trigonometry
+  date: '1871'
+  years: [1871, 1871]
+  author: Zakaullah Dehlavi (1832 to 1910)
+  people:
+    - {who: zakaullah-dehlavi, role: author}
+  lang: [urd]
+  why: Fixes the Urdu terms for sine and cosine still found in school books.
+  size: 274p
+  pages: 274
+  claim: P
+  sources:
+    - name: print of 1871
+      url: https://archive.org/details/in.ernet.dli.2015.449852
+  group: Persian, Arabic and Urdu works written in India
+
+- id: jaikishan-mabadi-manzum
+  tier: C
+  title:
+    orig: مبادی الحساب منظوم
+    roman: Mabādī al-ḥisāb manẓūm
+    en: Elements of Arithmetic in Verse
+  date: '1879'
+  years: [1879, 1879]
+  author: ed. Raja Jai Kishan Das (1832 to 1905)
+  people:
+    - {who: raja-jai-kishan-das, role: editor}
+  lang: [urd]
+  why: Arithmetic rules in Urdu verse, which links the new schools to the old habit of learning by heart.
+  size: ~60p
+  pages: 60
+  claim: P
+  sources:
+    - name: print of 1879
+      url: https://archive.org/details/dli.ernet.449836
+  edition: {year: 1879}
+  group: Persian, Arabic and Urdu works written in India
+
+- id: kanakkatikaram
+  tier: A
+  title:
+    orig: கணக்கதிகாரம்
+    roman: Kaṇakkatikāram
+    en: Chapter on Accounts
+  date: c. 1400 to 1600
+  years: [1400, 1600]
+  author: Karinayanar
+  people:
+    - {who: karinayanar, role: author}
+  lang: [tam]
+  why: 'Madras 1859. The standard Tamil verse arithmetic: measures, land, gold, fractions down to very small units, and riddles.'
+  size: 84p
+  pages: 84
+  claim: P
+  sources:
+    - name: Madras 1859
+      url: https://archive.org/details/kaakkatikram00kriy
+  edition: {year: 1859}
+  group: Regional languages and school books
+
+- id: encuvati-1869
+  tier: B
+  title:
+    orig: எண்சுவடி
+    roman: Eṇcuvaṭi
+    en: Number Primer
+  date: 1869 print of an older text
+  years: [1869, 1869]
+  author: Anonymous
+  lang: [tam]
+  why: The tables of whole numbers and fractions that each child learned in the village school.
+  size: 56p
+  pages: 56
+  claim: P
+  sources:
+    - name: Roja Muthiah Library
+      url: https://archive.org/details/rmrl_24431_1869
+  group: Regional languages and school books
+
+- id: asthana-kolakalam
+  tier: B
+  title:
+    orig: ஆஸ்தான கோலாகலம்
+    roman: Āstāna Kōlākalam
+    en: Splendour of the Court
+  date: c. 1700 to 1800
+  years: [1700, 1800]
+  author: Navili Perumal (attributed)
+  people:
+    - {who: navili-perumal, role: author}
+  lang: [tam]
+  why: Palm leaf copy. Problems on measures and labour, in the line of the *Kaṇakkatikāram* but with new matter.
+  size: 89p
+  pages: 89
+  claim: O
+  licence: CC-BY-NC-SA-4.0
+  sources:
+    - name: Archive of Mathematical Practices
+      url: https://echoes.ifpindia.org/s/shmp_landing/document/AKL_GOML_CHN_TR_398
+    - name: print of 1951
+      url: https://archive.org/details/asthanakolahalamtsamhitassarmatamil1951tamil_166_Y
+  source_note: Archive of Mathematical Practices and print of 1951
+  group: Regional languages and school books
+
+- id: mallana-sarasangraha-ganitamu
+  tier: A
+  title:
+    orig: సారసంగ్రహ గణితము
+    roman: Sārasaṅgraha Gaṇitamu
+    en: Compendium of Mathematics
+  date: c. 1060 to 1130
+  years: [1060, 1130]
+  author: Pavuluri Mallana; ed. Veturi Prabhakara Sastri (1888 to 1950)
+  people:
+    - {who: pavuluri-mallana, role: author}
+    - {who: veturi-prabhakara-sastri, role: editor}
+  lang: [tel]
+  why: '1952. The first known scientific book in Telugu: Mahavira remade in verse, with new problems of its own.'
+  size: 143p
+  pages: 143
+  claim: '?'
+  sources:
+    - name: Tirupati 1952
+      url: https://archive.org/details/in.ernet.dli.2015.372131
+    - name: second scan
+      url: https://echoes.ifpindia.org/s/shmp_landing/document/SSG_SVU_TRP_3816
+  source_note: Tirupati 1952 and second scan
+  edition: {year: 1952}
+  group: Regional languages and school books
+
+- id: rajaditya-vyavaharaganita
+  tier: B
+  title:
+    orig: ವ್ಯವಹಾರಗಣಿತ
+    roman: Vyavahāragaṇita
+    en: Mathematics of Business
+  date: c. 1190 (or c. 1120)
+  years: [1120, 1190]
+  author: Rajaditya
+  people:
+    - {who: rajaditya, role: author}
+  lang: [kan]
+  why: The first mathematics in Kannada, by a Jaina poet, with sums on trade and crafts.
+  size: 91p
+  pages: 91
+  claim: '?'
+  sources:
+    - name: scan with that title
+      url: https://archive.org/details/tdl.49588-vyavaharaganita
+  group: Regional languages and school books
+
+- id: kanakkusaram-balaprabodham
+  tier: B
+  title:
+    orig: കണക്കുസാരം, ബാലപ്രബോധം
+    roman: Kaṇakkusāram; Bālaprabōdham
+    en: Essence of Accounts; Teaching for Children
+  date: c. 1700 to 1850
+  years: [1700, 1850]
+  author: Anonymous
+  lang: [mal]
+  why: 1950. Malayalam school arithmetic, the everyday side of the land of the *Yuktibhāṣā*.
+  size: 86p
+  pages: 86
+  claim: '?'
+  sources:
+    - name: Madras 1950
+      url: https://archive.org/details/1950-Kanakkathikaram-Balaprabhodham
+  edition: {year: 1950, note: Madras}
+  group: Regional languages and school books
+
+- id: ganita-sastra-oriya-ms
+  tier: C
+  title:
+    orig: ଗଣିତ ଶାସ୍ତ୍ର
+    roman: Gaṇita Śāstra
+    en: Science of Mathematics
+  date: copy, c. 1700 to 1900
+  years: [1700, 1900]
+  author: Anonymous
+  lang: [ori]
+  why: Oriya palm leaf copy. Stands for a large and almost unread stock of Oriya arithmetic.
+  size: 250p
+  pages: 250
+  claim: P
+  sources:
+    - name: Lal Bahadur Shastri University
+      url: https://archive.org/details/mMEB_ganit-shastra-oriya-palm-leaf-manuscript-04-02-1023-poor-scan-lal-bahadur-shastr
+  edition: {manuscript: Lal Bahadur Shastri University}
+  group: Regional languages and school books
+
+- id: bakul-kitabat-manjari
+  tier: A
+  title:
+    orig: কিতাবত মঞ্জৰী
+    roman: Kitābat Mañjarī
+    en: Bouquet of Writing
+  date: '1434'
+  years: [1434, 1434]
+  author: Bakul Kayastha
+  people:
+    - {who: bakul-kayastha, role: author}
+  lang: [asm]
+  why: 'The first book of the accountants of Assam, in verse: four operations, fractions, land survey, state accounts.'
+  size: ~60p
+  pages: 60
+  claim: O
+  licence: CC-BY-NC-SA-4.0
+  sources:
+    - name: Archive of Mathematical Practices
+      url: https://echoes.ifpindia.org/s/shmp_landing/document/ASS_DHAS_MATH_MANU_007
+  group: Regional languages and school books
+
+- id: subhankara-arya
+  tier: B
+  title:
+    orig: শুভঙ্করের আর্যা
+    roman: Śubhaṅkarer Āryā
+    en: Subhankara's Verses
+  date: c. 1600 to 1750
+  years: [1600, 1750]
+  author: Subhankara (attributed)
+  people:
+    - {who: subhankara, role: author}
+  lang: [ben]
+  why: The rhymes by which Bengal reckoned prices and land until the twentieth century.
+  size: ~40p
+  pages: 40
+  claim: P
+  group: Regional languages and school books
+
+- id: may-anka-pustakam
+  tier: B
+  title:
+    orig: অঙ্কপুস্তকং
+    roman: Aṅkapustakaṃ
+    en: Book of Sums
+  date: '1817'
+  years: [1817, 1817]
+  author: Robert May (1788 to 1818)
+  people:
+    - {who: robert-may, role: author}
+  lang: [ben]
+  why: Also called *May Gaṇita*. The first printed arithmetic in Bengali, made for a ring of village schools.
+  size: ~80p
+  pages: 80
+  claim: P
+  group: Regional languages and school books
+
+- id: serampore-jyotis-goladhyay
+  tier: C
+  title:
+    orig: জ্যোতিষ এবং গোলাধ্যায়
+    roman: Jyotiṣ ebaṃ Golādhyāẏ
+    en: Astronomy and the Globe
+  date: '1819'
+  years: [1819, 1819]
+  author: Serampore mission press
+  lang: [ben]
+  why: Early Bengali prose on the solar system for mission schools.
+  size: 190p
+  pages: 190
+  claim: P
+  sources:
+    - name: Serampore 1819
+      url: https://archive.org/details/bub_man_f11e2ab424ca87f11bc70b99f7ee3ea5
+  group: Regional languages and school books
+
+- id: brahmamohan-euclid-bengali
+  tier: B
+  title:
+    orig: ইউক্লিডের জ্যামিতি
+    roman: Iukliḍer Jyāmiti
+    en: Euclid's Geometry
+  date: '1870'
+  years: [1870, 1870]
+  author: Brahmamohan Mallik
+  people:
+    - {who: brahmamohan-mallik, role: author}
+  lang: [ben]
+  why: The Euclid that fixed the geometrical terms of Bengali.
+  size: 572p
+  pages: 572
+  claim: P
+  sources:
+    - name: Calcutta 1870
+      url: https://archive.org/details/bub_man_f832b9ce521060a8c0848ea66cef90cb
+  group: Regional languages and school books
+
+- id: travadi-ankaganit-gujarati
+  tier: C
+  title:
+    orig: અંકગણિત
+    roman: Aṅkagaṇit
+    en: Arithmetic
+  date: '1871'
+  years: [1871, 1871]
+  author: Lalshankar Umiyashankar Travadi (1845 to 1912)
+  people:
+    - {who: lalshankar-umiyashankar-travadi, role: author}
+  lang: [guj]
+  why: A New Gujarati Treatise on Arithmetic. By a social reformer and headmaster; long in use in western India.
+  size: 298p
+  pages: 298
+  claim: P
+  sources:
+    - name: Ahmedabad 1871
+      url: https://archive.org/details/dli.ministry.04772
+  group: Regional languages and school books
+
+- id: jervis-ganit-marathi
+  tier: C
+  title:
+    orig: गणित
+    roman: Gaṇit
+    en: Mathematics
+  date: c. 1826
+  years: [1826, 1826]
+  author: George Ritso Jervis (1794 to 1851) and Marathi pandits
+  people:
+    - {who: george-ritso-jervis, role: author}
+  lang: [mar]
+  why: Course after Hutton. Starts modern mathematical prose in Marathi and Gujarati.
+  size: ~300p
+  pages: 300
+  claim: P
+  group: Regional languages and school books
+
+- id: chakravarti-arithmetic
+  tier: B
+  title:
+    orig: Arithmetic
+  date: '1890'
+  years: [1890, 1890]
+  author: Jadav Chandra Chakravarti (1855 to 1920)
+  people:
+    - {who: jadav-chandra-chakravarti, role: author}
+  lang: [eng]
+  why: Here the 76th edition of 1929; also in Bengali, Hindi, Urdu, Assamese and Nepali. Perhaps the most used school book in the history of Bengal.
+  size: 560p
+  pages: 560
+  claim: P
+  sources:
+    - name: Calcutta 1929
+      url: https://archive.org/details/dli.bengal.10689.21974
+    - name: Bengali edition, 1952
+      url: https://archive.org/details/in.ernet.dli.2015.353124
+  source_note: Calcutta 1929 and Bengali edition, 1952
+  group: Regional languages and school books
+
+- id: gopal-pande-vyakta-candrika
+  tier: B
+  title:
+    orig: व्यक्तचन्द्रिका
+    roman: Vyakta Candrikā
+    en: Moonlight of Arithmetic
+  date: 1883 to 1884
+  years: [1883, 1884]
+  author: Gopal Pande (c. 1847 to 1920)
+  people:
+    - {who: gopal-pande, role: author}
+  lang: [nep]
+  why: The first printed mathematics in Nepali, by the teacher of the Durbar School.
+  size: ~200p
+  pages: 200
+  claim: P
+  group: Regional languages and school books
+
+- id: chandrakala-sisubodha-tarangini
+  tier: B
+  title:
+    orig: शिशुबोध तरङ्गिणी
+    roman: Śiśubodha Taraṅgiṇī
+    en: River of Teaching for Children
+  date: '1933'
+  years: [1933, 1933]
+  author: Tikaram Dhananjaya and Chandrakala Dhananjaya
+  people:
+    - {who: tikaram-dhananjaya, role: author}
+    - {who: chandrakala-dhananjaya, role: author}
+  lang: [nep]
+  why: Nepali arithmetic by a couple; the earliest book here with a woman among its authors.
+  size: ~150p
+  pages: 150
+  claim: '?'
+  group: Regional languages and school books
+
+- id: kalacakra-tantra
+  tier: B
+  title:
+    orig: कालचक्रतन्त्रम्
+    roman: Kālacakratantra
+    en: Wheel of Time
+  date: c. 1025
+  years: [1025, 1025]
+  author: Anonymous, with Pundarika's *Vimalaprabhā*; ed. Biswanath Banerjee
+  people:
+    - {who: biswanath-banerjee, role: editor}
+  lang: [san]
+  why: Chapter 1. The Indian source of all Tibetan and Mongolian calendar mathematics.
+  size: 143p
+  pages: 143
+  claim: C
+  sources:
+    - name: Banerjee's edition
+      url: https://archive.org/details/awnk_kalachakra-tantra-raja-vimalaprabha-commentary-edited-by-biswanath-banerjee
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: phugpa-pad-dkar-zhal-lung
+  tier: B
+  title:
+    orig: པདྨ་དཀར་པོའི་ཞལ་ལུང
+    roman: Pad dkar zhal lung
+    en: Oral Teaching of the White Lotus
+  date: '1447'
+  years: [1447, 1447]
+  author: Phug pa Lhun grub rgya mtsho
+  people:
+    - {who: phug-pa-lhun-grub-rgya-mtsho, role: author}
+  lang: [bod]
+  why: Founds the reckoning that the Tibetan calendar still uses.
+  size: 644p
+  pages: 644
+  claim: '?'
+  sources:
+    - name: BDRC, access restricted
+      url: https://archive.org/details/bdrc-W3CN4600
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: sangye-gyatso-vaidurya-dkar-po
+  tier: B
+  title:
+    orig: བཻ་ཌཱུརྱ་དཀར་པོ
+    roman: Vaiḍūrya dkar po
+    en: White Beryl
+  date: 1683 to 1687
+  years: [1683, 1687]
+  author: sDe srid Sangs rgyas rgya mtsho (1653 to 1705)
+  people:
+    - {who: sde-srid-sangs-rgyas-rgya-mtsho, role: author}
+  lang: [bod]
+  why: The great handbook of Tibetan calendar and divination reckoning, by the regent of the fifth Dalai Lama.
+  size: 646p
+  pages: 646
+  claim: '?'
+  sources:
+    - name: BDRC, access restricted
+      url: https://archive.org/details/bdrc-W30116
+  printed: false
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: mahacina-rtsis-gzhung
+  tier: B
+  title:
+    orig: མ་ཧཱ་ཙི་ནའི་རྩིས་གཞུང
+    roman: Ma hā tsi na'i rtsis gzhung
+    en: Reckoning Book of Great China
+  date: c. 1715
+  years: [1715, 1715]
+  author: Anonymous translators at the Qing court
+  lang: [bod]
+  why: Jesuit and Chinese calendar methods in Tibetan, used in Mongolia and Amdo.
+  size: 242p
+  pages: 242
+  claim: '?'
+  sources:
+    - name: BDRC, access restricted
+      url: https://archive.org/details/bdrc-W1KG4283
+  printed: false
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: sumpa-dge-ldan-rtsis-gsar
+  tier: B
+  title:
+    orig: དགེ་ལྡན་རྩིས་གསར
+    roman: dGe ldan rtsis gsar
+    en: New Gelug Reckoning
+  date: '1786'
+  years: [1786, 1786]
+  author: Sum pa mkhan po Ye shes dpal 'byor (1704 to 1788)
+  people:
+    - {who: sum-pa-mkhan-po-ye-shes-dpal-byor, role: author}
+  lang: [bod]
+  why: Base of the calendar of Mongolia to this day.
+  size: ~60p
+  pages: 60
+  claim: P
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: sangharakkhita-vuttodaya
+  tier: B
+  title:
+    orig: වුත්තෝදය
+    roman: Vuttodaya
+    en: Exposition of Metre
+  date: c. 1200
+  years: [1200, 1200]
+  author: Sangharakkhita; ed. G. E. Fryer
+  people:
+    - {who: sangharakkhita, role: author}
+    - {who: g-e-fryer, role: editor}
+  lang: [pli, eng]
+  why: 1877. Pali form of Kedara's book, with the counting rules, read in Sri Lanka, Burma and Siam.
+  size: 50p
+  pages: 50
+  claim: P
+  sources:
+    - name: Calcutta 1877
+      url: https://archive.org/details/india.history.resource.78232
+    - name: Burmese palm leaf of 1819
+      url: https://archive.org/details/rasburmese22
+  source_note: Calcutta 1877 and Burmese palm leaf of 1819
+  edition: {year: 1877, note: archive.org record of the scan}
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: visvanatha-pillai-vica-kanitam
+  tier: B
+  title:
+    orig: வீசகணிதம்
+    roman: Vīca Kaṇitam
+    en: Algebra
+  date: '1855'
+  years: [1855, 1855]
+  author: Carroll Visvanatha Pillai (1820 to 1880)
+  people:
+    - {who: carroll-visvanatha-pillai, role: author}
+  lang: [tam]
+  why: Algebra in Tamil by a Ceylon teacher of the Batticotta Seminary.
+  size: ~200p
+  pages: 200
+  claim: P
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: irwin-burmese-calendars
+  tier: B
+  title:
+    orig: The Burmese and Arakanese Calendars
+  date: '1909'
+  years: [1909, 1909]
+  author: A. M. B. Irwin (b. 1853)
+  people:
+    - {who: a-m-b-irwin, role: author}
+  lang: [eng, mya]
+  why: Sets out the rules of the Burmese astronomers, the *Thandeikta* among them, with tables.
+  size: 114p
+  pages: 114
+  claim: '?'
+  sources:
+    - name: Rangoon 1909
+      url: https://archive.org/details/burmesearakanese00irwiiala
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: laloubere-siam-cassini
+  tier: A
+  title:
+    orig: Du Royaume de Siam
+    en: On the Kingdom of Siam
+  date: '1691'
+  years: [1691, 1691]
+  author: Simon de la Loubere (1642 to 1729), with J. D. Cassini (1625 to 1712)
+  people:
+    - {who: simon-de-la-loubere, role: author}
+    - {who: j-d-cassini, role: author}
+  lang: [fra]
+  why: 1691. Prints a Siamese rule for sun and moon, which Cassini decodes, and the Indian method for odd magic squares.
+  size: 881p
+  pages: 881
+  claim: P
+  sources:
+    - name: Amsterdam 1691
+      url: https://archive.org/details/LoubereSiamAmsterdam1691
+    - name: English, London 1693
+      url: https://archive.org/details/bub_gb_RvpBAQAAMAAJ
+  source_note: Amsterdam 1691 and English, London 1693
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: sambor-inscription-k127
+  tier: A
+  title:
+    orig: Inscription K.127 from Sambor, in A propos de l'origine des chiffres arabes, 1931
+  date: '683'
+  years: [683, 683]
+  author: Khmer stone inscription; ed. George Coedes (1886 to 1969)
+  people:
+    - {who: george-coedes, role: editor}
+  lang: [khm, fra]
+  why: 'Dated in the year 605 of the Saka era, with a dot for zero: the oldest dated zero in place value numerals.'
+  size: ~6p
+  pages: 6
+  claim: U
+  edition: {year: 1931}
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: srivijaya-inscriptions
+  tier: B
+  title:
+    orig: Les inscriptions malaises de Çrīvijaya
+    en: The Malay Inscriptions of Srivijaya
+  date: 683 to 686
+  years: [683, 686]
+  author: Old Malay stone inscriptions; ed. George Coedes (1886 to 1969)
+  people:
+    - {who: george-coedes, role: editor}
+  lang: [omy, fra]
+  why: 1930. Kedukan Bukit, Talang Tuwo and Kota Kapur, with dates in place value numerals, one with a round zero.
+  size: ~50p
+  pages: 50
+  claim: U
+  sources:
+    - name: Persée, BEFEO 30
+      url: https://www.persee.fr/doc/befeo_0336-1519_1930_num_30_1_3169
+  edition: {year: 1930}
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: faraut-astronomie-cambodgienne
+  tier: B
+  title:
+    orig: Astronomie cambodgienne
+    en: Cambodian Astronomy
+  date: '1910'
+  years: [1910, 1910]
+  author: Felix Gaspard Faraut, from Khmer court astronomers
+  people:
+    - {who: felix-gaspard-faraut, role: author}
+  lang: [fra, khm]
+  why: Works through the whole yearly computation as the royal astrologers taught it.
+  size: ~280p
+  pages: 280
+  claim: '?'
+  sources:
+    - name: Phnom Penh 1910
+      url: https://archive.org/details/farraut0astonomiecambodgienne
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: ahmad-khatib-rawdat-al-hussab
+  tier: B
+  title:
+    orig: روضة الحساب
+    roman: Rawḍat al-ḥussāb
+    en: Garden of Reckoners
+  date: c. 1890
+  years: [1890, 1890]
+  author: Ahmad Khatib al-Minangkabawi (1860 to 1916)
+  people:
+    - {who: ahmad-khatib-al-minangkabawi, role: author}
+  lang: [ara]
+  why: Arithmetic by a Sumatran scholar in Mecca who taught half the religious leaders of the Indies.
+  size: ~150p
+  pages: 150
+  claim: P
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: ahmad-khatib-alam-al-hussab
+  tier: B
+  title:
+    orig: علم الحساب
+    roman: ʿAlam al-ḥussāb
+    en: Guide of Reckoners
+  date: '1892'
+  years: [1892, 1892]
+  author: Ahmad Khatib al-Minangkabawi (1860 to 1916)
+  people:
+    - {who: ahmad-khatib-al-minangkabawi, role: author}
+  lang: [zlm]
+  why: In Malay. The same teaching put into Malay in Arabic letters for pupils at home.
+  size: ~150p
+  pages: 150
+  claim: P
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: hernandez-aritmetica-tagalo
+  tier: B
+  title:
+    orig: Aritmética redactada en tagalo y castellano
+    en: Arithmetic Written in Tagalog and Spanish
+  date: '1868'
+  years: [1868, 1868]
+  author: Rufino Baltazar Hernandez
+  people:
+    - {who: rufino-baltazar-hernandez, role: author}
+  lang: [tgl, spa]
+  why: One of the first printed arithmetics in a Philippine language, by a Filipino teacher.
+  size: 224p
+  pages: 224
+  claim: P
+  sources:
+    - name: Google Books
+      url: https://books.google.com/books?id=baZQveJB07YC
+  group: Tibet, Mongolia, Sri Lanka and Southeast Asia
+
+- id: legentil-voyage
+  tier: B
+  title:
+    orig: Voyage dans les mers de l'Inde
+    en: Voyage in the Indian Seas
+  date: '1779'
+  years: [1779, 1779]
+  author: Guillaume Le Gentil (1725 to 1792), from Tamil teachers at Pondicherry
+  people:
+    - {who: guillaume-le-gentil, role: author}
+  lang: [fra]
+  why: Volume 1. Records how a Tamil computer worked an eclipse with shells from memory.
+  size: 741p
+  pages: 741
+  claim: P
+  sources:
+    - name: Paris 1779
+      url: https://archive.org/details/voyagedanslesme01unkngoog
+  group: The colonial period to about 1900
+
+- id: davis-astronomical-computations
+  tier: B
+  title:
+    orig: On the Astronomical Computations of the Hindus
+  date: '1790'
+  years: [1790, 1790]
+  author: Samuel Davis (1760 to 1819)
+  people:
+    - {who: samuel-davis, role: author}
+  lang: [eng]
+  why: First true account of an eclipse computation from the *Sūrya Siddhānta*, checked with pandits.
+  size: ~60p
+  pages: 60
+  claim: P
+  sources:
+    - name: Asiatick Researches, volume 2
+      url: https://archive.org/details/in.gov.ignca.25080
+  group: The colonial period to about 1900
+
+- id: strachey-bija-ganita
+  tier: B
+  title:
+    orig: Bija Ganita, or the Algebra of the Hindus
+  date: '1813'
+  years: [1813, 1813]
+  author: Edward Strachey (1774 to 1832), with notes of Samuel Davis
+  people:
+    - {who: edward-strachey, role: author}
+    - {who: samuel-davis, role: commentator}
+  lang: [eng]
+  why: First English book on Indian algebra, made from the Persian of 1634.
+  size: 137p
+  pages: 137
+  claim: P
+  sources:
+    - name: London 1813
+      url: https://archive.org/details/10053882bsb
+  group: The colonial period to about 1900
+
+- id: taylor-lilawati
+  tier: B
+  title:
+    orig: Lilawati, or a Treatise on Arithmetic and Geometry
+  date: '1816'
+  years: [1816, 1816]
+  author: John Taylor (d. 1821)
+  people:
+    - {who: john-taylor, role: author}
+  lang: [eng]
+  why: First English *Līlāvatī* from Sanskrit, with an appendix on how Indian schools taught sums.
+  size: 235p
+  pages: 235
+  claim: P
+  sources:
+    - name: Bombay 1816
+      url: https://archive.org/details/bub_gb_tsTSzyC7WbIC
+  group: The colonial period to about 1900
+
+- id: colebrooke-algebra
+  tier: A
+  title:
+    orig: Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bháscara
+  date: '1817'
+  years: [1817, 1817]
+  author: Henry Thomas Colebrooke (1765 to 1837)
+  people:
+    - {who: henry-thomas-colebrooke, role: author}
+  lang: [eng]
+  why: Still the only full English version of Brahmagupta's mathematical chapters with extracts of the commentaries.
+  size: 482p
+  pages: 482
+  claim: P
+  sources:
+    - name: London 1817
+      url: https://archive.org/details/algebrawitharith00brahuoft
+  group: The colonial period to about 1900
+
+- id: warren-kala-sankalita
+  tier: B
+  title:
+    orig: Kala Sankalita
+  date: '1825'
+  years: [1825, 1825]
+  author: John Warren (1769 to 1830)
+  people:
+    - {who: john-warren, role: author}
+  lang: [eng, tam, tel]
+  why: Calendar rules of the Tamil and Telugu country; prints a sine series rule and the shell computation of an eclipse.
+  size: 569p
+  pages: 569
+  claim: P
+  sources:
+    - name: Madras 1825
+      url: https://archive.org/details/pli.kerala.rare.11753
+  group: The colonial period to about 1900
+
+- id: ramchundra-maxima-minima
+  tier: A
+  title:
+    orig: A Treatise on Problems of Maxima and Minima, Solved by Algebra
+  date: '1850'
+  years: [1850, 1850]
+  author: Ramchundra (1821 to 1880); London reissue by Augustus De Morgan (1806 to 1871)
+  people:
+    - {who: ramchundra, role: author}
+    - {who: augustus-de-morgan, role: author}
+  lang: [eng]
+  why: Avoids the calculus by a condition on equal roots; the first Indian book on modern mathematics to be read in Europe.
+  size: 215p
+  pages: 215
+  claim: P
+  sources:
+    - name: Calcutta 1850
+      url: https://archive.org/details/atreatiseproble00ramcgoog
+    - name: London 1859
+      url: https://archive.org/details/treatiseonproble00ramauoft
+  source_note: Calcutta 1850 and London 1859
+  group: The colonial period to about 1900
+
+- id: sikdar-manual-of-surveying
+  tier: B
+  title:
+    orig: A Manual of Surveying for India
+  date: '1851'
+  years: [1851, 1851]
+  author: Ralph Smyth and Henry Thuillier (1813 to 1906), with Radhanath Sikdar (1813 to 1870)
+  people:
+    - {who: ralph-smyth, role: author}
+    - {who: henry-thuillier, role: author}
+    - {who: radhanath-sikdar, role: author}
+  lang: [eng]
+  why: Sikdar, chief computer of the Great Trigonometrical Survey, wrote the technical computing parts, and the third edition dropped his name.
+  size: 820p
+  pages: 820
+  claim: P
+  sources:
+    - name: Calcutta 1851
+      url: https://archive.org/details/amanualsurveyin00thuigoog
+  group: The colonial period to about 1900
+
+- id: bapudeva-trikonamiti
+  tier: B
+  title:
+    orig: त्रिकोणमिति
+    roman: Trikoṇamiti
+    en: Trigonometry
+  date: '1859'
+  years: [1859, 1859]
+  author: Bapudeva Sastri (1821 to 1890); Hindi by Venisankara
+  people:
+    - {who: bapudeva-sastri, role: author}
+    - {who: venisankara, role: translator}
+  lang: [hin, san]
+  why: Modern trigonometry by the first Benares pandit to teach both systems.
+  size: 112p
+  pages: 112
+  claim: P
+  sources:
+    - name: Benares 1859
+      url: https://archive.org/details/cOZK_trikonmiti-trigonometry-sanskrit-to-hindi-pt.-bayu-dev-ji-and-veni-shankar-varanasi-1859-j-j-mi
+  edition: {year: 1859}
+  group: The colonial period to about 1900
+
+- id: bapudeva-bijaganita
+  tier: B
+  title:
+    orig: बीजगणित
+    roman: Bījagaṇita
+    en: Elements of Algebra
+  date: '1875'
+  years: [1875, 1875]
+  author: Bapudeva Sastri (1821 to 1890)
+  people:
+    - {who: bapudeva-sastri, role: author}
+  lang: [hin]
+  why: First part. European algebra in Hindi with the terms of Bhaskara.
+  size: 308p
+  pages: 308
+  claim: P
+  sources:
+    - name: Benares 1875
+      url: https://archive.org/details/ssrh-bijaganita-elements-of-algebra-first-part-with-num
+  group: The colonial period to about 1900
+
+- id: bapudeva-calculus-in-bhaskara
+  tier: B
+  title:
+    orig: Bhaskara's Knowledge of the Differential Calculus
+  date: '1858'
+  years: [1858, 1858]
+  author: Bapudeva Sastri (1821 to 1890)
+  people:
+    - {who: bapudeva-sastri, role: author}
+  lang: [eng]
+  why: The paper that opened the debate on calculus before Newton in India.
+  size: ~4p
+  pages: 4
+  claim: P
+  group: The colonial period to about 1900
+
+- id: dvivedi-calanakalana
+  tier: A
+  title:
+    orig: चलनकलन
+    roman: Calanakalana
+    en: Differential Calculus
+  date: '1886'
+  years: [1886, 1886]
+  author: Sudhakara Dvivedi (1855 to 1910)
+  people:
+    - {who: sudhakara-dvivedi, role: author}
+  lang: [hin]
+  why: First differential calculus in Hindi, with its own terms built from Sanskrit.
+  size: 528p
+  pages: 528
+  claim: P
+  sources:
+    - name: Benares 1886
+      url: https://archive.org/details/calanakalana00dviv
+  group: The colonial period to about 1900
+
+- id: dvivedi-calarasikalana
+  tier: B
+  title:
+    orig: चलराशिकलन
+    roman: Calarāśikalana
+    en: Calculus of Variable Quantities, that is, Integral Calculus
+  date: '1888'
+  years: [1888, 1888]
+  author: Sudhakara Dvivedi (1855 to 1910)
+  people:
+    - {who: sudhakara-dvivedi, role: author}
+  lang: [hin]
+  why: The companion volume on integration.
+  size: 426p
+  pages: 426
+  claim: P
+  sources:
+    - name: Benares
+      url: https://archive.org/details/in.ernet.dli.2015.325557
+  group: The colonial period to about 1900
+
+- id: dvivedi-samikaranamimamsa
+  tier: B
+  title:
+    orig: समीकरणमीमांसा
+    roman: Samīkaraṇa Mīmāṃsā
+    en: Inquiry into Equations
+  date: before 1910, later print
+  years: [1910, 1910]
+  author: Sudhakara Dvivedi (1855 to 1910); ed. Padmakara Dvivedi
+  people:
+    - {who: sudhakara-dvivedi, role: author}
+    - {who: padmakara-dvivedi, role: editor}
+  lang: [hin]
+  why: Theory of equations in Hindi at university level.
+  size: 453p
+  pages: 453
+  claim: '?'
+  sources:
+    - name: Allahabad, part 1
+      url: https://archive.org/details/in.ernet.dli.2015.493666
+  group: The colonial period to about 1900
+
+- id: dvivedi-ganakatarangini
+  tier: B
+  title:
+    orig: गणकतरङ्गिणी
+    roman: Gaṇakataraṅgiṇī
+    en: River of Reckoners
+  date: '1892'
+  years: [1892, 1892]
+  author: Sudhakara Dvivedi (1855 to 1910)
+  people:
+    - {who: sudhakara-dvivedi, role: author}
+  lang: [san]
+  why: Reprint of 1933. Lives of Indian astronomers, the first history of the subject by an Indian in Sanskrit.
+  size: 150p
+  pages: 150
+  claim: '?'
+  sources:
+    - name: Benares 1933
+      url: https://archive.org/details/in.ernet.dli.2015.486576
+  edition: {year: 1933, note: 'Benares, reprint'}
+  group: The colonial period to about 1900
+
+- id: dvivedi-ganit-ka-itihas
+  tier: B
+  title:
+    orig: गणित का इतिहास
+    roman: Gaṇit kā Itihās
+    en: History of Mathematics
+  date: '1910'
+  years: [1910, 1910]
+  author: Sudhakara Dvivedi (1855 to 1910)
+  people:
+    - {who: sudhakara-dvivedi, role: author}
+  lang: [hin]
+  why: Part 1. The first history of arithmetic in Hindi, with many worked methods.
+  size: 110p
+  pages: 110
+  claim: P
+  sources:
+    - name: Benares 1910
+      url: https://archive.org/details/Hindu-Maths-History
+  group: The colonial period to about 1900
+
+- id: samanta-siddhantadarpana
+  tier: B
+  title:
+    orig: सिद्धान्तदर्पण
+    roman: Siddhāntadarpaṇa
+    en: Mirror of Treatises
+  date: 1869, printed 1899
+  years: [1869, 1899]
+  author: Candrasekhara Samanta (1835 to 1904); ed. Jogesh Chandra Ray (1859 to 30 July 1956)
+  people:
+    - {who: candrasekhara-samanta, role: author}
+    - {who: jogesh-chandra-ray, role: editor}
+  lang: [san, eng]
+  why: Last great naked eye astronomy, from palm leaf manuscripts by a man cut off from European science.
+  size: 448p
+  pages: 448
+  claim: P
+  sources:
+    - name: Calcutta 1899
+      url: https://archive.org/details/siddhantadarpanachandrashekarsimha1897_252_Z
+  edition: {year: 1899}
+  group: The colonial period to about 1900
+
+- id: mukhopadhyay-monge
+  tier: B
+  title:
+    orig: On a General Theorem on the Differential Equations of Trajectories
+  date: 1887 to 1889
+  years: [1887, 1889]
+  author: Asutosh Mukhopadhyay (1864 to 1924)
+  people:
+    - {who: asutosh-mukhopadhyay, role: author}
+  lang: [eng]
+  why: And papers on Monge's equation of a conic. First Indian research papers in modern analysis, quoted in European textbooks.
+  size: ~60p
+  pages: 60
+  claim: P
+  sources:
+    - name: Zenodo, the paper on trajectories, 1888
+      url: https://zenodo.org/records/16025083
+  source_note: Zenodo, the paper on trajectories, 1888; the papers on Monge's equation to find
+  group: The colonial period to about 1900
+
+- id: dikshit-bharatiya-jyotisastra
+  tier: A
+  title:
+    orig: भारतीय ज्योतिःशास्त्र
+    roman: Bhāratīya Jyotiḥśāstra
+    en: Indian Astronomy
+  date: '1896'
+  years: [1896, 1896]
+  author: Sankar Balkrishna Dikshit (1853 to 1898)
+  people:
+    - {who: sankar-balkrishna-dikshit, role: author}
+  lang: [mar]
+  why: Reprint of 1931. History of the whole field in Marathi, still used for dates and lost works.
+  size: 630p
+  pages: 630
+  claim: P
+  sources:
+    - name: Poona 1931
+      url: https://archive.org/details/in.ernet.dli.2015.344379
+  group: The colonial period to about 1900
+
+- id: datta-singh-hindu-mathematics
+  tier: B
+  title:
+    orig: History of Hindu Mathematics
+  date: 1935 to 1938
+  years: [1935, 1938]
+  author: Bibhutibhushan Datta (1888 to 1958) and Avadhesh Narayan Singh (1901 to 1954)
+  people:
+    - {who: bibhutibhushan-datta, role: author}
+    - {who: avadhesh-narayan-singh, role: author}
+  lang: [eng]
+  why: The reference history of Indian arithmetic and algebra, with many passages in translation.
+  size: 621p
+  pages: 621
+  claim: C
+  sources:
+    - name: Lahore 1935
+      url: https://archive.org/details/in.ernet.dli.2015.59058
+  group: The colonial period to about 1900

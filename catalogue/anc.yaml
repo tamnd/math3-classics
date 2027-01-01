@@ -1,0 +1,3289 @@
+# The catalogue, area anc. The format is in docs/catalogue.md.
+
+- id: ishango-bone
+  tier: C
+  title:
+    orig: Ishango bone
+    en: Ishango bone
+  date: c. 20000 BCE, dating debated
+  years: [-20000, -20000]
+  author: Anonymous, upper Semliki, Congo
+  lang: [zxx]
+  why: A bone tool handle with groups of notches in three columns. It is the African object most often named as an early number record; the reading as number theory or as a moon calendar is a guess.
+  size: 1 object
+  claim: '?'
+  sources:
+    - name: Commons photographs
+      url: https://commons.wikimedia.org/wiki/Category:Ishango_bone
+  group: Prehistoric and early number records
+
+- id: uruk-field-areas
+  tier: B
+  title:
+    orig: W 19408,76+
+    en: Area of two fields
+  date: c. 3350 to 3000 BCE
+  years: [-3350, -3000]
+  author: Anonymous scribe, Uruk
+  lang: [und]
+  why: CDLI P003118. One of the oldest texts that links the sides of a field to its area.
+  size: 1 tablet
+  claim: C
+  group: Prehistoric and early number records
+
+- id: fara-table-of-squares
+  tier: A
+  title:
+    orig: VAT 12593
+    en: Table of square areas
+  date: c. 2600 to 2500 BCE
+  years: [-2600, -2500]
+  author: Anonymous scribe, Shuruppak (Fara); ed. Anton Deimel (d. 1954)
+  people:
+    - {who: anton-deimel, role: editor}
+  lang: [sux]
+  why: CDLI P010678, Schultexte aus Fara no. 82. The oldest known mathematical table in columns.
+  size: 1 tablet, ~16 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P010678
+      url: https://build-oracc.museum.upenn.edu/dccmt/P010678
+    - name: Deimel 1923
+      url: https://archive.org/details/schultexte-aus-fara
+  edition: {year: 1923}
+  group: Prehistoric and early number records
+
+- id: fara-grain-division
+  tier: B
+  title:
+    orig: TSS 50 and TSS 671
+    en: Dividing a granary of barley among men
+  date: c. 2600 to 2500 BCE
+  years: [-2600, -2500]
+  author: Anonymous scribes, Shuruppak (Fara)
+  lang: [sux]
+  why: CDLI P010721 and P010882. Two pupils solve the same large division, one right and one wrong.
+  size: 2 tablets, 6 lines each
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P010721
+      url: https://build-oracc.museum.upenn.edu/dccmt/P010721
+    - name: ORACC P010882
+      url: https://build-oracc.museum.upenn.edu/dccmt/P010882
+  group: Prehistoric and early number records
+
+- id: ebla-number-tablet
+  tier: C
+  title:
+    orig: TM.75.G.1693
+    en: A problem on large numbers of grain rations
+  date: c. 2350 BCE
+  years: [-2350, -2350]
+  author: Anonymous scribe, Ebla (Syria)
+  lang: [sux]
+  why: CDLI P241266. It shows the number work of a Syrian palace school.
+  size: 1 tablet, 9 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P241266
+      url: https://build-oracc.museum.upenn.edu/dccmt/P241266
+  group: Prehistoric and early number records
+
+- id: ob-reciprocal-table
+  tier: A
+  title:
+    orig: igi
+    en: Standard table of reciprocals
+  date: c. 1900 to 1600 BCE
+  years: [-1900, -1600]
+  author: Anonymous scribes, Nippur and other cities
+  lang: [sux]
+  why: ORACC composite Q002435. The table behind every division in Babylonian mathematics.
+  size: ~32 lines, many copies
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC Q002435
+      url: https://build-oracc.museum.upenn.edu/dccmt/Q002435
+  group: 'Mesopotamia: school tables and lists'
+
+- id: ur-iii-reciprocals
+  tier: B
+  title:
+    orig: HS 201
+    en: Early table of reciprocals
+  date: c. 2100 to 2000 BCE
+  years: [-2100, -2000]
+  author: Anonymous scribe, Nippur
+  lang: [sux]
+  why: CDLI P254568. One of the oldest tables of reciprocals, so an early witness of counting in base 60.
+  size: 1 tablet
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254568
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254568
+  group: 'Mesopotamia: school tables and lists'
+
+- id: nippur-tables-be20
+  tier: B
+  title:
+    orig: Mathematical, Metrological and Chronological Tablets from the Temple Library of Nippur
+    en: BE 20/1, 1906
+  date: c. 1900 to 1600 BCE
+  years: [-1900, -1600]
+  author: Anonymous scribes, Nippur; ed. Hermann V. Hilprecht (d. 1925)
+  people:
+    - {who: hermann-v-hilprecht, role: editor}
+  lang: [sux]
+  why: The first large publication of school tables. Example tablet CDLI P230037.
+  size: ~150p
+  pages: 150
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P230037
+      url: https://build-oracc.museum.upenn.edu/dccmt/P230037
+  source_note: ORACC P230037; 1906 book scan to find
+  edition: {year: 1906}
+  group: 'Mesopotamia: school tables and lists'
+
+- id: senkereh-squares-cubes
+  tier: B
+  title:
+    orig: BM 92698
+    en: Tables of squares and cubes
+  date: c. 1900 to 1600 BCE
+  years: [-1900, -1600]
+  author: Anonymous scribe, Larsa (Senkereh)
+  lang: [sux, akk]
+  why: CDLI P254448. In the 1850s this tablet gave scholars the key to base 60.
+  size: 1 tablet
+  claim: P
+  edition: {year: 1850}
+  group: 'Mesopotamia: school tables and lists'
+
+- id: cbs-1215-reciprocals
+  tier: B
+  title:
+    orig: CBS 1215
+    en: Pairs of reciprocals with full working
+  date: c. 1900 to 1600 BCE
+  years: [-1900, -1600]
+  author: Anonymous scribe, Nippur or Sippar region
+  lang: [sux]
+  why: CDLI P254479. It shows the factor method for reciprocals of long numbers.
+  size: 1 tablet
+  claim: C
+  group: 'Mesopotamia: school tables and lists'
+
+- id: mlc-2078-exponents
+  tier: B
+  title:
+    orig: MLC 2078
+    en: Table of exponents
+  date: c. 1900 to 1600 BCE
+  years: [-1900, -1600]
+  author: Anonymous scribe
+  lang: [akk]
+  why: CDLI P254736. It asks to what power a number must be raised, the question behind logarithms.
+  size: 1 tablet
+  claim: C
+  sources:
+    - name: Neugebauer and Sachs 1945, lending copy
+      url: https://archive.org/details/mathematicalcune0029oneu
+  edition: {year: 1945}
+  group: 'Mesopotamia: school tables and lists'
+
+- id: ybc-7289-square-root
+  tier: A
+  title:
+    orig: YBC 7289
+    en: Square with its diagonal
+  date: c. 1900 to 1600 BCE
+  years: [-1900, -1600]
+  author: Anonymous pupil, southern Iraq
+  lang: [sux]
+  why: CDLI P255048. The square root of 2 to three base 60 places, 1;24,51,10, on a hand tablet.
+  size: 1 tablet, 3 numbers
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: Yale photograph on Commons
+      url: https://commons.wikimedia.org/wiki/File:YBC-7289-OBV-REV.jpg
+  group: 'Mesopotamia: school tables and lists'
+
+- id: susa-coefficient-list
+  tier: B
+  title:
+    orig: TMS 3
+    en: List of constants
+  date: c. 1800 to 1600 BCE
+  years: [-1800, -1600]
+  author: Anonymous scribe, Susa (Iran)
+  lang: [akk, sux]
+  why: CDLI P254835. About 70 constants for circles, polygons, bricks, metals and work rates.
+  size: 1 tablet, 71 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254835
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254835
+  group: 'Mesopotamia: school tables and lists'
+
+- id: plimpton-322
+  tier: A
+  title:
+    orig: Plimpton 322
+    en: Table of 15 right triangles in whole numbers
+  date: c. 1800 BCE
+  years: [-1800, -1800]
+  author: Anonymous scribe, Larsa
+  lang: [akk, sux]
+  why: CDLI P254790. The most discussed tablet in the history of mathematics.
+  size: 1 tablet, 16 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254790
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254790
+    - name: photograph
+      url: https://commons.wikimedia.org/wiki/File:Plimpton_322.jpg
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: bm-13901-squares
+  tier: A
+  title:
+    orig: BM 13901
+    en: Problems about squares and their sides
+  date: c. 1800 to 1700 BCE
+  years: [-1800, -1700]
+  author: Anonymous scribe, southern Iraq
+  lang: [akk]
+  why: CDLI P254406. A planned textbook of 24 quadratic problems, in rising order.
+  size: 1 tablet, ~172 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254406
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254406
+    - name: drawing
+      url: https://commons.wikimedia.org/wiki/File:BM-13901.png
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: bm-15285-figures
+  tier: B
+  title:
+    orig: BM 15285
+    en: Figures inside a square
+  date: c. 1900 to 1600 BCE
+  years: [-1900, -1600]
+  author: Anonymous scribe, southern Iraq
+  lang: [akk]
+  why: 'CDLI P254407. About 40 drawn figures whose areas the pupil must find: the best geometry picture book of the period.'
+  size: 1 tablet, ~110 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254407
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254407
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: bm-85194-compendium
+  tier: A
+  title:
+    orig: BM 85194
+    en: 35 problems on earthworks, ramps, rings and clocks
+  date: c. 1750 to 1600 BCE
+  years: [-1750, -1600]
+  author: Anonymous scribe, Sippar region; copy by L. W. King (d. 1919)
+  people:
+    - {who: l-w-king, role: copyist}
+  lang: [akk]
+  why: CDLI P274707, CT 9, plates 8 to 13. The widest mixed collection on one tablet.
+  size: 1 tablet, ~295 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P274707
+      url: https://build-oracc.museum.upenn.edu/dccmt/P274707
+    - name: CT 9 hand copies
+      url: https://archive.org/details/cuneiform-texts-from-babylonian-tablets-c.-in-the-british-museum.-part-ix
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: bm-85200-excavations
+  tier: B
+  title:
+    orig: BM 85200 + VAT 6599
+    en: 30 problems on digging cellars
+  date: c. 1750 to 1600 BCE
+  years: [-1750, -1600]
+  author: Anonymous scribe, Sippar region
+  lang: [akk]
+  why: CDLI P254440. It has problems of the third degree.
+  size: 1 tablet, ~169 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254440
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254440
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: bm-85196-problems
+  tier: B
+  title:
+    orig: BM 85196
+    en: 18 problems
+  date: c. 1750 to 1600 BCE
+  years: [-1750, -1600]
+  author: Anonymous scribe, Sippar region
+  lang: [akk]
+  why: CDLI P254439. It has the beam that slides down a wall, solved with the rule of the right triangle.
+  size: 1 tablet, ~142 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254439
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254439
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: bm-96957-walls-door
+  tier: B
+  title:
+    orig: BM 96957 + VAT 6598
+    en: Brick walls and the diagonal of a door
+  date: c. 1750 to 1600 BCE
+  years: [-1750, -1600]
+  author: Anonymous scribe, Sippar region
+  lang: [akk]
+  why: CDLI P254451. It gives two approximate rules for a square root.
+  size: 1 tablet, ~113 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254451
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254451
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: ybc-6967-igi-igibi
+  tier: A
+  title:
+    orig: YBC 6967
+    en: A number and its reciprocal differ by 7
+  date: c. 1900 to 1600 BCE
+  years: [-1900, -1600]
+  author: Anonymous scribe, Larsa region
+  lang: [akk]
+  why: CDLI P255041. The clearest short example of the cut and paste method for quadratics.
+  size: 1 tablet, 16 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P255041
+      url: https://build-oracc.museum.upenn.edu/dccmt/P255041
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: ao-8862-prism
+  tier: A
+  title:
+    orig: AO 8862
+    en: Prism with problems on areas, bricks and work
+  date: c. 1800 BCE
+  years: [-1800, -1800]
+  author: Anonymous scribe, Larsa
+  lang: [akk]
+  why: CDLI P254390. It adds a length to an area and solves the result in words.
+  size: 1 prism, ~170 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254390
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254390
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: ybc-4657-trenches
+  tier: B
+  title:
+    orig: YBC 4657, with YBC 4662 and YBC 4663
+    en: 31 problems on trenches
+  date: c. 1900 to 1600 BCE
+  years: [-1900, -1600]
+  author: Anonymous scribe, southern Iraq
+  lang: [akk, sux]
+  why: CDLI P254982, P254983, P254984. One tablet holds the questions, two hold the solutions.
+  size: 3 tablets, ~59 lines on the first
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254982
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254982
+  source_note: ORACC P254982; the two others to find
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: ybc-4652-stones
+  tier: B
+  title:
+    orig: YBC 4652
+    en: I found a stone but did not weigh it
+  date: c. 1900 to 1600 BCE
+  years: [-1900, -1600]
+  author: Anonymous scribe
+  lang: [akk, sux]
+  why: CDLI P254981. A list of linear equations with one unknown.
+  size: 1 tablet
+  claim: C
+  sources:
+    - name: Neugebauer and Sachs 1945, lending copy
+      url: https://archive.org/details/mathematicalcune0029oneu
+  edition: {year: 1945}
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: ybc-4668-series
+  tier: C
+  title:
+    orig: YBC 4668
+    en: Series text
+  date: c. 1800 to 1600 BCE
+  years: [-1800, -1600]
+  author: Anonymous scribe
+  lang: [sux, akk]
+  why: 'CDLI P254986. Hundreds of very short equations in a fixed order: a problem bank.'
+  size: 1 tablet
+  claim: C
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: vat-8389-8391-fields
+  tier: B
+  title:
+    orig: VAT 8389 and VAT 8391
+    en: Two fields with different rents
+  date: c. 1900 to 1700 BCE
+  years: [-1900, -1700]
+  author: Anonymous scribe
+  lang: [akk]
+  why: CDLI P254943 and P254945. Two linear equations with two unknowns, with a check of the answer.
+  size: 2 tablets
+  claim: L
+  sources:
+    - name: Thureau-Dangin 1938, lending copy
+      url: https://archive.org/details/textesmathmatiqu0000unse
+  edition: {year: 1938}
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: vat-8512-triangle
+  tier: B
+  title:
+    orig: VAT 8512
+    en: Dividing a triangle by a line
+  date: c. 1900 to 1700 BCE
+  years: [-1900, -1700]
+  author: Anonymous scribe
+  lang: [akk]
+  why: CDLI P254947. A hard division problem that modern scholars explain with an added rectangle.
+  size: 1 tablet
+  claim: L
+  sources:
+    - name: Thureau-Dangin 1938, lending copy
+      url: https://archive.org/details/textesmathmatiqu0000unse
+  edition: {year: 1938}
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: im-55357-triangles
+  tier: A
+  title:
+    orig: IM 55357
+    en: A right triangle cut into similar triangles
+  date: c. 1900 to 1700 BCE
+  years: [-1900, -1700]
+  author: Anonymous scribe, Shaduppum (Tell Harmal)
+  lang: [akk]
+  why: CDLI P254625. The best early witness of similar right triangles.
+  size: 1 tablet, 17 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254625
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254625
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: im-67118-rectangle
+  tier: B
+  title:
+    orig: IM 67118 (Db2-146)
+    en: Rectangle from its area and diagonal
+  date: c. 1775 BCE
+  years: [-1775, -1775]
+  author: Anonymous scribe, kingdom of Eshnunna (Tell Dhibai, now in Baghdad)
+  lang: [akk]
+  why: CDLI P254557. The solution ends with a check by the right triangle rule.
+  size: 1 tablet, 25 lines
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P254557
+      url: https://build-oracc.museum.upenn.edu/dccmt/P254557
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: strasbourg-363-squares
+  tier: B
+  title:
+    orig: Strasbourg 363, 364, 367 and 368
+    en: Areas of squares, divided triangles, a broken reed
+  date: c. 1900 to 1700 BCE
+  years: [-1900, -1700]
+  author: Anonymous scribe, Uruk region; ed. Carl Frank (d. 1945)
+  people:
+    - {who: carl-frank, role: editor}
+  lang: [akk]
+  why: CDLI P414660, P414661, P414663, P414664. Early Uruk problems with full solutions.
+  size: 4 tablets, ~23 to 45 lines each
+  claim: O
+  licence: CC0-1.0
+  sources:
+    - name: ORACC P414660
+      url: https://build-oracc.museum.upenn.edu/dccmt/P414660
+    - name: ORACC P414664
+      url: https://build-oracc.museum.upenn.edu/dccmt/P414664
+  source_note: ORACC P414660; ORACC P414664; Frank 1928 scan to find
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: susa-tms-1-circle
+  tier: B
+  title:
+    orig: TMS 1 and TMS 2
+    en: Circle around a triangle; regular hexagon and heptagon
+  date: c. 1800 to 1600 BCE
+  years: [-1800, -1600]
+  author: Anonymous scribe, Susa (Iran); ed. E. M. Bruins (d. 1990) and M. Rutten
+  people:
+    - {who: e-m-bruins, role: editor}
+    - {who: m-rutten, role: editor}
+  lang: [sux, akk]
+  why: CDLI P254816 and P254827. Drawn figures with lengths, the heptagon among them.
+  size: 2 tablets
+  claim: C
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: susa-tms-7-9-teaching
+  tier: A
+  title:
+    orig: TMS 7, TMS 9 and TMS 16
+    en: Explained equations
+  date: c. 1800 to 1600 BCE
+  years: [-1800, -1600]
+  author: Anonymous scribes, Susa (Iran); ed. E. M. Bruins (d. 1990) and M. Rutten
+  people:
+    - {who: e-m-bruins, role: editor}
+    - {who: m-rutten, role: editor}
+  lang: [akk]
+  why: CDLI P254839, P254841, P254823. The rare texts where the teacher explains why the method works.
+  size: 3 tablets
+  claim: C
+  group: 'Mesopotamia: Old Babylonian problem texts'
+
+- id: venus-tablet-ammisaduqa
+  tier: A
+  title:
+    orig: Enūma Anu Enlil 63
+    en: Venus tablet of Ammisaduqa
+  date: c. 1650 BCE, copies c. 650 BCE
+  years: [-1650, -650]
+  author: Anonymous; ed. Stephen Langdon (d. 1937), J. K. Fotheringham (d. 1936) and Carl Schoch (d. 1929)
+  people:
+    - {who: stephen-langdon, role: editor}
+    - {who: j-k-fotheringham, role: editor}
+    - {who: carl-schoch, role: editor}
+  lang: [akk]
+  why: Main copy K 160, CDLI P393774. The oldest long series of observations of a planet; the chronology of Babylon hangs on it.
+  size: ~120p
+  pages: 120
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/TheVenusTabletsOfAmmizaduga1928
+  edition: {year: 1928, note: archive.org record of the scan}
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: mul-apin
+  tier: A
+  title:
+    orig: MUL.APIN
+    en: Plough star
+  date: c. 1000 BCE, copies from 687 BCE
+  years: [-1000, -687]
+  author: Anonymous; copy by L. W. King (d. 1919)
+  people:
+    - {who: l-w-king, role: copyist}
+  lang: [akk]
+  why: Tablet BM 86378, CDLI P479385, CT 33, plates 1 to 8. The handbook of stars, calendar and shadow lengths used for centuries.
+  size: 2 tablets, ~180 lines on the first
+  claim: P
+  sources:
+    - name: CT 33 hand copies
+      url: https://archive.org/details/cuneiform-texts-from-babylonian-tablets-c.-in-the-british-museum.-part-xxxiii
+  edition: {year: 1912, note: archive.org record of the scan}
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: babylonian-tuning-texts
+  tier: C
+  title:
+    orig: UET 7, 74 and CBS 10996
+    en: Tuning of a nine string instrument
+  date: c. 1800 to 1100 BCE
+  years: [-1800, -1100]
+  author: Anonymous scribes, Ur and Nippur
+  lang: [akk, sux]
+  why: The oldest written theory of scales, as a cycle of tunings.
+  size: 2 tablets
+  claim: C
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: esagila-tablet
+  tier: B
+  title:
+    orig: AO 6555
+    en: Measures of the temple tower Esagila
+  date: 229 BCE, copy of an older text
+  years: [-229, -229]
+  author: Anu-belshunu, scribe, Uruk; copy by F. Thureau-Dangin (d. 1944)
+  people:
+    - {who: anu-belshunu, role: author}
+    - {who: f-thureau-dangin, role: copyist}
+  lang: [akk]
+  why: CDLI P363704, TCL 6 no. 32. Exercises on the base and height of the tower of Babylon.
+  size: 1 tablet
+  claim: P
+  sources:
+    - name: TCL 6
+      url: https://archive.org/details/tablettesduruk00thuruoft
+  edition: {year: 1922, note: archive.org record of the scan}
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: ao-6456-reciprocals
+  tier: B
+  title:
+    orig: AO 6456
+    en: Large table of reciprocals
+  date: c. 200 BCE
+  years: [-200, -200]
+  author: Inaqibit-Anu, scribe, Uruk; copy by F. Thureau-Dangin (d. 1944)
+  people:
+    - {who: inaqibit-anu, role: author}
+    - {who: f-thureau-dangin, role: copyist}
+  lang: [akk]
+  why: CDLI P254386, TCL 6 no. 31. Reciprocals of numbers up to 17 base 60 places, the longest such table.
+  size: 1 tablet
+  claim: P
+  sources:
+    - name: TCL 6
+      url: https://archive.org/details/tablettesduruk00thuruoft
+  edition: {year: 1922, note: archive.org record of the scan}
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: ao-6484-problems
+  tier: B
+  title:
+    orig: AO 6484
+    en: Sums of series, igi-igibi, geometry
+  date: c. 200 BCE
+  years: [-200, -200]
+  author: Anu-aba-uter, scribe, Uruk; copy by F. Thureau-Dangin (d. 1944)
+  people:
+    - {who: anu-aba-uter, role: author}
+    - {who: f-thureau-dangin, role: copyist}
+  lang: [akk]
+  why: CDLI P254387, TCL 6 no. 33. It sums powers of 2 and squares from 1 to 10.
+  size: 1 tablet
+  claim: P
+  sources:
+    - name: TCL 6
+      url: https://archive.org/details/tablettesduruk00thuruoft
+  edition: {year: 1922, note: archive.org record of the scan}
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: bm-34568-diagonals
+  tier: B
+  title:
+    orig: BM 34568
+    en: 19 problems, most on rectangles and diagonals
+  date: c. 300 to 100 BCE
+  years: [-300, -100]
+  author: Anonymous scribe, Babylon
+  lang: [akk]
+  why: CDLI P254414. New solution methods for right triangles that later travel east and west.
+  size: 1 tablet
+  claim: L
+  sources:
+    - name: Thureau-Dangin 1938, lending copy
+      url: https://archive.org/details/textesmathmatiqu0000unse
+  edition: {year: 1938}
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: w-23291-metro-math
+  tier: B
+  title:
+    orig: W 23291
+    en: Metrology and mathematics of Late Babylonian Uruk
+  date: c. 450 to 300 BCE
+  years: [-450, -300]
+  author: Shamash-iddin and family, scribes, Uruk
+  people:
+    - {who: shamash-iddin, role: author}
+  lang: [akk]
+  why: CDLI P348768, SpTU 4 no. 175. It bridges the gap between Old Babylonian and Seleucid mathematics.
+  size: 1 tablet
+  claim: C
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: lunar-tables-system-b
+  tier: A
+  title:
+    orig: Die babylonische Mondrechnung
+    en: The Babylonian calculation of the moon, 1900
+  date: c. 250 to 50 BCE
+  years: [-250, -50]
+  author: Kidinnu is named in some tables; ed. Franz Xaver Kugler (d. 1929)
+  people:
+    - {who: franz-xaver-kugler, role: editor}
+  lang: [akk]
+  why: Cuneiform tables of moon theory with the first full explanation.
+  size: 260p
+  pages: 260
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/diebabylonischem00kugluoft
+  edition: {year: 1900}
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: jupiter-trapezoid-texts
+  tier: A
+  title:
+    orig: BM 34757, BM 34081+ and related
+    en: Jupiter and the area of a trapezoid
+  date: c. 350 to 50 BCE
+  years: [-350, -50]
+  author: Anonymous scribes, Babylon
+  lang: [akk]
+  why: CDLI P363777 and P363773. They find a distance from the area under a speed curve.
+  size: 5 tablets
+  claim: C
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: kugler-sternkunde
+  tier: B
+  title:
+    orig: Sternkunde und Sterndienst in Babel
+    en: Astronomy and star worship in Babylon, 1907 to 1924
+  date: c. 700 to 50 BCE, in cuneiform copies
+  years: [-700, -50]
+  author: Ed. Franz Xaver Kugler (d. 1929)
+  people:
+    - {who: franz-xaver-kugler, role: author}
+  lang: [akk]
+  why: The largest old collection of planetary texts with transliteration and German.
+  size: 370p in vol. 1
+  pages: 370
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/sternkundeundste01kugl
+  edition: {year: 1907, note: archive.org record of the scan}
+  group: 'Mesopotamia: Kassite, Late Babylonian and Seleucid texts'
+
+- id: rhind-papyrus
+  tier: A
+  title:
+    orig: Rhind Mathematical Papyrus
+    en: pBM EA 10057 and 10058; photographs, transcription and translation, 1927 to 1929
+  date: c. 1550 BCE, copy of a text of c. 1850 BCE
+  years: [-1850, -1550]
+  author: Ahmes, scribe; ed. A. B. Chace (d. 1932), L. Bull (d. 1954), H. P. Manning (d. 1956) and R. C. Archibald (d. 1955)
+  people:
+    - {who: ahmes, role: author}
+    - {who: a-b-chace, role: editor}
+    - {who: l-bull, role: editor}
+    - {who: h-p-manning, role: editor}
+    - {who: r-c-archibald, role: editor}
+  lang: [egy]
+  why: 'The largest Egyptian textbook: the 2/n table and 84 problems.'
+  size: 2 vols, ~420p
+  pages: 420
+  claim: P
+  sources:
+    - name: vol. 2, plates
+      url: https://archive.org/details/arnoldbuffumchaceludlowbullhenryparkermanningtherhindmathematicalpapyrus.volumei
+    - name: vol. 1
+      url: https://archive.org/details/TheRhindPapyrusVolume1
+    - name: vol. 1 on Commons
+      url: https://commons.wikimedia.org/wiki/File:The_Rhind_Mathematical_Papyrus,_Volume_I.pdf
+  edition: {year: 1929, note: 'volume 1 1927, volume 2 1929'}
+  group: Egypt
+
+- id: rhind-peet-edition
+  tier: B
+  title:
+    orig: The Rhind Mathematical Papyrus
+  date: '1923'
+  years: [1923, 1923]
+  author: Ahmes, scribe; ed. T. Eric Peet (1882 to 1934)
+  people:
+    - {who: ahmes, role: author}
+    - {who: t-eric-peet, role: editor}
+  lang: [egy, eng]
+  why: One volume with hieroglyphic text, translation and a strong commentary; easier to set than the Chace plates.
+  size: ~160p
+  pages: 160
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/Peet_1923
+  group: Egypt
+
+- id: moscow-papyrus
+  tier: A
+  title:
+    orig: Moscow Mathematical Papyrus
+    en: E 4676; Struve 1930
+  date: c. 1850 BCE
+  years: [-1850, -1850]
+  author: Anonymous scribe; ed. W. W. Struve (d. 1965) after B. A. Turaev (d. 1920)
+  people:
+    - {who: w-w-struve, role: editor}
+    - {who: b-a-turaev, role: related}
+  lang: [egy]
+  why: Problem 14 finds the volume of a cut pyramid; problem 10 finds a curved surface.
+  size: 25 problems, ~210p in Struve
+  pages: 210
+  claim: U
+  sources:
+    - name: Commons images of problems 10 and 14
+      url: https://commons.wikimedia.org/wiki/Category:Moscow_Mathematical_Papyrus
+  edition: {year: 1930}
+  group: Egypt
+
+- id: lahun-papyri
+  tier: A
+  title:
+    orig: Hieratic Papyri from Kahun and Gurob
+    en: UC 32159 to 32162 and others, 1898
+  date: c. 1825 BCE
+  years: [-1825, -1825]
+  author: Anonymous scribes; ed. Francis Llewellyn Griffith (d. 1934)
+  people:
+    - {who: francis-llewellyn-griffith, role: editor}
+  lang: [egy]
+  why: Fragments on 2/n, granary volumes and arithmetic progressions.
+  size: 184p, mathematics ~10p
+  pages: 184
+  claim: P
+  sources:
+    - name: text
+      url: https://archive.org/details/hieraticpapyrifr00grifuoft
+    - name: plates
+      url: https://archive.org/details/the-petrie-papyri.-hieratic-papyri-from-kahun-and-gurob-principally-of-the-middle-kingdom-plates
+  edition: {year: 1898}
+  group: Egypt
+
+- id: berlin-papyrus-6619
+  tier: A
+  title:
+    orig: Papyrus Berlin 6619
+    en: Two squares with a known total area
+  date: c. 1800 BCE
+  years: [-1800, -1800]
+  author: Anonymous scribe; ed. Hans Schack-Schackenburg
+  people:
+    - {who: hans-schack-schackenburg, role: editor}
+  lang: [egy]
+  why: The only Egyptian equation with a square unknown.
+  size: 2 fragments, 2 articles ~8p
+  pages: 8
+  claim: '?'
+  sources:
+    - name: ZÄS 38, 1900
+      url: https://archive.org/details/zeitschriftfr3639deutuoft
+    - name: ZÄS 40, 1902
+      url: https://archive.org/details/zeitschriftfr40brug
+    - name: Commons images
+      url: https://commons.wikimedia.org/wiki/Category:Papyrus_Berlin_6619
+  group: Egypt
+
+- id: egyptian-leather-roll
+  tier: B
+  title:
+    orig: Egyptian Mathematical Leather Roll
+    en: BM EA 10250; Journal of Egyptian Archaeology 13, 1927
+  date: c. 1650 BCE
+  years: [-1650, -1650]
+  author: Anonymous scribe; ed. S. R. K. Glanville (d. 1956)
+  people:
+    - {who: s-r-k-glanville, role: editor}
+  lang: [egy]
+  why: '26 sums of unit fractions, written twice: a pupil''s table.'
+  size: 1 roll, article 8p
+  pages: 8
+  claim: P
+  sources:
+    - name: JEA 13, 1927
+      url: https://archive.org/details/in.gov.ignca.26522
+  edition: {year: 1927}
+  group: Egypt
+
+- id: akhmim-wooden-tablets
+  tier: B
+  title:
+    orig: Cairo CG 25367 and 25368
+    en: Dividing a grain measure by 3, 7, 10, 11 and 13; Ostraca, 1901
+  date: c. 1950 BCE
+  years: [-1950, -1950]
+  author: Anonymous scribe; ed. Georges Daressy (d. 1938)
+  people:
+    - {who: georges-daressy, role: editor}
+  lang: [egy]
+  why: Exact fractions of the hekat, with checks.
+  size: 2 tablets, ~4p
+  pages: 4
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/DaressyOstraca1901
+  edition: {year: 1901}
+  group: Egypt
+
+- id: papyrus-anastasi-i
+  tier: B
+  title:
+    orig: Papyrus Anastasi I
+    en: A satirical letter, in *Egyptian Hieratic Texts*, 1911
+  date: c. 1250 BCE
+  years: [-1250, -1250]
+  author: Hori, scribe; ed. Alan H. Gardiner (d. 1963)
+  people:
+    - {who: hori, role: author}
+    - {who: alan-h-gardiner, role: editor}
+  lang: [egy]
+  why: One scribe mocks another who cannot compute bricks for a ramp or men for an obelisk.
+  size: 160p
+  pages: 160
+  claim: U
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/egyptianhieratic00garduoft
+  edition: {year: 1911}
+  group: Egypt
+
+- id: saqqara-vault-ostracon
+  tier: B
+  title:
+    orig: Ostracon from the Step Pyramid area
+    en: A curve given by its heights at equal steps; Annales du Service 26, 1926
+  date: c. 2650 BCE
+  years: [-2650, -2650]
+  author: Anonymous builder; ed. Battiscombe Gunn (d. 1950)
+  people:
+    - {who: battiscombe-gunn, role: editor}
+  lang: [egy]
+  why: A curve set out by coordinates in the Third Dynasty.
+  size: 1 ostracon, 6p
+  pages: 6
+  claim: P
+  sources:
+    - name: ASAE 26, 1926
+      url: https://archive.org/details/annales-du-service-des-antiquites-de-legypte-vol.-26
+  edition: {year: 1926}
+  group: Egypt
+
+- id: egyptian-star-clocks
+  tier: C
+  title:
+    orig: Diagonal star clocks and the ceiling of Senenmut
+    en: Decan lists
+  date: c. 2100 to 1100 BCE
+  years: [-2100, -1100]
+  author: Anonymous
+  lang: [egy]
+  why: The 36 star groups behind the 24 hour day.
+  size: ~20 objects
+  claim: C
+  group: Egypt
+
+- id: edfu-field-list
+  tier: C
+  title:
+    orig: Über eine hieroglyphische Inschrift am Tempel von Edfu
+    en: On a hieroglyphic inscription at the temple of Edfu, 1855
+  date: c. 100 BCE
+  years: [-100, -100]
+  author: Anonymous priests; ed. Richard Lepsius (d. 1884)
+  people:
+    - {who: richard-lepsius, role: editor}
+  lang: [egy]
+  why: The field list uses one rough rule for all four sided fields, a good check on school geometry.
+  size: 72p
+  pages: 72
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_8x8GAAAAQAAJ
+  edition: {year: 1855}
+  group: Egypt
+
+- id: demotic-math-papyri
+  tier: A
+  title:
+    orig: Demotic Mathematical Papyri
+    en: P. Cairo JE 89127 and others, 1972
+  date: c. 250 BCE to 150 CE
+  years: [-250, 150]
+  author: Anonymous scribes; ed. Richard A. Parker (d. 1993)
+  people:
+    - {who: richard-a-parker, role: editor}
+  lang: [egy]
+  why: 72 problems, with the pole against the wall known from Babylon.
+  size: 164p
+  pages: 164
+  claim: C
+  sources:
+    - name: lending copy
+      url: https://archive.org/details/demoticmathemati0000park
+  edition: {year: 1972}
+  group: Egypt
+
+- id: presocratics-archytas
+  tier: B
+  title:
+    orig: Die Fragmente der Vorsokratiker
+    en: Fragments of the Presocratics, 4th ed. 1922
+  date: c. 600 to 350 BCE, in later quotations
+  years: [-600, -350]
+  author: Thales, the Pythagoreans, Philolaus, Zeno, Archytas and others; ed. Hermann Diels (d. 1922)
+  people:
+    - {who: thales, role: author}
+    - {who: philolaus, role: author}
+    - {who: zeno, role: author}
+    - {who: archytas, role: author}
+    - {who: hermann-diels, role: editor}
+  lang: [grc, deu]
+  why: All the early testimony on numbers, ratios, the paradoxes of motion and the doubling of the cube by Archytas.
+  size: ~900p in 2 vols, mathematics ~100p
+  pages: 900
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/diefragmentederv01diel_0
+    - name: vol. 2
+      url: https://archive.org/details/diefragmentederv02dieluoft
+  edition: {year: 1922}
+  group: 'Greek beginnings: philosophers and logic'
+
+- id: hippocrates-lunes
+  tier: A
+  title:
+    orig: Quadrature of lunes
+    en: in *Simplicii in Physicorum libros quattuor priores*, 1882
+  date: c. 430 BCE, quoted c. 540 CE
+  years: [-430, 540]
+  author: Hippocrates of Chios, after Eudemus (c. 370 to 300 BCE), in Simplicius (6th c. CE); ed. Hermann Diels (d. 1922)
+  people:
+    - {who: hippocrates-of-chios, role: author}
+    - {who: eudemus, role: related}
+    - {who: simplicius, role: related}
+    - {who: hermann-diels, role: editor}
+  lang: [grc]
+  why: The oldest Greek proofs that we can still read, through two later writers.
+  size: 842p, lunes ~10p
+  pages: 842
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/simpliciiinarist09simp
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg4013/tlg004/tlg4013.tlg004.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1882}
+  group: 'Greek beginnings: philosophers and logic'
+
+- id: plato-mathematical-passages
+  tier: A
+  title:
+    orig: Μένων, Θεαίτητος, Πολιτεία, Τίμαιος
+    en: Meno, Theaetetus, Republic VI to VII, Timaeus
+  date: c. 385 to 350 BCE
+  years: [-385, -350]
+  author: Plato (c. 428 to 348 BCE); ed. John Burnet (d. 1928)
+  people:
+    - {who: plato, role: author}
+    - {who: john-burnet, role: editor}
+  lang: [grc]
+  why: The doubled square, incommensurable sides, the place of mathematics in teaching, and the five solids.
+  size: passages ~80p
+  pages: 80
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/platonisopera01platuoft
+    - name: vol. 3
+      url: https://archive.org/details/platonisopera0003joan
+    - name: vol. 4
+      url: https://archive.org/details/platonisopera04platuoft
+  edition: {year: 1903, note: archive.org record of the scan}
+  group: 'Greek beginnings: philosophers and logic'
+
+- id: aristotle-analytics
+  tier: A
+  title:
+    orig: Ἀναλυτικὰ πρότερα καὶ ὕστερα
+    en: Prior and Posterior Analytics
+  date: c. 350 BCE
+  years: [-350, -350]
+  author: Aristotle (384 to 322 BCE); ed. Theodor Waitz (d. 1864)
+  people:
+    - {who: aristotle, role: author}
+    - {who: theodor-waitz, role: editor}
+  lang: [grc]
+  why: The first system of formal logic and the first theory of a science built on axioms.
+  size: ~250p in 2 vols
+  pages: 250
+  claim: P
+  sources:
+    - name: vol. 1, 1844
+      url: https://archive.org/details/bub_gb_4kGhLItxqHQC
+    - name: vol. 2, 1846
+      url: https://archive.org/details/bub_gb_AUjyvxmGU4QC
+  edition: {year: 1846, note: archive.org record of the scan}
+  group: 'Greek beginnings: philosophers and logic'
+
+- id: aristotle-physics
+  tier: B
+  title:
+    orig: Φυσικὴ ἀκρόασις
+    en: Physics, books III to VI
+  date: c. 350 BCE
+  years: [-350, -350]
+  author: Aristotle (384 to 322 BCE); ed. Karl Prantl (d. 1888)
+  people:
+    - {who: aristotle, role: author}
+    - {who: karl-prantl, role: editor}
+  lang: [grc]
+  why: The debate on the infinite, the continuum and Zeno that lasted until Cantor.
+  size: 230p
+  pages: 230
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/aristotelisphysi00aris
+  edition: {year: 1879, note: archive.org record of the scan}
+  group: 'Greek beginnings: philosophers and logic'
+
+- id: aristotelian-mechanics
+  tier: B
+  title:
+    orig: Μηχανικά; Περὶ ἀτόμων γραμμῶν
+    roman: Mechanical problems
+    en: On indivisible lines, 1888
+  date: c. 300 BCE
+  years: [-300, -300]
+  author: Pseudo-Aristotle; ed. Otto Apelt (d. 1932)
+  people:
+    - {who: pseudo-aristotle, role: author}
+    - {who: otto-apelt, role: editor}
+  lang: [grc]
+  why: The oldest text on the lever and the circle, and an attack on smallest lengths.
+  size: 283p, the two works ~60p
+  pages: 283
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/aristotelisquae00arisgoog
+  edition: {year: 1888}
+  group: 'Greek beginnings: philosophers and logic'
+
+- id: stoic-logic-chrysippus
+  tier: B
+  title:
+    orig: Stoicorum veterum fragmenta
+    en: Fragments of the early Stoics
+  date: c. 250 to 206 BCE, in later quotations
+  years: [-250, -206]
+  author: Chrysippus (c. 279 to 206 BCE); ed. Hans von Arnim (d. 1931)
+  people:
+    - {who: chrysippus, role: author}
+    - {who: hans-von-arnim, role: editor}
+  lang: [grc, lat]
+  why: 'Vol. 2 (Fragments of the old Stoics, 1903). The five basic arguments: the first logic of propositions.'
+  size: 370p, logic ~100p
+  pages: 370
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/stoicorumveterum0002arni
+  edition: {year: 1903}
+  group: 'Greek beginnings: philosophers and logic'
+
+- id: euclid-elements
+  tier: A
+  title:
+    orig: Στοιχεῖα
+    en: Elements, books I to XIII, 1883 to 1888
+  date: c. 300 BCE
+  years: [-300, -300]
+  author: Euclid (fl. c. 300 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: euclid, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: The most used mathematical book of all time; the scholia in volume 5 are a source for lost writers.
+  size: ~1700p, half of it Greek
+  pages: 1700
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/euclidisoperaomn01eucl
+    - name: vol. 2
+      url: https://archive.org/details/euclidisoperaomn02eucl
+    - name: vol. 3
+      url: https://archive.org/details/euclidisoperaomn03eucl
+    - name: vol. 4
+      url: https://archive.org/details/euclidisoperaomn04eucl
+    - name: vol. 5
+      url: https://archive.org/details/euclidisoperaomn05eucl
+    - name: text
+      url: https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg1799/tlg001/tlg1799.tlg001.perseus-grc2.xml
+      kind: text
+  edition: {year: 1883, note: archive.org record of the scan}
+  group: Greek geometry from Euclid to Apollonius
+
+- id: euclid-data
+  tier: A
+  title:
+    orig: Δεδομένα
+    en: Data, 1896
+  date: c. 300 BCE
+  years: [-300, -300]
+  author: Euclid (fl. c. 300 BCE), with the preface of Marinus (5th c. CE); ed. Heinrich Menge (d. before 1957)
+  people:
+    - {who: euclid, role: author}
+    - {who: marinus, role: commentator}
+    - {who: heinrich-menge, role: editor}
+  lang: [grc, lat]
+  why: 'What is fixed when something else is given: the tool kit of Greek analysis.'
+  size: 408p
+  pages: 408
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/euclidisoperaomn06eucl
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1799/tlg007/tlg1799.tlg007.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1896}
+  group: Greek geometry from Euclid to Apollonius
+
+- id: euclid-optics
+  tier: B
+  title:
+    orig: Ὀπτικά, Κατοπτρικά
+    en: Optics and Catoptrics, 1895
+  date: c. 300 BCE, revised c. 370 CE
+  years: [-300, 370]
+  author: Euclid (fl. c. 300 BCE) and Theon of Alexandria (fl. 364 CE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: euclid, role: author}
+    - {who: theon-of-alexandria, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: The first geometry of sight, and the seed of the theory of perspective.
+  size: 428p
+  pages: 428
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/euclidisoperaomn07eucl
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1799/tlg009/tlg1799.tlg009.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1895}
+  group: Greek geometry from Euclid to Apollonius
+
+- id: archimedes-sphere-cylinder
+  tier: A
+  title:
+    orig: Περὶ σφαίρας καὶ κυλίνδρου
+    en: On the sphere and cylinder
+  date: c. 240 BCE
+  years: [-240, -240]
+  author: Archimedes (c. 287 to 212 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: archimedes, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: Surface and volume of the sphere, proved without limits.
+  size: ~230p in vol. 1 (1910)
+  pages: 230
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_I.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg001/tlg0552.tlg001.1st1K-grc1.xml
+      kind: text
+  group: Greek geometry from Euclid to Apollonius
+
+- id: archimedes-circle
+  tier: A
+  title:
+    orig: Κύκλου μέτρησις
+    en: Measurement of the circle
+  date: c. 240 BCE
+  years: [-240, -240]
+  author: Archimedes (c. 287 to 212 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: archimedes, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: Three short propositions; the third puts pi between 3 10/71 and 3 1/7.
+  size: ~14p in vol. 1 (1910)
+  pages: 14
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_I.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg002/tlg0552.tlg002.1st1K-grc1.xml
+      kind: text
+  group: Greek geometry from Euclid to Apollonius
+
+- id: archimedes-conoids
+  tier: B
+  title:
+    orig: Περὶ κωνοειδέων καὶ σφαιροειδέων
+    en: On conoids and spheroids
+  date: c. 240 BCE
+  years: [-240, -240]
+  author: Archimedes (c. 287 to 212 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: archimedes, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: Volumes of solids of revolution by sums of slices.
+  size: ~190p in vol. 1 (1910)
+  pages: 190
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_I.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg003/tlg0552.tlg003.1st1K-grc1.xml
+      kind: text
+  group: Greek geometry from Euclid to Apollonius
+
+- id: archimedes-spirals
+  tier: A
+  title:
+    orig: Περὶ ἑλίκων
+    en: On spirals, in vol. 2, 1913
+  date: c. 240 BCE
+  years: [-240, -240]
+  author: Archimedes (c. 287 to 212 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: archimedes, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: Tangent and area of a curve that is defined by motion.
+  size: ~120p
+  pages: 120
+  claim: P
+  sources:
+    - name: vol. 2
+      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg004/tlg0552.tlg004.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1913}
+  group: Greek geometry from Euclid to Apollonius
+
+- id: archimedes-plane-equilibrium
+  tier: A
+  title:
+    orig: Περὶ ἐπιπέδων ἰσορροπιῶν
+    en: On the equilibrium of planes
+  date: c. 250 BCE
+  years: [-250, -250]
+  author: Archimedes (c. 287 to 212 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: archimedes, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: The law of the lever from axioms, and centres of gravity.
+  size: ~90p
+  pages: 90
+  claim: P
+  sources:
+    - name: vol. 2
+      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg005/tlg0552.tlg005.1st1K-grc1.xml
+      kind: text
+  group: Greek geometry from Euclid to Apollonius
+
+- id: archimedes-sand-reckoner
+  tier: B
+  title:
+    orig: Ψαμμίτης
+    en: The sand-reckoner
+  date: c. 230 BCE
+  years: [-230, -230]
+  author: Archimedes (c. 287 to 212 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: archimedes, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: A system for very large numbers, and our source for the sun-centred system of Aristarchus.
+  size: ~45p
+  pages: 45
+  claim: P
+  sources:
+    - name: vol. 2
+      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg006/tlg0552.tlg006.1st1K-grc1.xml
+      kind: text
+  group: Greek geometry from Euclid to Apollonius
+
+- id: archimedes-parabola
+  tier: A
+  title:
+    orig: Τετραγωνισμὸς παραβολῆς
+    en: Quadrature of the parabola
+  date: c. 250 BCE
+  years: [-250, -250]
+  author: Archimedes (c. 287 to 212 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: archimedes, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: The first sum of an infinite geometric series, done as a finite proof.
+  size: ~55p
+  pages: 55
+  claim: P
+  sources:
+    - name: vol. 2
+      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg007/tlg0552.tlg007.1st1K-grc1.xml
+      kind: text
+  group: Greek geometry from Euclid to Apollonius
+
+- id: archimedes-floating-bodies
+  tier: A
+  title:
+    orig: Περὶ τῶν ὀχουμένων
+    en: On floating bodies
+  date: c. 240 BCE
+  years: [-240, -240]
+  author: Archimedes (c. 287 to 212 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: archimedes, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: The start of hydrostatics, with the stability of a floating paraboloid. Parts survive only in Latin.
+  size: ~100p
+  pages: 100
+  claim: P
+  sources:
+    - name: vol. 2
+      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg008/tlg0552.tlg008.1st1K-grc1.xml
+      kind: text
+  group: Greek geometry from Euclid to Apollonius
+
+- id: archimedes-method
+  tier: A
+  title:
+    orig: Ἔφοδος
+    en: The Method, found in 1906
+  date: c. 230 BCE
+  years: [-230, -230]
+  author: Archimedes (c. 287 to 212 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: archimedes, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: Archimedes explains how he finds results by weighing slices before he proves them.
+  size: ~80p
+  pages: 80
+  claim: P
+  sources:
+    - name: vol. 2
+      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg010/tlg0552.tlg010.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1906}
+  group: Greek geometry from Euclid to Apollonius
+
+- id: archimedes-cattle-stomachion
+  tier: B
+  title:
+    orig: Πρόβλημα βοεικόν, Στομάχιον
+    en: Cattle problem and Stomachion
+  date: c. 240 BCE
+  years: [-240, -240]
+  author: Archimedes (c. 287 to 212 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: archimedes, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: A hard equation in whole numbers as a poem, and a cutting puzzle that may be about counting cases.
+  size: ~20p
+  pages: 20
+  claim: P
+  sources:
+    - name: vol. 2
+      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg012/tlg0552.tlg012.1st1K-grc1.xml
+      kind: text
+  group: Greek geometry from Euclid to Apollonius
+
+- id: eratosthenes-fragments
+  tier: B
+  title:
+    orig: Eratosthenica
+    en: The fragments of Eratosthenes
+  date: c. 240 BCE
+  years: [-240, -240]
+  author: Eratosthenes of Cyrene (c. 276 to 194 BCE); ed. Gottfried Bernhardy (d. 1875) and Hugo Berger (d. 1904)
+  people:
+    - {who: eratosthenes-of-cyrene, role: author}
+    - {who: gottfried-bernhardy, role: editor}
+    - {who: hugo-berger, role: editor}
+  lang: [grc, lat, deu]
+  why: (1822) and *Die geographischen Fragmente des Eratosthenes* (1880). The size of the Earth, the sieve, and the letter on the doubling of the cube.
+  size: 298p and 418p
+  pages: 716
+  claim: P
+  sources:
+    - name: '1822'
+      url: https://archive.org/details/eratosthenica00erat
+    - name: '1880'
+      url: https://archive.org/details/diegeographisch01berggoog
+  edition: {year: 1880, note: archive.org record of the scan}
+  group: Greek geometry from Euclid to Apollonius
+
+- id: apollonius-conics
+  tier: A
+  title:
+    orig: Κωνικά
+    en: Conics, books I to IV, with lemmas and the commentary of Eutocius, 1891 to 1893
+  date: c. 200 BCE
+  years: [-200, -200]
+  author: Apollonius of Perga (c. 240 to 190 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: apollonius-of-perga, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: The theory of ellipse, parabola and hyperbola, and their names.
+  size: 944p
+  pages: 944
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/apolloniipergaei01apoluoft
+    - name: vol. 2
+      url: https://archive.org/details/apolloniipergaei02apoluoft
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0550/tlg001/tlg0550.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1891, note: archive.org record of the scan}
+  group: Greek geometry from Euclid to Apollonius
+
+- id: hypsicles-elements-xiv
+  tier: B
+  title:
+    orig: Στοιχείων ιδʹ; Ἀναφορικός
+    roman: Elements book XIV
+    en: On rising times, 1888
+  date: c. 150 BCE
+  years: [-150, -150]
+  author: Hypsicles of Alexandria (fl. c. 150 BCE); ed. J. L. Heiberg (d. 1928) and Karl Manitius (d. 1921)
+  people:
+    - {who: hypsicles-of-alexandria, role: author}
+    - {who: j-l-heiberg, role: editor}
+    - {who: karl-manitius, role: editor}
+  lang: [grc, lat]
+  why: It compares two solids in one sphere, and has the first Greek circle of 360 degrees.
+  size: ~30p and 39p
+  pages: 69
+  claim: P
+  sources:
+    - name: Elements XIV, in vol. 5
+      url: https://archive.org/details/euclidisoperaomn05eucl
+    - name: Anaphoricus, 1888
+      url: https://www.wilbourhall.org/pdfs/hypsicles/hypsikles-manitius.pdf
+    - name: print of 1657
+      url: https://archive.org/details/BIUSante_07096x02
+  edition: {year: 1883, note: archive.org record of the scan}
+  group: Greek geometry from Euclid to Apollonius
+
+- id: autolycus-spheres
+  tier: B
+  title:
+    orig: Περὶ κινουμένης σφαίρας, Περὶ ἐπιτολῶν καὶ δύσεων
+    roman: The moving sphere
+    en: Risings and settings, 1885
+  date: c. 320 BCE
+  years: [-320, -320]
+  author: Autolycus of Pitane (fl. c. 320 BCE); ed. Friedrich Hultsch (d. 1906)
+  people:
+    - {who: autolycus-of-pitane, role: author}
+    - {who: friedrich-hultsch, role: editor}
+  lang: [grc, lat]
+  why: The oldest complete Greek mathematical books.
+  size: 306p
+  pages: 306
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/autolycidesphaer00autouoft
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1210/tlg001/tlg1210.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1885}
+  group: Greek astronomy and geography
+
+- id: euclid-phaenomena
+  tier: B
+  title:
+    orig: Φαινόμενα
+    en: Phaenomena, 1916
+  date: c. 300 BCE
+  years: [-300, -300]
+  author: Euclid (fl. c. 300 BCE); ed. Heinrich Menge (d. before 1957)
+  people:
+    - {who: euclid, role: author}
+    - {who: heinrich-menge, role: editor}
+  lang: [grc, lat]
+  why: The daily turning of the sky, treated as sphere geometry.
+  size: ~160p of 356p
+  pages: 160
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/euclidisoperaomn08eucl
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1799/tlg012/tlg1799.tlg012.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1916}
+  group: Greek astronomy and geography
+
+- id: aristarchus-sizes
+  tier: A
+  title:
+    orig: Περὶ μεγεθῶν καὶ ἀποστημάτων ἡλίου καὶ σελήνης
+    en: On the sizes and distances of the sun and moon, 1913
+  date: c. 270 BCE
+  years: [-270, -270]
+  author: Aristarchus of Samos (c. 310 to 230 BCE); ed. Thomas L. Heath (d. 1940)
+  people:
+    - {who: aristarchus-of-samos, role: author}
+    - {who: thomas-l-heath, role: editor}
+  lang: [grc, eng]
+  why: The first distances in space found by geometry.
+  size: 448p, text ~70p
+  pages: 448
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/aristarchusofsam00heatuoft
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1181/tlg001/tlg1181.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1913}
+  group: Greek astronomy and geography
+
+- id: hipparchus-aratus
+  tier: B
+  title:
+    orig: Τῶν Ἀράτου καὶ Εὐδόξου φαινομένων ἐξήγησις
+    en: Commentary on the Phaenomena of Aratus and Eudoxus, 1894
+  date: c. 140 BCE
+  years: [-140, -140]
+  author: Hipparchus of Nicaea (c. 190 to 120 BCE); ed. Karl Manitius (d. 1921)
+  people:
+    - {who: hipparchus-of-nicaea, role: author}
+    - {who: karl-manitius, role: editor}
+  lang: [grc, deu]
+  why: The only surviving book by the founder of trigonometry.
+  size: 420p
+  pages: 420
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/hipparchoutonara00hipp
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1431/tlg003/tlg1431.tlg003.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1894}
+  group: Greek astronomy and geography
+
+- id: theodosius-sphaerics
+  tier: B
+  title:
+    orig: Σφαιρικά
+    en: Spherics, 1927
+  date: c. 100 BCE
+  years: [-100, -100]
+  author: Theodosius of Bithynia (fl. c. 100 BCE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: theodosius-of-bithynia, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: The standard book on circles on a sphere, from Alexandria to the Renaissance.
+  size: ~220p
+  pages: 220
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/j.-l.-heiberg-theodosius-tripolites-sphaerica-berlin-1927
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1719/tlg001/tlg1719.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1927}
+  group: Greek astronomy and geography
+
+- id: geminus-introduction
+  tier: B
+  title:
+    orig: Εἰσαγωγὴ εἰς τὰ φαινόμενα
+    en: Introduction to the phenomena, 1898
+  date: c. 60 BCE
+  years: [-60, -60]
+  author: Geminus (fl. c. 60 BCE); ed. Karl Manitius (d. 1921)
+  people:
+    - {who: geminus, role: author}
+    - {who: karl-manitius, role: editor}
+  lang: [grc, deu]
+  why: A clear school book on calendar cycles and the sphere, with Babylonian numbers for the moon.
+  size: 426p
+  pages: 426
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/geminoueisagoget00gemi
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1383/tlg001/tlg1383.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1898}
+  group: Greek astronomy and geography
+
+- id: cleomedes-heavens
+  tier: B
+  title:
+    orig: Κυκλικὴ θεωρία μετεώρων
+    en: The heavens, 1891
+  date: c. 200 CE
+  years: [200, 200]
+  author: Cleomedes (c. 200 CE, date disputed); ed. Hermann Ziegler (d. before 1957)
+  people:
+    - {who: cleomedes, role: author}
+    - {who: hermann-ziegler, role: editor}
+  lang: [grc, lat]
+  why: The only detailed account of how Eratosthenes measured the Earth.
+  size: 274p
+  pages: 274
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/kleomedouskyklik00cleo
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1272/tlg001/tlg1272.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1891}
+  group: Greek astronomy and geography
+
+- id: menelaus-halley
+  tier: B
+  title:
+    orig: Menelai Sphaericorum libri III
+    en: Three books of spherics
+  date: c. 100 CE, Latin 1758
+  years: [100, 1758]
+  author: Menelaus of Alexandria (fl. 98 CE); tr. Edmond Halley (1656 to 1742)
+  people:
+    - {who: menelaus-of-alexandria, role: author}
+    - {who: edmond-halley, role: translator}
+  lang: [lat]
+  why: The first geometry of spherical triangles; the Greek is lost, this is Latin from Arabic and Hebrew.
+  size: 129p
+  pages: 129
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/menelaisphaeric00costgoog
+  group: Greek astronomy and geography
+
+- id: ptolemy-almagest
+  tier: A
+  title:
+    orig: Μαθηματικὴ σύνταξις
+    en: Almagest, 1898 and 1903
+  date: c. 150 CE
+  years: [150, 150]
+  author: Claudius Ptolemy (c. 100 to 170 CE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: claudius-ptolemy, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc]
+  why: A full mathematical astronomy with a chord table, models and tables, in use for 1400 years.
+  size: ~1150p
+  pages: 1150
+  claim: P
+  sources:
+    - name: part 1
+      url: https://archive.org/details/claudiiptolemaei01ptoluoft
+    - name: part 2
+      url: https://archive.org/details/claudiiptolemae07ptolgoog
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0363/tlg001/tlg0363.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1898, note: archive.org record of the scan}
+  group: Greek astronomy and geography
+
+- id: ptolemy-minor-works
+  tier: B
+  title:
+    orig: Opera astronomica minora
+    en: Minor astronomical works, 1907
+  date: c. 150 CE
+  years: [150, 150]
+  author: Claudius Ptolemy (c. 100 to 170 CE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: claudius-ptolemy, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: 'Planetary Hypotheses I, Phaseis, the Canobic Inscription, the introduction to the Handy Tables, and the Latin Analemma and Planisphere: nested spheres and two projections of the sphere.'
+  size: ~430p
+  pages: 430
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/heiberg-1907-claudii-ptolemaei-opera-quae-exstant-omnia
+  edition: {year: 1907}
+  group: Greek astronomy and geography
+
+- id: ptolemy-handy-tables
+  tier: B
+  title:
+    orig: Πρόχειροι κανόνες
+    en: Handy Tables, with the small commentary of Theon, 1822 to 1825
+  date: c. 160 CE, revised c. 370 CE
+  years: [160, 370]
+  author: Claudius Ptolemy (c. 100 to 170 CE) and Theon of Alexandria (fl. 364 CE); ed. Nicolas Halma (d. 1828)
+  people:
+    - {who: claudius-ptolemy, role: author}
+    - {who: theon-of-alexandria, role: author}
+    - {who: nicolas-halma, role: editor}
+  lang: [grc, fra]
+  why: The tables that working astronomers and astrologers really used.
+  size: 228p in part 1, three parts
+  pages: 228
+  claim: P
+  sources:
+    - name: part 1, 1822
+      url: https://archive.org/details/bub_gb_eJGecAWUTTQC
+  source_note: part 1, 1822; parts 2 and 3 to find
+  edition: {year: 1822, note: archive.org record of the scan}
+  group: Greek astronomy and geography
+
+- id: ptolemy-tetrabiblos
+  tier: C
+  title:
+    orig: Τετράβιβλος
+    roman: Tetrabiblos
+    en: Greek and Latin print of 1646
+  date: c. 160 CE
+  years: [160, 160]
+  author: Claudius Ptolemy (c. 100 to 170 CE)
+  people:
+    - {who: claudius-ptolemy, role: author}
+  lang: [grc, lat]
+  why: The textbook of astrology, the reason why rulers paid for astronomy.
+  size: 404p
+  pages: 404
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/claudiiptolemaei00ptol_0
+  edition: {year: 1646}
+  group: Greek astronomy and geography
+
+- id: ptolemy-geography
+  tier: A
+  title:
+    orig: Γεωγραφικὴ ὑφήγησις
+    en: Geography, 1843 to 1845
+  date: c. 150 CE
+  years: [150, 150]
+  author: Claudius Ptolemy (c. 100 to 170 CE); ed. Karl Friedrich August Nobbe (d. 1878)
+  people:
+    - {who: claudius-ptolemy, role: author}
+    - {who: karl-friedrich-august-nobbe, role: editor}
+  lang: [grc]
+  why: Two map projections in book I, then 8000 places by longitude and latitude.
+  size: ~840p in 3 vols, theory ~70p
+  pages: 840
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/claudiiptolemaei01ptol
+    - name: vol. 2
+      url: https://archive.org/details/claudiiptolemaei02ptol
+    - name: vol. 3
+      url: https://archive.org/details/claudiiptolemaei03ptol
+  edition: {year: 1843, note: archive.org record of the scan}
+  group: Greek astronomy and geography
+
+- id: vettius-valens
+  tier: C
+  title:
+    orig: Ἀνθολογίαι
+    en: Anthologies, 1908
+  date: c. 170 CE
+  years: [170, 170]
+  author: Vettius Valens (120 to c. 175 CE); ed. Wilhelm Kroll (d. 1939)
+  people:
+    - {who: vettius-valens, role: author}
+    - {who: wilhelm-kroll, role: editor}
+  lang: [grc]
+  why: Over 100 real horoscopes and many arithmetic shortcuts, some of them Babylonian.
+  size: 442p
+  pages: 442
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_OQ_gAAAAMAAJ
+  edition: {year: 1908}
+  group: Greek astronomy and geography
+
+- id: philo-belopoeica
+  tier: B
+  title:
+    orig: Βελοποιικά
+    en: Artillery construction, 1919
+  date: c. 230 BCE
+  years: [-230, -230]
+  author: Philo of Byzantium (fl. c. 230 BCE); ed. Hermann Diels (d. 1922) and Erwin Schramm (d. 1935)
+  people:
+    - {who: philo-of-byzantium, role: author}
+    - {who: hermann-diels, role: editor}
+    - {who: erwin-schramm, role: editor}
+  lang: [grc, deu]
+  why: 'It scales a catapult by doubling a cube: a formula from tests with real machines.'
+  size: 96p
+  pages: 96
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/philonsbelopoiik00philuoft
+  edition: {year: 1919}
+  group: Greek mechanics, optics and measurement
+
+- id: hero-metrica
+  tier: A
+  title:
+    orig: Μετρικά
+    en: Metrica, in *Opera* III, 1903
+  date: c. 60 CE
+  years: [60, 60]
+  author: Hero of Alexandria (fl. 62 CE); ed. Hermann Schöne (d. 1941)
+  people:
+    - {who: hero-of-alexandria, role: author}
+    - {who: hermann-schone, role: editor}
+  lang: [grc, deu]
+  why: Areas, volumes and divisions, with the triangle formula and a square root method; found in 1896.
+  size: ~190p of 400p
+  pages: 190
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/heronisalexandri03hero
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0559/tlg006/tlg0559.tlg006.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1903}
+  group: Greek mechanics, optics and measurement
+
+- id: hero-dioptra
+  tier: B
+  title:
+    orig: Διόπτρα
+    en: Dioptra, in *Opera* III, 1903
+  date: c. 62 CE
+  years: [62, 62]
+  author: Hero of Alexandria (fl. 62 CE); ed. Hermann Schöne (d. 1941)
+  people:
+    - {who: hero-of-alexandria, role: author}
+    - {who: hermann-schone, role: editor}
+  lang: [grc, deu]
+  why: 'Surveying with a sighting tool: a tunnel dug from both ends, a distance from Rome to Alexandria.'
+  size: ~130p of 400p
+  pages: 130
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/heronisalexandri03hero
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0559/tlg007/tlg0559.tlg007.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1903}
+  group: Greek mechanics, optics and measurement
+
+- id: hero-pneumatica-automata
+  tier: B
+  title:
+    orig: Πνευματικά, Αὐτοματοποιητική
+    en: Pneumatica and Automata, 1899
+  date: c. 62 CE
+  years: [62, 62]
+  author: Hero of Alexandria (fl. 62 CE); ed. Wilhelm Schmidt (d. 1905)
+  people:
+    - {who: hero-of-alexandria, role: author}
+    - {who: wilhelm-schmidt, role: editor}
+  lang: [grc, deu]
+  why: Devices that run by themselves; the automaton theatre follows a stored sequence of moves.
+  size: 606p
+  pages: 606
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/heronisalexandri01hero
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0559/tlg001/tlg0559.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1899}
+  group: Greek mechanics, optics and measurement
+
+- id: hero-mechanica-catoptrica
+  tier: B
+  title:
+    orig: Mechanica, Catoptrica
+    en: Mechanics, Mirrors, in *Opera* II, 1900
+  date: c. 60 CE
+  years: [60, 60]
+  author: Hero of Alexandria (fl. 62 CE); ed. Ludwig Nix (d. 1904) and Wilhelm Schmidt (d. 1905)
+  people:
+    - {who: hero-of-alexandria, role: author}
+    - {who: ludwig-nix, role: editor}
+    - {who: wilhelm-schmidt, role: editor}
+  lang: [ara, lat, grc, deu]
+  why: The five simple machines in Arabic, and the law of reflection as a shortest path, in Latin.
+  size: 520p
+  pages: 520
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/heronisalexandri21hero
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0559/tlg005/tlg0559.tlg005.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1900}
+  group: Greek mechanics, optics and measurement
+
+- id: heronian-geometrica
+  tier: B
+  title:
+    orig: Ὅροι, Γεωμετρικά, Στερεομετρικά
+    en: Definitions, Geometrica, Stereometrica, *Opera* IV and V, 1912 and 1914
+  date: c. 100 to 900 CE
+  years: [100, 900]
+  author: Hero of Alexandria and later compilers; ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: hero-of-alexandria, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, deu]
+  why: The problem books from which Greek and Byzantine pupils learned to measure.
+  size: 488p and ~390p
+  pages: 878
+  claim: P
+  sources:
+    - name: vol. 4
+      url: https://archive.org/details/heronisalexandri0004hero
+    - name: vol. 5
+      url: https://www.wilbourhall.org/pdfs/hero/Heronis%20Alexandrini%20opera%20quae%20supersunt%20VOL%20V.pdf
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0559/tlg010/tlg0559.tlg010.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1912, note: archive.org record of the scan}
+  group: Greek mechanics, optics and measurement
+
+- id: greek-metrological-writers
+  tier: C
+  title:
+    orig: Metrologicorum scriptorum reliquiae
+    en: Remains of the writers on measures, 1864 and 1866
+  date: c. 50 BCE to 600 CE
+  years: [-50, 600]
+  author: Didymus, Julian of Ascalon, Epiphanius and others; ed. Friedrich Hultsch (d. 1906)
+  people:
+    - {who: didymus, role: author}
+    - {who: julian-of-ascalon, role: author}
+    - {who: epiphanius, role: author}
+    - {who: friedrich-hultsch, role: editor}
+  lang: [grc, lat]
+  why: Tables of units for length, land and weight, needed for every problem text.
+  size: 396p and 310p
+  pages: 706
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/metrologicorum01hult
+    - name: vol. 2
+      url: https://archive.org/details/metrologicorum02hult
+  edition: {year: 1864, note: archive.org record of the scan}
+  group: Greek mechanics, optics and measurement
+
+- id: ptolemy-optics
+  tier: B
+  title:
+    orig: L'ottica di Claudio Tolomeo
+    en: Optics, 1885
+  date: c. 165 CE, Latin c. 1154
+  years: [165, 1154]
+  author: Claudius Ptolemy (c. 100 to 170 CE); ed. Gilberto Govi (d. 1889)
+  people:
+    - {who: claudius-ptolemy, role: author}
+    - {who: gilberto-govi, role: editor}
+  lang: [lat]
+  why: Measured tables of refraction; the text is a Latin version of a lost Arabic version of the lost Greek.
+  size: ~230p
+  pages: 230
+  claim: P
+  sources:
+    - name: PDF
+      url: https://www.wilbourhall.org/pdfs/ptolemy/L_Ottica_di_Claudio_Tolomeo2.pdf
+  edition: {year: 1885}
+  group: Greek mechanics, optics and measurement
+
+- id: anthemius-burning-mirrors
+  tier: B
+  title:
+    orig: Περὶ παραδόξων μηχανημάτων
+    en: On surprising devices
+  date: c. 530 CE
+  years: [530, 530]
+  author: Anthemius of Tralles (d. c. 534)
+  people:
+    - {who: anthemius-of-tralles, role: author}
+  lang: [grc]
+  why: The architect of Hagia Sophia draws an ellipse with a string and builds a parabolic mirror from its focus.
+  size: ~10p
+  pages: 10
+  claim: P
+  sources:
+    - name: Huxley 1959, lending copy, in copyright
+      url: https://archive.org/details/anthemiusoftrall0000huxl
+  source_note: old Greek print to find; Huxley 1959, lending copy, in copyright
+  edition: {year: 1959}
+  group: Greek mechanics, optics and measurement
+
+- id: nicomachus-arithmetic
+  tier: A
+  title:
+    orig: Ἀριθμητικὴ εἰσαγωγή
+    en: Introduction to arithmetic, 1866
+  date: c. 100 CE
+  years: [100, 100]
+  author: Nicomachus of Gerasa (c. 60 to 120 CE), from Jerash in Jordan; ed. Richard Hoche (d. 1906)
+  people:
+    - {who: nicomachus-of-gerasa, role: author}
+    - {who: richard-hoche, role: editor}
+  lang: [grc]
+  why: Through Boethius it taught number theory to Europe for a thousand years.
+  size: 228p
+  pages: 228
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/nicomachigerasen00nicouoft
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0358/tlg001/tlg0358.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1866}
+  group: Greek arithmetic and algebra
+
+- id: theon-smyrna-exposition
+  tier: B
+  title:
+    orig: Τῶν κατὰ τὸ μαθηματικὸν χρησίμων
+    en: Mathematics useful for reading Plato, 1878
+  date: c. 120 CE
+  years: [120, 120]
+  author: Theon of Smyrna (fl. c. 120 CE); ed. Eduard Hiller (d. 1891)
+  people:
+    - {who: theon-of-smyrna, role: author}
+    - {who: eduard-hiller, role: editor}
+  lang: [grc]
+  why: Side and diagonal numbers that approach the square root of 2, music and the planets.
+  size: 242p
+  pages: 242
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/theonissmyrnaei00theogoog
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1724/tlg001/tlg1724.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1878}
+  group: Greek arithmetic and algebra
+
+- id: diophantus-arithmetica
+  tier: A
+  title:
+    orig: Ἀριθμητικά, Περὶ πολυγώνων ἀριθμῶν
+    en: Arithmetica, six Greek books, and On polygonal numbers, 1893 and 1895
+  date: c. 250 CE, date disputed
+  years: [250, 250]
+  author: Diophantus of Alexandria; ed. Paul Tannery (d. 1904)
+  people:
+    - {who: diophantus-of-alexandria, role: author}
+    - {who: paul-tannery, role: editor}
+  lang: [grc, lat]
+  why: The start of algebraic signs and of equations in rational numbers.
+  size: 499p and ~340p
+  pages: 839
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/diophantialexan01plangoog
+    - name: vol. 2, scholia
+      url: https://www.wilbourhall.org/pdfs/diophantus_vol_II.pdf
+  edition: {year: 1893, note: archive.org record of the scan}
+  group: Greek arithmetic and algebra
+
+- id: diophantus-bachet-fermat
+  tier: A
+  title:
+    orig: Diophanti Alexandrini Arithmeticorum libri sex
+    en: Six books of arithmetic
+  date: 1621 and 1670
+  years: [1621, 1670]
+  author: Diophantus of Alexandria; ed. Claude Gaspard Bachet (1581 to 1638), notes by Pierre de Fermat (1607 to 1665)
+  people:
+    - {who: diophantus-of-alexandria, role: author}
+    - {who: claude-gaspard-bachet-de-meziriac, role: editor}
+    - {who: pierre-de-fermat, role: commentator}
+  lang: [grc, lat]
+  why: The printed text that Fermat read, and the 1670 edition with his notes, his last theorem among them.
+  size: 567p and 489p
+  pages: 1056
+  claim: P
+  sources:
+    - name: '1621'
+      url: https://archive.org/details/bub_gb_VLtUd1XY8ToC
+    - name: '1670'
+      url: https://archive.org/details/bub_gb_TbE_3aglZl4C
+  group: Greek arithmetic and algebra
+
+- id: greek-anthology-xiv
+  tier: B
+  title:
+    orig: Παλατινὴ ἀνθολογία
+    en: The Greek Anthology, Book 14
+  date: c. 300 BCE to 500 CE
+  years: [-300, 500]
+  author: Metrodorus (c. 500 CE) and others; ed. W. R. Paton (d. 1921)
+  people:
+    - {who: metrodorus, role: author}
+    - {who: w-r-paton, role: editor}
+  lang: [grc, eng]
+  why: XIV (Greek Anthology, book 14, in vol. 5, 1918). About 45 arithmetic riddles in verse, one on the age of Diophantus.
+  size: ~80p of 426p
+  pages: 80
+  claim: P
+  sources:
+    - name: vol. 5
+      url: https://archive.org/details/greekanthology0005wrpa
+  edition: {year: 1918}
+  group: Greek arithmetic and algebra
+
+- id: aristoxenus-harmonics
+  tier: B
+  title:
+    orig: Ἁρμονικὰ στοιχεῖα
+    en: Elements of harmonics, 1902
+  date: c. 320 BCE
+  years: [-320, -320]
+  author: Aristoxenus of Tarentum (c. 375 to 300 BCE); ed. Henry S. Macran (d. 1937)
+  people:
+    - {who: aristoxenus-of-tarentum, role: author}
+    - {who: henry-s-macran, role: editor}
+  lang: [grc, eng]
+  why: The first surviving theory of music, which treats pitch as a continuum and not as ratios.
+  size: 324p
+  pages: 324
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/aristoxenouharmo00arisuoft
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0088/tlg001/tlg0088.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1902}
+  group: Greek music theory
+
+- id: euclid-sectio-canonis
+  tier: B
+  title:
+    orig: Κατατομὴ κανόνος
+    en: Division of the monochord, 1916
+  date: c. 300 BCE, author disputed
+  years: [-300, -300]
+  author: Attributed to Euclid; ed. Heinrich Menge (d. before 1957)
+  people:
+    - {who: euclid, role: attributed}
+    - {who: heinrich-menge, role: editor}
+  lang: [grc, lat]
+  why: It proves by number theory that a whole tone has no equal half.
+  size: ~25p of 356p
+  pages: 25
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/euclidisoperaomn08eucl
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg1799/tlg015/tlg1799.tlg015.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1916}
+  group: Greek music theory
+
+- id: greek-music-handbooks
+  tier: B
+  title:
+    orig: Musici scriptores Graeci
+    en: Greek writers on music, 1895
+  date: c. 100 to 400 CE
+  years: [100, 400]
+  author: Cleonides, Nicomachus, Bacchius, Gaudentius, Alypius; ed. Karl von Jan (d. 1899)
+  people:
+    - {who: cleonides, role: author}
+    - {who: nicomachus-of-gerasa, role: author}
+    - {who: bacchius, role: author}
+    - {who: gaudentius, role: author}
+    - {who: alypius, role: author}
+    - {who: karl-von-jan, role: editor}
+  lang: [grc, lat]
+  why: Five handbooks and the tables of note signs, the key to ancient scores.
+  size: 612p
+  pages: 612
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/musiciscriptores01jank
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0358/tlg002/tlg0358.tlg002.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1895}
+  group: Greek music theory
+
+- id: ptolemy-harmonics
+  tier: A
+  title:
+    orig: Ἁρμονικά
+    en: Harmonics, in Wallis, *Opera* III, 1699, with Porphyry and Bryennius
+  date: c. 150 CE
+  years: [150, 150]
+  author: Claudius Ptolemy (c. 100 to 170 CE); ed. John Wallis (d. 1703)
+  people:
+    - {who: claudius-ptolemy, role: author}
+    - {who: john-wallis, role: editor}
+  lang: [grc, lat]
+  why: Theory and measured strings tested against each other; Kepler used it.
+  size: ~150p of 1230p
+  pages: 150
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_QQjv6qFa-QoC
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0363/tlg011/tlg0363.tlg011.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1699}
+  group: Greek music theory
+
+- id: aristides-quintilianus
+  tier: C
+  title:
+    orig: Περὶ μουσικῆς
+    en: On music, in *Antiquae musicae auctores septem*, 1652
+  date: c. 250 CE, date disputed
+  years: [250, 250]
+  author: Aristides Quintilianus; ed. Marcus Meibom (d. 1710)
+  people:
+    - {who: aristides-quintilianus, role: author}
+    - {who: marcus-meibom, role: editor}
+  lang: [grc, lat]
+  why: The fullest ancient work that joins music, number and the soul.
+  size: ~160p of 910p
+  pages: 160
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_JgtAAAAAcAAJ
+  edition: {year: 1652}
+  group: Greek music theory
+
+- id: pappus-collection
+  tier: A
+  title:
+    orig: Συναγωγή
+    en: Collection, 1876 to 1878
+  date: c. 320 CE
+  years: [320, 320]
+  author: Pappus of Alexandria (fl. 320 CE); ed. Friedrich Hultsch (d. 1906)
+  people:
+    - {who: pappus-of-alexandria, role: author}
+    - {who: friedrich-hultsch, role: editor}
+  lang: [grc, lat]
+  why: A guide to higher Greek geometry, with the centroid theorem, the hexagon theorem and the problem that led Descartes to coordinates.
+  size: ~1530p
+  pages: 1530
+  claim: P
+  sources:
+    - name: vol. 1
+      url: https://archive.org/details/pappialexandrin02pappgoog
+    - name: vol. 2
+      url: https://archive.org/details/pappialexandrin01hultgoog
+    - name: vol. 3
+      url: https://archive.org/details/pappialexandrin02hultgoog
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg2032/tlg001/tlg2032.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1876, note: archive.org record of the scan}
+  group: Late antique teachers and commentators
+
+- id: theon-hypatia-almagest
+  tier: A
+  title:
+    orig: Εἰς τὴν Πτολεμαίου μαθηματικὴν σύνταξιν
+    en: Commentary on the Almagest, Basel 1538
+  date: c. 370 CE
+  years: [370, 370]
+  author: Theon of Alexandria (fl. 364 CE) and Hypatia (d. 415 CE)
+  people:
+    - {who: theon-of-alexandria, role: author}
+    - {who: hypatia, role: author}
+  lang: [grc]
+  why: It works the sums of Ptolemy in full; the heading of book III names the text revised by Hypatia, daughter of Theon.
+  size: ~430p
+  pages: 430
+  claim: P
+  sources:
+    - name: Almagest and commentary, 1538
+      url: https://archive.org/details/bub_gb_rHvWWOZyjHQC
+  edition: {year: 1538}
+  group: Late antique teachers and commentators
+
+- id: iamblichus-mathematics
+  tier: B
+  title:
+    orig: De communi mathematica scientia; In Nicomachi arithmeticam
+    en: On general mathematical science, 1891; On the arithmetic of Nicomachus, 1894
+  date: c. 300 CE
+  years: [300, 300]
+  author: Iamblichus (c. 245 to 325 CE), from Chalcis in Syria; ed. Nicola Festa (d. c. 1940) and Ermenegildo Pistelli (d. 1927)
+  people:
+    - {who: iamblichus, role: author}
+    - {who: nicola-festa, role: editor}
+    - {who: ermenegildo-pistelli, role: editor}
+  lang: [grc]
+  why: The Pythagorean view of mathematics, and the bloom of Thymaridas, a rule for linear equations.
+  size: 186p and ~210p
+  pages: 396
+  claim: P
+  sources:
+    - name: '1891'
+      url: https://archive.org/details/iamblichidecommu0000iamb
+    - name: '1894'
+      url: https://archive.org/details/iamblichiinnicom00iamb
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg2023/tlg003/tlg2023.tlg003.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1894, note: archive.org record of the scan}
+  group: Late antique teachers and commentators
+
+- id: proclus-euclid
+  tier: A
+  title:
+    orig: Εἰς τὸ πρῶτον τῶν Εὐκλείδου στοιχείων
+    en: Commentary on book I of the Elements, 1873
+  date: c. 450 CE
+  years: [450, 450]
+  author: Proclus (412 to 485 CE); ed. Gottfried Friedlein (d. 1875)
+  people:
+    - {who: proclus, role: author}
+    - {who: gottfried-friedlein, role: editor}
+  lang: [grc]
+  why: The main source for early Greek geometry and the first long debate on the parallel postulate.
+  size: 532p
+  pages: 532
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/proclidiadochiin00procuoft
+  edition: {year: 1873}
+  group: Late antique teachers and commentators
+
+- id: proclus-hypotyposis
+  tier: B
+  title:
+    orig: Ὑποτύπωσις τῶν ἀστρονομικῶν ὑποθέσεων
+    en: Outline of the astronomical hypotheses, 1909
+  date: c. 450 CE
+  years: [450, 450]
+  author: Proclus (412 to 485 CE); ed. Karl Manitius (d. 1921)
+  people:
+    - {who: proclus, role: author}
+    - {who: karl-manitius, role: editor}
+  lang: [grc, deu]
+  why: A critical summary of the Almagest with instruments.
+  size: ~420p
+  pages: 420
+  claim: P
+  sources:
+    - name: PDF
+      url: https://www.wilbourhall.org/pdfs/proclus/Hypotyposis_astronomicarum_positionum.pdf
+  edition: {year: 1909}
+  group: Late antique teachers and commentators
+
+- id: eutocius-archimedes
+  tier: B
+  title:
+    orig: Commentarii in Archimedem
+    en: Commentaries on Archimedes, in *Opera* III, 1915
+  date: c. 520 CE
+  years: [520, 520]
+  author: Eutocius of Ascalon (c. 480 to 540 CE), from Palestine; ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: eutocius-of-ascalon, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc, lat]
+  why: It keeps eleven solutions of the doubling of the cube and a cubic equation by conics.
+  size: ~320p of 556p
+  pages: 320
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/archimedisoperao0000jlhe
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg4072/tlg001/tlg4072.tlg001.1st1K-grc1.xml
+      kind: text
+  edition: {year: 1915}
+  group: Late antique teachers and commentators
+
+- id: philoponus-mathematics
+  tier: B
+  title:
+    orig: Περὶ τῆς τοῦ ἀστρολάβου χρήσεως
+    en: On the use of the astrolabe, Rheinisches Museum 6, 1839
+  date: c. 530 CE
+  years: [530, 530]
+  author: John Philoponus (c. 490 to 570 CE); ed. H. Hase (19th c.)
+  people:
+    - {who: john-philoponus, role: author}
+    - {who: h-hase, role: editor}
+  lang: [grc]
+  why: The oldest extant treatise on the astrolabe. His commentary on Nicomachus (ed. Hoche, 1864) is still to find.
+  size: ~45p
+  pages: 45
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/jstor-41247540
+  edition: {year: 1839}
+  group: Late antique teachers and commentators
+
+- id: simplicius-de-caelo
+  tier: B
+  title:
+    orig: In Aristotelis De caelo commentaria
+    en: Commentary on On the heavens, 1894
+  date: c. 540 CE
+  years: [540, 540]
+  author: Simplicius (c. 490 to 560 CE); ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: simplicius, role: author}
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc]
+  why: Our main source for the homocentric spheres of Eudoxus.
+  size: ~780p, spheres ~20p
+  pages: 780
+  claim: P
+  sources:
+    - name: text
+      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg4013/tlg001/tlg4013.tlg001.1st1K-grc1.xml
+      kind: text
+  source_note: scan to find + text
+  edition: {year: 1894}
+  group: Late antique teachers and commentators
+
+- id: ars-eudoxi
+  tier: C
+  title:
+    orig: Eudoxi ars astronomica
+    en: Papyrus Louvre N 2325, 1887
+  date: c. 190 BCE
+  years: [-190, -190]
+  author: Anonymous; ed. Friedrich Blass (d. 1907)
+  people:
+    - {who: friedrich-blass, role: editor}
+  lang: [grc]
+  why: The oldest Greek scientific manuscript with pictures.
+  size: 37p
+  pages: 37
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/eudoxiarsastron00blasgoog
+  edition: {year: 1887}
+  group: Greek papyri, inscriptions and objects
+
+- id: euclid-oxyrhynchus-29
+  tier: A
+  title:
+    orig: P. Oxy. I 29
+    en: Elements II 5, with a figure, 1898
+  date: c. 75 to 125 CE
+  years: [75, 125]
+  author: Anonymous; ed. B. P. Grenfell (d. 1926) and A. S. Hunt (d. 1934)
+  people:
+    - {who: b-p-grenfell, role: editor}
+    - {who: a-s-hunt, role: editor}
+  lang: [grc]
+  why: One of the oldest pieces of the Elements with a diagram.
+  size: 1 fragment, 2p
+  pages: 2
+  claim: P
+  sources:
+    - name: edition
+      url: https://archive.org/details/oxyrhynchuspapyr0001unse
+    - name: Commons images
+      url: https://commons.wikimedia.org/wiki/Category:Papyrus_Oxyrhynchus_29
+  edition: {year: 1898}
+  group: Greek papyri, inscriptions and objects
+
+- id: akhmim-mathematical-papyrus
+  tier: B
+  title:
+    orig: Le papyrus mathématique d'Akhmîm
+    en: The mathematical papyrus of Akhmim
+  date: c. 500 to 800 CE
+  years: [500, 800]
+  author: Anonymous, Panopolis (Akhmim); ed. Jules Baillet (d. 1923)
+  people:
+    - {who: jules-baillet, role: editor}
+  lang: [grc, fra]
+  why: '(1892). Fifty problems and tables of unit fractions: the old Egyptian arithmetic in Greek.'
+  size: 89p and plates
+  pages: 89
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/MMAF9.1
+  edition: {year: 1892}
+  group: Greek papyri, inscriptions and objects
+
+- id: bagnall-jones-codex
+  tier: B
+  title:
+    orig: P.Math.
+    en: Mathematics, metrology and model contracts, 2020
+  date: c. 350 CE
+  years: [350, 350]
+  author: Anonymous, Egypt; ed. Roger Bagnall and Alexander Jones (living)
+  people:
+    - {who: roger-bagnall, role: editor}
+    - {who: alexander-jones, role: editor}
+  lang: [grc]
+  why: A whole codex from a school for clerks and surveyors.
+  size: 1 codex
+  claim: C
+  edition: {year: 2020}
+  group: Greek papyri, inscriptions and objects
+
+- id: antikythera-mechanism
+  tier: A
+  title:
+    orig: Antikythera mechanism
+    en: A geared calculator, with inscriptions
+  date: c. 200 to 60 BCE, date disputed
+  years: [-200, -60]
+  author: Anonymous, found off Antikythera
+  lang: [grc]
+  why: Gear trains that carry the moon cycles and an eclipse forecast, with an instruction text in Greek.
+  size: 82 fragments
+  claim: '?'
+  sources:
+    - name: Commons images
+      url: https://commons.wikimedia.org/wiki/Category:Antikythera_Mechanism
+    - name: Freeth and others 2021, CC BY 4.0
+      url: https://www.nature.com/articles/s41598-021-84310-w
+  edition: {year: 2021}
+  group: Greek papyri, inscriptions and objects
+
+- id: keskintos-inscription
+  tier: C
+  title:
+    orig: IG XII 1, 913
+    en: Periods of the planets, 1895
+  date: c. 100 BCE
+  years: [-100, -100]
+  author: Anonymous, Keskintos, Rhodes; ed. Friedrich Hiller von Gaertringen (d. 1947)
+  people:
+    - {who: friedrich-hiller-von-gaertringen, role: editor}
+  lang: [grc]
+  why: The only planetary theory cut in stone between Hipparchus and Ptolemy.
+  size: 1 stone, 15 lines
+  claim: P
+  edition: {year: 1895}
+  group: Greek papyri, inscriptions and objects
+
+- id: salamis-tablet
+  tier: C
+  title:
+    orig: Salamis tablet
+    en: A marble counting board
+  date: c. 300 BCE, date uncertain
+  years: [-300, -300]
+  author: Anonymous, Salamis
+  lang: [grc]
+  why: The largest surviving ancient abacus with its number signs.
+  size: 1 object
+  claim: P
+  sources:
+    - name: plate after Kubitschek, 1899
+      url: https://commons.wikimedia.org/wiki/File:Salaminische_Tafel_Salamis_Tablet_nach_Wilhelm_Kubitschek_Numismatische_Zeitschrift_Bd_31_Wien_1899_p._394_ff.jpg
+  edition: {year: 1899}
+  group: Greek papyri, inscriptions and objects
+
+- id: vitruvius-architecture
+  tier: B
+  title:
+    orig: De architectura
+    en: On architecture, 1899
+  date: c. 25 BCE
+  years: [-25, -25]
+  author: Vitruvius (c. 80 to 15 BCE); ed. Valentin Rose (d. 1916)
+  people:
+    - {who: vitruvius, role: author}
+    - {who: valentin-rose, role: editor}
+  lang: [lat]
+  why: Ratios, acoustics, water levels, sundials by the analemma, and machines; the only large Roman book on building that survives.
+  size: ~340p
+  pages: 340
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/vitruviidearchit00vitr_0
+    - name: text
+      url: https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi1056/phi001/phi1056.phi001.perseus-lat2.xml
+      kind: text
+  edition: {year: 1899}
+  group: Rome and the Latin West to 636
+
+- id: roman-land-surveyors
+  tier: A
+  title:
+    orig: Gromatici veteres
+    en: The writings of the Roman land surveyors
+  date: c. 80 to 500 CE
+  years: [80, 500]
+  author: Frontinus, Hyginus, Balbus, Siculus Flaccus, Nipsus and others; ed. Karl Lachmann (d. 1851) and Carl Thulin (d. 1921)
+  people:
+    - {who: frontinus, role: author}
+    - {who: hyginus, role: author}
+    - {who: balbus, role: author}
+    - {who: siculus-flaccus, role: author}
+    - {who: nipsus, role: author}
+    - {who: karl-lachmann, role: editor}
+    - {who: carl-thulin, role: editor}
+  lang: [lat]
+  why: (1848) and *Corpus agrimensorum Romanorum* I 1 (1913). How Rome divided land on a grid, with coloured diagrams in the manuscripts.
+  size: 554p and 238p
+  pages: 792
+  claim: P
+  sources:
+    - name: Lachmann
+      url: https://archive.org/details/b29336296
+    - name: Thulin
+      url: https://archive.org/details/corpusagrimensor01thuluoft
+  edition: {year: 1848, note: archive.org record of the scan}
+  group: Rome and the Latin West to 636
+
+- id: epaphroditus-vitruvius-rufus
+  tier: B
+  title:
+    orig: Podismus and related excerpts
+    en: in *Gerberti Opera mathematica*, 1899
+  date: c. 150 to 300 CE
+  years: [150, 300]
+  author: Epaphroditus and Vitruvius Rufus; ed. Nikolai Bubnov (d. c. 1943)
+  people:
+    - {who: epaphroditus, role: author}
+    - {who: vitruvius-rufus, role: author}
+    - {who: nikolai-bubnov, role: editor}
+  lang: [lat]
+  why: Right triangles in whole numbers and polygonal numbers in the hands of Roman surveyors.
+  size: ~40p of 765p
+  pages: 40
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/operamathematic00bubngoog
+  edition: {year: 1899}
+  group: Rome and the Latin West to 636
+
+- id: maecianus-fractions
+  tier: C
+  title:
+    orig: Assis distributio
+    en: Division of the unit, in *Metrologicorum scriptorum reliquiae* II, 1866
+  date: c. 146 CE
+  years: [146, 146]
+  author: Lucius Volusius Maecianus (c. 110 to 175 CE); ed. Friedrich Hultsch (d. 1906)
+  people:
+    - {who: lucius-volusius-maecianus, role: author}
+    - {who: friedrich-hultsch, role: editor}
+  lang: [lat]
+  why: A jurist explains Roman fractions by twelfths to the young Marcus Aurelius.
+  size: ~12p of 310p
+  pages: 12
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/metrologicorum02hult
+  edition: {year: 1866}
+  group: Rome and the Latin West to 636
+
+- id: calcidius-timaeus
+  tier: B
+  title:
+    orig: Platonis Timaeus interprete Chalcidio
+    en: Timaeus with commentary, 1876
+  date: c. 350 CE
+  years: [350, 350]
+  author: Calcidius (4th c. CE); ed. Johann Wrobel (d. before 1957)
+  people:
+    - {who: calcidius, role: author}
+    - {who: johann-wrobel, role: editor}
+  lang: [lat]
+  why: For 800 years the only large work of Plato in Latin, with proofs on means and epicycles.
+  size: ~420p
+  pages: 420
+  claim: P
+  sources:
+    - name: text
+      url: https://fenyx.me/browse/CHALTIM
+      kind: text
+  source_note: scan to find + text
+  edition: {year: 1876}
+  group: Rome and the Latin West to 636
+
+- id: augustine-de-musica
+  tier: B
+  title:
+    orig: De musica
+    en: On music
+  date: 387 to 391 CE
+  years: [387, 391]
+  author: Augustine of Hippo (354 to 430 CE), from Thagaste in Algeria
+  people:
+    - {who: augustine-of-hippo, role: author}
+  lang: [lat]
+  why: Six books that count rhythm as ratios and ask where number lives in the mind.
+  size: ~110p
+  pages: 110
+  claim: P
+  sources:
+    - name: text
+      url: https://www.augustinus.it/latino/musica/index2.htm
+      kind: text
+  source_note: scan to find + text
+  group: Rome and the Latin West to 636
+
+- id: martianus-capella
+  tier: B
+  title:
+    orig: De nuptiis Philologiae et Mercurii
+    en: On the marriage of Philology and Mercury
+  date: c. 420 CE
+  years: [420, 420]
+  author: Martianus Capella (fl. c. 420 CE), from Carthage; ed. Franz Eyssenhardt (d. 1901)
+  people:
+    - {who: martianus-capella, role: author}
+    - {who: franz-eyssenhardt, role: editor}
+  lang: [lat]
+  why: VI to IX (The marriage of Philology and Mercury, 1866). The seven liberal arts as a story, and circles of Venus and Mercury around the sun.
+  size: 569p, four books ~200p
+  pages: 569
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_VreiWQrPVCcC
+  edition: {year: 1866}
+  group: Rome and the Latin West to 636
+
+- id: victorius-calculus
+  tier: B
+  title:
+    orig: Calculus
+    en: Table of products and fractions, 1872
+  date: c. 450 CE
+  years: [450, 450]
+  author: Victorius of Aquitaine (fl. 457 CE); ed. Gottfried Friedlein (d. 1875)
+  people:
+    - {who: victorius-of-aquitaine, role: author}
+    - {who: gottfried-friedlein, role: editor}
+  lang: [lat]
+  why: The only large Roman multiplication table that we have.
+  size: 32p
+  pages: 32
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_szwi8n9DjF8C
+  edition: {year: 1872}
+  group: Rome and the Latin West to 636
+
+- id: boethius-arithmetic
+  tier: A
+  title:
+    orig: De institutione arithmetica
+    en: On arithmetic, 1867
+  date: c. 500 CE
+  years: [500, 500]
+  author: Boethius (c. 480 to 524 CE); ed. Gottfried Friedlein (d. 1875)
+  people:
+    - {who: boethius, role: author}
+    - {who: gottfried-friedlein, role: editor}
+  lang: [lat]
+  why: 'Nicomachus in Latin: the number theory of every medieval school.'
+  size: ~170p of 527p
+  pages: 170
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/aniciimanliitor01friegoog
+    - name: text
+      url: https://la.wikisource.org/wiki/De_Arithmetica
+      kind: text
+  edition: {year: 1867}
+  group: Rome and the Latin West to 636
+
+- id: boethius-music
+  tier: B
+  title:
+    orig: De institutione musica
+    en: On music, 1867
+  date: c. 505 CE
+  years: [505, 505]
+  author: Boethius (c. 480 to 524 CE); ed. Gottfried Friedlein (d. 1875)
+  people:
+    - {who: boethius, role: author}
+    - {who: gottfried-friedlein, role: editor}
+  lang: [lat]
+  why: The main source of Greek harmonics in the Latin West.
+  size: ~200p of 527p
+  pages: 200
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/aniciimanliitor01friegoog
+    - name: text of book I
+      url: https://fenyx.me/browse/BOEMUS1
+      kind: text
+  edition: {year: 1867}
+  group: Rome and the Latin West to 636
+
+- id: pseudo-boethius-geometry
+  tier: B
+  title:
+    orig: Geometria quae fertur Boetii
+    en: Geometry ascribed to Boethius, 1867
+  date: c. 800 to 1050 CE, with older parts
+  years: [800, 1050]
+  author: Pseudo-Boethius; ed. Gottfried Friedlein (d. 1875)
+  people:
+    - {who: pseudo-boethius, role: author}
+    - {who: gottfried-friedlein, role: editor}
+  lang: [lat]
+  why: Pieces of a lost Latin Euclid, and an abacus with early Western forms of the Indian digits.
+  size: ~60p of 527p
+  pages: 60
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/aniciimanliitor01friegoog
+  edition: {year: 1867}
+  group: Rome and the Latin West to 636
+
+- id: stephanus-handy-tables
+  tier: C
+  title:
+    orig: De Stephano Alexandrino
+    en: 1880; extracts from the explanation of the Handy Tables
+  date: c. 617 CE
+  years: [617, 617]
+  author: Stephanus of Alexandria (fl. 610 CE); ed. Hermann Usener (d. 1905)
+  people:
+    - {who: stephanus-of-alexandria, role: author}
+    - {who: hermann-usener, role: editor}
+  lang: [grc, lat]
+  why: Alexandrian astronomy moved to Constantinople, with examples for the year 617.
+  size: 58p
+  pages: 58
+  claim: P
+  sources:
+    - name: Google Books
+      url: https://books.google.com/books?id=bHy7nQEACAAJ
+  edition: {year: 1880}
+  group: Byzantium to 1453
+
+- id: quadrivium-1008
+  tier: B
+  title:
+    orig: Anonymi logica et quadrivium
+    en: Logic and the four mathematical arts, 1929
+  date: 1007 to 1008
+  years: [1007, 1008]
+  author: Anonymous; ed. J. L. Heiberg (d. 1928)
+  people:
+    - {who: j-l-heiberg, role: editor}
+  lang: [grc]
+  why: A dated Byzantine school course; early prints give it to Psellus.
+  size: ~170p
+  pages: 170
+  claim: P
+  sources:
+    - name: Royal Danish Academy
+      url: http://publ.royalacademy.dk/books/265
+    - name: print of 1647
+      url: https://archive.org/details/bub_gb_t2AANntDQwUC
+  group: Byzantium to 1453
+
+- id: pachymeres-quadrivium
+  tier: B
+  title:
+    orig: Σύνταγμα τῶν τεσσάρων μαθημάτων
+    en: Treatise on the four mathematical sciences, 1940
+  date: c. 1300
+  years: [1300, 1300]
+  author: George Pachymeres (1242 to c. 1310); ed. Paul Tannery (d. 1904) and E. Stéphanou
+  people:
+    - {who: george-pachymeres, role: author}
+    - {who: paul-tannery, role: editor}
+    - {who: e-stephanou, role: editor}
+  lang: [grc]
+  why: The largest Byzantine course book, with a long section on Diophantus.
+  size: ~460p
+  pages: 460
+  claim: '?'
+  edition: {year: 1940}
+  group: Byzantium to 1453
+
+- id: planudes-indian-calculation
+  tier: A
+  title:
+    orig: Ψηφοφορία κατ᾽ Ἰνδούς
+    en: Calculation by the Indian method, 1865
+  date: c. 1300
+  years: [1300, 1300]
+  author: Maximus Planudes (c. 1260 to 1305); ed. C. J. Gerhardt (d. 1899)
+  people:
+    - {who: maximus-planudes, role: author}
+    - {who: c-j-gerhardt, role: editor}
+  lang: [grc]
+  why: The Greek introduction to the zero and the Indian digits, in their Persian forms.
+  size: ~60p
+  pages: 60
+  claim: P
+  sources:
+    - name: Munich
+      url: https://www.digitale-sammlungen.de/en/details/bsb10216134
+  edition: {year: 1865}
+  group: Byzantium to 1453
+
+- id: pediasimus-geometry
+  tier: C
+  title:
+    orig: Γεωμετρία
+    en: Die Geometrie des Pediasimus, 1866
+  date: c. 1300
+  years: [1300, 1300]
+  author: John Pediasimus (c. 1250 to 1314); ed. Gottfried Friedlein (d. 1875)
+  people:
+    - {who: john-pediasimus, role: author}
+    - {who: gottfried-friedlein, role: editor}
+  lang: [grc]
+  why: Practical measuring in the line of Hero, used in Byzantine schools.
+  size: 40p
+  pages: 40
+  claim: P
+  sources:
+    - name: Google Books
+      url: https://books.google.com/books?id=x2NFAAAAcAAJ
+  edition: {year: 1866}
+  group: Byzantium to 1453
+
+- id: moschopoulos-magic-squares
+  tier: A
+  title:
+    orig: Παράδοσις εἰς τὴν εὕρεσιν τῶν τετραγώνων ἀριθμῶν
+    en: On magic squares, in *Mémoires scientifiques* IV, 1920
+  date: c. 1315
+  years: [1315, 1315]
+  author: Manuel Moschopoulos (c. 1265 to 1316); ed. Paul Tannery (d. 1904)
+  people:
+    - {who: manuel-moschopoulos, role: author}
+    - {who: paul-tannery, role: editor}
+  lang: [grc, fra]
+  why: General rules for magic squares of odd order and of order 4, 8, 12 and so on.
+  size: ~34p of 472p
+  pages: 34
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/paultannerymemoi022133mbp
+  edition: {year: 1920}
+  group: Byzantium to 1453
+
+- id: rhabdas-letters
+  tier: B
+  title:
+    orig: Notice sur les deux lettres arithmétiques de Nicolas Rhabdas
+    en: Two arithmetic letters, 1886
+  date: '1341'
+  years: [1341, 1341]
+  author: Nicholas Rhabdas (fl. 1341), of Smyrna; ed. Paul Tannery (d. 1904)
+  people:
+    - {who: nicholas-rhabdas, role: author}
+    - {who: paul-tannery, role: editor}
+  lang: [grc, fra]
+  why: Finger counting, square roots and the rule of three for trade.
+  size: ~140p
+  pages: 140
+  claim: P
+  sources:
+    - name: Sorbonne
+      url: https://patrimoine.sorbonne-universite.fr/fonds/item/989-notice-sur-les-deux-lettres-arithmetiques-de-nicolas-rhabdas
+    - name: 1920 reprint
+      url: https://archive.org/details/paultannerymemoi022133mbp
+  edition: {year: 1920, note: archive.org record of the scan}
+  group: Byzantium to 1453
+
+- id: barlaam-logistic
+  tier: B
+  title:
+    orig: Λογιστική
+    en: Logistic, Paris, c. 1600
+  date: c. 1335
+  years: [1335, 1335]
+  author: Barlaam of Seminara (c. 1290 to 1348); ed. John Chamber (d. 1604)
+  people:
+    - {who: barlaam-of-seminara, role: author}
+    - {who: john-chamber, role: editor}
+  lang: [grc, lat]
+  why: Fractions and ratios proved in the style of Euclid, by a monk from Calabria who taught in Constantinople.
+  size: 316p
+  pages: 316
+  claim: P
+  sources:
+    - name: Google Books
+      url: https://books.google.com/books?id=Phs8AAAAcAAJ
+  edition: {year: 1600}
+  group: Byzantium to 1453
+
+- id: gregoras-eclipses-calendar
+  tier: C
+  title:
+    orig: Ῥωμαϊκὴ ἱστορία
+    roman: Roman history, vol. 1, 1829
+    en: the chapter on Easter
+  date: c. 1330 to 1355
+  years: [1330, 1355]
+  author: Nicephorus Gregoras (c. 1295 to 1360); ed. Ludwig Schopen (d. 1867)
+  people:
+    - {who: nicephorus-gregoras, role: author}
+    - {who: ludwig-schopen, role: editor}
+  lang: [grc, lat]
+  why: He computed the error of the Julian calendar and asked the emperor to mend it, 250 years before the Gregorian reform.
+  size: 691p, chapter ~10p
+  pages: 691
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/nicephorigregor06schogoog
+  edition: {year: 1829}
+  group: Byzantium to 1453
+
+- id: chrysococces-persian-tables
+  tier: B
+  title:
+    orig: Ἐξήγησις εἰς τὴν σύνταξιν τῶν Περσῶν
+    roman: Explanation of the Persian tables
+    en: extracts in *Astronomia Philolaica*, 1645
+  date: c. 1347
+  years: [1347, 1347]
+  author: George Chrysococces (fl. 1347); extracts in Ismaël Boulliau (1605 to 1694)
+  people:
+    - {who: george-chrysococces, role: author}
+    - {who: ismael-boulliau, role: related}
+  lang: [grc, lat]
+  why: Persian astronomy in Greek, from Tabriz by way of Trebizond.
+  size: extracts ~30p of 825p
+  pages: 30
+  claim: P
+  sources:
+    - name: archive.org
+      url: https://archive.org/details/bub_gb_Y4YzVNIu2y8C
+  edition: {year: 1645}
+  group: Byzantium to 1453
+
+- id: meliteniotes-tribiblos
+  tier: C
+  title:
+    orig: Ἀστρονομικὴ τρίβιβλος
+    en: Three books of astronomy
+  date: c. 1352
+  years: [1352, 1352]
+  author: Theodore Meliteniotes (c. 1320 to 1393)
+  people:
+    - {who: theodore-meliteniotes, role: author}
+  lang: [grc]
+  why: 'The largest Byzantine astronomy: astrolabe, Ptolemy, Persian tables.'
+  size: 3 books
+  claim: C
+  group: Byzantium to 1453
+
+- id: byzantine-problem-books
+  tier: B
+  title:
+    orig: Codex Par. suppl. gr. 387 and Codex Vindob. phil. gr. 65
+    en: Two Byzantine reckoning books, edited 1968 and 1963
+  date: c. 1300 to 1450
+  years: [1300, 1450]
+  author: Anonymous; ed. Kurt Vogel (d. 1985) and Herbert Hunger (d. 2000)
+  people:
+    - {who: kurt-vogel, role: editor}
+    - {who: herbert-hunger, role: editor}
+  lang: [grc, deu]
+  why: Several hundred problems on trade, coins and areas; the later one uses decimal fractions.
+  size: ~160p and ~130p
+  pages: 290
+  claim: C
+  group: Byzantium to 1453

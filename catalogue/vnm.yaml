@@ -1,0 +1,933 @@
+# The catalogue, area vnm. The format is in docs/catalogue.md.
+
+- id: luong-the-vinh-toan-phap-dai-thanh
+  tier: A
+  title:
+    orig: 算法大成
+    roman: Toán pháp đại thành
+    en: Great Compendium of Calculation Methods
+  date: 15th century (tradition); MS before 1934
+  years: [1401, 1500]
+  author: attributed to Lương Thế Vinh (1441 to c. 1496)
+  people:
+    - {who: luong-the-vinh, role: attributed}
+  lang: [lzh, vie]
+  why: The best known Vietnamese arithmetic, 138 problems, linked by tradition to the scholar who is the patron of calculation in Vietnam.
+  size: 240p
+  pages: 240
+  claim: P
+  sources:
+    - name: record A.2931
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=8586&cid=78586
+  source_note: to find (images not online; record A.2931, 1944 copy VHv.1152, 136p)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: nguyen-huu-than-y-trai-toan-phap
+  tier: A
+  title:
+    orig: 意齋算法一得錄
+    roman: Ý Trai toán pháp nhất đắc lục
+    en: What Ý Trai Gained in Calculation
+  date: '1829'
+  years: [1829, 1829]
+  author: Nguyễn Hữu Thận (1756 to 1831)
+  people:
+    - {who: nguyen-huu-than, role: author}
+  lang: [lzh]
+  why: 'Eight books by a head of the astronomy office who had been envoy to Beijing in 1809: the most advanced Vietnamese mathematical work in Hán.'
+  size: 475p
+  pages: 475
+  claim: P
+  sources:
+    - name: record A.1336
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=9879&cid=79879
+  source_note: to find (images not online; record A.1336, also VHv.1184, A.1336/a, A.982, MF.2393, MF.2413)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: pham-huu-chung-cuu-chuong
+  tier: A
+  title:
+    orig: 九章立成算法
+    roman: Cửu chương lập thành toán pháp
+    en: Ready Reckoning in Nine Chapters
+  date: '1713'
+  years: [1713, 1713]
+  author: Phạm Hữu Chung (fl. 1713), first printed by Ngô Sĩ
+  people:
+    - {who: pham-huu-chung, role: author}
+  lang: [lzh, vie]
+  why: The oldest Vietnamese mathematical book that survives in print, with Nôm verse for the rules.
+  size: 56p
+  pages: 56
+  claim: P
+  sources:
+    - name: record AB.173
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=1149&cid=71149
+  source_note: to find (images not online; record AB.173, also AB.563, 44p; Volkov cites AB.53)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: pham-phuc-can-cuu-chuong-print
+  tier: A
+  title:
+    orig: 九章立成算法
+    roman: Cửu chương lập thành toán pháp
+    en: Ready Reckoning in Nine Chapters
+  date: 18th or 19th century
+  years: [1701, 1900]
+  author: Phạm Phúc Cẩn, name in the library record
+  people:
+    - {who: pham-phuc-can, role: author}
+  lang: [lzh, vie]
+  why: Woodblock print. The only early printed Vietnamese arithmetic whose images anyone can open today.
+  size: 22p
+  pages: 22
+  claim: P
+  sources:
+    - name: NLV R.1649
+      url: https://lib.nomfoundation.org/collection/1/volume/732/
+  source_note: NLV R.1649 (NLVNPF-0561)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: cuu-chuong-lap-thanh-1899
+  tier: C
+  title:
+    orig: 九章立成算法
+    roman: Cửu chương lập thành toán pháp
+    en: Ready Reckoning in Nine Chapters
+  date: '1899'
+  years: [1899, 1899]
+  author: anonymous
+  lang: [lzh, vie]
+  why: Manuscript. Shows that a text of 1713 was still copied for use at the end of the 19th century.
+  size: 20p
+  pages: 20
+  claim: P
+  sources:
+    - name: NLV R.120
+      url: https://lib.nomfoundation.org/collection/1/volume/733/
+  source_note: NLV R.120 (NLVNPF-0562)
+  edition: {manuscript: 'National Library of Vietnam, R.120'}
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: cuu-chuong-toan-phap-1882
+  tier: B
+  title:
+    orig: 九章算法
+    roman: Cửu chương toán pháp
+    en: Calculation Methods in Nine Chapters
+  date: '1882'
+  years: [1882, 1882]
+  author: anonymous
+  lang: [lzh, vie]
+  why: A late print that opens with a Nôm introduction to arithmetic, *Số học tiểu dẫn*.
+  size: 150p
+  pages: 150
+  claim: P
+  sources:
+    - name: record VNb.30
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=1151&cid=71151
+  source_note: to find (images not online; record VNb.30, also AB.407)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: phan-huy-khuong-chi-minh
+  tier: B
+  title:
+    orig: 指明立成算法
+    roman: Chỉ minh lập thành toán pháp
+    en: Clear Guide to Ready Reckoning
+  date: '1820'
+  years: [1820, 1820]
+  author: Phan Huy Khuông (fl. 1820)
+  people:
+    - {who: phan-huy-khuong, role: author}
+  lang: [lzh]
+  why: A full teaching book with abacus picture, 32 field shapes and a model examination question with its answer.
+  size: 218p
+  pages: 218
+  claim: P
+  sources:
+    - name: record A.1240
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=885&cid=70885
+  source_note: to find (images not online; record A.1240, also VHv.1185, 184p; MF.2391; EFEO Paris MF.II/1/89)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: pham-gia-ky-dai-thanh-chi-minh
+  tier: B
+  title:
+    orig: 大成算學指明
+    roman: Đại thành toán học chỉ minh
+    en: Complete Guide to the Study of Calculation
+  date: 19th century
+  years: [1801, 1900]
+  author: Phạm Gia Kỷ, revised by Phạm Gia Chuyên (1791 to ?)
+  people:
+    - {who: pham-gia-ky, role: author}
+    - {who: pham-gia-chuyen, role: related}
+  lang: [lzh]
+  why: Sorts 15 solids in a way that Volkov did not find in Chinese books.
+  size: 114p
+  pages: 114
+  claim: P
+  sources:
+    - name: record A.1555
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=1596&cid=71596
+  source_note: to find (images not online; record A.1555)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: tong-tu-chu-gia-toan-phap
+  tier: B
+  title:
+    orig: 總聚諸家算法大全
+    roman: Tổng tụ chư gia toán pháp đại toàn
+    en: Complete Collection of the Methods of All Schools
+  date: 19th century
+  years: [1801, 1900]
+  author: anonymous
+  lang: [lzh]
+  why: Its 81 problems seem to belong to the state examinations in mathematics, a rare witness for all East Asia.
+  size: 102p
+  pages: 102
+  claim: P
+  sources:
+    - name: record A.2732
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=8659&cid=78659
+  source_note: to find (images not online; record A.2732, MF.2019)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: toan-phap-ky-dieu
+  tier: B
+  title:
+    orig: 算法奇妙
+    roman: Toán pháp kỳ diệu
+    en: Curious Methods of Calculation
+  date: after 1820
+  years: [1820, 1820]
+  author: anonymous
+  lang: [lzh]
+  why: True title *集成諸家幻儀算法*. A collection of magic arrangements and number puzzles, the recreational side of the tradition.
+  size: 212p
+  pages: 212
+  claim: P
+  sources:
+    - name: record A.1584
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=8588&cid=78588
+  source_note: to find (images not online; record A.1584)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: toan-phap-a3150
+  tier: B
+  title:
+    orig: 算法
+    roman: Toán pháp
+    en: Calculation Methods
+  date: 19th century
+  years: [1801, 1900]
+  author: anonymous
+  lang: [lzh]
+  why: 'More than 250 problems drawn from the *Suanfa tongzong*: the best case for a study of how a Chinese book was changed in Vietnam.'
+  size: 308p
+  pages: 308
+  claim: P
+  sources:
+    - name: record A.3150
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=8585&cid=78585
+  source_note: to find (images not online; record A.3150, MF.2347; EFEO Paris MF.II/5/825)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: ta-huu-thuong-thong-tong
+  tier: A
+  title:
+    orig: 統宗算法
+    roman: Thống tông toán pháp
+    en: Systematic Treatise on Calculation
+  date: 19th century
+  years: [1801, 1900]
+  author: Tạ Hữu Thường (19th century)
+  people:
+    - {who: ta-huu-thuong, role: author}
+  lang: [lzh]
+  why: A village teacher of Ninh Cường, Nam Định, rewrites the *Suanfa tongzong*; the longest Vietnamese arithmetic with images online.
+  size: 112p
+  pages: 112
+  claim: P
+  sources:
+    - name: NLV R.1194
+      url: https://lib.nomfoundation.org/collection/1/volume/654/
+  source_note: NLV R.1194 (NLVNPF-0493)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: toan-hoc-de-uan
+  tier: C
+  title:
+    orig: 算學底蘊
+    roman: Toán học để uẩn
+    en: Foundations of Calculation
+  date: after 1802
+  years: [1802, 1802]
+  author: anonymous
+  lang: [lzh]
+  why: Six chapters of the Nguyễn period.
+  size: ~150p
+  pages: 150
+  claim: P
+  sources:
+    - name: record A.156
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=8580&cid=78580
+  source_note: to find (images not online; record A.156)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: toan-dien-tru-cuu-phap
+  tier: C
+  title:
+    orig: 算田除九法
+    roman: Toán điền trừ cửu pháp
+    en: Field Calculation by Casting out Nines
+  date: 19th century
+  years: [1801, 1900]
+  author: anonymous
+  lang: [lzh]
+  why: Field measurement and its checks, the daily work of a village land register.
+  size: 114p
+  pages: 114
+  claim: P
+  sources:
+    - name: record VHb.50
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=8579&cid=78579
+  source_note: to find (images not online; record VHb.50)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: lap-thanh-toan-phap-vhv497
+  tier: C
+  title:
+    orig: 立成算法
+    roman: Lập thành toán pháp
+    en: Ready Reckoning
+  date: 19th century
+  years: [1801, 1900]
+  author: anonymous
+  lang: [lzh, vie]
+  why: Long section on the areas of plane figures with drawings.
+  size: 50p
+  pages: 50
+  claim: P
+  sources:
+    - name: record VHv.497
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=4118&cid=74118
+  source_note: to find (images not online; record VHv.497)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: lap-thanh-toan-phap-history
+  tier: C
+  title:
+    orig: 立成算法
+    roman: Lập thành toán pháp
+    en: Ready Reckoning
+  date: 19th century
+  years: [1801, 1900]
+  author: anonymous
+  lang: [lzh]
+  why: A different text with the same title. First pages rotten and last pages lost, so it needs care first.
+  size: ~50p
+  pages: 50
+  claim: P
+  source_note: to find (Institute of History, Hanoi; no shelf mark known)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: hoang-phong-du-tam-phap
+  tier: C
+  title:
+    orig: 算學心法
+    roman: Toán học tâm pháp
+    en: Heart Method of Calculation
+  date: '1850'
+  years: [1850, 1850]
+  author: preface by Hoàng Phong Dụ (fl. 1850)
+  people:
+    - {who: hoang-phong-du, role: commentator}
+  lang: [lzh]
+  why: Five chapters on operations, areas, roots, building work and volumes.
+  size: ~100p
+  pages: 100
+  claim: P
+  source_note: to find (Institute of Hán Nôm Studies; shelf mark not traced)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: toan-hoc-cach-tri
+  tier: C
+  title:
+    orig: 算學格致
+    roman: Toán học cách trí
+    en: Calculation by the Investigation of Things
+  date: 19th century
+  years: [1801, 1900]
+  author: anonymous, from the family library of Hoàng Phong Dụ
+  lang: [lzh, vie]
+  why: The catalogue lists it only as *Toán pháp*; two chapters and four pages of a third remain.
+  size: 80p
+  pages: 80
+  claim: P
+  sources:
+    - name: record VHv.496
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=8584&cid=78584
+  source_note: to find (images not online; record VHv.496, identity with this mark is our guess; MF.2402)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: dai-thanh-toan-phap-hannom
+  tier: C
+  title:
+    orig: 大成算法
+    roman: Đại thành toán pháp
+    en: Great Compendium of Calculation
+  date: 19th century
+  years: [1801, 1900]
+  author: anonymous
+  lang: [lzh, vie]
+  why: Cover lost; Hán text with Nôm notes on the rules, not the same book as *Toán pháp đại thành*.
+  size: ~100p
+  pages: 100
+  claim: P
+  source_note: to find (Institute of Hán Nôm Studies; shelf mark not traced)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: trung-dinh-toan-hoc-chi-nam
+  tier: B
+  title:
+    orig: 重訂算法指南新編
+    roman: Trùng đính toán học chỉ nam tân biên
+    en: Guide to Calculation, Newly Revised
+  date: after 1820
+  years: [1820, 1820]
+  author: anonymous
+  lang: [lzh]
+  why: Right triangles, sighting with two poles, and Arabic numerals inside a Hán text.
+  size: ~100p
+  pages: 100
+  claim: P
+  source_note: to find (Institute of History, Hanoi; no shelf mark known)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: toan-phap-de-cuong
+  tier: C
+  title:
+    orig: 算法提綱
+    roman: Toán pháp đề cương
+    en: Outline of Calculation
+  date: 19th century
+  years: [1801, 1900]
+  author: anonymous
+  lang: [lzh]
+  why: First part draws the beads of the abacus step by step.
+  size: ~100p
+  pages: 100
+  claim: P
+  source_note: to find (National Library of Vietnam; not in the online Nôm list that we read)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: nguyen-can-but-toan-chi-nam
+  tier: B
+  title:
+    orig: 筆算指南
+    roman: Bút toán chỉ nam
+    en: Guide to Written Calculation
+  date: '1909'
+  years: [1909, 1909]
+  author: Nguyễn Cẩn (fl. 1909), revised by Kiều Oánh Mậu (1854 to 1912)
+  people:
+    - {who: nguyen-can, role: author}
+    - {who: kieu-oanh-mau, role: related}
+  lang: [lzh]
+  why: Brings pen and paper arithmetic with Arabic numerals to readers of Hán in the reform years.
+  size: 178p
+  pages: 178
+  claim: P
+  sources:
+    - name: record VHv.282
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=616&cid=70616
+  source_note: to find (images not online; record VHv.282, also A.1031; MF.2318; EFEO Paris MF.II/1/52)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: nguyen-can-toan-phap-1909
+  tier: C
+  title:
+    orig: 算法
+    roman: Toán pháp
+    en: Calculation
+  date: '1909'
+  years: [1909, 1909]
+  author: Nguyễn Cẩn (fl. 1909)
+  people:
+    - {who: nguyen-can, role: author}
+  lang: [lzh]
+  why: Manuscript, perhaps the draft of the printed guide.
+  size: 148p
+  pages: 148
+  claim: P
+  sources:
+    - name: record VHv.495
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=8583&cid=78583
+  source_note: to find (images not online; record VHv.495, MF.1699)
+  edition: {manuscript: record VHv.495}
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: do-duc-to-toan-phap-quyen
+  tier: C
+  title:
+    orig: 算法卷
+    roman: Toán pháp quyển
+    en: Book of Calculation
+  date: '1909'
+  years: [1909, 1909]
+  author: Đỗ Đức Tộ (fl. 1909)
+  people:
+    - {who: do-duc-to, role: author}
+  lang: [lzh]
+  why: One of the last arithmetics in the old manner.
+  size: ~60p
+  pages: 60
+  claim: P
+  source_note: to find (Institute of Hán Nôm Studies; shelf mark not traced)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: ngo-the-vinh-khao-xich-dac
+  tier: C
+  title:
+    orig: 考尺度步法
+    roman: Khảo xích đạc bộ pháp
+    en: Study of Foot and Pace Measures
+  date: 19th century; copy of 1885
+  years: [1801, 1900]
+  author: Ngô Thế Vinh (1802 to 1856)
+  people:
+    - {who: ngo-the-vinh, role: author}
+  lang: [lzh]
+  why: Short text on units of length, which no study of the land problems can do without.
+  size: 12p
+  pages: 12
+  claim: P
+  sources:
+    - name: record VHv.2556
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=3624&cid=73624
+  source_note: to find (images not online; record VHv.2556)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: bach-trung-kinh
+  tier: B
+  title:
+    orig: 百中經
+    roman: Bách trúng kinh
+    en: Calendar Tables
+  date: 1624 to 1785
+  years: [1624, 1785]
+  author: Lê court calendar office
+  lang: [lzh]
+  why: Month lengths and leap months as really used in Vietnam; they show where its calendar work differs from the Chinese one.
+  size: 162p
+  pages: 162
+  claim: P
+  sources:
+    - name: record A.2873
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=151&cid=70151
+  source_note: to find (images not online; record A.2873)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: lich-dai-nien-ki-bach-trung-kinh
+  tier: C
+  title:
+    orig: 歷代年紀百中經
+    roman: Lịch đại niên kỉ bách trúng kinh
+    en: Calendar Tables by Reign
+  date: Nguyễn dynasty
+  years: [1802, 1945]
+  author: anonymous
+  lang: [lzh]
+  why: Continues the tables and lets us test the first set.
+  size: 132p
+  pages: 132
+  claim: P
+  sources:
+    - name: record A.1237
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=4344&cid=74344
+  source_note: to find (images not online; record A.1237)
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: cuu-chuong-st1436
+  tier: C
+  title:
+    orig: 九章
+    roman: Cửu chương
+    en: Nine Chapters
+  date: 19th century
+  years: [1801, 1900]
+  author: anonymous
+  lang: [lzh]
+  why: A newly collected manuscript that no survey describes yet.
+  size: ~40p
+  pages: 40
+  claim: P
+  sources:
+    - name: record ST.1436
+      url: https://hannom.vass.gov.vn/?pageid=46955&sachid=10476&cid=80476
+  source_note: to find (images not online; record ST.1436, a second new item, ST.6958, is *Cửu chương lập thành hành pháp*)
+  edition: {manuscript: record ST.1436}
+  group: 'Vietnam 1: books in Hán and Nôm'
+
+- id: bon-day-phep-toan-1875
+  tier: A
+  title:
+    orig: Bổn dạy phép toán
+    en: Book that Teaches Calculation
+  date: '1875'
+  years: [1875, 1875]
+  author: anonymous, Tân Định mission
+  lang: [vie]
+  why: The earliest mathematical book in quốc ngữ that we could trace.
+  size: 166p
+  pages: 166
+  claim: P
+  sources:
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb35704776d
+  source_note: to find (BnF record, second edition 1895, 205p, cb35950445q)
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: phep-tinh-ninh-phu-1876
+  tier: C
+  title:
+    orig: Phép tính
+    en: Arithmetic
+  date: '1876'
+  years: [1876, 1876]
+  author: anonymous, Ninh Phú mission
+  lang: [vie]
+  why: The first northern counterpart of the Tân Định book.
+  size: 88p
+  pages: 88
+  claim: P
+  sources:
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb36588510b
+  source_note: to find (BnF record)
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: huinh-tinh-cua-phep-do
+  tier: B
+  title:
+    orig: Phép đo
+    en: Arpentage, Surveying
+  date: '1904'
+  years: [1904, 1904]
+  author: Huình Tịnh Paulus Của (1834 to 1907)
+  people:
+    - {who: huinh-tinh-paulus-cua, role: author}
+  lang: [vie]
+  why: Practical geometry by the author of the first large Vietnamese dictionary.
+  size: 78p
+  pages: 78
+  claim: P
+  sources:
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb30289922b
+  source_note: to find (BnF record, 1905 printing cb359505648)
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: toan-phap-hanoi-1911
+  tier: B
+  title:
+    orig: Toán pháp
+    en: Elements of Arithmetic and the Metric System
+  date: '1911'
+  years: [1911, 1911]
+  author: anonymous
+  lang: [vie]
+  why: Shows the move from old units to the metric system in Tonkin schools.
+  size: 128p
+  pages: 128
+  claim: P
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k42290864
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb314896449
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: dang-van-my-phep-do-ruong
+  tier: C
+  title:
+    orig: Phép đo ruộng giản tiện
+    en: Simple Way to Measure Fields
+  date: '1915'
+  years: [1915, 1915]
+  author: Đặng Văn Mỹ
+  people:
+    - {who: dang-van-my, role: author}
+  lang: [vie]
+  why: Surveying for villagers without an instrument maker.
+  size: 40p
+  pages: 40
+  claim: '?'
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k4238593z
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb35752778n
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: nguyen-ngoc-quan-au-hoc
+  tier: C
+  title:
+    orig: Ấu học toán pháp
+    en: Arithmetic for Children
+  date: '1923'
+  years: [1923, 1923]
+  author: Nguyễn Ngọc Quân
+  people:
+    - {who: nguyen-ngoc-quan, role: author}
+  lang: [vie]
+  why: A first book by a private author, outside the official series.
+  size: 58p
+  pages: 58
+  claim: '?'
+  sources:
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb31013622d
+  source_note: to find (BnF record)
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: tieu-hoc-toan-phap-1925
+  tier: C
+  title:
+    orig: Tiểu học toán pháp
+    en: Primary School Arithmetic
+  date: '1925'
+  years: [1925, 1925]
+  author: anonymous in the record
+  lang: [vie]
+  why: A complete primary course in one volume.
+  size: 199p
+  pages: 199
+  claim: '?'
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k4228013x
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb31489594k
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: quy-nhon-bon-phep-goc-1925
+  tier: C
+  title:
+    orig: 'Toán pháp ấu học: Bốn phép gốc'
+    en: 'Children''s Arithmetic: the Four Basic Operations'
+  date: '1925'
+  years: [1925, 1925]
+  author: Quy Nhơn mission
+  lang: [vie]
+  why: Central Vietnam, and the mission school line half a century after 1875.
+  size: 72p
+  pages: 72
+  claim: P
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k4228310q
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb357595763
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: vu-dinh-long-200-bai-tinh-do
+  tier: C
+  title:
+    orig: 200 bài tính đố
+    en: 200 Word Problems
+  date: '1925'
+  years: [1925, 1925]
+  author: Vũ Đình Long (1896 to 1960), Phạm Tá
+  people:
+    - {who: vu-dinh-long, role: author}
+    - {who: pham-ta, role: author}
+  lang: [vie]
+  why: Problem collections were the best selling kind of mathematics book; this one is by the playwright and publisher.
+  size: 108p
+  pages: 108
+  claim: U
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k42279285
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb31099355n
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: bouchet-cach-do-ruong
+  tier: C
+  title:
+    orig: Cách đo ruộng và cách lập bản đồ
+    en: How to Measure Fields and Draw Maps
+  date: '1925'
+  years: [1925, 1925]
+  author: A. Bouchet
+  people:
+    - {who: a-bouchet, role: author}
+  lang: [vie]
+  why: Cadastral survey taught in Vietnamese by a colonial officer.
+  size: 50p
+  pages: 50
+  claim: '?'
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k42367842
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb32025920c
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: tran-trong-kim-toan-phap-du-bi
+  tier: A
+  title:
+    orig: Toán pháp giáo khoa thư, lớp dự bị
+    en: Arithmetic Reader, Preparatory Class
+  date: 1930, 3rd edition
+  years: [1930, 1930]
+  author: Trần Trọng Kim (1883 to 1953), Nguyễn Văn Ngọc (1890 to 1942), Đặng Đình Phúc, Đỗ Thận
+  people:
+    - {who: tran-trong-kim, role: author}
+    - {who: nguyen-van-ngoc, role: author}
+    - {who: dang-dinh-phuc, role: author}
+    - {who: do-than, role: author}
+  lang: [vie]
+  why: The official book from which a generation of Vietnamese children learned to count.
+  size: 96p
+  pages: 96
+  claim: '?'
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k4231346f
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb31013995f
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: tran-trong-kim-toan-phap-so-dang
+  tier: B
+  title:
+    orig: Toán pháp giáo khoa thư, lớp sơ đẳng
+    en: Arithmetic Reader, Elementary Class
+  date: 1930, 4th edition
+  years: [1930, 1930]
+  author: the same four authors
+  lang: [vie]
+  why: Second part of the same course.
+  size: 112p
+  pages: 112
+  claim: '?'
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k4231350b
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb31013996s
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: bui-huy-hue-500-bai-tinh-do
+  tier: C
+  title:
+    orig: 500 bài tính đố
+    en: 500 Word Problems
+  date: '1936'
+  years: [1936, 1936]
+  author: Bùi Huy Huệ, Nguyễn Đình Tân
+  people:
+    - {who: bui-huy-hue, role: author}
+    - {who: nguyen-dinh-tan, role: author}
+  lang: [vie]
+  why: Late colonial problem book with prices, wages and taxes of the day.
+  size: 180p
+  pages: 180
+  claim: '?'
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k4238772g
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb35751580d
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: cao-xuan-thien-tay-toan-phap
+  tier: B
+  title:
+    orig: Séc Tày Pan đồng ấu toán pháp
+    en: Arithmetic for the Infant Class, in Tày
+  date: '1937'
+  years: [1937, 1937]
+  author: translated by Cao Xuân Thiện
+  people:
+    - {who: cao-xuan-thien, role: translator}
+  lang: [tyz]
+  why: The only mathematics book in Tày that we know; a school book in a minority language.
+  size: 100p
+  pages: 100
+  claim: '?'
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k42418184
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb357583540
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: ha-thu-van-ban-toan
+  tier: C
+  title:
+    orig: Sách học tính bàn toán một mình
+    en: Teach Yourself the Abacus
+  date: '1941'
+  years: [1941, 1941]
+  author: Hà Thủ Van
+  people:
+    - {who: ha-thu-van, role: author}
+  lang: [vie]
+  why: The abacus of the Chợ Lớn traders, explained in quốc ngữ.
+  size: 30p
+  pages: 30
+  claim: '?'
+  sources:
+    - name: Gallica
+      url: https://gallica.bnf.fr/ark:/12148/bpt6k42423283
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb357532984
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: khoa-hoc-tap-chi
+  tier: C
+  title:
+    orig: Khoa học tạp chí
+    en: Science Magazine
+  date: 1931 to 1940
+  years: [1931, 1940]
+  author: ed. Nguyễn Công Tiễu (1892 to 1976)
+  people:
+    - {who: nguyen-cong-tieu, role: editor}
+  lang: [vie]
+  why: First long-lived science journal in Vietnamese, with mathematics pages for general readers.
+  size: ~5000p
+  pages: 5000
+  claim: C
+  sources:
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb328034972
+  source_note: to find (BnF record)
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'
+
+- id: hoang-xuan-han-danh-tu-khoa-hoc
+  tier: A
+  title:
+    orig: Danh từ khoa học
+    en: 'Scientific Terms: Mathematics, Physics, Chemistry, Mechanics, Astronomy'
+  date: '1942'
+  years: [1942, 1942]
+  author: Hoàng Xuân Hãn (1908 to 1996)
+  people:
+    - {who: hoang-xuan-han, role: author}
+  lang: [vie, fra]
+  why: It made teaching mathematics in Vietnamese possible, and it is the base for the Vietnamese terms of this project.
+  size: 243p
+  pages: 243
+  claim: C
+  sources:
+    - name: BnF record
+      url: https://catalogue.bnf.fr/ark:/12148/cb32249564m
+  source_note: to find (BnF record)
+  group: 'Vietnam 2: books in quốc ngữ, up to 1945'

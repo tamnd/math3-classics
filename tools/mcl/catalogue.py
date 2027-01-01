@@ -45,6 +45,7 @@ RECORD = {
     "licence": str,
     "basis": str,
     "edition": dict,
+    "printed": bool,
     "sources": list,
     "source_note": str,
     "community": str,
@@ -105,7 +106,7 @@ def load(root: Path) -> Catalogue:
 def _types(item: dict[str, Any], form: dict[str, type]) -> list[str]:
     faults = [f"unknown field {name}" for name in item if name not in form]
     for name, kind in form.items():
-        if name in item and (not isinstance(item[name], kind) or isinstance(item[name], bool)):
+        if name in item and (not isinstance(item[name], kind) or (isinstance(item[name], bool) and kind is not bool)):
             faults.append(f"{name} must be {kind.__name__}")
         elif name in item and item[name] in ("", [], {}):
             faults.append(f"{name} is empty")
@@ -136,8 +137,9 @@ def check_work(record: dict[str, Any], people: dict[str, dict[str, Any]]) -> lis
         faults.append(f"no basis {record['basis']}")
     if record.get("community", "needed") not in COMMUNITY:
         faults.append(f"no community state {record['community']}")
-    if "edition" in record and not isinstance(record["edition"].get("year"), int):
-        faults.append("edition needs a year")
+    edition = record.get("edition", {"year": 1})
+    if not isinstance(edition.get("year"), int) and not edition.get("manuscript"):
+        faults.append("edition needs a year or a manuscript")
     for entry in record.get("people", []):
         if not isinstance(entry, dict) or set(entry) != {"who", "role"}:
             faults.append("each entry of people needs who and role")

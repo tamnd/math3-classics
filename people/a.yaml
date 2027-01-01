@@ -1,0 +1,360 @@
+# People, letter a. The format is in docs/catalogue.md.
+
+- id: a-anbouba
+  name: A. Anbouba
+  active: 20th century
+
+- id: a-b-chace
+  name: A. B. Chace
+  died: 1932
+
+- id: a-bouchet
+  name: A. Bouchet
+
+- id: a-caratheodory
+  name: A. Carathéodory
+  died: 1906
+
+- id: a-f-rudolf-hoernle
+  name: A. F. Rudolf Hoernle
+  born: 1841
+  died: 1918
+
+- id: a-i-sabra
+  name: A. I. Sabra
+  died: 2013
+
+- id: a-m-b-irwin
+  name: A. M. B. Irwin
+  born: 1853
+
+- id: a-n-upadhye
+  name: A. N. Upadhye
+  born: 1906
+  died: 1975
+
+- id: a-r-akhileswara-iyer
+  name: A. R. Akhileswara Iyer
+
+- id: a-s-hunt
+  name: A. S. Hunt
+  died: 1934
+
+- id: a-s-saidan
+  name: A. S. Saidan
+  died: 1991
+
+- id: a-sayili
+  name: A. Sayili
+  died: 1993
+
+- id: abd-al-aziz-al-hawari
+  name: '''Abd al-''Aziz al-Hawari'
+  active: '1305'
+
+- id: abd-al-hamid-ibn-turk
+  name: '''Abd al-Hamid ibn Turk'
+  active: c. 830
+
+- id: abd-al-rahman-al-akhdari
+  name: '''Abd al-Rahman al-Akhdari'
+  born: 1512
+  died: 1575
+
+- id: abd-al-rahman-al-khazini
+  name: '''Abd al-Rahman al-Khazini'
+  active: 1115 to 1130
+
+- id: abd-al-rahman-ibn-khaldun
+  name: '''Abd al-Rahman ibn Khaldun'
+  born: 1332
+  died: 1406
+
+- id: abraham-bar-hiyya
+  name: Abraham bar Hiyya
+  born: 1070
+  died: 1136
+  years: c. 1070 to c. 1136
+
+- id: abraham-ibn-ezra
+  name: Abraham ibn Ezra
+  born: 1089
+  died: 1167
+  years: 1089 to c. 1167
+
+- id: abraham-zacut
+  name: Abraham Zacut
+  born: 1452
+  died: 1515
+  years: 1452 to c. 1515
+
+- id: abu-al-fayz-faizi
+  name: Abu al-Fayz Faizi
+  born: 1547
+  died: 1595
+
+- id: abu-al-hasan-al-uqlidisi
+  name: Abu al-Hasan al-Uqlidisi
+  active: '952'
+
+- id: abu-al-hasan-ali-al-qalasadi
+  name: Abu al-Hasan 'Ali al-Qalasadi
+  born: 1412
+  died: 1486
+
+- id: abu-al-rayhan-al-biruni
+  name: Abu al-Rayhan al-Biruni
+  born: 973
+  died: 1050
+  years: 973 to c. 1050
+
+- id: abu-al-wafa-al-buzjani
+  name: Abu al-Wafa' al-Buzjani
+  born: 940
+  died: 998
+
+- id: abu-ali-al-hasan-al-marrakushi
+  name: Abu 'Ali al-Hasan al-Marrakushi
+  active: '1280'
+
+- id: abu-bakr
+  name: Abu Bakr
+
+- id: abu-bakr-al-hassar
+  name: Abu Bakr al-Hassar
+  active: 12th century
+
+- id: abu-bakr-al-karaji
+  name: Abu Bakr al-Karaji
+  died: 1029
+  years: d. c. 1029
+
+- id: abu-kamil-shuja-ibn-aslam
+  name: Abu Kamil Shuja' ibn Aslam
+  born: 850
+  died: 930
+  years: c. 850 to c. 930
+
+- id: abu-nasr-al-farabi
+  name: Abu Nasr al-Farabi
+  born: 872
+  died: 950
+  years: c. 872 to 950
+
+- id: abu-nasr-ibn-iraq
+  name: Abu Nasr ibn 'Iraq
+  died: 1036
+  years: d. c. 1036
+
+- id: abu-sahl-al-quhi
+  name: Abu Sahl al-Quhi
+  active: 970 to 1000
+
+- id: abu-uthman-al-dimashqi
+  name: Abu 'Uthman al-Dimashqi
+  died: 914
+  years: d. after 914
+
+- id: abu-yusuf-yaqub-al-kindi
+  name: Abu Yusuf Ya'qub al-Kindi
+  born: 801
+  died: 873
+  years: c. 801 to c. 873
+
+- id: acyuta-pisarati
+  name: Acyuta Pisarati
+
+- id: adam-schall
+  name: Adam Schall
+  born: 1592
+  died: 1666
+
+- id: adolphus-mann
+  name: Adolphus Mann
+  active: 19th century
+
+- id: ahmad-ibn-muhammad-al-farghani
+  name: Ahmad ibn Muhammad al-Farghani
+  active: 9th century
+
+- id: ahmad-khatib-al-minangkabawi
+  name: Ahmad Khatib al-Minangkabawi
+  born: 1860
+  died: 1916
+
+- id: ahmes
+  name: Ahmes
+
+- id: aida-yasuaki
+  name: Aida Yasuaki
+  born: 1747
+  died: 1817
+
+- id: ajima-naonobu
+  name: Ajima Naonobu
+  born: 1732
+  died: 1798
+
+- id: akita-giichi
+  name: Akita Giichi
+  active: '1837'
+
+- id: al-fadl-al-nayrizi
+  name: al-Fadl al-Nayrizi
+  died: 922
+  years: d. c. 922
+
+- id: al-hasan-ibn-al-haytham
+  name: al-Hasan Ibn al-Haytham
+  born: 965
+  died: 1040
+  years: c. 965 to c. 1040
+
+- id: al-samawal-ibn-yahya-al-maghribi
+  name: al-Samaw'al ibn Yahya al-Maghribi
+  born: 1130
+  died: 1180
+  years: c. 1130 to c. 1180
+
+- id: alan-h-gardiner
+  name: Alan H. Gardiner
+  died: 1963
+
+- id: alexander-jones
+  name: Alexander Jones
+
+- id: alexander-wylie
+  name: Alexander Wylie
+  born: 1815
+  died: 1887
+
+- id: ali-mubarak
+  name: '''Ali Mubarak'
+  born: 1823
+  died: 1893
+
+- id: ali-qushji
+  name: '''Ali Qushji'
+  born: 1403
+  died: 1474
+  years: c. 1403 to 1474
+
+- id: alypius
+  name: Alypius
+
+- id: amaraja
+  name: Amaraja
+  active: c. 1180
+
+- id: an-zhizhai
+  name: An Zhizhai
+
+- id: anania-shirakatsi
+  name: Anania Shirakatsi
+  born: 610
+  died: 685
+  years: c. 610 to c. 685
+
+- id: anthemius-of-tralles
+  name: Anthemius of Tralles
+  died: 534
+  years: d. c. 534
+
+- id: anton-deimel
+  name: Anton Deimel
+  died: 1954
+
+- id: anu-aba-uter
+  name: Anu-aba-uter
+
+- id: anu-belshunu
+  name: Anu-belshunu
+
+- id: apastamba
+  name: Apastamba
+
+- id: apollonius-of-perga
+  name: Apollonius of Perga
+  born: -240
+  died: -190
+  years: c. 240 to 190 BCE
+
+- id: araki-murahide
+  name: Araki Murahide
+  born: 1640
+  died: 1718
+
+- id: archimedes
+  name: Archimedes
+  born: -287
+  died: -212
+  years: c. 287 to 212 BCE
+
+- id: archytas
+  name: Archytas
+
+- id: arima-yoriyuki
+  name: Arima Yoriyuki
+  born: 1714
+  died: 1783
+
+- id: aristarchus-of-samos
+  name: Aristarchus of Samos
+  born: -310
+  died: -230
+  years: c. 310 to 230 BCE
+
+- id: aristides-quintilianus
+  name: Aristides Quintilianus
+
+- id: aristotle
+  name: Aristotle
+  born: -384
+  died: -322
+
+- id: aristoxenus-of-tarentum
+  name: Aristoxenus of Tarentum
+  born: -375
+  died: -300
+  years: c. 375 to 300 BCE
+
+- id: aryabhata
+  name: Aryabhata
+
+- id: aryabhata-ii
+  name: Aryabhata II
+
+- id: aryaraksita
+  name: Aryaraksita
+
+- id: asher-anshel-worms
+  name: Asher Anshel Worms
+  born: 1695
+  died: 1759
+
+- id: asutosh-mukhopadhyay
+  name: Asutosh Mukhopadhyay
+  born: 1864
+  died: 1924
+
+- id: ata-allah-rashidi
+  name: Ata Allah Rashidi
+
+- id: augustine-of-hippo
+  name: Augustine of Hippo
+  born: 354
+  died: 430
+
+- id: augustus-de-morgan
+  name: Augustus De Morgan
+  born: 1806
+  died: 1871
+
+- id: autolycus-of-pitane
+  name: Autolycus of Pitane
+  active: c. 320 BCE
+
+- id: avadhesh-narayan-singh
+  name: Avadhesh Narayan Singh
+  born: 1901
+  died: 1954
