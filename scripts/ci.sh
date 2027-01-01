@@ -15,6 +15,10 @@ uv run --locked pytest
 step "catalogue"
 uv run --locked mcl catalogue check
 
+step "rights"
+uv run --locked mcl gate
+uv run --locked mcl status
+
 step "documents"
 uv run --locked mcl docs check
 

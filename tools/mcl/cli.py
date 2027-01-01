@@ -4,9 +4,10 @@ from __future__ import annotations
 
 import argparse
 import sys
+from datetime import date
 from pathlib import Path
 
-from mcl import catalogue, docs
+from mcl import catalogue, docs, gate, lists
 
 
 def report(name: str, faults: list[str]) -> int:
@@ -14,6 +15,36 @@ def report(name: str, faults: list[str]) -> int:
         print(fault)
     print(f"{name}: {len(faults)} faults")
     return 1 if faults else 0
+
+
+def show_gate(args: argparse.Namespace) -> int:
+    """One work with its facts, or the check of all texts and lists."""
+    cat = catalogue.load(args.root)
+    results = gate.run(cat, args.year)
+    if args.work:
+        if args.work not in results:
+            return report("gate", [f"no record {args.work}"])
+        result = results[args.work]
+        print(f"{args.work}: {result.code}")
+        for fact in result.reasons:
+            print(f"  {fact}")
+        for fact in result.missing:
+            print(f"  missing: {fact}")
+        return 0
+    return report("gate", gate.check_texts(args.root, cat, results) + lists.check(args.root, cat))
+
+
+def show_status(args: argparse.Namespace) -> int:
+    cat = catalogue.load(args.root)
+    print("\n".join(lists.status(cat, gate.run(cat, args.year))))
+    print(f"\n{len(cat.works)} works, {len(cat.people)} people, {len(gate.texts(args.root))} texts, rights of 1 January {args.year}")
+    return 0
+
+
+def write_lists(args: argparse.Namespace) -> int:
+    for name in lists.write(args.root, catalogue.load(args.root), args.year):
+        print(f"docs/lists/{name}")
+    return 0
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -26,6 +57,14 @@ def main(argv: list[str] | None = None) -> int:
 
     group = commands.add_parser("catalogue", help="the records of works and people").add_subparsers(dest="action", required=True)
     group.add_parser("check", help="check each record").set_defaults(run=lambda a: report("catalogue", catalogue.check(a.root)))
+
+    year = argparse.ArgumentParser(add_help=False)
+    year.add_argument("--year", type=int, default=date.today().year, help="the rights on 1 January of this year")
+    command = commands.add_parser("gate", parents=[year], help="calculate the rights, and stop texts that are not free")
+    command.add_argument("work", nargs="?", help="show the facts of one record")
+    command.set_defaults(run=show_gate)
+    commands.add_parser("status", parents=[year], help="count the works").set_defaults(run=show_status)
+    commands.add_parser("lists", parents=[year], help="write the lists in docs/lists").set_defaults(run=write_lists)
 
     args = parser.parse_args(argv)
     return args.run(args)

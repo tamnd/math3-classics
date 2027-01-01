@@ -44,6 +44,7 @@ RECORD = {
     "claim": str,
     "licence": str,
     "basis": str,
+    "title_search": str,
     "edition": dict,
     "printed": bool,
     "sources": list,

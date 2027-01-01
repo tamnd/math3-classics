@@ -33,7 +33,20 @@ The command `mcl gate` calculates the code. Nobody types it. It needs these fact
 4. for an open licence, the address of the licence;
 5. for a work that is free because nobody renewed it, the lists that we searched.
 
-If a fact is missing, the answer is `?`. A text with a code other than `P` or `O` stops the check, so it cannot go into the branch `main`. Each January the gate uses the new year and lists the works that became free.
+If a fact is missing, the answer is `?`, and the gate says which fact. The command `mcl gate <id>` shows the facts of one work. These rules are in the program:
+
+- An unknown year of death is enough only if the edition is 150 years old or more, or if the person worked so long ago that the person cannot have died after the limit.
+- If we read an old work from a later edition, the record must name the editor of that edition.
+- If we read directly from a manuscript, the country of the print does not matter, and the term of life plus 70 years counts.
+- A work that nobody renewed needs a search for its title before the text goes into the library. The field `title_search` says who searched, where and when.
+
+A text goes into the branch `main` only if the gate gives `P` or `O` and the research gave `P` or `O` too. If the two do not agree, somebody must find the reason first.
+
+Each January the gate uses the new year. The command `mcl lists` writes three lists:
+
+- [free works of tier A](lists/free-tier-a.md);
+- [works where the research and the gate do not agree](lists/differences.md);
+- [works that get a different code next January](lists/january.md).
 
 ## Knowledge that belongs to a community
 

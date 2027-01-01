@@ -846,6 +846,7 @@
   author: Nikolai Luzin (1883 to 1950)
   people:
     - {who: nikolai-luzin, role: author}
+    - {who: waclaw-sierpinski, role: author}
   lang: [fra]
   why: The Moscow school summed up by its head; the preface is by Lebesgue and a note by Sierpiński (d. 1969).
   size: ~340p
@@ -1656,6 +1657,7 @@
   author: Ludwig Wittgenstein (1889 to 1951)
   people:
     - {who: ludwig-wittgenstein, role: author}
+    - {who: c-k-ogden, role: translator}
   lang: [deu, eng]
   why: Logic as the limit of language. The German text of 1921 is P; the linked book of 1922 is U, because C. K. Ogden (d. 1957) signed the translation.
   size: ~190p
