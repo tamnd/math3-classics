@@ -728,7 +728,7 @@
   years: [1478, 1478]
   author: Anonymous, perhaps printed by Gerardus de Lisa (d. 1499)
   people:
-    - {who: gerardus-de-lisa, role: author}
+    - {who: gerardus-de-lisa, role: related}
   lang: [vec]
   why: The Treviso Arithmetic. The first dated printed arithmetic, a small book for young merchants in the speech of the Veneto.
   size: ~124p
@@ -740,6 +740,8 @@
     - name: text
       url: https://vec.wikisource.org/wiki/Larte_de_labbacho
       kind: text
+    - name: Columbia University Libraries, record of a copy
+      url: https://dlc.library.columbia.edu/catalog/ldpd:112318
   group: Abbacus schools, merchants and the first printed arithmetics
 
 - id: calandri-aritmetica

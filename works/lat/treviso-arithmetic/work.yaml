@@ -1,0 +1,18 @@
+id: treviso-arithmetic
+title:
+  orig: Larte de labbacho
+  en: The art of the abbacus, first part (leaves 1r to 12r)
+  vi: Nghệ thuật abbacus, phần đầu (tờ 1r đến 12r)
+why:
+  en: A merchants' arithmetic in the speech of the Veneto, printed in Treviso in 1478. This is only the first part, the first 23 pages of a book of 62 leaves. It teaches how to read and write numbers, how to add, and the start of taking away.
+  vi: Sách số học cho người buôn bán, viết bằng tiếng vùng Veneto, in ở Treviso năm 1478. Đây chỉ là phần đầu, gồm 23 trang đầu của một cuốn sách có 62 tờ. Phần này dạy đọc và viết số, phép cộng, và đoạn đầu của phép trừ.
+edition:
+  what: Larte de labbacho, Treviso, 10 December 1478, first part only, leaves 1r to 12r of 62 leaves. It stops on 12r after the subtraction of whole lire. The book then explains the "rezimenti", and on 12v it begins to take away numbers with several units. Read from the scan of a facsimile that the Centro Morin gives as a PDF. The print has no leaf numbers. We count the leaf that begins with "Incommincia" as 1, which agrees with the list of the quires on the last printed page. The mark 1r is the front of leaf 1 and 1v is its back.
+  vi: Larte de labbacho, Treviso, ngày 10 tháng 12 năm 1478, chỉ phần đầu, tờ 1r đến 12r trong số 62 tờ. Phần này dừng ở tờ 12r, sau phép trừ các số lire nguyên. Tiếp đó sách giải thích các "rezimenti", và từ tờ 12v thì bắt đầu phép trừ các số có nhiều đơn vị. Văn bản được đọc từ bản quét một bản in chụp lại mà Centro Morin cung cấp dưới dạng PDF. Bản in không đánh số tờ. Chúng tôi tính tờ bắt đầu bằng chữ "Incommincia" là tờ 1, khớp với bảng kê các tập giấy ở trang in cuối cùng. Ký hiệu 1r là mặt trước của tờ 1, còn 1v là mặt sau.
+  url: https://www.centromorin.it/info/abacho/abacho.htm
+route: scan
+licence: CC0-1.0
+state:
+  orig: checked
+  en: checked
+  vi: checked

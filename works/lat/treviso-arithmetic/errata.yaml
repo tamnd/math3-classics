@@ -1,0 +1,160 @@
+- at: b3
+  page: 1v
+  printed: "Nnmero"
+  correct: "Numero"
+  why: "A turned u."
+- at: b4
+  page: 1v
+  printed: "representatõne"
+  correct: "representatiõe"
+  why: "The i is missing, and the n stands there twice, as a sign and as a letter."
+- at: b5
+  page: 1v
+  printed: "snxo"
+  correct: "suxo"
+  why: "A turned u. The word means upward."
+- at: b5
+  page: 1v
+  printed: "intedere"
+  correct: "intendere"
+  why: "The sign for n over the e is missing. The same word is right four lines later."
+- at: b6
+  page: 3r
+  printed: "quelio"
+  correct: "quello"
+  why: "An i stands in the place of an l."
+- at: b6
+  page: 3r
+  printed: "quel .9. se truoua"
+  correct: "quel .9. che se truoua"
+  why: "The word che is missing. The sentences before this one about the 1, the 2 and the 3 have it."
+- at: b6
+  page: 3r
+  printed: "nonã"
+  correct: "nonãta"
+  why: "The ending ta is lost. The word stops with a stroke at the end of the line, and the next line begins with a new word."
+- at: b10
+  page: 3v
+  printed: "dinersi"
+  correct: "diuersi"
+  why: "A turned u. The same sentence has diuersi two times."
+- at: b11
+  page: 4r
+  printed: "nuro"
+  correct: "numero"
+  why: "The letters me, or the sign for them, are missing."
+- at: b11
+  page: 4r
+  printed: "simelmenie"
+  correct: "simelmente"
+  why: "An i stands in the place of a t."
+- at: b21
+  page: 5r
+  printed: "sciuilo"
+  correct: "scriuilo"
+  why: "The r is missing. The word is right a few lines before."
+- at: b21
+  page: 5r
+  printed: "scriulio"
+  correct: "scriuilo"
+  why: "The letters i and l changed places."
+- at: b29
+  page: 6r
+  printed: "nñero"
+  correct: "nũero"
+  why: "The letter under the sign is a turned u. The word is numero."
+- at: b29
+  page: 6r
+  printed: "sciuer"
+  correct: "scriuer"
+  why: "The r is missing."
+- at: b33
+  page: 7r
+  printed: "ꝓ"
+  correct: "ꝓua"
+  why: "The ending ua is lost at the end of the line."
+- at: b33
+  page: 7r
+  printed: "qnella"
+  correct: "quella"
+  why: "A turned u."
+- at: b33
+  page: 7r
+  printed: "pruoa"
+  correct: "pruoua"
+  why: "The second u is missing."
+- at: b34
+  page: 7v
+  printed: "soito"
+  correct: "sotto"
+  why: "An i stands in the place of the first t."
+- at: b36
+  page: 8r
+  printed: "li numeri di grossi"
+  correct: "li numeri di ducati"
+  why: "The ducat that came forth goes to the ducats. The figures 1, 2 and 9 in the next words are the units of the ducats 1902 and 2169."
+- at: b37
+  page: 8r
+  printed: "ro"
+  correct: "roman"
+  why: "The ending man is lost at the end of the line."
+- at: b37
+  page: 8r
+  printed: "motiplica"
+  correct: "moltiplica"
+  why: "The first l is missing."
+- at: b38
+  page: 8v
+  printed: "bisogua"
+  correct: "bisogna"
+  why: "A turned n."
+- at: b41
+  page: 9r
+  printed: "toman"
+  correct: "roman"
+  why: "A t stands in the place of an r."
+- at: b46
+  page: 10r
+  printed: "besogua"
+  correct: "besogna"
+  why: "A turned n."
+- at: b46
+  page: 10v
+  printed: "qnesto"
+  correct: "questo"
+  why: "A turned u."
+- at: b46
+  page: 10v
+  printed: "pin"
+  correct: "piu"
+  why: "A turned u."
+- at: b50
+  page: 10v
+  printed: "sottto"
+  correct: "sotto"
+  why: "There is one t too many."
+- at: b50
+  page: 11r
+  printed: "adonha"
+  correct: "adoncha"
+  why: "The c is missing."
+- at: b52
+  page: 11r
+  printed: "canare"
+  correct: "cauare"
+  why: "A turned u."
+- at: b52
+  page: 11r
+  printed: "ordiue"
+  correct: "ordine"
+  why: "A turned n."
+- at: b55
+  page: 11v
+  printed: "quil"
+  correct: "quel"
+  why: "The same words on leaf 12r have quel."
+- at: b56
+  page: 11v
+  printed: "propofito"
+  correct: "proposito"
+  why: "An f stands in the place of a long s."
