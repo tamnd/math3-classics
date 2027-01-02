@@ -4,7 +4,7 @@ section: 1
 title: The short book on calculating by restoring and balancing
 lang: en
 translator: Claude Opus 5.6
-source_hash: 1eb2d7f789e504b6
+source_hash: 89d8d17f748d436b
 ---
 
 []{.pb n=1}

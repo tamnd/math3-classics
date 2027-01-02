@@ -32,7 +32,7 @@ A second reading that finds few errors does not prove that the text is good. Per
 2. Give a new reader the copy and the images of the source, or the copy of a translation and the original. Do not say that the errors are planted, how many there are, or where the key is. If the reader is a person, tell them after the test.
 3. The reader writes a YAML list. Each entry has the block in `at` and the wrong words in `text`, as they are in the copy, with one more word on each side.
 4. `uv run mcl score <report>` counts the planted errors that the reader found and shows the others. It also counts the other places in the report. They can be real errors of the text, so look at each of them.
-5. Write the result into `log.yaml` with the step `score`.
+5. Write the result into `log.yaml` with the step `score`, and add a line to the table in [reading-tests.md](reading-tests.md).
 
 The test needs a reader who has not seen the text before. It measures these five kinds of errors only. It does not measure a wrong meaning in a translation.
 

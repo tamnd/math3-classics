@@ -4,7 +4,7 @@ section: 1
 title: Cuốn sách ngắn về phép tính khôi phục và cân đối
 lang: vi
 translator: Claude Opus 5.6
-source_hash: 1eb2d7f789e504b6
+source_hash: 89d8d17f748d436b
 ---
 
 []{.pb n=1}

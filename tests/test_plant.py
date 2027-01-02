@@ -77,3 +77,25 @@ def test_the_score_needs_the_right_place(tmp_path):
     assert score(("b1", "für"), ("b1", "Zahlen gesetzt"), ("b2", "ein Wort")) == (0, 3)
     assert score(("b1", "für  alle"), ("b1", "wenn für alle")) == (1, 0)
     assert score() == (0, 0)
+
+
+def test_a_part_of_a_divided_word_is_not_a_word():
+    block = Block("prose", "b1", "de mi\u00adlio\u00adne fia", 1)
+    places = [(c.kind, block.text[c.start : c.end]) for c in plant.candidates(block).get("negation", [])]
+    assert places == []
+    assert all(block.text[c.start : c.end] != "ne " for c in plant.candidates(block).get("lost word", []))
+    assert all(block.text[c.start : c.end] != "ne fia" for c in plant.candidates(block).get("order", []))
+
+
+@pytest.mark.parametrize(
+    ("text", "start", "report", "found"),
+    [
+        ("\\text{resto.} 5", 6, "resto.", 1),  # the first word of a formula text is lost
+        ("| a | resto |", 6, "resto", 1),  # the first word of a cell is lost
+        ("resto fia", 0, "resto", 1),  # the first word of a block is lost
+        ("questo resto", 7, "resto", 0),  # a word stands to the left, so the report must have it
+        ("questo. resto", 8, "resto", 0),
+    ],
+)
+def test_a_lost_word_at_an_edge_needs_one_side_only(text, start, report, found):
+    assert plant.around(text, start, text.index(report), text.index(report) + len(report)) == bool(found)
