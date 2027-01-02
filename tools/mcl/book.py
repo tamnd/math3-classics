@@ -53,6 +53,7 @@ class Book:
     record: dict[str, Any]
     people: list[str]
     notes: list[dict[str, Any]] = field(default_factory=list)
+    words: str = "en"  # the language of our words around an original
 
     @property
     def id(self) -> str:
@@ -64,8 +65,8 @@ class Book:
 
     @property
     def frame(self) -> str:
-        """The language of the words around the text. An original has English ones."""
-        return "vi" if self.part == "vi" else "en"
+        """The language of the words around the text."""
+        return self.words if self.part == "orig" else self.part
 
     @property
     def lang(self) -> str:
@@ -369,13 +370,17 @@ def make_web(book: Book, out: Path) -> dict[str, Any]:
     folder = out / "web" / book.id / book.part
     folder.mkdir(parents=True, exist_ok=True)
     pages = []
+    # The website shows an original on its English side and on its Vietnamese side, so its pages are there with the notes in both languages.
+    views = [(book, "")] + ([(replace(book, words="vi"), ".vi")] if book.part == "orig" else [])
     for path in sections(book.folder, book.part):
         number = path.name.split("-")[0]
-        title, text = section_text(book, path, "", heading=False)
-        page = number_notes(pandoc(book, "html5", text, "--math-method=katex"), first_note(parse(path, path.name)))
-        (folder / f"{number}.html").write_text(page, encoding="utf-8")
+        for view, mark in views:
+            title, text = section_text(view, path, "", heading=False)
+            page = number_notes(pandoc(view, "html5", text, "--math-method=katex"), first_note(parse(path, path.name)))
+            (folder / f"{number}{mark}.html").write_text(page, encoding="utf-8")
         pages.append({"number": number, "title": title})
-    (folder / "about.html").write_text(pandoc(book, "html5", about(book), "--math-method=katex"), encoding="utf-8")
+    for view, mark in views:
+        (folder / f"about{mark}.html").write_text(pandoc(view, "html5", about(view), "--math-method=katex"), encoding="utf-8")
     return {
         "title": book.title,
         "lang": book.lang,

@@ -167,6 +167,7 @@ def test_web_pages_and_epub(library, tmp_path):
     with zipfile.ZipFile(tmp_path / "out" / "math3-classics-web.zip") as pack:
         index = json.loads(pack.read("works.json"))
         page = pack.read("riemann-test/vi/01.html").decode()
+        sides = [book.plain(pack.read(f"riemann-test/orig/{x}.html").decode()) for x in ("01", "01.vi", "about", "about.vi")]
     assert index["version"] == "v0.0.1"
     assert set(index["works"]["riemann-test"]["parts"]) == {"orig", "en", "vi"}
     assert "với mọi số nguyên" in book.plain(page)
@@ -174,6 +175,9 @@ def test_web_pages_and_epub(library, tmp_path):
     assert '<span class="math display">' in page
     assert '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300"' in page
     assert "tikz" not in page
+    # The notes at an original are in the language of each side of the site.
+    assert [("Two." in x, "Hai." in x) for x in sides[:2]] == [(True, False), (False, True)]
+    assert sides[2] != sides[3]
 
 
 @pytest.mark.skipif(not shutil.which("pandoc"), reason="pandoc is not installed")
