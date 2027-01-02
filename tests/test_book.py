@@ -3,6 +3,7 @@
 import json
 import shutil
 import zipfile
+import zlib
 
 import pytest
 import yaml
@@ -93,7 +94,11 @@ def test_the_place_of_an_error_is_a_page_or_a_sign():
 
 def test_the_notes_of_a_table_are_in_its_head():
     table = Block("table", "t1", "| a | b |\n| --- | --- |\n| 1 | 2 |", 1)
-    assert book.block_text(table, "s01-", "[N]").split("\n")[0] == "|[]{#s01-t1} a | b[[N]]{.marks} |"
+    assert book.block_text(table, "s01-", "[N]").split("\n")[0] == "|[]{#s01-t1} a | b[N] |"
+    four = "".join(f"[[{i}](#n{i})]{{#r{i} .note}}" for i in range(1, 5))
+    head = book.block_text(table, "s01-", four).split("\n")[0]
+    assert head.startswith("|[]{#s01-t1} a | [b[[[1](#n1)]{#r1 .note}")
+    assert head.endswith("[[[4](#n4)]{#r4 .note}]{.row}]{.stack} |")
 
 
 def test_a_build_shows_all_its_faults(library, tmp_path, monkeypatch):
@@ -125,6 +130,15 @@ def test_web_pages_and_epub(library, tmp_path):
     assert '<span class="math display">' in page
     assert '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300"' in page
     assert "tikz" not in page
+
+
+def test_a_page_in_the_wrong_order_is_found():
+    def page(drawing):
+        return b"stream\n" + zlib.compress(drawing) + b"\nendstream"
+
+    assert not book.disordered(page(b" q 1 0 0 1 72 720 cm q 0 g Q Q"))
+    assert book.disordered(page(b" q 1 0 0 1 72 720 cm Q 0 g Q q"))
+    assert not book.disordered(page(b"Q is a letter here") + b"stream\nnot packed\nendstream")
 
 
 @pytest.mark.skipif(not shutil.which("tectonic"), reason="Tectonic is not installed")

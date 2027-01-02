@@ -28,7 +28,7 @@ local function span(el)
   end
   if el.classes:includes('gap') then return pandoc.Str('[...]') end
   if latex then
-    for class, command in pairs({ sc = 'textsc', doubt = 'classicsdoubt', supplied = 'classicssupplied', note = 'classicsnote', marks = 'classicsmarks' }) do
+    for class, command in pairs({ sc = 'textsc', doubt = 'classicsdoubt', supplied = 'classicssupplied', note = 'classicsnote', stack = 'classicsstack', row = 'classicsrow' }) do
       if el.classes:includes(class) then return wrap(command, el.content) end
     end
     for _, script in ipairs(scripts) do
@@ -66,4 +66,11 @@ local function meta(data)
   word.prefix = data.id_prefix and pandoc.utils.stringify(data.id_prefix) or ''
 end
 
-return { { Meta = meta }, { Span = span, Div = div, Link = link } }
+-- A table with many columns has a smaller type and less space between the columns.
+local function wide(el)
+  if latex and #el.colspecs > 7 then
+    return { pandoc.RawBlock('latex', '\\begingroup\\classicswide'), el, pandoc.RawBlock('latex', '\\endgroup') }
+  end
+end
+
+return { { Meta = meta }, { Span = span, Div = div, Link = link, Table = wide } }
