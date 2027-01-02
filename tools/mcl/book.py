@@ -322,7 +322,11 @@ def make_pdf(book: Book, out: Path, version: str) -> Path:
         "version": f"{words['version']} {version}",
         "babel": BABEL.get(book.record["lang"][0] if book.part == "orig" else book.part, "english"),
     }
+    frame = BABEL[book.frame]
+    if frame != fields["babel"]:
+        fields["frame"] = frame
     more = [x for key, value in fields.items() if value for x in ("-V", f"{key}={value}")]
+    more += ["-M", f"frame_language={frame}"] if "frame" in fields else []
     body = pandoc(book, "latex", content, "--template", DATA / "book.tex", "--top-level-division=chapter", *more)
     source = folder / f"{book.name}.tex"
     source.write_text(body, encoding="utf-8")
@@ -358,7 +362,10 @@ def repack(target: Path) -> None:
         files = [(info, pack.read(info)) for info in pack.infolist()]
     with zipfile.ZipFile(target, "w") as pack:
         for info, data in files:
-            if info.filename.endswith(".xhtml"):
+            if info.filename.endswith("nav.xhtml"):
+                # A page mark inside a heading is not a part of its name in the list of chapters.
+                data = re.sub(r'<span class="pb"[^>]*>[^<]*</span>', "", data.decode()).encode()
+            elif info.filename.endswith(".xhtml"):
                 page = data.decode()
                 first = re.search(r'<section [^>]*data-first-note="(\d+)"', page)
                 data = number_notes(page, int(first[1]) if first else 1).encode()

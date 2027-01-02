@@ -36,7 +36,8 @@
 \renewcommand*{\marginfont}{\classicsrightfalse\normalfont\footnotesize\color{soft}}
 \newif\ifclassicsright % true in a text that runs from right to left
 % ---- the marks of the text. In a line from right to left, a mark with a colour stands in \classicsleft, or the colour ends at the wrong side
-\newcommand\classicspage[1]{\ifmmode\else\leavevmode\classicsleft{\textcolor{soft}{\textbar}\marginnote{\classicsrightfalse#1}}\fi}
+% It is robust, because a new page of the source can start inside a heading.
+\DeclareRobustCommand\classicspage[1]{\ifmmode\else\leavevmode\classicsleft{\textcolor{soft}{\textbar}\marginnote{\classicsrightfalse#1}}\fi}
 \newcommand\classicsdoubt[1]{#1\textsuperscript{\classicsleft{\textcolor{accent}{?}}}}
 \newcommand\classicssupplied[1]{{\rmfamily\ifclassicsright⟩\else⟨\fi}#1{\rmfamily\ifclassicsright⟨\else⟩\fi}}
 % How an old text sounds, in the letters of today. It stands on a line of its own before the translation.
@@ -54,7 +55,7 @@
 \newenvironment{classicsstate}{\par\medskip\noindent\begin{minipage}{\linewidth}\small\color{accent}\setlength{\parindent}{0pt}}{\end{minipage}\par\medskip}
 % The title of the notes does not stay alone at the end of a page.
 \RequirePackage{needspace}
-\newenvironment{classicsnotes}{\par\bigskip\needspace{7\baselineskip}\noindent\textcolor{accent}{\rule{3cm}{.5pt}}\par\small}{\par}
+\newenvironment{classicsnotes}{\par\bigskip\needspace{7\baselineskip}\noindent\textcolor{accent}{\rule{3cm}{.5pt}}\par\small\@beginparpenalty=10000\clubpenalty=10000\relax}{\par}
 \newenvironment{classicsimprint}{\small\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}}{\par}
 \RequirePackage{tikz}
 \usetikzlibrary{babel, svg.path}
@@ -101,4 +102,4 @@
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}}
 \RequirePackage[hidelinks,bookmarksnumbered=false]{hyperref}
 \urlstyle{same}
-\pdfstringdefDisableCommands{\let\classicsarab\@firstofone\let\classicsdeva\@firstofone\let\classicshani\@firstofone\let\classicsabbr\@firstofone}
+\pdfstringdefDisableCommands{\let\classicsarab\@firstofone\let\classicsdeva\@firstofone\let\classicshani\@firstofone\let\classicsabbr\@firstofone\let\classicspage\@gobble}

@@ -48,9 +48,11 @@ local function div(el)
   end
   for _, class in ipairs({ 'comm', 'state', 'notes', 'imprint', 'centered' }) do
     if el.classes:includes(class) then
-      local out = pandoc.List({ pandoc.RawBlock('latex', '\\begin{classics' .. class .. '}') })
+      -- Our words in the book of an original have their own language, so that LaTeX divides them by its rules.
+      local lang = el.attributes.lang and word.frame
+      local out = pandoc.List({ pandoc.RawBlock('latex', '\\begin{classics' .. class .. '}' .. (lang and '\\begin{otherlanguage*}{' .. lang .. '}\\frenchspacing ' or '')) })
       out:extend(el.content)
-      out:insert(pandoc.RawBlock('latex', '\\end{classics' .. class .. '}'))
+      out:insert(pandoc.RawBlock('latex', (lang and '\\end{otherlanguage*}' or '') .. '\\end{classics' .. class .. '}'))
       return out
     end
   end
@@ -80,6 +82,7 @@ end
 
 local function meta(data)
   if data.page_word then word.page = pandoc.utils.stringify(data.page_word) end
+  word.frame = data.frame_language and pandoc.utils.stringify(data.frame_language)
   word.prefix = data.id_prefix and pandoc.utils.stringify(data.id_prefix) or ''
 end
 
