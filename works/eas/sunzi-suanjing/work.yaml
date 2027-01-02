@@ -1,0 +1,18 @@
+id: sunzi-suanjing
+title:
+  orig: 孫子算經
+  en: The mathematical classic of Sunzi
+  vi: Tôn Tử toán kinh, sách toán của Tôn Tử
+why:
+  en: A short school book of calculation in three volumes. It tells how numbers are laid out with counting rods, how one multiplies and divides with them, and then solves 64 problems. Problem 26 of the third volume asks for a number from its remainders by 3, 5 and 7.
+  vi: Một cuốn sách ngắn dạy tính toán, gồm ba quyển. Sách nói cách bày số bằng que tính, cách nhân và chia bằng que tính, rồi giải 64 bài toán. Bài 26 của quyển thứ ba hỏi một số khi biết các số dư của nó trong phép chia cho 3, 5 và 7.
+edition:
+  what: The Song woodblock print, read from a black and white photographic facsimile. The scan is 02094034.cn on archive.org, 86 images, made by CADAL from a copy of the Peking University Library. The scan has no title page of the facsimile, so we do not know which modern reprint it is. The print has 9 columns on a page and 18 characters in a full column, the names of the carvers in the fold, and at the end the list of officials of the Palace Library with the date 1084. Leaves 6 and 7 of volume 1 are missing in the scan. The words on them are supplied from the typed text at zh.wikisource.org and marked. The marks of the pages are ours. 1a is the front and 1b the back of the leaf of the preface. 101a to 114a are the leaves 1 to 14 of volume 1, 201a to 214b those of volume 2, and 301a to 316b those of volume 3. The print has no punctuation, and we add none.
+  vi: Bản khắc gỗ đời Tống, đọc qua một bản in chụp lại đen trắng. Bản quét là 02094034.cn trên archive.org, gồm 86 ảnh, do CADAL làm từ một cuốn của Thư viện Đại học Bắc Kinh. Bản quét không có trang nhan đề của bản in chụp, nên chúng tôi không biết đó là lần in lại nào thời nay. Bản khắc có 9 cột mỗi trang, mỗi cột đầy có 18 chữ, có tên thợ khắc ở nếp gấp, và ở cuối có danh sách các quan của Bí thư tỉnh với năm 1084. Tờ 6 và tờ 7 của quyển một bị thiếu trong bản quét. Phần chữ trên hai tờ ấy được bổ sung theo bản gõ ở zh.wikisource.org và có đánh dấu. Ký hiệu trang là của chúng tôi. 1a là mặt trước, 1b là mặt sau của tờ có bài tựa. 101a đến 114a là các tờ 1 đến 14 của quyển một, 201a đến 214b là các tờ của quyển hai, 301a đến 316b là các tờ của quyển ba. Bản khắc không có dấu câu, và chúng tôi không thêm vào.
+  url: https://archive.org/details/02094034.cn
+route: scan
+licence: CC0-1.0
+state:
+  orig: checked
+  en: checked
+  vi: checked

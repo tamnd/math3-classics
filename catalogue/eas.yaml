@@ -190,6 +190,8 @@
     - name: text
       url: https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E7%AE%97%E7%B6%93
       kind: text
+  source_note: archive.org scan of a modern facsimile of the Song print (leaves 6 and 7 of volume 1 are missing in the scan) + text
+  edition: {year: 1084}
   group: 'China 1: bamboo slips, the Ten Canons and the Tang'
 
 - id: zhang-qiujian-suanjing

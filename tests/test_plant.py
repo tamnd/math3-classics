@@ -117,3 +117,9 @@ def test_the_vowel_signs_of_a_script_are_part_of_the_word():
 )
 def test_a_lost_word_at_an_edge_needs_one_side_only(text, start, report, found):
     assert plant.around(text, start, text.index(report), text.index(report) + len(report)) == bool(found)
+
+
+def test_a_new_line_between_chinese_characters_does_not_count():
+    assert list(plant.spans("荅曰\n兎一十二", "荅曰兎一十二")) == [(0, 7)]
+    assert not list(plant.spans("荅曰\n兎一十二", "荅曰雉一十二"))
+    assert not list(plant.spans("due parti", "dueparti"))

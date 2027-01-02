@@ -4,13 +4,13 @@ The command `mcl lists` made this file from the catalogue. The rights are those 
 
 The research gave each work a code by hand. The gate calculates the code from facts. The code of the gate counts.
 
-The codes are different for 192 of 1585 works. Most of them have the code `?`, because a fact is missing.
+The codes are different for 191 of 1585 works. Most of them have the code `?`, because a fact is missing.
 
 To correct a row, add the missing fact and its source to the record. Do not change the code `claim` to make the row go away.
 
 | Research | Gate | Works |
 | --- | --- | --- |
-| `P` | `?` | 107 |
+| `P` | `?` | 106 |
 | `C` | `?` | 33 |
 | `?` | `C` | 14 |
 | `?` | `P` | 9 |
@@ -66,7 +66,6 @@ To correct a row, add the missing fact and its source to the record. Do not chan
 | `zhoubi-suanjing` | `P` | `?` | missing: the year of the edition that we read from |
 | `nine-chapters-liu-hui` | `P` | `?` | missing: the year of the edition that we read from |
 | `liu-hui-haidao` | `P` | `?` | missing: the year of the edition that we read from |
-| `sunzi-suanjing` | `P` | `?` | missing: the year of the edition that we read from |
 | `zhang-qiujian-suanjing` | `P` | `?` | missing: the year of the edition that we read from |
 | `xiahou-yang-suanjing` | `P` | `?` | missing: the year of the edition that we read from |
 | `wucao-suanjing` | `P` | `?` | missing: the year of the edition that we read from |

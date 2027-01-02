@@ -1,0 +1,339 @@
+- at: 01/b1
+  en: 'The title 孫子算經 is read Sunzi suanjing in Chinese and Tôn Tử toán kinh in Sino-Vietnamese. The last character means a classic, a book that one studies. The print writes the word for calculation as 筭 and not as 算. The character shows bamboo, and the word is also the name of the counting rod.'
+  vi: 'Nhan đề 孫子算經 đọc theo âm Hán Việt là Tôn Tử toán kinh, theo tiếng Trung Quốc là Sunzi suanjing. Chữ cuối, kinh, là sách dùng để học. Bản khắc viết chữ toán là 筭, không viết là 算. Chữ này có bộ trúc là tre, và cũng là tên của que tính.'
+- at: 01/b1
+  en: 'How we print the text. The print has no punctuation, no headings of problems and no numbers of problems, and we add none. In the notes we count the problems, 28 in volume 2 and 36 in volume 3. The page mark 1a is the front of the leaf of the preface and 1b is its back. In the other marks the first figure is the volume and the last two are the leaf, so 204b is the back of leaf 4 of volume 2. The variant characters of the print are kept where Unicode has them, for example 爲, 荅, 乗, 歩, 畆, 㪷 and 髙.'
+  vi: 'Cách chúng tôi in văn bản. Bản khắc không có dấu câu, không có đề mục và không đánh số các bài toán, và chúng tôi không thêm vào. Trong phần chú thích, chúng tôi có đếm số bài: 28 bài ở quyển hai và 36 bài ở quyển ba. Ký hiệu 1a là mặt trước của tờ có bài tựa, 1b là mặt sau. Ở các ký hiệu khác, chữ số đầu là số quyển, hai chữ số cuối là số tờ, nên 204b là mặt sau của tờ 4 quyển hai. Các chữ dị thể của bản khắc được giữ nguyên nếu Unicode có, ví dụ 爲, 荅, 乗, 歩, 畆, 㪷 và 髙.'
+- at: 01/b1
+  en: 'The translation. The print writes all numbers in words. We write most of them in figures. A fraction such as 五分之三, "of five parts three", becomes 3 fifths. Units stay units, and each has one fixed word. Where the print has a wrong number, the translation keeps it, and the list of misprints gives the right one.'
+  vi: 'Về bản dịch. Bản khắc viết mọi số bằng chữ. Chúng tôi viết phần lớn các số bằng chữ số. Phân số như 五分之三, "trong năm phần lấy ba", được viết là 3 phần 5. Đơn vị đo được giữ nguyên, mỗi đơn vị có một từ cố định. Chỗ nào bản khắc in sai số thì bản dịch vẫn giữ số ấy, còn số đúng nằm trong bảng lỗi in.'
+- at: 01/b1
+  en: 'Who Sunzi was and when he wrote is not known. The editors of the Siku library (18th century, their report stands before the typed text at zh.wikisource.org) say that the history of the Sui lists the book in two volumes without a name or a time. They argue from two problems, the one on a Buddhist book and the one on the road between Chang''an and Luoyang (volume 3, problems 4 and 33), that it was written after the time of Emperor Ming of the Later Han. So they do not accept that it is by Sun Wu, the author of the book on war. An article on the Ten Canons at zhonghuadiancang.com/guoxuezhishi/851 gives about 400 as the time of the book.'
+  vi: 'Tôn Tử là ai và viết sách khi nào thì không rõ. Các quan biên soạn Tứ khố toàn thư (thế kỷ 18, bài đề yếu của họ đặt trước bản gõ ở zh.wikisource.org) nói rằng sách sử nhà Tùy có ghi cuốn này gồm hai quyển, không ghi tên và cũng không ghi thời. Họ dựa vào hai bài toán, bài về quyển sách Phật và bài về đường từ Trường An đến Lạc Dương (quyển ba, bài 4 và bài 33), để nói rằng sách được viết sau thời Hán Minh Đế. Vì vậy họ không nhận rằng tác giả là Tôn Vũ, người viết binh pháp. Một bài viết về mười bộ toán kinh ở zhonghuadiancang.com/guoxuezhishi/851 cho rằng sách ra đời khoảng năm 400.'
+- at: 01/b1
+  en: 'The groups with numbers in the preface are fixed terms of Chinese learning. The five virtues are humanity, rightness, rites, wisdom and trust. The three lights are sun, moon and stars. The five phases are wood, fire, earth, metal and water. The six arts are rites, music, archery, driving, writing and numbers. The two breaths are yin and yang.'
+  vi: 'Các nhóm có số đếm trong bài tựa là những từ quen dùng của học thuật Trung Hoa. Ngũ thường là nhân, nghĩa, lễ, trí, tín. Ba nguồn sáng, tam quang, là mặt trời, mặt trăng và các sao. Ngũ hành là kim, mộc, thủy, hỏa, thổ. Lục nghệ là lễ, nhạc, bắn cung, đánh xe, viết chữ và tính số. Hai khí là âm và dương.'
+- at: 02/b1
+  en: 'Li Chunfeng worked under the Tang. This line stands at the head of each volume and says that he and others made notes by order of the emperor. In the print only one short sentence, on leaf 103a, is set in small characters like a note, and it has no name. The Siku editors also say that the notes of Zhen Luan and of Li Chunfeng can no longer be found.'
+  vi: 'Lý Thuần Phong làm quan thời Đường. Dòng này đứng đầu mỗi quyển và nói rằng ông cùng những người khác vâng lệnh vua viết chú thích. Trong bản khắc chỉ có một câu ngắn, ở tờ 103a, được khắc chữ nhỏ như lời chú, và không ghi tên ai. Các quan biên soạn Tứ khố cũng nói rằng chú thích của Chân Loan và của Lý Thuần Phong không còn tìm lại được nữa.'
+- at: 02/b2
+  en: 'Units of length, with their Sino-Vietnamese names: 忽 hū (hốt), 絲 si (ti), 毫 hao (hào), 釐 lí (li), 分 fen (phân), 寸 cun (tấc, thốn), 尺 chi (thước, xích), 丈 zhang (trượng), 引 yin (dẫn), 端 duan (đoan), 疋 or 匹 pi (thất), 歩 bu (bộ), 里 li (lí), and for area 畆 mu (mẫu) and 頃 qing (khoảnh). In the English we write hū and lí with a mark, so that they are not mixed up with hu, the unit of capacity, and li, the unit of roads. From the hū to the yin every step is ten. 1 li is 300 bu, and so 1800 chi.'
+  vi: 'Các đơn vị độ dài và âm Hán Việt của chúng: 忽 hốt, 絲 ti, 毫 hào, 釐 li, 分 phân, 寸 thốn (tấc), 尺 xích (thước), 丈 trượng, 引 dẫn, 端 đoan, 疋 hay 匹 thất, 歩 bộ, 里 lí (dặm), và về diện tích 畆 mẫu, 頃 khoảnh. Với vải lụa, chúng tôi dịch thất là tấm. Từ hốt đến dẫn, mỗi bậc gấp mười. 1 dặm là 300 bộ, tức là 1800 thước.'
+- at: 02/b2
+  en: 'The bu and the mu measure length and also area. 1 mu is 240 square bu, and the book says only "240 bu". 1 qing is 100 mu, which the book uses in volume 2 without a definition. For the duan the print has 50 chi, and the typed text at zh.wikisource.org has 50 yin. 50 chi fits better beside a pi of 40 chi.'
+  vi: 'Bộ dùng để đo độ dài và cũng để đo diện tích. 1 mẫu là 240 bộ vuông, nhưng sách chỉ nói "240 bộ". 1 khoảnh là 100 mẫu, sách dùng ở quyển hai mà không định nghĩa. Với đoan, bản khắc ghi 50 thước, còn bản gõ ở zh.wikisource.org ghi 50 dẫn. Số 50 thước hợp hơn khi đứng cạnh tấm dài 40 thước.'
+- at: 02/b3
+  en: 'Units of weight: 黍 shu (thử), 絫 lei (lũy), 銖 zhu (thù), 兩 liang (lạng), 斤 jin (cân), 鈞 jun (quân), 石 shi (thạch). 1 liang is 2400 grains. 1 jin is 16 liang. 1 shi is 120 jin.'
+  vi: 'Các đơn vị cân nặng: 黍 thử, 絫 lũy, 銖 thù, 兩 lạng, 斤 cân, 鈞 quân, 石 thạch. 1 lạng là 2400 hạt. 1 cân là 16 lạng. 1 thạch là 120 cân.'
+- at: 02/b4
+  en: 'Units of capacity: 圭 gui (khuê), 撮 cuo (toát), 抄 chao (sao), 勺 shao (thược), 合 ge (cáp), 升 sheng (thăng), 㪷 or 斗 dou (đấu), 斛 hu (hộc). From the gui on every step is ten, so 1 hu is $6\cdot 10^7$ grains. The print uses the two forms 㪷 and 斗 side by side, and we keep both.'
+  vi: 'Các đơn vị dung tích: 圭 khuê, 撮 toát, 抄 sao, 勺 thược, 合 cáp, 升 thăng, 㪷 hay 斗 đấu, 斛 hộc. Từ khuê trở đi, mỗi bậc gấp mười, nên 1 hộc là $6\cdot 10^7$ hạt. Bản khắc dùng xen kẽ hai dạng chữ 㪷 và 斗, và chúng tôi giữ cả hai.'
+- at: 02/b4
+  en: 'The names of large numbers at the end of this paragraph go up by ten at each step: 10 hu hold 6 yi, 100 hu hold 6 zhao, 1000 hu hold 6 jing. If yi is $10^8$, then zhao is here $10^9$, jing is $10^{10}$, and so on to zai, $10^{17}$. This does not agree with the next paragraph, where each name is $10^8$ times the one before. The Record of mathematical arts (數術記遺, text at zh.wikisource.org) tells of three ways to use the same ten names. In its lowest way each name is ten times the one before, and in its middle way ten thousand times ten thousand.'
+  vi: 'Tên các số lớn ở cuối đoạn này tăng gấp mười ở mỗi bước: 10 hộc chứa 6 ức, 100 hộc chứa 6 triệu, 1000 hộc chứa 6 kinh. Nếu ức là $10^8$ thì ở đây triệu là $10^9$, kinh là $10^{10}$, và cứ thế đến tải là $10^{17}$. Điều này không khớp với đoạn sau, nơi mỗi tên gấp $10^8$ lần tên trước. Sách Số thuật ký di (數術記遺, bản ở zh.wikisource.org) kể ba cách dùng cùng mười tên ấy. Theo cách thấp nhất, mỗi tên gấp mười lần tên trước. Theo cách giữa thì gấp vạn vạn lần.'
+- at: 02/b5
+  en: 'The ten names are 億 yi (ức), 兆 zhao (triệu), 京 jing (kinh), 陔 gai (cai), 秭 zi (tỉ), 壤 rang (nhưỡng), 溝 gou (câu), 澗 jian (giản), 正 zheng (chính), 載 zai (tải). Here yi is $10^8$, zhao is $10^{16}$, jing is $10^{24}$, and zai is $10^{80}$.'
+  vi: 'Mười tên là 億 ức, 兆 triệu, 京 kinh, 陔 cai, 秭 tỉ, 壤 nhưỡng, 溝 câu, 澗 giản, 正 chính, 載 tải. Ở đây ức là $10^8$, triệu là $10^{16}$, kinh là $10^{24}$, và tải là $10^{80}$. Chúng tôi in nghiêng các tên này vì triệu và tỉ của sách khác với triệu ($10^6$) và tỉ ($10^9$) trong tiếng Việt ngày nay.'
+- at: 02/b6
+  en: 'Two fixed rates. The first takes the circumference of a circle as 3 times the diameter, so 3 for $\pi$. The second takes the diagonal of a square with the side 5 as 7. So $\sqrt2$ is taken as $7/5=1.4$ in place of $1.414\ldots$. The word 方 means a square and also its side.'
+  vi: 'Đây là hai tỉ lệ cố định. Tỉ lệ thứ nhất lấy chu vi hình tròn bằng 3 lần đường kính, tức là lấy 3 thay cho $\pi$. Tỉ lệ thứ hai lấy đường chéo của hình vuông cạnh 5 bằng 7. Vậy $\sqrt2$ được lấy là $7:5=1{,}4$, thay cho $1{,}414\ldots$. Chữ 方 (phương) chỉ hình vuông và cũng chỉ cạnh của nó.'
+- at: 02/b6
+  en: '"Multiply by 5 and take one for each 7" renders 五之七而一 (ngũ chi, thất nhi nhất). This short form is used in the whole book. Multiply by 5, then count 1 for each 7 in the result, that is, divide by 7.'
+  vi: 'Câu "nhân với 5, cứ 7 lấy 1" dịch lối nói 五之七而一 (ngũ chi, thất nhi nhất). Lối nói gọn này được dùng trong cả cuốn sách. Nhân với 5, rồi cứ mỗi 7 trong kết quả thì đếm 1, tức là chia cho 7.'
+- at: 02/v1
+  en: '"1 cun square" means a cube with the edge 1 cun. White gold (白金, bạch kim) is silver here, and the typed text at zh.wikisource.org has the word for silver. Some numbers in that text are different: jade 10 liang, iron 7 liang, and no line for gold. We give the numbers of the print.'
+  vi: '"Một tấc vuông" là một khối lập phương cạnh 1 tấc. Vàng trắng (白金, bạch kim) ở đây là bạc, và bản gõ ở zh.wikisource.org viết hẳn chữ bạc. Bản ấy có vài số khác: ngọc 10 lạng, sắt 7 lạng, và không có dòng về vàng. Chúng tôi theo các số của bản khắc.'
+- at: 02/b7
+  en: 'This is how a number is laid out with counting rods. In the ones, the hundreds and the ten thousands the rods stand upright. In the tens and the thousands they lie across. The change of direction keeps neighbouring places apart. An empty place stays empty, and there is no sign for zero. The Siku editors changed the order of two characters in the last sentence, from 百萬 to 萬百, but the sense is the same.'
+  vi: 'Đây là cách bày một số bằng que tính. Ở hàng đơn vị, hàng trăm và hàng vạn, que đặt dọc. Ở hàng chục và hàng nghìn, que đặt ngang. Nhờ đổi hướng như vậy mà các hàng kề nhau không lẫn vào nhau. Hàng trống thì để trống, không có ký hiệu cho số không. Các quan biên soạn Tứ khố đổi thứ tự hai chữ ở câu cuối, từ 百萬 thành 萬百, nhưng nghĩa không khác.'
+- at: 02/b8
+  en: 'Multiplication uses three rows. The two factors stand above and below, and the product grows in the middle. Each figure of the upper number "calls" the figures of the lower one, that is, one speaks the line of the times table. The upper figure that has done its work is taken away, and the lower number moves back one place. Blocks b13 to b15 show this for 81 times 81.'
+  vi: 'Phép nhân dùng ba hàng ngang. Hai thừa số đặt ở trên và ở dưới, còn tích lớn dần ở giữa. Mỗi chữ số của số trên "gọi" từng chữ số của số dưới, tức là người tính đọc câu cửu chương tương ứng. Chữ số trên nào làm xong việc thì được bỏ đi, và số dưới lùi lại một hàng. Các đoạn b13 đến b15 cho thấy cách làm này với 81 nhân 81.'
+- at: 02/b8
+  en: '"Six is not piled up, and five does not stand single" is a rule for the rods. Up to five one lays down that many rods. Six is not shown by six rods, but by one rod that counts five, set across one rod that counts one. And five is not shown by one such rod alone, because it would look like a one. It is laid with five rods.'
+  vi: '"Số sáu không xếp chồng, số năm không đứng lẻ" là quy tắc về que tính. Từ một đến năm thì đặt bấy nhiêu que. Số sáu không bày bằng sáu que, mà bằng một que chỉ năm đặt ngang hướng với một que chỉ một. Còn số năm thì không bày bằng riêng một que chỉ năm, vì như thế trông giống số một. Số năm được bày bằng năm que.'
+- at: 02/b9
+  en: 'In division the quotient (啇, thương) is above, the dividend (實, thực) in the middle and the divisor (法, pháp) below. The example is 100 divided by 6. Below the hundred the divisor is too big for 1. One place further back it stands for 60. 60 goes once into 100, and 40 are left. So the 1 of the quotient belongs to the tens. The book stops here. The full result is 16, with the remainder 4.'
+  vi: 'Trong phép chia, thương (啇) ở trên, số bị chia (實, thực) ở giữa, số chia (法, pháp) ở dưới. Ví dụ là 100 chia cho 6. Khi đặt dưới hàng trăm, số chia lớn hơn 1 nên không chia được. Lùi lại một hàng thì nó có giá trị 60. Lấy 60 được một lần trong 100, còn lại 40. Vậy chữ số 1 của thương thuộc hàng chục. Sách dừng ở đây. Kết quả đầy đủ là 16, dư 4.'
+- at: 02/b10
+  en: 'This sentence is cut in small characters in two lines in one column, as a note in the text, and no name is given. The last character of the print is a slip. We translate with 位, "place", as the sense needs.'
+  vi: 'Câu này được khắc bằng chữ nhỏ, hai dòng trong một cột, như một lời chú xen vào, và không ghi tên người chú. Chữ cuối của bản khắc là khắc nhầm. Chúng tôi dịch theo chữ 位 (vị, hàng), như ý của câu đòi hỏi.'
+- at: 02/b11
+  en: '"Name it by the divisor" (以法命之) is the rule for the remainder. The remainder becomes the numerator (子, tử, "child") and the divisor becomes the denominator (母, mẫu, "mother"). So 100 divided by 6 is 16 and 4 sixths.'
+  vi: '"Lấy số chia mà gọi tên" (以法命之) là quy tắc cho phần dư. Phần dư thành tử (子, "con"), số chia thành mẫu (母, "mẹ"). Hai từ này vẫn là hai từ tử số và mẫu số của tiếng Việt ngày nay. Vậy 100 chia cho 6 là 16 và 4 phần 6.'
+- at: 02/v2
+  en: 'These lines use fixed rates: 50 of millet (粟) give 30 of coarse hulled millet (糲米), 27 of milled millet (粺米), 24 of finely milled millet (糳米) or 21 of palace millet (御米). Of cooked grain (飯), 30 coarse give 75, and 24 finely milled give 48. The Nine Chapters (九章算術, chapter 2, text at zh.wikisource.org) lists the same rates. All six lines agree with them. The book itself uses the rates 30, 27, 24 and 21 in volume 2, problems 5 to 8. The first character of the first line is a slip, and we translate as in the other lines.'
+  vi: 'Các dòng này dùng những suất cố định: 50 kê (粟) cho 30 gạo lứt (糲米), hoặc 27 gạo xát (粺米), hoặc 24 gạo xát kỹ (糳米), hoặc 21 gạo ngự (御米). Gạo ở đây là hạt kê đã bỏ vỏ. Khi nấu thành cơm (飯), 30 gạo lứt cho 75, và 24 gạo xát kỹ cho 48. Cửu chương toán thuật (九章算術, quyển hai, bản ở zh.wikisource.org) ghi đúng các suất này. Cả sáu dòng đều khớp. Sách dùng các suất 30, 27, 24 và 21 ở quyển hai, bài 5 đến bài 8. Chữ đầu của dòng thứ nhất là khắc nhầm, và chúng tôi dịch theo mẫu của các dòng khác.'
+- at: 02/b12
+  en: 'The result is the part that is taken off. For 1 tenth, $2/20=1/10$, and for 3 tenths, $6/20=3/10$. The book does not say why it takes 20 and not 10. The last step, to take this part away from the number, is also not said.'
+  vi: 'Kết quả của phép tính là phần được bớt đi. Với 1 phần 10 thì $2:20=1/10$, với 3 phần 10 thì $6:20=3/10$. Sách không nói vì sao dùng 20 mà không dùng 10. Bước cuối, lấy số ban đầu trừ đi phần ấy, cũng không được nói ra.'
+- at: 02/b15
+  en: 'The work on the board for 81 times 81. The upper 8 is 80, and the lower 81 stands first under it, so the first product is $80\cdot 80=6400$. Then comes $80\cdot 1=80$. After the step back come $1\cdot 80=80$ and $1\cdot 1=1$. The sum in the middle is $6400+80+80+1=6561$.'
+  vi: 'Các bước trên bàn tính que với 81 nhân 81. Số 8 ở trên là 80, và số 81 ở dưới lúc đầu đặt ứng với nó, nên tích đầu là $80\cdot 80=6400$. Kế đó là $80\cdot 1=80$. Sau khi lùi một bậc thì có $1\cdot 80=80$ và $1\cdot 1=1$. Tổng ở hàng giữa là $6400+80+80+1=6561$.'
+- at: 02/b18
+  en: 'The division of 6561 by 9, step by step: $6561-6300=261$, then $261-180=81$, then $81-81=0$. The quotient is $700+20+9=729$. It is $9^3$, because 6561 is $9^4$.'
+  vi: 'Phép chia 6561 cho 9 theo từng bước: $6561-6300=261$, rồi $261-180=81$, rồi $81-81=0$. Thương là $700+20+9=729$. Số này là $9^3$, vì 6561 là $9^4$.'
+- at: 02/v4
+  en: 'From here to the end of the volume come exercises on the times table. For each product, for example 8 times 9, the book squares it, and then divides the square by the first factor: $72^2=5184$ and $5184/8=648$. The table begins with nine nines and goes down. We calculated all lines again, and all are right. In two lines of this table and in two of the table of the threes the print leaves out the character 人, so "each one" is missing there.'
+  vi: 'Từ đây đến cuối quyển là các bài luyện theo bảng cửu chương. Với mỗi tích, ví dụ 8 nhân 9, sách lấy bình phương rồi chia bình phương ấy cho thừa số đầu: $72^2=5184$ và $5184:8=648$. Bảng bắt đầu từ chín lần chín rồi đi xuống. Chúng tôi đã tính lại mọi dòng, và tất cả đều đúng. Ở hai dòng của bảng này và hai dòng của bảng số ba, bản khắc thiếu chữ 人, nên ở đó không có chữ "mỗi người".'
+- at: 02/v4
+  en: 'Two leaves of the print, 6 and 7 of this volume, are missing in the scan. They are 106a to 107b in our marks. The words there are marked as supplied and come from the typed text at zh.wikisource.org. The supplied lines fill exactly the four missing pages of 9 columns. For $164\,025/9$ that text has 8225. The right number is $18\,225$, and we give it. In the line 二八一十六 that text leaves out 一, and we supply it.'
+  vi: 'Bản quét thiếu hai tờ của bản khắc, tờ 6 và tờ 7 của quyển này, tức là 106a đến 107b theo ký hiệu của chúng tôi. Phần chữ ở đó được bổ sung theo bản gõ ở zh.wikisource.org và có đánh dấu. Các dòng bổ sung lấp vừa đúng bốn trang thiếu, mỗi trang 9 cột. Với $164\,025/9$, bản gõ ấy ghi 8225. Số đúng là $18\,225$, và chúng tôi ghi số đúng. Ở dòng 二八一十六, bản gõ ấy thiếu chữ 一 (nhất), và chúng tôi bổ sung.'
+- at: 02/v5
+  en: '"The group on the right" is the group of lines just before, because the columns of the print run from right to left. For the eights it is $64+56+48+40+32+24+16+8=288$.'
+  vi: '"Nhóm ở bên phải" là nhóm dòng ngay phía trước, vì các cột của bản khắc chạy từ phải sang trái. Với số tám thì đó là $64+56+48+40+32+24+16+8=288$.'
+- at: 02/v6
+  en: 'The sum for the sevens is $49+42+35+28+21+14+7=196$. This is $14^2$, and its square is $196^2=38\,416$.'
+  vi: 'Tổng của bảng số bảy là $49+42+35+28+21+14+7=196$. Số này là $14^2$, và bình phương của nó là $196^2=38\,416$.'
+- at: 02/v7
+  en: 'Each table begins with the square of its number. The sixes have no line for 7, 8 and 9, because those products stand already in the tables before. So the whole table has 45 products and not 81.'
+  vi: 'Mỗi bảng bắt đầu bằng bình phương của số nêu tên. Bảng số sáu không có dòng cho 7, 8 và 9, vì các tích ấy đã nằm ở những bảng trước. Vì vậy cả bảng có 45 tích, không phải 81.'
+- at: 02/v9
+  en: 'The sum for the fours is $16+12+8+4=40$. Then $40^2=1600$, and $1600/4=400$.'
+  vi: 'Tổng của bảng số bốn là $16+12+8+4=40$. Khi đó $40^2=1600$ và $1600:4=400$.'
+- at: 02/v12
+  en: '"One multiplied by one does not grow" (一乗不長, nhất thừa bất trưởng): multiplying by one leaves a number as it is. So here there is no division and no sum.'
+  vi: '"Một nhân với một thì không lớn lên" (一乗不長, nhất thừa bất trưởng): nhân với một thì số không đổi. Vì vậy ở đây không có phép chia và cũng không có tổng.'
+- at: 02/v13
+  en: 'The sum of all nine groups is $405+288+196+126+75+40+18+6+1=1155$. Then $1155^2=1\,334\,025$, and a ninth of it is $148\,225=385^2$.'
+  vi: 'Tổng của cả chín nhóm là $405+288+196+126+75+40+18+6+1=1155$. Khi đó $1155^2=1\,334\,025$, và một phần chín của số ấy là $148\,225=385^2$.'
+- at: 02/v14
+  en: 'A chain of exercises with powers of 3. Both factors are 3 times larger at each step, so the product is 9 times larger. The divisor and the quotient are also 3 times larger. The chain starts with $9\cdot 12=108$ and $108/6=18$. It ends with $531\,441\cdot 708\,588$, where $531\,441=3^{12}$. The last product is $376\,572\,715\,308$. All 22 lines are right.'
+  vi: 'Đây là một chuỗi bài tập với các lũy thừa của 3. Ở mỗi bước, cả hai thừa số đều tăng gấp 3, nên tích tăng gấp 9. Số chia và thương cũng tăng gấp 3. Chuỗi bắt đầu với $9\cdot 12=108$ và $108:6=18$, kết thúc với $531\,441\cdot 708\,588$, trong đó $531\,441=3^{12}$. Tích cuối là $376\,572\,715\,308$. Cả 22 dòng đều đúng.'
+- at: 03/b4
+  en: '"The equal number" (等數, đẳng số) is the greatest common divisor. One finds it by taking the less from the more until both are equal. Here: 18 and 12, then 6 and 12, then 6 and 6. The Nine Chapters (九章算術, text at zh.wikisource.org) has the same problem in chapter 1.'
+  vi: '"Số bằng nhau" (等數, đẳng số) là ước chung lớn nhất. Người ta tìm nó bằng cách lấy số lớn trừ số nhỏ, cho đến khi hai số bằng nhau. Ở đây: 18 và 12, rồi 6 và 12, rồi 6 và 6. Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org) có đúng bài này ở quyển một.'
+- at: 03/b7
+  en: 'The rods lie in two columns. On the right are 3 and 5, on the left 1 and 2. Crosswise one gets $2\cdot 3=6$ and $1\cdot 5=5$, and the sum is $11/15$.'
+  vi: 'Que tính được bày thành hai cột. Bên phải là 3 và 5, bên trái là 1 và 2. Nhân chéo thì được $2\cdot 3=6$ và $1\cdot 5=5$, và tổng là $11/15$.'
+- at: 03/b10
+  en: 'In the same way, $8/9-1/5=(40-9)/45=31/45$. "Take away 1 fifth" means the number $1/5$, and not a fifth part of $8/9$.'
+  vi: 'Làm tương tự, $8/9-1/5=(40-9)/45=31/45$. "Bớt đi 1 phần 5" là bớt số $1/5$, không phải bớt một phần năm của $8/9$.'
+- at: 03/b13
+  en: 'The book makes three fractions equal to their mean. Over the denominator 36 they are 12, 24 and 27, with the sum 63. To divide by 3 without a fraction, all is taken 3 times: the things become 36, 72, 81, the mean is 63 and the denominator is 108. The equal number 9 makes them 4, 8, 9, and 7 over 12. So 2 is taken from the 9 and 1 from the 8, and the 3 go to the 4. "Take 2 from the 3 fourths" means 2 twelfths.'
+  vi: 'Sách san ba phân số cho bằng trung bình cộng của chúng. Với mẫu số 36, chúng là 12, 24 và 27, tổng là 63. Để chia cho 3 mà không sinh phân số, mọi số được nhân với 3: ba số thành 36, 72, 81, trung bình là 63, mẫu số là 108. Chia cho số bằng nhau 9 thì được 4, 8, 9, và 7 trên mẫu 12. Vậy bớt 2 ở số 9, bớt 1 ở số 8, rồi thêm cả 3 vào số 4. "Bớt 2 ở 3 phần 4" nghĩa là bớt 2 phần 12.'
+- at: 03/b16
+  en: 'Here the book uses a fixed rate and the rule of three: 50 of millet give 30 of coarse hulled millet, so 10 sheng give $10\cdot 30/50=6$ sheng.'
+  vi: 'Ở đây sách dùng suất cố định và quy tắc tam suất: 50 kê cho 30 gạo lứt, nên 10 thăng kê cho $10\cdot 30:50=6$ thăng gạo lứt.'
+- at: 03/b19
+  en: '$21\cdot 27/50=567/50=11\frac{17}{50}$ sheng. "Name the parts by the divisor" means that the remainder 17 becomes 17 fiftieths.'
+  vi: '$21\cdot 27:50=567:50=11\frac{17}{50}$ thăng. "Lấy số chia mà gọi tên phần" nghĩa là số dư 17 thành 17 phần 50.'
+- at: 03/b22
+  en: 'The rates 24 and 50 are first halved to 12 and 25. Then $45\cdot 12/25=540/25=21\frac{15}{25}$, and the equal number 5 makes $\frac{3}{5}$ of the remainder.'
+  vi: 'Hai suất 24 và 50 trước hết được chia đôi thành 12 và 25. Khi đó $45\cdot 12:25=540:25=21\frac{15}{25}$, và rút gọn phần dư bằng số bằng nhau 5 thì được $\frac{3}{5}$.'
+- at: 03/b24
+  en: '$79\cdot 21/50=33.18$ sheng. The book gives the remainder in smaller units, 1 ge 8 shao, and not as a fraction. The Nine Chapters (九章算術, text at zh.wikisource.org) has the same problem in chapter 2 and answers with $33\frac{9}{50}$ sheng, which is the same amount.'
+  vi: '$79\cdot 21:50=33{,}18$ thăng. Sách ghi phần lẻ bằng các đơn vị nhỏ hơn, 1 cáp 8 thược, không ghi bằng phân số. Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org) có đúng bài này ở quyển hai và trả lời là $33\frac{9}{50}$ thăng, tức là cùng một lượng.'
+- at: 03/b28
+  en: 'The floor has $60\cdot 30=1800$ square chi, and $1800\cdot 5/2=4500$. The book writes chi for square chi, as it does in all problems on areas.'
+  vi: 'Nền nhà rộng $60\cdot 30=1800$ thước vuông, và $1800\cdot 5:2=4500$. Sách viết thước thay cho thước vuông, và làm như vậy ở mọi bài về diện tích.'
+- at: 03/b31
+  en: 'The volume of a cylinder is found as the square of the circumference times the depth, divided by 12. With 3 for $\pi$ this is the exact rule. The Nine Chapters (九章算術, text at zh.wikisource.org) has it in chapter 5. Here "1 chi 6 cun 2 fen" means 1.62 cubic chi, the volume of 1 hu. The Nine Chapters gives for 1 hu of hulled grain 1 chi and $6\frac{1}{5}$ cun, which is also 1.62, and for millet 2 chi 7 cun, which is 2.7. Our book uses 1.62 for millet too.'
+  vi: 'Thể tích hình trụ được tính bằng bình phương chu vi nhân với chiều sâu rồi chia cho 12. Nếu lấy 3 thay cho $\pi$ thì đây là quy tắc đúng. Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org) có quy tắc này ở quyển năm. Ở đây "1 thước 6 tấc 2 phân" nghĩa là 1,62 thước khối, tức thể tích của 1 hộc. Với gạo, Cửu chương cho 1 hộc là 1 thước và $6\frac{1}{5}$ tấc, cũng bằng 1,62, còn với kê là 2 thước 7 tấc, tức 2,7. Sách của chúng ta dùng 1,62 cho cả kê.'
+- at: 03/b33
+  en: '$46\cdot 54\cdot 35=86\,940$ and $86\,940/1.62=53\,666\frac{2}{3}$. Two thirds of a hu are 6 dou 6 sheng and 2 thirds of a sheng. The print has 1 third. This is a wrong number, and the translation keeps it.'
+  vi: '$46\cdot 54\cdot 35=86\,940$ và $86\,940:1{,}62=53\,666\frac{2}{3}$. Hai phần ba hộc là 6 đấu 6 thăng và 2 phần 3 thăng. Bản khắc ghi 1 phần 3. Đó là số sai, và bản dịch giữ nguyên.'
+- at: 03/b37
+  en: '$54^2\cdot 18/12=4374$ and $4374/1.62=2700$. The numbers are chosen so that nothing is left over.'
+  vi: '$54^2\cdot 18:12=4374$ và $4374:1{,}62=2700$. Các số được chọn để phép chia vừa hết.'
+- at: 03/b38
+  en: 'The circumference 300 and the diameter 100 show again the rate 3 to 1. A real circle with the diameter 100 has the circumference $314.15\ldots$ and the area $7853.9\ldots$ square bu, and not 7500.'
+  vi: 'Chu vi 300 và đường kính 100 lại cho thấy tỉ lệ 3 và 1. Hình tròn thật có đường kính 100 thì có chu vi $314{,}15\ldots$ và diện tích $7853{,}9\ldots$ bộ vuông, không phải 7500.'
+- at: 03/b41
+  en: 'Three rules for the circle, with the circumference C and the diameter d: $\frac{C}{2}\cdot\frac{d}{2}$, $\frac{C^2}{12}$ and $\frac{3d^2}{4}$. The first is exact for every circle. The other two hold only if $\pi$ is taken as 3. All three stand in the Nine Chapters (九章算術, text at zh.wikisource.org), chapter 1.'
+  vi: 'Có ba quy tắc cho hình tròn, với chu vi C và đường kính d: $\frac{C}{2}\cdot\frac{d}{2}$, $\frac{C^2}{12}$ và $\frac{3d^2}{4}$. Quy tắc thứ nhất đúng với mọi hình tròn. Hai quy tắc kia chỉ đúng khi lấy $\pi$ bằng 3. Cả ba đều có trong Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org), quyển một.'
+- at: 03/b44
+  en: 'From the corner to the tree is half of the diagonal, so the diagonal is 294 bu. With the rate 5 to 7 the side is 210 bu. The exact side is $147\sqrt2=207.88\ldots$ bu. The exact area is $2\cdot 147^2=43\,218$ square bu, and the book has $44\,100$.'
+  vi: 'Từ góc đến gốc dâu là nửa đường chéo, nên đường chéo dài 294 bộ. Theo tỉ lệ 5 và 7 thì cạnh là 210 bộ. Cạnh đúng là $147\sqrt2=207{,}88\ldots$ bộ. Diện tích đúng là $2\cdot 147^2=43\,218$ bộ vuông, còn sách ra $44\,100$.'
+- at: 03/b47
+  en: 'The question gives only the side 3 chi, and the method shows that the wood is a cube. One pillow is a cube of 5 cun, so $2^3=8$ pillows are in 1 cubic chi, and $27\cdot 8=216$.'
+  vi: 'Đề bài chỉ cho cạnh 3 thước, đến phần cách làm mới rõ khúc gỗ là khối lập phương. Mỗi chiếc gối là một khối lập phương cạnh 5 tấc, nên 1 thước khối có $2^3=8$ chiếc, và $27\cdot 8=216$.'
+- at: 03/b50
+  en: 'One looks for the side of a square whose four sides are the rope. 1 bu is 6 chi, so the 2 bu that are left are 12 chi, and a fourth of that is 3 chi.'
+  vi: 'Bài toán tìm cạnh của hình vuông mà bốn cạnh ghép lại đúng bằng sợi dây. 1 bộ là 6 thước, nên 2 bộ còn dư là 12 thước, và một phần tư của nó là 3 thước.'
+- at: 03/b53
+  en: 'The dyke has the same cross-section everywhere. It is a trapezium: $\frac{30+50}{2}\cdot 20\cdot 60=48\,000$ cubic chi. The word 方 is here a block of 1000 cubic chi. The Nine Chapters (九章算術, text at zh.wikisource.org) has the same rule in chapter 5, one rule for walls, dykes, ditches and canals. Only here the print writes 法曰, "rule", and not 術曰, "method".'
+  vi: 'Con đê có mặt cắt ngang giống nhau ở mọi chỗ. Mặt cắt là hình thang: $\frac{30+50}{2}\cdot 20\cdot 60=48\,000$ thước khối. Chữ 方 (phương) ở đây là một khối 1000 thước khối. Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org) có cùng quy tắc này ở quyển năm, dùng chung cho tường thành, đê, mương và kênh. Chỉ ở chỗ này bản khắc viết 法曰, "phép làm", không viết 術曰, "cách làm".'
+- at: 03/b56
+  en: '$100\cdot 50\cdot 200=1\,000\,000$ cubic chi, and this is 1000 blocks. The ditch has straight walls.'
+  vi: '$100\cdot 50\cdot 200=1\,000\,000$ thước khối, tức là 1000 khối. Con mương này có vách thẳng đứng.'
+- at: 03/b58
+  en: 'The square root of a number that is not a square. $484^2=234\,256$, and 311 are left. The book gives $a+\frac{r}{2a}$, here $484\frac{311}{968}=484.3212\ldots$. The exact root is $484.3211\ldots$, a little less.'
+  vi: 'Đây là căn bậc hai của một số không chính phương. $484^2=234\,256$, còn dư 311. Sách cho kết quả $a+\frac{r}{2a}$, ở đây là $484\frac{311}{968}=484{,}3212\ldots$. Căn đúng là $484{,}3211\ldots$, nhỏ hơn một chút.'
+- at: 03/b59
+  en: 'How the root is found. The borrowed rod marks the places, and it jumps by two because $10^2=100$. First $400^2=160\,000$ is taken away, and $74\,567$ are left. Then twice 400 is 800, and $(800+80)\cdot 80=70\,400$ leaves 4167. Then twice 480 is 960, and $(960+4)\cdot 4=3856$ leaves 311. The square divisor, the side divisor and the corner divisor are the parts of the new strip around the old square. The step is $(a+b)^2=a^2+(2a+b)b$.'
+  vi: 'Cách khai căn. Que tính mượn dùng để đánh dấu hàng, mỗi lần nhảy qua hai bậc vì $10^2=100$. Trước hết bớt $400^2=160\,000$, còn $74\,567$. Kế đó gấp đôi 400 được 800, và $(800+80)\cdot 80=70\,400$, còn 4167. Rồi gấp đôi 480 được 960, và $(960+4)\cdot 4=3856$, còn 311. Số chia vuông (方法, phương pháp), số chia cạnh (廉法, liêm pháp) và số chia góc (隅法, ngung pháp) ứng với các phần của dải mới bao quanh hình vuông cũ. Mỗi bước dựa trên đẳng thức $(a+b)^2=a^2+(2a+b)b$.'
+- at: 03/b61
+  en: 'The area $35\,000$ times 12 is $420\,000$, and its root is the circumference, because the book uses $C^2/12$ for the area. So 648 bu is the way around the circle, and not its diameter. The Nine Chapters (九章算術, text at zh.wikisource.org) has this rule in chapter 4. The root: $648^2=419\,904$, the rest is 96, and $2\cdot 648=1296$.'
+  vi: 'Diện tích $35\,000$ nhân 12 được $420\,000$, và căn của nó là chu vi, vì sách tính diện tích là $C^2/12$. Vậy 648 bộ là độ dài vòng quanh hình tròn, không phải đường kính. Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org) có quy tắc này ở quyển bốn. Về căn số: $648^2=419\,904$, còn dư 96, và $2\cdot 648=1296$.'
+- at: 03/b62
+  en: 'Here the last sentences have 1297 two times, where the answer has 1296. The method itself leads to 1296: the corner divisor 8 is doubled and joined to the square divisor, $1280+16=1296$. So 1297 is a wrong number, and the translation keeps it. The last sentence also says "the square is", although the result is a circumference. Near the start the print has 六百餘, "600 and more", for the first quotient, which is exactly 600. Problem b59 has no such character, and the typed text at zh.wikisource.org does not have it here.'
+  vi: 'Các câu cuối ở đây hai lần ghi 1297, trong khi lời đáp ghi 1296. Chính cách làm dẫn đến 1296: số chia góc 8 được gấp đôi rồi nhập vào số chia vuông, $1280+16=1296$. Vậy 1297 là số sai, và bản dịch giữ nguyên. Câu cuối cũng nói "hình vuông là", tuy kết quả là một chu vi. Ở gần đầu, bản khắc ghi 六百餘, "hơn 600", cho thương thứ nhất, tuy thương ấy đúng bằng 600. Bài b59 không có chữ 餘 (dư) như vậy, và bản gõ ở zh.wikisource.org cũng không có chữ ấy ở đây.'
+- at: 03/b65
+  en: 'A mound field (丘田, khâu điền) is ground with the form of a low hill. The book takes half the circumference times half the diameter, as for a flat circle: $319.5\cdot 190=60\,705$. The Nine Chapters (九章算術, text at zh.wikisource.org) gives the same rule in chapter 1 for a field that it calls 宛田. For a real curved surface the rule is not exact. The numbers 639 and 380 are not in the rate 3 to 1. Perhaps the diameter is measured over the hill, but the text does not say so, and then the hill would be higher than a half sphere.'
+  vi: 'Ruộng gò (丘田, khâu điền) là ruộng có dạng gò thấp. Sách lấy nửa chu vi nhân nửa đường kính, như với hình tròn phẳng: $319{,}5\cdot 190=60\,705$. Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org) cho cùng quy tắc ở quyển một, với thửa ruộng gọi là 宛田. Với mặt cong thật thì quy tắc này không chính xác. Hai số 639 và 380 không theo tỉ lệ 3 và 1. Có lẽ đường kính được đo vắt qua gò, nhưng sách không nói, và nếu thế thì gò phải cao hơn nửa hình cầu.'
+- at: 03/b68
+  en: '$\frac{20+54}{2}\cdot 38\cdot 5550=7\,803\,300$ cubic chi, and a 300th of it is $26\,011$. One "work" (功, công) is the earth that one man moves in a day. The norm is different for each season. In the Nine Chapters (九章算術, text at zh.wikisource.org), chapter 5, the norm for winter is 444 chi.'
+  vi: '$\frac{20+54}{2}\cdot 38\cdot 5550=7\,803\,300$ thước khối, chia cho 300 được $26\,011$. Một "công" (功) là lượng đất một người làm trong một ngày. Mức khoán thay đổi theo mùa. Trong Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org), quyển năm, mức khoán mùa đông là 444 thước.'
+- at: 03/b71
+  en: 'The length: $(29\cdot 300+104)\cdot 6=52\,824$ chi. The cross-section: $\frac{12.6+8}{2}\cdot 18=185.4$ square chi. The volume is $9\,793\,569.6$ cubic chi, and $32\,645\cdot 300=9\,793\,500$, so 69.6 are left.'
+  vi: 'Chiều dài: $(29\cdot 300+104)\cdot 6=52\,824$ thước. Mặt cắt: $\frac{12{,}6+8}{2}\cdot 18=185{,}4$ thước vuông. Thể tích là $9\,793\,569{,}6$ thước khối, và $32\,645\cdot 300=9\,793\,500$, nên còn dư 69,6.'
+- at: 03/b72
+  en: '"In nine shares" (作九分) is the sum $2+3+4$ of the three kinds. The division is in the ratio of the weights, and one person gets 22, 33 or 44 coins.'
+  vi: '"Làm chín phần" (作九分) là tổng $2+3+4$ của ba hạng. Tiền được chia theo tỉ lệ các suất, và mỗi người được 22, 33 hoặc 44 đồng.'
+- at: 03/b76
+  en: 'The weights of the groups are $81\cdot 2=162$, $72\cdot 3=216$ and $63\cdot 4=252$, with the sum 630. The book multiplies before it divides: $6930\cdot 162/630=1782$, and $1782/81=22$. It does not use that $6930/630=11$.'
+  vi: 'Suất của các nhóm là $81\cdot 2=162$, $72\cdot 3=216$ và $63\cdot 4=252$, tổng là 630. Sách nhân trước, chia sau: $6930\cdot 162:630=1782$, và $1782:81=22$. Sách không dùng nhận xét rằng $6930:630=11$.'
+- at: 03/b77
+  en: 'The five ranks are 公 (công), 侯 (hầu), 伯 (bá), 子 (tử) and 男 (nam). The print calls them 五等諸侯, the feudal lords of the five ranks.'
+  vi: 'Năm bậc là công (公), hầu (侯), bá (伯), tử (子) và nam (男). Bản khắc gọi họ là 五等諸侯, chư hầu năm bậc.'
+- at: 03/b78
+  en: 'An arithmetic progression with the sum 60 and the difference 3. The weights 3, 6, 9, 12, 15 have the sum 45. The 15 mandarins that are left give 3 to each. So the shares are 6, 9, 12, 15, 18.'
+  vi: 'Đây là một cấp số cộng có tổng 60 và công sai 3. Các phần 3, 6, 9, 12, 15 có tổng 45. Còn 15 quả, chia đều thì mỗi người thêm 3. Vậy các phần là 6, 9, 12, 15, 18.'
+- at: 03/b79
+  en: 'The names Jia, Yi, Bing (甲, 乙, 丙) are the first signs of a cycle of ten. Chinese texts use them as we use A, B, C.'
+  vi: 'Giáp, Ất, Bính (甲, 乙, 丙) là ba can đầu trong mười thiên can. Sách toán Trung Hoa dùng chúng như ta dùng A, B, C.'
+- at: 03/b80
+  en: 'Three unknowns: $x+\frac{y+z}{2}=90$, $y+\frac{x+z}{2}=70$, $z+\frac{x+y}{2}=56$. The book forms $\frac{3}{2}$ of each number, 135, 105, 84, and the halves 45, 35, 28. Then $x=135-35-28=72$, $y=105-45-28=32$, $z=84-45-35=4$. "Take Jia and Yi away from Bing" means these halves. The rule is right, and the book does not say why.'
+  vi: 'Có ba ẩn: $x+\frac{y+z}{2}=90$, $y+\frac{x+z}{2}=70$, $z+\frac{x+y}{2}=56$. Sách lập $\frac{3}{2}$ của mỗi số, được 135, 105, 84, và lập các nửa 45, 35, 28. Khi đó $x=135-35-28=72$, $y=105-45-28=32$, $z=84-45-35=4$. "Lấy Bính trừ đi Giáp và Ất" là trừ đi các nửa ấy. Quy tắc đúng, nhưng sách không nói vì sao.'
+- at: 03/b81
+  en: 'The same problem stands in the Nine Chapters (九章算術, text at zh.wikisource.org), chapter 3, with the same numbers.'
+  vi: 'Bài này cũng có trong Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org), quyển ba, với đúng các số ấy.'
+- at: 03/b82
+  en: 'The shares are 1, 2, 4, 8, 16, with the sum 31. So the first day is $50/31=1\frac{19}{31}$ cun, and each next day is twice as much. The "graded shares" (列衰, liệt suy) are these numbers in a row.'
+  vi: 'Các phần là 1, 2, 4, 8, 16, tổng là 31. Vậy ngày đầu dệt $50:31=1\frac{19}{31}$ tấc, và mỗi ngày sau gấp đôi ngày trước. "Các phần theo bậc" (列衰, liệt suy) là dãy số này.'
+- at: 03/b85
+  en: 'The rule of excess and deficit (盈不足, doanh bất túc). With x people, $6x+6=7x-7$, so $x=6+7=13$. Crosswise, $6\cdot 7+7\cdot 6=84$ is the silk. In general one divides also by the difference of the two rates. Here it is $7-6=1$, and the book does not speak of it. The Nine Chapters (九章算術, text at zh.wikisource.org) treats such problems in chapter 7.'
+  vi: 'Đây là phép thừa thiếu (盈不足, doanh bất túc). Gọi số người là x thì $6x+6=7x-7$, do đó $x=6+7=13$. Nhân chéo rồi cộng, $6\cdot 7+7\cdot 6=84$ là số lụa. Nói chung còn phải chia cho hiệu của hai suất. Ở đây hiệu ấy là $7-6=1$, và sách không nhắc đến. Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org) bàn về loại toán này ở quyển bảy.'
+- at: 04/b2
+  en: 'The persons bear the cycle signs 甲, 乙, 丙, 丁, 戊, 己, 庚, 辛 and 壬 (Jia, Yi, Bing, Ding, Wu, Ji, Geng, Xin, Ren). These are nine of the ten signs. The word 輸 means to bring the tax grain to the store. For Yi the print has 40 hu. The sum 1000 and the method b3 need 46, and the translation keeps the wrong number.'
+  vi: 'Chín nhà mang tên chín trong mười thiên can: Giáp, Ất, Bính, Đinh, Mậu, Kỷ, Canh, Tân, Nhâm (甲, 乙, 丙, 丁, 戊, 己, 庚, 辛, 壬). Chữ 輸 (thâu) là chở thóc thuế đến kho. Với nhà Ất, bản khắc ghi 40 hộc. Tổng 1000 và phần cách làm b3 đòi hỏi 46, và bản dịch giữ nguyên số sai.'
+- at: 04/b3
+  en: '200 of 1000 hu go for the transport, so $4/5$ is left to each family. The shares are 28, 36.8, 45.6, 54.4, 63.2, 64, 80, 168 and 260, and their sum is 800. The list of answers in the print has only 45 hu for Bing. The 6 dou are left out there, and the method has them.'
+  vi: 'Trong 1000 hộc, 200 hộc trả công chở, nên mỗi nhà còn $4/5$. Các phần là 28; 36,8; 45,6; 54,4; 63,2; 64; 80; 168 và 260, tổng là 800. Trong lời đáp, bản khắc chỉ ghi 45 hộc cho Bính. Chỗ ấy thiếu 6 đấu, còn phần cách làm thì có đủ.'
+- at: 04/b5
+  en: '$15\,000\,000/400\,000=37.5$. The "5 fen" are 5 tenths of a man, so fen (分, phân) is here only a name for the first decimal place.'
+  vi: '$15\,000\,000:400\,000=37{,}5$. "5 phân" là 5 phần mười của một người, nên phân (分) ở đây chỉ là tên của chữ số thập phân thứ nhất.'
+- at: 04/b9
+  en: 'A heap of grain on level ground is a cone. The rule is the square of the circumference times the height, divided by 36. With 3 for $\pi$ this is a third of the cylinder. $36^2\cdot 4.5/36=162$, and $162/1.62=100$. The Nine Chapters (九章算術, text at zh.wikisource.org) has the rule in chapter 5.'
+  vi: 'Đống kê đổ trên đất bằng là một hình nón. Quy tắc là bình phương chu vi nhân với chiều cao rồi chia cho 36. Nếu lấy 3 thay cho $\pi$ thì đó là một phần ba hình trụ. $36^2\cdot 4{,}5:36=162$, và $162:1{,}62=100$. Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org) có quy tắc này ở quyển năm.'
+- at: 04/b10
+  en: 'The editors of the Siku library use this problem for the date. The report before the typed text at zh.wikisource.org says that a book which speaks of a Buddhist work in 29 chapters must be later than Emperor Ming of the Han. They do not name the Buddhist book.'
+  vi: 'Các quan biên soạn Tứ khố dựa vào bài này để bàn về niên đại. Bài đề yếu đặt trước bản gõ ở zh.wikisource.org nói rằng cuốn sách đã nhắc đến kinh Phật 29 chương thì phải viết sau thời Hán Minh Đế. Họ không nói đó là quyển sách Phật nào.'
+- at: 04/b15
+  en: 'The stones of the game stand on the crossings of the lines, so 19 lines each way give $19^2=361$ places. The print writes 棊 for the game and 碁 for the stones. The game is called go in English.'
+  vi: 'Quân cờ được đặt ở giao điểm của các đường, nên 19 đường mỗi chiều cho $19^2=361$ chỗ. Đây là cờ vây. Bản khắc viết 棊 (kỳ) để chỉ bàn cờ và 碁 (kỳ) để chỉ quân cờ.'
+- at: 04/b18
+  en: '$98\,762=1975\cdot 50+12$. The print has $98\,760$ in the method, and with this number only 10 hu would be over. So the 2 hu have been left out.'
+  vi: '$98\,762=1975\cdot 50+12$. Ở phần cách làm, bản khắc ghi $98\,760$, và với số ấy thì chỉ dư 10 hộc. Vậy bản khắc đã thiếu 2 hộc.'
+- at: 04/b21
+  en: '$98\,766=3950\cdot 25+16$. Problems 6 to 10 are plain divisions and multiplications with large numbers. Here the remainder is given as it is. In problem 10 it is changed into liang and divided again.'
+  vi: '$98\,766=3950\cdot 25+16$. Các bài 6 đến 10 là những phép chia và phép nhân đơn thuần với số lớn. Ở đây số dư được để nguyên. Ở bài 10, số dư được đổi ra lạng rồi chia tiếp.'
+- at: 04/b24
+  en: '$162\cdot 486=78\,732$. The same division is a line of the chain at the end of volume 1, where 243 times 324 gives 78 732 for 162 people, and each one gets 486.'
+  vi: '$162\cdot 486=78\,732$. Phép chia này đúng là một dòng của chuỗi ở cuối quyển một, ở đó 243 nhân 324 được 78 732, chia cho 162 người, mỗi người được 486.'
+- at: 04/b27
+  en: '2 jin 8 liang are 40 liang, because 1 jin is 16 liang. The book multiplies by 10 and then by 4. To "move up to ten times as much" is to move the rods one place to the left.'
+  vi: '2 cân 8 lạng là 40 lạng, vì 1 cân là 16 lạng. Sách nhân với 10 rồi nhân với 4. "Đưa lên gấp mười" là dời các que tính sang trái một hàng.'
+- at: 04/b30
+  en: 'This is the problem before, turned around. $91\,135=2\cdot 36\,454+18\,227$, and the remainder is exactly half of the divisor, so it is 8 liang.'
+  vi: 'Đây là bài trước đảo lại. $91\,135=2\cdot 36\,454+18\,227$, và số dư đúng bằng nửa số chia, nên thành 8 lạng.'
+- at: 04/b33
+  en: '$3999.96/0.9=4444.4$ hu. The book divides amounts with several units directly. On the board the units are only places, as in a decimal fraction.'
+  vi: '$3999{,}96:0{,}9=4444{,}4$ hộc. Sách chia thẳng các lượng có nhiều đơn vị. Trên bàn tính que, các đơn vị chỉ là các hàng, giống như trong số thập phân.'
+- at: 04/b36
+  en: '$2374\cdot 1.03=2445.22$ hu. The factor "1 hu 3 sheng" is 1.03.'
+  vi: '$2374\cdot 1{,}03=2445{,}22$ hộc. Thừa số "1 hộc 3 thăng" là 1,03.'
+- at: 04/b38
+  en: 'The loss is 3 parts of 100 of the first amount in every year, so it does not get smaller from year to year: $369\,980.7\cdot 0.03=11\,099.421$ and nine times this is $99\,894.789$.'
+  vi: 'Mỗi năm hao 3 phần trăm của lượng ban đầu, nên lượng hao không giảm dần theo năm: $369\,980{,}7\cdot 0{,}03=11\,099{,}421$, và chín lần số ấy là $99\,894{,}789$.'
+- at: 04/b41
+  en: '$16\cdot 16=256$ liang and $256/57=4\frac{28}{57}$. The print has 50 in the method, and then the answer would be 5 and 3 twenty-fifths. So 57 is meant. The interest is about 28 parts of 100 for the year.'
+  vi: '$16\cdot 16=256$ lạng và $256:57=4\frac{28}{57}$. Ở phần cách làm bản khắc ghi 50, và nếu thế thì đáp số phải là 5 và 3 phần 25. Vậy số đúng là 57. Lãi cả năm vào khoảng 28 phần trăm.'
+- at: 04/b43
+  en: 'With x carts, $3(x-2)=2x+9$, so $x=2\cdot 3+9=15$, and the people are $2\cdot 15+9=39$. The book gives the steps and no reason.'
+  vi: 'Gọi số xe là x thì $3(x-2)=2x+9$, do đó $x=2\cdot 3+9=15$, và số người là $2\cdot 15+9=39$. Sách chỉ cho các bước tính, không nêu lí do.'
+- at: 04/b46
+  en: '$36\,117\cdot 3.57=128\,937.69$, and 3.24 hu are left. Times 40, because 1 pi has 40 chi, this is 129.6, and divided by 3.57 it is $36.30\ldots$ chi. The book gives 3 zhang 6 chi and does not speak of the rest.'
+  vi: '$36\,117\cdot 3{,}57=128\,937{,}69$, còn dư 3,24 hộc. Nhân với 40, vì 1 tấm dài 40 thước, được 129,6, rồi chia cho 3,57 được $36{,}30\ldots$ thước. Sách ghi 3 trượng 6 thước và không nhắc đến phần lẻ còn lại.'
+- at: 04/b49
+  en: 'Each guest uses $\frac{1}{2}+\frac{1}{3}+\frac{1}{4}=\frac{13}{12}$ of a bowl, so there are $65\cdot 12/13=60$ guests. The numbers 12 and 13 stand in the method without a reason.'
+  vi: 'Mỗi người khách dùng $\frac{1}{2}+\frac{1}{3}+\frac{1}{4}=\frac{13}{12}$ chiếc bát, nên có $65\cdot 12:13=60$ khách. Trong phần cách làm, hai số 12 và 13 được đưa ra mà không nêu lí do.'
+- at: 04/b52
+  en: 'Let the piece of wood be x and the rope y. Then $y=x+4.5$ and $y/2=x-1$. So $x=2(4.5+1)-4.5=6.5$ chi, and the rope is 11 chi long.'
+  vi: 'Gọi chiều dài cây gỗ là x, sợi dây là y. Khi đó $y=x+4{,}5$ và $y/2=x-1$. Vậy $x=2(4{,}5+1)-4{,}5=6{,}5$ thước, và sợi dây dài 11 thước.'
+- at: 04/b55
+  en: 'Each person takes the part from what the one before left. So $\frac{1}{2}\cdot\frac{2}{3}\cdot\frac{3}{4}=\frac{1}{4}$ remains, and the whole was $4\cdot 1.5=6$ dou. The book does it with $\frac{6}{2}\cdot\frac{4}{3}=4$.'
+  vi: 'Mỗi người lấy một phần của số gạo mà người trước để lại. Vậy còn lại $\frac{1}{2}\cdot\frac{2}{3}\cdot\frac{3}{4}=\frac{1}{4}$, và số gạo lúc đầu là $4\cdot 1{,}5=6$ đấu. Sách tính bằng $\frac{6}{2}\cdot\frac{4}{3}=4$.'
+- at: 04/b58
+  en: '$100\,000/16=6250$. The word 錢 (tiền) is the coin. The gold is counted by weight.'
+  vi: '$100\,000:16=6250$. Chữ 錢 (tiền) là đồng tiền. Vàng thì tính theo cân nặng.'
+- at: 04/b60
+  en: '1 pi is 4 zhang, so a zhang costs 4500 coins. "Move back once" is the division by 10 on the board: the rods go one place to the right.'
+  vi: '1 tấm là 4 trượng, nên 1 trượng giá 4500 đồng. "Lùi một bậc" là phép chia cho 10 trên bàn tính que: các que dời sang phải một hàng.'
+- at: 04/b61
+  en: 'The quail (鶉, thuần) and the yan (鷃, án) are small birds of the fields. We keep the Chinese name of the second one.'
+  vi: 'Con cút (鶉, thuần) và con án (鷃) là những loài chim nhỏ ngoài đồng. Với loài thứ hai, chúng tôi giữ nguyên âm của chữ.'
+- at: 04/b62
+  en: '$1000\cdot 500\cdot 36=18\,000\,000$ square chi. For the cun the book takes only ten times as many. But 1 square chi has 100 square cun. So for one yan in each square cun the number is $1\,800\,000\,000$. The book counts as if 1 chi of area had 10 cun, perhaps strips of 1 chi by 1 cun. We do not count this as a misprint, because the answer and the method agree.'
+  vi: '$1000\cdot 500\cdot 36=18\,000\,000$ thước vuông. Với tấc, sách chỉ lấy gấp mười. Nhưng 1 thước vuông có 100 tấc vuông. Vậy nếu mỗi tấc vuông có một con án thì số con phải là $1\,800\,000\,000$. Sách tính như thể 1 thước diện tích có 10 tấc, có lẽ là những dải 1 thước nhân 1 tấc. Chúng tôi không coi đây là lỗi in, vì lời đáp và cách làm khớp nhau.'
+- at: 04/b65
+  en: '$30\,000\cdot 9+20\,000\cdot 7+10\,000\cdot 5=460\,000$ sheng, and this is 4600 hu. 口, "mouth", is the word for a person who must be fed.'
+  vi: '$30\,000\cdot 9+20\,000\cdot 7+10\,000\cdot 5=460\,000$ thăng, tức là 4600 hộc. Chữ 口 (khẩu, "miệng") chỉ một người cần được nuôi ăn.'
+- at: 04/b68
+  en: 'Square rods in a bundle lie in rings around one rod in the middle. A ring has 8 pieces less than the ring around it. So $32+24+16+8+1=81=9^2$. The "void" is the place in the middle.'
+  vi: 'Những thanh vuông bó lại thì xếp thành các vòng quanh một thanh ở giữa. Mỗi vòng ít hơn vòng ngoài nó 8 thanh. Vậy $32+24+16+8+1=81=9^2$. "Chỗ trống" là ô ở chính giữa.'
+- at: 04/b71
+  en: 'Two similar triangles: the pole is to its shadow as the marker is to its shadow, so $15\cdot 1.5/0.5=45$ chi. The word for the marker is 表 (biểu), a post for measuring shadows.'
+  vi: 'Đây là hai tam giác đồng dạng: cây sào so với bóng của nó cũng như cọc tiêu so với bóng cọc, nên $15\cdot 1{,}5:0{,}5=45$ thước. Cọc tiêu gọi là 表 (biểu), một cây cọc dùng để đo bóng.'
+- at: 04/b72
+  en: 'In modern signs one looks for x with $x\equiv 2\pmod 3$, $x\equiv 3\pmod 5$ and $x\equiv 2\pmod 7$. The solutions are 23, 128, 233 and so on, always 105 more. The book asks for "how many" and gives only 23, the smallest. It does not say that there are others.'
+  vi: 'Viết theo ký hiệu ngày nay, ta tìm x sao cho $x\equiv 2\pmod 3$, $x\equiv 3\pmod 5$ và $x\equiv 2\pmod 7$. Các nghiệm là 23, 128, 233, ..., mỗi số hơn số trước 105. Sách hỏi "có bao nhiêu" và chỉ đáp 23, là nghiệm nhỏ nhất. Sách không nói rằng còn các nghiệm khác.'
+- at: 04/b74
+  en: 'What the text does. It has three helping numbers. 70 is divisible by 5 and 7 and leaves 1 by 3. 21 is divisible by 3 and 7 and leaves 1 by 5. 15 is divisible by 3 and 5 and leaves 1 by 7. Each is taken as many times as there are things left over: $2\cdot 70+3\cdot 21+2\cdot 15=140+63+30=233$. To take away 105 does not change any remainder, because $105=3\cdot 5\cdot 7$. So $233-210=23$. The second half of the method gives the numbers for the remainder 1 with the divisors 3, 5 and 7. For other remainders one takes a multiple, as the first half does, but the text does not say this. "106 or more" means that 105 itself may stay.'
+  vi: 'Văn bản làm như sau. Có ba số phụ. Số 70 chia hết cho 5 và 7, chia cho 3 dư 1. Số 21 chia hết cho 3 và 7, chia cho 5 dư 1. Số 15 chia hết cho 3 và 5, chia cho 7 dư 1. Mỗi số được lấy bấy nhiêu lần như số dư tương ứng: $2\cdot 70+3\cdot 21+2\cdot 15=140+63+30=233$. Bớt đi 105 thì không số dư nào thay đổi, vì $105=3\cdot 5\cdot 7$. Vậy $233-210=23$. Nửa sau của phần cách làm cho các số ứng với số dư 1 khi chia cho 3, 5 và 7. Với số dư khác thì lấy bội của các số ấy, như nửa đầu đã làm, nhưng sách không nói ra điều này. "Từ 106 trở lên" nghĩa là riêng số 105 thì có thể để nguyên.'
+- at: 04/b74
+  en: 'What the text does not say. It does not tell how one finds 70, 21 and 15, and it does not speak of other divisors. So the general rule is not in this book. The modern theorem, often called the Chinese remainder theorem, says this. If the divisors $m_1,\ldots,m_k$ have no common factor in pairs, then for any remainders there is a solution, and two solutions differ by a multiple of $m_1m_2\cdots m_k$. One takes $M_i=m_1\cdots m_k/m_i$ and looks for $t_i$ with $t_iM_i\equiv 1\pmod{m_i}$. Here the $M_i$ are 35, 21, 15 and the $t_i$ are 2, 1, 1.'
+  vi: 'Điều văn bản không nói. Sách không cho biết cách tìm ra 70, 21 và 15, và không bàn đến các số chia khác. Vậy quy tắc tổng quát không có trong sách này. Định lí ngày nay, thường gọi là định lí số dư Trung Hoa, phát biểu như sau. Nếu các số chia $m_1,\ldots,m_k$ đôi một nguyên tố cùng nhau thì với mọi bộ số dư đều có nghiệm, và hai nghiệm bất kì hơn kém nhau một bội của $m_1m_2\cdots m_k$. Ta lấy $M_i=m_1\cdots m_k/m_i$ rồi tìm $t_i$ sao cho $t_iM_i\equiv 1\pmod{m_i}$. Ở đây các $M_i$ là 35, 21, 15 và các $t_i$ là 2, 1, 1.'
+- at: 04/b77
+  en: 'With x beasts and y birds: $6x+4y=76$ and $4x+2y=46$. Twice the feet less the heads is $2x=16$, so $x=8$. Then $y=(46-32)/2=7$. The animals with many heads are made up for the problem.'
+  vi: 'Với x con thú và y con chim: $6x+4y=76$ và $4x+2y=46$. Hai lần số chân trừ số đầu là $2x=16$, nên $x=8$. Khi đó $y=(46-32)/2=7$. Những con vật nhiều đầu này được đặt ra cho bài toán.'
+- at: 04/b79
+  en: '"The rectangular table" (方程, phương trình) is the solution of linear equations on the board, one column for each equation. "The greater half" (太半) is $\frac{2}{3}$, and the half is 中半. The columns are $2x+y=96$ and $2x+3y=144$. Twice the left column less twice the right one gives $4y=96$, so $y=24$ and $x=36$. The Nine Chapters (九章算術, text at zh.wikisource.org) teaches the method in chapter 8. The two characters 方程 are read phương trình in Sino-Vietnamese, which is today the word for an equation.'
+  vi: '"Phép phương trình" (方程) là cách giải hệ phương trình bậc nhất trên bàn tính que, mỗi phương trình là một cột. Hai chữ này chính là từ phương trình của tiếng Việt ngày nay, nhưng ở đây chúng chỉ cả bảng số. "Phần lớn hơn nửa" (太半, thái bán) là $\frac{2}{3}$, còn nửa thật là 中半 (trung bán). Hai cột là $2x+y=96$ và $2x+3y=144$. Hai lần cột trái trừ hai lần cột phải cho $4y=96$, do đó $y=24$ và $x=36$. Cửu chương toán thuật (九章算術, bản ở zh.wikisource.org) dạy phép này ở quyển tám.'
+- at: 04/b82
+  en: '$x+\frac{x}{3}=100$ gives $x=75$. The book guesses two times. With 72 families 96 deer are taken and 4 are over. With 90 families 120 are needed and 20 are lacking. Then $\frac{72\cdot 20+90\cdot 4}{4+20}=\frac{1800}{24}=75$. The print leaves out the word "not" and says that the deer are used up with 72 families.'
+  vi: 'Từ $x+\frac{x}{3}=100$ suy ra $x=75$. Sách thử hai lần. Với 72 nhà thì hết 96 con hươu, còn thừa 4. Với 90 nhà thì cần 120 con, thiếu 20. Khi đó $\frac{72\cdot 20+90\cdot 4}{4+20}=\frac{1800}{24}=75$. Bản khắc thiếu chữ "không", nên thành ra nói rằng với 72 nhà thì hươu vừa hết.'
+- at: 04/b84
+  en: 'A division in the ratio $1:2:4$. The sum is 7, and $1001/7=143$. Then 286 and 572 come by doubling.'
+  vi: 'Đây là phép chia theo tỉ lệ $1:2:4$. Tổng là 7, và $1001:7=143$. Gấp đôi dần thì được 286 và 572.'
+- at: 04/b86
+  en: 'The halved feet are 47. If every animal had one pair of feet, there would be 35. The rest, $47-35=12$, is the number of the rabbits, and $35-12=23$ is the number of the pheasants. The sentences with "call them again" tell how the rods of 35 are taken from the rods of 47, first the 3 tens and then the 5 ones. After this 12 stands below, and it is taken from 35 in the same way.'
+  vi: 'Nửa số chân là 47. Nếu con nào cũng chỉ có một đôi chân thì số đôi là 35. Phần hơn, $47-35=12$, là số thỏ, và $35-12=23$ là số trĩ. Các câu bắt đầu từ "lại gọi" cho biết cách lấy các que của 35 ra khỏi các que của 47, trước là 3 chục, sau là 5 đơn vị. Sau đó ở dưới còn 12, và số này lại được bớt khỏi 35 theo cùng cách ấy.'
+- at: 04/b87
+  en: '"Take the feet away from the heads" means the 12 that are left in the place of the feet. With x pheasants and y rabbits, $x+y=35$ and $x+2y=47$.'
+  vi: '"Lấy số đầu trừ đi số chân" là trừ đi số 12 còn lại ở chỗ đặt số chân. Với x con trĩ và y con thỏ, ta có $x+y=35$ và $x+2y=47$.'
+- at: 04/b90
+  en: '$9\cdot 300\cdot 6=16\,200$ chi, or $162\,000$ cun, and a third of it is $54\,000$. Here a length is changed from chi to cun, so the factor 10 is right.'
+  vi: '$9\cdot 300\cdot 6=16\,200$ thước, tức $162\,000$ tấc, và một phần ba của nó là $54\,000$. Ở đây là đổi độ dài từ thước ra tấc, nên thừa số 10 là đúng.'
+- at: 04/b91
+  en: 'The two capitals are Chang''an (長安, Trường An) and Luoyang (洛陽, Lạc Dương). The editors of the Siku library (report before the typed text at zh.wikisource.org) use the distance of 900 li here as a sign that the book is later than Sun Wu.'
+  vi: 'Hai kinh đô là Trường An (長安) và Lạc Dương (洛陽). Các quan biên soạn Tứ khố (bài đề yếu đặt trước bản gõ ở zh.wikisource.org) coi khoảng cách 900 dặm ở đây là dấu hiệu cho thấy sách được viết sau thời Tôn Vũ.'
+- at: 04/b95
+  en: 'Powers of nine: $9^2=81$ trees up to $9^8=43\,046\,721$ colours. The nine dykes are $9^1$.'
+  vi: 'Các lũy thừa của chín: từ $9^2=81$ cây đến $9^8=43\,046\,721$ màu. Chín con đê là $9^1$.'
+- at: 04/b98
+  en: 'The answer is the least common multiple of 5, 4 and 3, which is 60. The book multiplies crosswise and counts the visits: $4\cdot 3=12$, $5\cdot 3=15$, $5\cdot 4=20$. Then $12\cdot 5=15\cdot 4=20\cdot 3=60$. This gives the smallest number of days because 3, 4 and 5 have no common factor in pairs. The book does not say this.'
+  vi: 'Đáp số là bội chung nhỏ nhất của 5, 4 và 3, tức là 60. Sách nhân chéo và đếm số lần về: $4\cdot 3=12$, $5\cdot 3=15$, $5\cdot 4=20$. Khi đó $12\cdot 5=15\cdot 4=20\cdot 3=60$. Cách này cho số ngày ít nhất, vì 3, 4 và 5 đôi một nguyên tố cùng nhau. Sách không nói điều đó.'
+- at: 04/b101
+  en: 'This last problem is not mathematics. The age of the mother and the month of birth do not fix whether a child is a boy or a girl. We translate it because it stands in the book. The calculation: $49+9-29=29$. Then $1+2+\cdots+7=28$ is taken away, and 1 is left. The numbers 8 and 9 can no longer be taken away, and the book does not say that one stops there. 1 is odd, so the answer is "a boy". "The hard time" (難, nạn) is the birth.'
+  vi: 'Bài cuối này không phải là toán học. Tuổi của người mẹ và tháng sinh không quyết định đứa con là trai hay gái. Chúng tôi dịch vì bài có trong sách. Phép tính: $49+9-29=29$. Kế đó bớt $1+2+\cdots+7=28$, còn lại 1. Hai số 8 và 9 không bớt được nữa, và sách không nói rằng phải dừng ở đó. Số 1 lẻ, nên lời đáp là "con trai". "Tháng khó" (難, nạn) là tháng sinh nở.'
+- at: 04/b101
+  en: 'The groups in the method are fixed terms of Chinese learning, as in the preface: heaven, earth and man, the four seasons, the five phases, the six pitch pipes (六律), the seven stars (七星), the eight winds and the nine provinces.'
+  vi: 'Các nhóm trong phần cách làm là những từ quen dùng của học thuật Trung Hoa, như ở bài tựa: trời, đất và người, bốn mùa, ngũ hành, sáu luật (六律), bảy sao (七星), tám gió và chín châu.'
+- at: 04/v10
+  en: 'The list at the end names the officials of the Palace Library (祕書省, Bí thư tỉnh) who checked the text. The seventh year of Yuanfeng is 1084. The place for the day is empty in the print. An article on the Ten Canons at zhonghuadiancang.com/guoxuezhishi/851 says that the library printed the book in that year, and that Bao Huanzhi cut it again in Tingzhou in 1213 from the northern print. It also says that copies of his print survive in Shanghai and at Peking University, and that a facsimile of them came out in 1980. The scan that we used has no title page, so we do not know which reprint it shows.'
+  vi: 'Danh sách cuối sách ghi các quan ở Bí thư tỉnh (祕書省) đã hiệu đính văn bản. Năm Nguyên Phong thứ bảy là năm 1084. Chỗ ghi ngày bị bỏ trống trong bản khắc. Bài viết về mười bộ toán kinh ở zhonghuadiancang.com/guoxuezhishi/851 nói rằng Bí thư tỉnh in sách này vào năm ấy, và năm 1213 Bào Hoán Chi khắc lại ở Đinh Châu theo bản in Bắc Tống. Bài ấy cũng nói rằng bản khắc của ông còn được giữ ở Thượng Hải và ở Đại học Bắc Kinh, và một bản chụp in ra năm 1980. Bản quét chúng tôi dùng không có trang tên sách, nên không rõ đó là bản in lại nào.'
+- at: 04/v10
+  en: 'The titles are ranks and offices of the Song state. We translate them word by word and do not explain each one. The words 行 (*xing*), 守 (*shou*) and 試 (*shi*) before an office compare two ranks. The History of Song (宋史, chapter 169, text at zh.wikisource.org) gives the rule: 行 if the personal rank is at least one grade above the office, 守 if it is one grade below, 試 if it is two or more grades below. The character 臣 (thần), "your subject", is how an official calls himself when he writes for the emperor.'
+  vi: 'Các chức danh là phẩm hàm và chức quan thời Tống. Chúng tôi dịch sát từng chữ và không giải thích từng chức. Các chữ 行 (hành), 守 (thủ) và 試 (thí) đứng trước chức quan để so sánh hai phẩm. Tống sử (宋史, quyển 169, bản ở zh.wikisource.org) cho quy tắc: dùng 行 nếu phẩm hàm cao hơn chức từ một bậc trở lên, 守 nếu thấp hơn một bậc, 試 nếu thấp hơn từ hai bậc trở lên. Chữ 臣 (thần), "kẻ bề tôi", là cách quan lại tự xưng khi viết cho nhà vua.'

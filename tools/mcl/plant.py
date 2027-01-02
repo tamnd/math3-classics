@@ -153,9 +153,15 @@ def write(folder: Path, part: str, count: int, seed: int, out: Path) -> tuple[Pa
     return copy, key
 
 
+HAN_EDGE = re.compile(r"(?<=[\u3400-\u9fff\U00020000-\U0003ffff])(?=[\u3400-\u9fff\U00020000-\U0003ffff])")
+
+
 def spans(text: str, words: str) -> Iterator[tuple[int, int]]:
-    """Where the words of a report stand in a block. Spaces do not count."""
-    pattern = r"\s+".join(re.escape(w) for w in words.split())
+    """Where the words of a report stand in a block. Spaces do not count.
+
+    Chinese is written without spaces, so a new line between two Chinese characters does not count.
+    """
+    pattern = r"\s+".join(r"\s*".join(re.escape(part) for part in HAN_EDGE.split(w)) for w in words.split())
     if pattern:
         yield from (m.span() for m in re.finditer(pattern, text))
 
