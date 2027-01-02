@@ -213,3 +213,20 @@ def test_pdf(library, tmp_path):
     made = book.build(root, cat, tmp_path / "out", "v0.0.1", formats=("pdf",))
     assert len(made) == 3
     assert all(p.read_bytes().startswith(b"%PDF") for p in made)
+
+
+@pytest.mark.skipif(not shutil.which("tectonic"), reason="Tectonic is not installed")
+def test_pdf_with_a_page_mark_in_a_heading_and_notes_in_another_language(library, tmp_path):
+    one = first(library, "orig")
+    path = one.folder / "orig" / "01-text.md"
+    path.write_text(
+        path.read_text(encoding="utf-8").rstrip("\n") + "\n\n## Der []{.pb n=674}Beweis {#h9}\n\n[]{#b9} Ende.\n", encoding="utf-8"
+    )
+    assert book.make_pdf(one, tmp_path, "v0.0.1").read_bytes().startswith(b"%PDF")
+    source = (tmp_path / "tex" / "riemann-test-orig" / "riemann-test-orig.tex").read_text(encoding="utf-8")
+    assert "\\usepackage[english,german]{babel}" in source
+    assert "\\begin{classicsnotes}\\begin{otherlanguage*}{english}" in source
+    # The list of chapters of an EPUB has the words of the heading, without the number of the page.
+    with zipfile.ZipFile(book.make_epub(one, tmp_path, "v0.0.1")) as pack:
+        assert "Der Beweis</a>" in pack.read("EPUB/nav.xhtml").decode()
+        assert "674" not in pack.read("EPUB/toc.ncx").decode()
