@@ -18,7 +18,7 @@ The work that needs [people](https://github.com/tamnd/math3-classics/issues/9) r
 ## The order of work
 
 1. Small works come before large works. The pilot has about 300 pages.
-2. Vietnamese translations and the works of Vietnam come early, because we found no other project that does them.
+2. Vietnamese translations and the works of Vietnam come early, because almost nobody else makes them. On 3 January 2027 we knew one other project with a Vietnamese translation, also made by a program: [the collected works of Emmy Noether](https://github.com/KokunoYumeto/emmy-noether-vi) and a part of the works of Grothendieck.
 3. An import comes before a scan. If a good open edition exists, only the check and the translation are new work.
 4. Tier A of all areas comes before tier B of one area.
 

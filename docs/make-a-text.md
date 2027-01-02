@@ -4,7 +4,7 @@ This is the way from a scan to a book in three languages. One work is one pull r
 
 ## Before you start
 
-1. Look at the record in the catalogue. Run `uv run mcl gate`. The work must have the code `P` or `O`.
+1. Look at the record in the catalogue. Run `uv run mcl gate`. The work must have the code `P` or `O`. Then run `uv run mcl claim`. It looks for the work in two other projects and in Wikisource. If a good open edition exists, use the route `import`, or write in the pull request why not.
 2. Find two copies of the same print, or one scan and one free typed text. A scan often has a damaged page, and you see it too late if you have only one copy.
 3. Write down which edition it is, with the pages, and give the link in `work.yaml`. The text must be the edition that you name there.
 4. If you start from a typed text, find out which print it was typed from. A typed text of an old work can come from a modern edition in copyright, and then you must not use it. Compare each block with the images, because the typed text also has errors.
