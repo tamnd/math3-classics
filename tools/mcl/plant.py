@@ -26,8 +26,11 @@ NEGATIONS = ("not", "no", "never", "cannot", "only", "không", "chưa", "chẳng
 SIGNS = {"+": "-", "-": "+", "<": ">", ">": "<", "\\le": "\\ge", "\\ge": "\\le", "\\sin": "\\cos", "\\cos": "\\sin"}
 # What an error must not touch: the anchor of a block, the attributes of a mark, footnote marks, comments and LaTeX commands.
 FIXED = re.compile(rf"{ANCHOR.pattern}|{TAIL.pattern}|\[?\]\{{[^}}]*\}}|\[\^[^\]]+\]|\\[A-Za-z]+|!\[|\]\([^)]*\)|^\|[ :|-]+\|$", re.M)
-# A soft hyphen divides one word, so a part of a word must not count as a word.
-WORD = re.compile(r"(?<!\u00ad)[^\W_]+(?:[\u0300-\u036f\u00ad][^\W_]*)*")
+# Signs inside a word that Python does not count as letters: accents, the soft hyphen, and the vowel signs of Arabic and Devanagari.
+JOIN = r"\u00ad\u0300-\u036f\u064b-\u065f\u0670\u0900-\u0903\u093a-\u093c\u093e-\u094f\u0951-\u0957\u0962\u0963"
+WORD = re.compile(rf"(?<![{JOIN}])[^\W_]+(?:[{JOIN}]+[^\W_]*)*")
+# Two words side by side, each of two signs or more, without digits.
+PAIR = re.compile(rf"(?<![{JOIN}\w])([^\W\d_](?:[^\W\d_]|[{JOIN}])+) ([^\W\d_](?:[^\W\d_]|[{JOIN}])+)(?![{JOIN}\w])")
 
 
 @dataclass
@@ -77,7 +80,7 @@ def lost(text: str) -> Iterator[Change]:
 
 def swapped(text: str) -> Iterator[Change]:
     """Two words, or two letters of a script without spaces, change places."""
-    for m in re.finditer(r"(?<!\u00ad)([^\W\d_]{2,}) ([^\W\d_]{2,})(?!\u00ad)", text):
+    for m in PAIR.finditer(text):
         if m[1] != m[2]:
             yield Change("order", m.start(), m.end(), f"{m[2]} {m[1]}")
     for m in re.finditer(r"([\u4e00-\u9fff])([\u4e00-\u9fff])", text):
