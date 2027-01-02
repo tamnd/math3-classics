@@ -87,6 +87,15 @@ def test_a_part_of_a_divided_word_is_not_a_word():
     assert all(block.text[c.start : c.end] != "ne fia" for c in plant.candidates(block).get("order", []))
 
 
+def test_the_vowel_signs_of_a_script_are_part_of_the_word():
+    text = "वर्गस्त्रिपूर्वगुणितः शोध्यः प्रथमाद् घनश्च"
+    changes = plant.candidates(Block("verse", "v1", text, 1))
+    lost = [text[c.start : c.end] for c in changes["lost word"]]
+    assert lost == [word + " " for word in text.split(" ")[:-1]]
+    assert all(c.now.split(" ") == text[c.start : c.end].split(" ")[::-1] for c in changes["order"])
+    assert {word for c in changes["order"] for word in c.now.split(" ")} <= set(text.split(" "))
+
+
 @pytest.mark.parametrize(
     ("text", "start", "report", "found"),
     [
