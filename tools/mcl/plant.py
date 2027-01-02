@@ -26,7 +26,8 @@ NEGATIONS = ("not", "no", "never", "cannot", "only", "không", "chưa", "chẳng
 SIGNS = {"+": "-", "-": "+", "<": ">", ">": "<", "\\le": "\\ge", "\\ge": "\\le", "\\sin": "\\cos", "\\cos": "\\sin"}
 # What an error must not touch: the anchor of a block, the attributes of a mark, footnote marks, comments and LaTeX commands.
 FIXED = re.compile(rf"{ANCHOR.pattern}|{TAIL.pattern}|\[?\]\{{[^}}]*\}}|\[\^[^\]]+\]|\\[A-Za-z]+|!\[|\]\([^)]*\)|^\|[ :|-]+\|$", re.M)
-WORD = re.compile(r"[^\W_]+(?:[\u0300-\u036f][^\W_]*)*")
+# A soft hyphen divides one word, so a part of a word must not count as a word.
+WORD = re.compile(r"(?<!\u00ad)[^\W_]+(?:[\u0300-\u036f\u00ad][^\W_]*)*")
 
 
 @dataclass
@@ -76,7 +77,7 @@ def lost(text: str) -> Iterator[Change]:
 
 def swapped(text: str) -> Iterator[Change]:
     """Two words, or two letters of a script without spaces, change places."""
-    for m in re.finditer(r"([^\W\d_]{2,}) ([^\W\d_]{2,})", text):
+    for m in re.finditer(r"(?<!\u00ad)([^\W\d_]{2,}) ([^\W\d_]{2,})(?!\u00ad)", text):
         if m[1] != m[2]:
             yield Change("order", m.start(), m.end(), f"{m[2]} {m[1]}")
     for m in re.finditer(r"([\u4e00-\u9fff])([\u4e00-\u9fff])", text):
@@ -156,6 +157,16 @@ def spans(text: str, words: str) -> Iterator[tuple[int, int]]:
         yield from (m.span() for m in re.finditer(pattern, text))
 
 
+def around(text: str, at: int, x: int, y: int) -> bool:
+    """A lost word leaves no letters, so a report must have the words on both sides of its place.
+
+    At the edge of a cell, a formula text or a block, one side is enough.
+    """
+    left = x < at or re.search(r"(?:^|[|{}\n])\s*$", text[:at])
+    right = y > at or re.match(r"\s*(?:$|[|{}\n])", text[at:])
+    return bool(left and right)
+
+
 def score(copy: Path, key: Path, report: Path) -> dict[str, Any]:
     """Compare a report with the key. Each entry has `at`, and `text` with the wrong place as it is in the copy and a word on each side."""
     content = load_yaml(key)
@@ -168,9 +179,9 @@ def score(copy: Path, key: Path, report: Path) -> dict[str, Any]:
         for number, error in enumerate(content["errors"]):
             if error["at"] != at or (section and not error["section"].startswith(section)):
                 continue
-            # A lost word leaves no letters, so the report must have the words on both sides of its place.
             a, b = error["start"], error["end"]
-            if any(x <= a and b <= y and (a != b or x < a < y) for x, y in spans(blocks[error["section"], at], str(entry["text"]))):
+            text = blocks[error["section"], at]
+            if any(x <= a and b <= y and (a != b or around(text, a, x, y)) for x, y in spans(text, str(entry["text"]))):
                 found.add(number)
                 hit = True
         if not hit:

@@ -76,3 +76,15 @@
   by: Claude Opus 5.6
   kind: model
   what: All the points are corrected. The places in the notes of Rosen and in the Cairo edition were looked up again for this, and each new line of the list of misprints has its reason.
+- date: 2027-01-03
+  step: score
+  part: orig
+  by: Claude Opus 5.6
+  kind: model
+  what: A new reader, a program (Claude Opus 5.6), compared a copy with 20 planted errors with the images of the 15 pages, and did not know about the planted errors. It found 18 of them. It also asked about three places that were not planted.
+- date: 2027-01-03
+  step: correct
+  part: orig
+  by: Claude Opus 5.6
+  kind: model
+  what: Of the three places, one is corrected. In the word for surface on page 11, line 1, both copies of the print have a very small point in the last letter. It is much smaller than the dots of the print, so it is a fault of the type and not a letter. The text now has the normal word, and the list of misprints no longer has this line. The other two places agree with the second copy.
