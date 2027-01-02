@@ -41,7 +41,7 @@ jobs:
         env:
           VERSION: ${{ inputs.version }}
       - name: Install the tools for the books
-        run: scripts/install-tools.sh pandoc tectonic epubcheck noto_serif_tc
+        run: scripts/install-tools.sh pandoc tectonic epubcheck noto_serif_tc nom_na_tong
       - name: Cache the files of LaTeX
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:

@@ -8,6 +8,8 @@ math[display="block"]{margin:.8em 0}
 .doubt{border-bottom:1px dotted #7a2e1f}
 .supplied:before{content:"\27E8"}
 .supplied:after{content:"\27E9"}
+.reading{display:block;font-style:italic}
+.line-block .reading{display:inline}
 .comm{margin:1em 0 1em 1.5em;font-size:.92em}
 .state{margin:1.2em 0;padding:.6em .8em;border:1px solid #7a2e1f;font-size:.9em}
 .state p,.imprint p,.notes p{text-indent:0;margin:.4em 0}

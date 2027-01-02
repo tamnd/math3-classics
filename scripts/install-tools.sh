@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Installs pandoc, Tectonic, epubcheck and the Chinese font on an x86_64 Linux host, at the versions and checksums of the file EDITION.
-# Usage: scripts/install-tools.sh pandoc tectonic epubcheck noto_serif_tc
+# Installs pandoc, Tectonic, epubcheck and the fonts for Chinese and Nôm on an x86_64 Linux host, at the versions and checksums of the file EDITION.
+# Usage: scripts/install-tools.sh pandoc tectonic epubcheck noto_serif_tc nom_na_tong
 # The variable PREFIX gives a different folder, for example PREFIX=$HOME/classics-tools. The default is /usr/local.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -41,6 +41,11 @@ for name in "$@"; do
     noto_serif_tc)
       file=NotoSerifCJKtc-Regular.otf
       fetch "https://raw.githubusercontent.com/notofonts/noto-cjk/Serif${version}/Serif/OTF/TraditionalChinese/${file}" "$sum" "$work/$file"
+      "${as[@]}" install -D -m 644 "$work/$file" "$prefix/share/classics-fonts/$file"
+      ;;
+    nom_na_tong)
+      file=NomNaTong-Regular.otf
+      fetch "https://github.com/nomfoundation/font/releases/download/v${version}/${file}" "$sum" "$work/$file"
       "${as[@]}" install -D -m 644 "$work/$file" "$prefix/share/classics-fonts/$file"
       ;;
     *)

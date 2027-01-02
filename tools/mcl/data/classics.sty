@@ -39,17 +39,22 @@
 \newcommand\classicspage[1]{\ifmmode\else\leavevmode\classicsleft{\textcolor{soft}{\textbar}\marginnote{\classicsrightfalse#1}}\fi}
 \newcommand\classicsdoubt[1]{#1\textsuperscript{\classicsleft{\textcolor{accent}{?}}}}
 \newcommand\classicssupplied[1]{{\rmfamily\ifclassicsright⟩\else⟨\fi}#1{\rmfamily\ifclassicsright⟨\else⟩\fi}}
+% How an old text sounds, in the letters of today. It stands on a line of its own before the translation.
+\newif\ifclassicsinverse
+\newcommand\classicsreading[1]{{\itshape#1}\ifclassicsinverse\else\newline\fi}
 \newcommand\classicsnote[1]{\textsuperscript{\classicsleft{\textcolor{accent}{\normalfont[#1]}}}}
 % A cell of a table with many note numbers: the text, and the numbers in rows below it.
 \newcommand\classicsstack[1]{\begin{tabular}[t]{@{}l@{}}#1\end{tabular}}
 \newcommand\classicsrow[1]{\\#1}
 \newcommand\classicswide{\footnotesize\setlength{\tabcolsep}{2pt}\setlength{\belowrulesep}{5pt}}
 \newenvironment{classicscomm}{\begin{quote}\small}{\end{quote}}
-\newenvironment{classicsverse}{\par\addvspace{6pt plus 2pt}\setlength{\parindent}{0pt}\everypar{\hangindent=1.5em\hangafter=1\relax}}%
+\newenvironment{classicsverse}{\par\addvspace{6pt plus 2pt}\classicsinversetrue\setlength{\parindent}{0pt}\everypar{\hangindent=1.5em\hangafter=1\relax}}%
   {\par\addvspace{6pt plus 2pt}}
 \newenvironment{classicscentered}{\begin{center}}{\end{center}}
 \newenvironment{classicsstate}{\par\medskip\noindent\begin{minipage}{\linewidth}\small\color{accent}\setlength{\parindent}{0pt}}{\end{minipage}\par\medskip}
-\newenvironment{classicsnotes}{\par\bigskip\noindent\textcolor{accent}{\rule{3cm}{.5pt}}\par\small}{\par}
+% The title of the notes does not stay alone at the end of a page.
+\RequirePackage{needspace}
+\newenvironment{classicsnotes}{\par\bigskip\needspace{7\baselineskip}\noindent\textcolor{accent}{\rule{3cm}{.5pt}}\par\small}{\par}
 \newenvironment{classicsimprint}{\small\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}}{\par}
 \RequirePackage{tikz}
 \usetikzlibrary{babel, svg.path}

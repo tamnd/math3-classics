@@ -18,7 +18,7 @@ KINDS = {"model", "program", "person"}
 ROUTES = {"scan", "import", "typed", "hand"}
 NEEDS = {"checked": "compare", "signed": "sign", "read": "read"}  # the step that a state needs in the log
 
-CLASSES = {"pb", "ab", "doubt", "gap", "supplied", "cont", "sc", "center", "right", "comm", "verse", "figure", "table", "sign"}
+CLASSES = {"pb", "ab", "doubt", "gap", "supplied", "reading", "cont", "sc", "center", "right", "comm", "verse", "figure", "table", "sign"}
 NAME = r"[bfhtvg]\d+[a-z]?\d*"
 ANCHOR = re.compile(rf"^\[\]\{{#({NAME})((?: \.[a-z]+| [a-z]+=\"[^\"]*\")*)\}}(?: |\n|$)")
 TAIL = re.compile(rf"\{{#({NAME})((?: \.[a-z]+| [a-z]+=\"[^\"]*\")*)\}}$")

@@ -75,6 +75,7 @@ The file is SVG with few parts, because a web page, an EPUB and LaTeX must all s
 | `[word]{.doubt}` | We are not sure of the reading |
 | `[...]{.gap}` | The source is damaged or empty here |
 | `[word]{.supplied}` | The word is not in the source. The editor or we added it |
+| `[Cửu cửu bát thập nhất]{.reading}` | Only in a translation: how the old text sounds, in the letters of today. It stands at the start of the block, before the translation. In a verse, each line of the sound is a line of its own |
 | `[word]{lang=lat}` | A word in a different language |
 
 ## Other writing systems
@@ -87,6 +88,7 @@ Write Arabic, Sanskrit, Chinese and the letters of old abbreviations as they are
 | Arabic | Amiri |
 | Devanagari | Shobhika |
 | Chinese | Noto Serif CJK TC |
+| Hán and Nôm, if the record has both languages `lzh` and `vie` | Nom Na Tong |
 | Letters of abbreviations, for example ꝑ and ꝓ | Junicode |
 
 A letter without a font stops the build. Then add a font to `tools/mcl/scripts.py`.

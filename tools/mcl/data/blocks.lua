@@ -28,7 +28,7 @@ local function span(el)
   end
   if el.classes:includes('gap') then return pandoc.Str('[...]') end
   if latex then
-    for class, command in pairs({ sc = 'textsc', doubt = 'classicsdoubt', supplied = 'classicssupplied', note = 'classicsnote', stack = 'classicsstack', row = 'classicsrow' }) do
+    for class, command in pairs({ sc = 'textsc', doubt = 'classicsdoubt', supplied = 'classicssupplied', reading = 'classicsreading', note = 'classicsnote', stack = 'classicsstack', row = 'classicsrow' }) do
       if el.classes:includes(class) then return wrap(command, el.content) end
     end
     for _, script in ipairs(scripts) do
