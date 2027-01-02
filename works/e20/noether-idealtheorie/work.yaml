@@ -1,0 +1,18 @@
+id: noether-idealtheorie
+title:
+  orig: Idealtheorie in Ringbereichen
+  en: Ideal theory in rings
+  vi: Lý thuyết iđêan trong các vành
+why:
+  en: The ascending chain condition takes the place of calculation with polynomials. Modern commutative algebra starts here.
+  vi: Điều kiện dây chuyền tăng thay cho việc tính toán với đa thức. Đại số giao hoán hiện đại bắt đầu từ đây.
+edition:
+  what: Mathematische Annalen 83 (1921), pages 24 to 66. The German text comes from the edition of KokunoYumeto, release noether-de-2026-10-26, which its makers give away under CC0. Their English and Vietnamese editions of this paper were not used. The text was compared with the page images of the Göttinger Digitalisierungszentrum, and a second time with the grey microfilm scan of the whole volume on archive.org, sim_mathematische-annalen_1921_83.
+  vi: Mathematische Annalen 83 (1921), trang 24 đến 66. Văn bản tiếng Đức lấy từ ấn bản của KokunoYumeto, bản phát hành noether-de-2026-10-26, được công bố theo CC0. Các bản tiếng Anh và tiếng Việt của họ cho bài này không được dùng ở đây. Văn bản được đối chiếu với ảnh trang của Göttinger Digitalisierungszentrum, rồi đối chiếu lần thứ hai với bản quét vi phim thang xám của cả tập trên archive.org, sim_mathematische-annalen_1921_83.
+  url: https://gdz.sub.uni-goettingen.de/id/PPN235181684_0083?tify=%7B%22pages%22%3A%5B31%5D%7D
+route: import
+licence: CC0-1.0
+state:
+  orig: checked
+  en: checked
+  vi: checked

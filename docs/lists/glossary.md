@@ -86,6 +86,37 @@ Each row gives the words that our translations use for a term, and a block of a 
 | Derivirte |  | derivative | đạo hàm | [riemann-primes/b55](../../works/e19/riemann-primes/orig/01-text.md) |  |
 | Dichtigkeit |  | density | mật độ | [riemann-primes/b56](../../works/e19/riemann-primes/orig/01-text.md) |  |
 | Beweis |  | proof | chứng minh | [riemann-primes/b22](../../works/e19/riemann-primes/orig/01-text.md) |  |
+| Ringbereich |  | ring | vành | [noether-idealtheorie/01/b2](../../works/e20/noether-idealtheorie/orig/01-introduction.md) |  |
+| Ring |  | ring | vành | [noether-idealtheorie/02/b8](../../works/e20/noether-idealtheorie/orig/02-ring-ideal-finiteness.md) |  |
+| Integritätsbereich |  | integral domain | miền nguyên | [noether-idealtheorie/02/b8](../../works/e20/noether-idealtheorie/orig/02-ring-ideal-finiteness.md) | Noether calls a ring with a unit element and without zero divisors a proper integral domain. |
+| Einheit |  | unit element | phần tử đơn vị | [noether-idealtheorie/02/b8](../../works/e20/noether-idealtheorie/orig/02-ring-ideal-finiteness.md) | Here it is the element 1 itself, not each element that has an inverse. |
+| Ideal |  | ideal | iđêan | [noether-idealtheorie/01/b2](../../works/e20/noether-idealtheorie/orig/01-introduction.md) |  |
+| Idealbasis |  | ideal basis | cơ sở iđêan | [noether-idealtheorie/02/b15](../../works/e20/noether-idealtheorie/orig/02-ring-ideal-finiteness.md) | A finite system of generators. It need not be independent. |
+| Endlichkeitsbedingung |  | finiteness condition | điều kiện hữu hạn | [noether-idealtheorie/02/b16](../../works/e20/noether-idealtheorie/orig/02-ring-ideal-finiteness.md) | Each ideal has a finite basis. Such a ring is called Noetherian today. |
+| Auswahlpostulat |  | postulate of choice | tiên đề chọn | [noether-idealtheorie/02/9](../../works/e20/noether-idealtheorie/orig/02-ring-ideal-finiteness.md) |  |
+| Teiler |  | divisor | ước | [noether-idealtheorie/01/b9](../../works/e20/noether-idealtheorie/orig/01-introduction.md) | A divisor of an ideal is an ideal that contains it. |
+| Vielfaches |  | multiple | bội | [noether-idealtheorie/01/b13](../../works/e20/noether-idealtheorie/orig/01-introduction.md) | A multiple of an ideal is an ideal that it contains. |
+| teilbar |  | divisible | chia hết | [noether-idealtheorie/01/b6](../../works/e20/noether-idealtheorie/orig/01-introduction.md) |  |
+| größter gemeinsamer Teiler |  | greatest common divisor | ước chung lớn nhất | [noether-idealtheorie/05/b12](../../works/e20/noether-idealtheorie/orig/05-primary-ideals.md) | For ideals it is the sum. |
+| kleinstes gemeinsames Vielfaches |  | least common multiple | bội chung nhỏ nhất | [noether-idealtheorie/01/b13](../../works/e20/noether-idealtheorie/orig/01-introduction.md) | For ideals it is the intersection. |
+| Zerlegung |  | decomposition | phân tích | [noether-idealtheorie/01/b13](../../works/e20/noether-idealtheorie/orig/01-introduction.md) |  |
+| Darstellung |  | representation | biểu diễn | [noether-idealtheorie/03/b3](../../works/e20/noether-idealtheorie/orig/03-irreducible-components.md) |  |
+| reduzierte Darstellung |  | reduced representation | biểu diễn rút gọn | [noether-idealtheorie/03/b3](../../works/e20/noether-idealtheorie/orig/03-irreducible-components.md) |  |
+| Komponente |  | component | thành phần | [noether-idealtheorie/01/b14](../../works/e20/noether-idealtheorie/orig/01-introduction.md) |  |
+| irreduzibel |  | irreducible | bất khả quy | [noether-idealtheorie/01/b7](../../works/e20/noether-idealtheorie/orig/01-introduction.md) |  |
+| Primideal |  | prime ideal | iđêan nguyên tố | [noether-idealtheorie/05/b12](../../works/e20/noether-idealtheorie/orig/05-primary-ideals.md) |  |
+| zugehöriges Primideal |  | associated prime ideal | iđêan nguyên tố liên kết | [noether-idealtheorie/01/b14](../../works/e20/noether-idealtheorie/orig/01-introduction.md) |  |
+| primär |  | primary | nguyên sơ | [noether-idealtheorie/01/b9](../../works/e20/noether-idealtheorie/orig/01-introduction.md) |  |
+| Exponent |  | exponent | số mũ | [noether-idealtheorie/01/b9](../../works/e20/noether-idealtheorie/orig/01-introduction.md) |  |
+| relativprim |  | relatively prime | nguyên tố tương đối | [noether-idealtheorie/01/b6](../../works/e20/noether-idealtheorie/orig/01-introduction.md) | In a ring with a unit element this is weaker than coprime. It does not always hold in both directions. |
+| teilerfremd |  | coprime | nguyên tố cùng nhau | [noether-idealtheorie/01/b13](../../works/e20/noether-idealtheorie/orig/01-introduction.md) | Two ideals with the whole ring as their sum. |
+| isoliert |  | isolated | cô lập | [noether-idealtheorie/01/b14](../../works/e20/noether-idealtheorie/orig/01-introduction.md) |  |
+| Restklasse |  | residue class | lớp thặng dư | [noether-idealtheorie/12/b8](../../works/e20/noether-idealtheorie/orig/12-number-theory-examples.md) |  |
+| Polynom |  | polynomial | đa thức | [noether-idealtheorie/11/b3](../../works/e20/noether-idealtheorie/orig/11-polynomials.md) |  |
+| Nullstelle |  | zero | không điểm | [noether-idealtheorie/11/b3](../../works/e20/noether-idealtheorie/orig/11-polynomials.md) |  |
+| zweiseitiges Ideal |  | two-sided ideal | iđêan hai phía | [noether-idealtheorie/13/b6](../../works/e20/noether-idealtheorie/orig/13-elementary-divisors.md) |  |
+| Matrix |  | matrix | ma trận | [noether-idealtheorie/13/b6](../../works/e20/noether-idealtheorie/orig/13-elementary-divisors.md) |  |
+| Elementarteiler |  | elementary divisor | ước sơ cấp | [noether-idealtheorie/13/b6](../../works/e20/noether-idealtheorie/orig/13-elementary-divisors.md) |  |
 
 ## Latin
 

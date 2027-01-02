@@ -87,6 +87,17 @@ def test_the_score_needs_the_right_place(tmp_path):
     assert score(("b1", "वर्गात् मूलं")) == (0, 1)
 
 
+def test_the_address_of_a_footnote_can_have_its_block(tmp_path):
+    copy, key, report = tmp_path / "copy", tmp_path / "key.yaml", tmp_path / "report.yaml"
+    copy.mkdir()
+    (copy / "11-text.md").write_text("---\nwork: x\n---\n\n[]{#b9} Satz[^45].\n\n[^45]: da es die Teiler\n", encoding="utf-8")
+    error = {"section": "11-text.md", "at": "45", "kind": "negation", "was": "nur ", "now": "", "start": 6, "end": 6}
+    key.write_text(yaml.safe_dump({"errors": [error]}), encoding="utf-8")
+    for at, found in (("11/45", 1), ("11/b9 (footnote 45)", 1), ("11/b9 (note 45)", 1), ("11/b9 (footnote 44)", 0), ("11/b9", 0)):
+        report.write_text(yaml.safe_dump([{"at": at, "text": "es die"}]), encoding="utf-8")
+        assert plant.score(copy, key, report)["found"] == found, at
+
+
 def test_a_part_of_a_divided_word_is_not_a_word():
     block = Block("prose", "b1", "de mi\u00adlio\u00adne fia", 1)
     places = [(c.kind, block.text[c.start : c.end]) for c in plant.candidates(block).get("negation", [])]
