@@ -78,6 +78,14 @@ def test_the_score_needs_the_right_place(tmp_path):
     assert score(("b1", "für  alle"), ("b1", "wenn für alle")) == (1, 0)
     assert score() == (0, 0)
 
+    (copy / "01-text.md").write_text("---\nwork: x\n---\n\n[]{#b1} लब्धं द्विगुणेन । वर्गात् मूलं\n", encoding="utf-8")
+    at = "लब्धं द्विगुणेन । वर्गात् मूलं".index("।")
+    errors = [{"section": "01-text.md", "at": "b1", "kind": "lost word", "was": "वर्गमूलेन ", "now": "", "start": at, "end": at}]
+    key.write_text(yaml.safe_dump({"errors": errors}), encoding="utf-8")
+    assert score(("b1", "लब्धं द्विगुणेन")) == (1, 0)
+    assert score(("b1", "लब्धं")) == (0, 1)
+    assert score(("b1", "वर्गात् मूलं")) == (0, 1)
+
 
 def test_a_part_of_a_divided_word_is_not_a_word():
     block = Block("prose", "b1", "de mi\u00adlio\u00adne fia", 1)
@@ -102,6 +110,7 @@ def test_the_vowel_signs_of_a_script_are_part_of_the_word():
         ("\\text{resto.} 5", 6, "resto.", 1),  # the first word of a formula text is lost
         ("| a | resto |", 6, "resto", 1),  # the first word of a cell is lost
         ("resto fia", 0, "resto", 1),  # the first word of a block is lost
+        ("नित्यं द्विगुणेन । वर्गात्", 17, "द्विगुणेन", 1),  # the last word of a half verse is lost
         ("questo resto", 7, "resto", 0),  # a word stands to the left, so the report must have it
         ("questo. resto", 8, "resto", 0),
     ],

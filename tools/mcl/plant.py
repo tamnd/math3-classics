@@ -163,11 +163,12 @@ def spans(text: str, words: str) -> Iterator[tuple[int, int]]:
 def around(text: str, at: int, x: int, y: int) -> bool:
     """A lost word leaves no letters, so a report must have the words on both sides of its place.
 
-    At the edge of a cell, a formula text or a block, one side is enough.
+    At the edge of a cell, a formula text, a half verse or a block, one side is enough.
     """
-    left = x < at or re.search(r"(?:^|[|{}\n])\s*$", text[:at])
-    right = y > at or re.match(r"\s*(?:$|[|{}\n])", text[at:])
-    return bool(left and right)
+    left = x < at or re.search(r"(?:^|[|{}\n।॥])\s*$", text[:at])
+    right = y > at or re.match(r"\s*(?:$|[|{}\n।॥])", text[at:])
+    touches = x <= at and not text[y:at].strip()
+    return bool(touches and left and right)
 
 
 def score(copy: Path, key: Path, report: Path) -> dict[str, Any]:
@@ -184,7 +185,7 @@ def score(copy: Path, key: Path, report: Path) -> dict[str, Any]:
                 continue
             a, b = error["start"], error["end"]
             text = blocks[error["section"], at]
-            if any(x <= a and b <= y and (a != b or around(text, a, x, y)) for x, y in spans(text, str(entry["text"]))):
+            if any((x <= a and b <= y) if a != b else around(text, a, x, y) for x, y in spans(text, str(entry["text"]))):
                 found.add(number)
                 hit = True
         if not hit:

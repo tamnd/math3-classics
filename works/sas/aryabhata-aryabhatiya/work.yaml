@@ -1,0 +1,18 @@
+id: aryabhata-aryabhatiya
+title:
+  orig: आर्यभटीयम्
+  en: The book of Āryabhaṭa
+  vi: Sách của Āryabhaṭa
+why:
+  en: This chapter of 33 verses gives rules for square and cube roots, areas and volumes, the circle, half-chords, series, interest and remainders. It gives the circumference of a circle with the diameter 20000 as 62832, and says that this number is approximate.
+  vi: Chương này có 33 câu thơ, nêu quy tắc về căn bậc hai và căn bậc ba, diện tích và thể tích, đường tròn, nửa dây cung, dãy số, tiền lãi và số dư. Sách cho chu vi của đường tròn có đường kính 20000 là 62832, và nói rằng số ấy là gần đúng.
+edition:
+  what: The Sanskrit verses in The Âryabhaṭîya, with the Commentary Bhaṭadîpikâ of Paramâdîçvara, edited by H. Kern, Leiden 1874. We give all 33 verses of the second chapter, the Gaṇitapāda (pages 18 to 47), and two verses of the first chapter, the Gītikāpāda, which are the rule for numbers written with letters (page 2) and the table of differences of half-chords (pages 16 and 17). We give the verses only. The commentary of Parameśvara, which fills most of each page, and the footnotes of Kern are not here. The other verses of the first chapter and the chapters on time and on the sphere are also not here.
+  vi: Các câu thơ tiếng Phạn trong cuốn The Âryabhaṭîya, with the Commentary Bhaṭadîpikâ of Paramâdîçvara, do H. Kern biên tập, Leiden 1874. Chúng tôi đưa vào đây đủ 33 câu của chương hai, Gaṇitapāda (trang 18 đến 47), và hai câu của chương một, Gītikāpāda, tức là quy tắc viết số bằng chữ cái (trang 2) và bảng hiệu của các nửa dây cung (trang 16 và 17). Chúng tôi chỉ đưa vào các câu thơ. Lời bình của Parameśvara, chiếm phần lớn mỗi trang, và các chú thích cuối trang của Kern không có ở đây. Những câu khác của chương một, cùng các chương về thời gian và về mặt cầu, cũng không có ở đây.
+  url: https://archive.org/details/ryabhayaamanualo00ryabuoft
+route: scan
+licence: CC0-1.0
+state:
+  orig: checked
+  en: checked
+  vi: checked
