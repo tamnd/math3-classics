@@ -45,6 +45,8 @@
 \newcommand\classicsrow[1]{\\#1}
 \newcommand\classicswide{\footnotesize\setlength{\tabcolsep}{2pt}\setlength{\belowrulesep}{5pt}}
 \newenvironment{classicscomm}{\begin{quote}\small}{\end{quote}}
+\newenvironment{classicsverse}{\par\addvspace{6pt plus 2pt}\setlength{\parindent}{0pt}\everypar{\hangindent=1.5em\hangafter=1\relax}}%
+  {\par\addvspace{6pt plus 2pt}}
 \newenvironment{classicscentered}{\begin{center}}{\end{center}}
 \newenvironment{classicsstate}{\par\medskip\noindent\begin{minipage}{\linewidth}\small\color{accent}\setlength{\parindent}{0pt}}{\end{minipage}\par\medskip}
 \newenvironment{classicsnotes}{\par\bigskip\noindent\textcolor{accent}{\rule{3cm}{.5pt}}\par\small}{\par}

@@ -109,6 +109,8 @@ def test_a_good_work_has_no_faults(tmp_path):
         ("{1-\\frac{1}{p^s}}", "{1-\\frac{1}{p^s}", "the braces do not match"),
         ("[^1]: Eine Note.\n", "", "the footnote 1 has no text"),
         ("gleich*[^1]", "gleich*", "the footnote 1 has no mark"),
+        ("## Erster Theil {", "## Ueber die Anzahl der Primzahlen {", "the heading h1 repeats the title"),
+        ("Product über", "Product[^3] über", "the numbers of the footnotes are not in sequence"),
         ("| 1 | 2 |", "| 1 | 2 | 3 |", "the rows of the table have different lengths"),
         ("$p$ ist", "$p ist", "a formula has no second $"),
         ("$p$ ist *", "$p$\nist *", "broken into two lines"),

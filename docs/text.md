@@ -40,6 +40,8 @@ $$ {#f1}
 
 The file of a translation has the same blocks with the same names. Its front matter also has `translator` and `source_hash`. The command `mcl check riemann-primes` prints the hash. If the original changes later, the hash is different and the check reports the translation.
 
+The title is the heading of the section in the book and on the web page. Do not write it again as a block. If the source counts the notes of its author through the whole work, keep these numbers, so that a section can start with `[^7]`.
+
 ## Blocks
 
 Each block stands between empty lines and has a name. A name never changes, because links and notes use it. A block that comes later between `b2` and `b3` gets the name `b2a`.

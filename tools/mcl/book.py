@@ -16,7 +16,7 @@ from typing import Any
 
 from mcl import figure, scripts
 from mcl.catalogue import Catalogue
-from mcl.text import FOOTNOTE, PARTS, Block, load_yaml, parse, sections, works
+from mcl.text import FOOTNOTE, PARTS, Block, Section, load_yaml, parse, sections, works
 from mcl.words import LANGUAGE, SHORT, STATE, STEP, WORDS
 
 DATA = Path(__file__).parent / "data"
@@ -137,6 +137,22 @@ def block_text(block: Block, prefix: str, marks: str) -> str:
     return f"{anchor}{text}{marks}"
 
 
+def first_note(section: Section) -> int:
+    """The number of the first note of the author. A paper can count its notes from the start to the end, through all sections."""
+    return min((int(name) for name in section.footnotes if name.isdecimal()), default=1)
+
+
+def number_notes(page: str, first: int) -> str:
+    """The notes of the author with the numbers of the source. pandoc counts from 1 in each page, and an EPUB has no number at the note."""
+
+    def moved(found: re.Match[str]) -> str:
+        return f"{found[1]}{int(found[2]) + first - 1}{found[3]}"
+
+    page = re.sub(r'(<a href="#fn\d+" class="footnote-ref"[^>]*>(?:<sup>)?)(\d+)((?:</sup>)?</a>)', moved, page)
+    page = re.sub(r'(<section id="footnotes"[^>]*>\s*<hr />\s*<ol)>', rf'\1 start="{first}">', page)
+    return re.sub(r'(<aside epub:type="footnote"[^>]* id="fn)(\d+)(">\s*<p>)', lambda m: f"{m[0]}{int(m[2]) + first - 1}. ", page)
+
+
 def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[str, str]:
     """The title and the Markdown of one section, with our notes at its end."""
     section = parse(path, path.name)
@@ -165,7 +181,7 @@ def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[st
             # The number of a note stands before the formula, in the line that leads to it. After it, it would start a line.
             text, page = f"{mark}{page}{block_text(block, prefix, '')}", ""
         else:
-            if page and block.kind == "prose":
+            if page and block.kind in ("prose", "verse"):
                 block, page = replace(block, text=page + block.text), ""
             text = block_text(block, prefix, mark)
             if block.kind == "figure" and (image := figure.IMAGE.fullmatch(block.text)):
@@ -183,7 +199,9 @@ def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[st
     if book.script:
         out = [f":::::: {{.body .{book.script}{scripts.SCRIPTS[book.script].attributes}}}", *out, "::::::"]
     if heading:
-        out.insert(0, f"# {scripts.mark(section.head['title'])} {{#{prefix}top}}")
+        first = first_note(section)
+        count = f" data-first-note={first}" if first > 1 else ""
+        out.insert(0, f"# {scripts.mark(section.head['title'])} {{#{prefix}top{count}}}")
     if here:
         items = [f"{i}.  []{{#{prefix}n{i}}}{n[book.frame]} [↩](#{prefix}r{i}){{.back}}" for i, n in enumerate(here, 1)]
         out.append(f"::: {{.notes lang={book.frame}}}\n**{WORDS[book.frame]['notes']}**\n\n" + scripts.mark("\n".join(items)) + "\n:::")
@@ -224,10 +242,10 @@ def label(book: Book) -> str:
 def whole(book: Book) -> str:
     """The Markdown of a book: the label, all sections, and the page about the text."""
     parts = [f"::: {{.state lang={book.frame}}}\n{label(book)}\n:::\n"]
-    for path in sections(book.folder, book.part):
+    for index, path in enumerate(sections(book.folder, book.part)):
         number = path.name.split("-")[0]
         text = section_text(book, path, f"s{number}-", heading=True)[1]
-        if len(parts) == 1:
+        if index == 0:
             # The label stands under the first heading, so that it is a part of the first chapter.
             head, rest = text.split("\n", 1)
             text, parts = f"{head}\n\n{parts[0]}{rest}", []
@@ -324,7 +342,21 @@ def make_epub(book: Book, out: Path, version: str) -> Path:
     meta += [f"author={name}" for name in book.people]
     flags = [x for item in meta for x in ("-M", item)]
     pandoc(book, "epub3", whole(book), "--math-method=mathml", "--css", DATA / "epub.css", "--toc", "--split-level=1", *flags, "-o", target)
+    repack(target)
     return target
+
+
+def repack(target: Path) -> None:
+    """Write the numbers of the notes in the pages of an EPUB. The order of the files stays, because `mimetype` must be the first."""
+    with zipfile.ZipFile(target) as pack:
+        files = [(info, pack.read(info)) for info in pack.infolist()]
+    with zipfile.ZipFile(target, "w") as pack:
+        for info, data in files:
+            if info.filename.endswith(".xhtml"):
+                page = data.decode()
+                first = re.search(r'<section [^>]*data-first-note="(\d+)"', page)
+                data = number_notes(page, int(first[1]) if first else 1).encode()
+            pack.writestr(info, data, info.compress_type)
 
 
 def make_web(book: Book, out: Path) -> dict[str, Any]:
@@ -335,7 +367,8 @@ def make_web(book: Book, out: Path) -> dict[str, Any]:
     for path in sections(book.folder, book.part):
         number = path.name.split("-")[0]
         title, text = section_text(book, path, "", heading=False)
-        (folder / f"{number}.html").write_text(pandoc(book, "html5", text, "--math-method=katex"), encoding="utf-8")
+        page = number_notes(pandoc(book, "html5", text, "--math-method=katex"), first_note(parse(path, path.name)))
+        (folder / f"{number}.html").write_text(page, encoding="utf-8")
         pages.append({"number": number, "title": title})
     (folder / "about.html").write_text(pandoc(book, "html5", about(book), "--math-method=katex"), encoding="utf-8")
     return {

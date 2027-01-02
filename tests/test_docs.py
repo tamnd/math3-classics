@@ -48,3 +48,12 @@ def test_command_gives_exit_code(tmp_path, capsys):
     (tmp_path / "b.md").write_text("Bad\u2014line.\n", encoding="utf-8")
     assert cli.main(["--root", str(tmp_path), "docs", "check"]) == 1
     assert "b.md:1: em dash" in capsys.readouterr().out
+
+
+def test_the_words_of_the_shelf():
+    assert docs.check_why("A short proof. It is close to the square root of 2.", "en") == []
+    assert docs.check_why("It is VERY close, and in\u2014short\u2014elegant.", "en")[1:] == [
+        "the word 'VERY' is not for the page of the shelf",
+        "the word 'elegant' is not for the page of the shelf",
+    ]
+    assert docs.check_why("Con số này \u2014 very.", "vi") == ["em dash"]

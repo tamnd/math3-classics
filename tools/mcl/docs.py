@@ -7,6 +7,18 @@ import subprocess
 from pathlib import Path
 
 DASHES = {"\u2014": "em dash", "\u2013": "en dash", "\u2026": "ellipsis character"}
+# The words that the check of math3.tamnd.com does not accept on its pages (`mhb check`, W002). The page of the shelf shows the key `why`
+# of each work, so a word of this list would stop a release there.
+BANNED = """
+beautiful; elegant; powerful; remarkable; striking; stunning; profound; magic; magical; amazing; crucial; vital; pivotal; seamless;
+comprehensive; cutting-edge; vibrant; boast; clearly; obviously; trivially; simply; of course; it is easy to see;
+it is straightforward; the reader can easily verify; needless to say; delve; dive into; deep dive; unpack; unlock; leverage;
+harness; journey; landscape; realm; tapestry; embark; foster; underscore; showcase; intricate; nuanced; multifaceted; holistic;
+synergy; testament; elevate; empower; streamline; in today's world; it is worth noting; it's worth noting; it is important to note;
+let us explore; in this section we will explore; basically; essentially; actually; really; very; quite; in order to;
+due to the fact that; at this point in time; a number of; currently; recently; nowadays; alone; without a teacher; no teacher
+"""
+HYPE = re.compile(r"\b(" + "|".join(re.escape(w.strip()) for w in BANNED.replace("\n", " ").split(";")) + r")\b", re.IGNORECASE)
 CODE = re.compile(r"`[^`]*`")
 LINK = re.compile(r"\]\((?!https?:|mailto:|#)([^)\s]+)\)")
 FENCE = re.compile(r"^\s*(```|~~~)")
@@ -40,6 +52,12 @@ def check_text(text: str, where: str) -> list[str]:
             faults.append(f"{where}:{number}: a paragraph is broken into two lines")
         previous = line
     return faults
+
+
+def check_why(text: str, lang: str) -> list[str]:
+    """The faults of the words on the page of the shelf."""
+    faults = [name for mark, name in DASHES.items() if mark in text]
+    return faults + ([f"the word {word!r} is not for the page of the shelf" for word in HYPE.findall(text)] if lang == "en" else [])
 
 
 def check_links(path: Path, text: str, where: str) -> list[str]:
