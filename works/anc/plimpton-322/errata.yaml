@@ -1,0 +1,35 @@
+- at: t1
+  page: I 2
+  printed: 1.56.56.58.14.56.15
+  correct: 1.56.56.58.14.50.6.15
+  why: Column I, line 2. The scribe wrote the places 50 and 6 as one place, 56. The correct number is the square of 1.20.25 divided by the square of 57.36.
+- at: t1
+  page: I 8
+  printed: 1.41.33.59.3.45
+  correct: 1.41.33.45.14.3.45
+  why: Column I, line 8. The scribe added the places 45 and 14 to 59 (E. Robson, Historia Mathematica 28, 2001, page 175). The correct number is the square of 20.49 divided by the square of 16.0.
+- at: t1
+  page: I 13
+  printed: 1.27.3.45
+  correct: 1.27.0.3.45
+  why: Column I, line 13. One place between 27 and 3 is empty, and the tablet does not show it. On the photograph the space there is about as wide as the spaces before the 1 in line 5 and before the 6 in line 6, where no place is empty. Robson expects a blank space here (E. Robson, Historia Mathematica 28, 2001, page 175).
+- at: t1
+  page: II 9
+  printed: '9.1'
+  correct: '8.1'
+  why: Column II, line 9. The scribe wrote 9 for 8, one wedge too many. The square of 12.49 minus the square of 8.1 is the square of 10.0.
+- at: t1
+  page: II 13
+  printed: 7.12.1
+  correct: '2.41'
+  why: Column II, line 13. The scribe wrote the square of the number (E. Robson, Historia Mathematica 28, 2001, page 175). 2.41 times 2.41 is 7.12.1.
+- at: t1
+  page: II 15
+  printed: '56'
+  correct: '28'
+  why: Column II, line 15. The scribe wrote two times the number. The numbers 28, 45 and 53 are a right triangle. It is also possible to keep 56 and to correct column III from 53 to 1.46.
+- at: t1
+  page: III 2
+  printed: 3.12.1
+  correct: 1.20.25
+  why: Column III, line 2. The square of 1.20.25 minus the square of 56.7 is the square of 57.36. The wrong number has no clear relation to the correct one (E. Robson, Historia Mathematica 28, 2001, page 175).

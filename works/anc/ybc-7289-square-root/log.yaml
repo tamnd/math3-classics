@@ -1,0 +1,12 @@
+- {date: 2027-01-01, step: transcribe, part: orig, by: Claude Opus 5.6, kind: model, what: Read from two photographs of the obverse and four of the reverse. The figure is drawn again as lines.}
+- {date: 2027-01-01, step: translate, part: en, by: Claude Opus 5.6, kind: model, what: The tablet has only numbers and no words. The words for the places are ours.}
+- {date: 2027-01-01, step: translate, part: vi, by: Claude Opus 5.6, kind: model, what: The tablet has only numbers and no words. The words for the places are ours.}
+- {date: 2027-01-01, step: note, part: notes, by: Claude Opus 5.6, kind: model, what: All numbers were calculated again with exact fractions.}
+- {date: 2027-01-01, step: compare, part: orig, by: Claude Opus 5.6, kind: model, what: 'A second reader compared the figure and the numbers with the photographs. The three numbers are right. It found 1 error, the places of the numbers in the figure, and 3 doubtful places.'}
+- {date: 2027-01-01, step: compare, part: en, by: Claude Opus 5.6, kind: model, what: 'A second reader compared the English with the tablet. It found 1 error, in the words for the place of the second number.'}
+- {date: 2027-01-01, step: compare, part: vi, by: Claude Opus 5.6, kind: model, what: 'A second reader compared the Vietnamese with the tablet and with the English. It found 2 errors, both in the words for the place of the second number.'}
+- {date: 2027-01-01, step: compare, part: notes, by: Claude Opus 5.6, kind: model, what: A second reader checked the notes and calculated the numbers again. The calculations are right. It found 6 errors in the notes and 1 in work.yaml.}
+- {date: 2027-01-01, step: correct, part: orig, by: Claude Opus 5.6, kind: model, what: 'The figure is drawn again from places measured on a photograph. The words for the places now say that the 30 is outside the square. Two doubtful places stay as they are: the mark for the language, and the gap for the reverse.'}
+- {date: 2027-01-01, step: correct, part: en, by: Claude Opus 5.6, kind: model, what: The error from the second reading is corrected. The words for the places are the same as in the original file.}
+- {date: 2027-01-01, step: correct, part: vi, by: Claude Opus 5.6, kind: model, what: 'Both errors from the second reading are corrected, and the 30 is now outside the square in words too.'}
+- {date: 2027-01-01, step: correct, part: notes, by: Claude Opus 5.6, kind: model, what: 'All the errors from the second reading are corrected, in the notes and in work.yaml.'}
