@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import zipfile
+import zlib
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field, replace
 from pathlib import Path
@@ -30,6 +31,7 @@ BABEL = {
     "vi": "vietnamese",
     "eng": "english",
 }
+NOTE_MARK = re.compile(r"\[\[\d+\]\([^)]*\)\]\{[^}]*\.note\}")
 FORMATS = ("web", "epub", "pdf")
 # pandoc has no words of its own for Sanskrit and Classical Chinese. The books do not use these words.
 TRANSLATIONS = re.compile(r"\[WARNING\] (Could not load translations for \S+\s+\S+\.yaml|The term \S+ has no translation defined\.)")
@@ -118,8 +120,13 @@ def block_text(block: Block, prefix: str, marks: str) -> str:
         # The first cell has the address and the last cell of the head has the notes. A line of their own could be on the page before.
         head, rows = text.split("\n", 1)
         cells = head.strip().removeprefix("|").removesuffix("|")
-        numbers = f"[{marks}]{{.marks}}" if marks else ""
-        return f"|{anchor}{cells.rstrip()}{numbers} |\n{rows}"
+        numbers = NOTE_MARK.findall(marks)
+        if len(numbers) > 3:
+            # A cell has no line break, so the numbers go below the text of the head, three in a row.
+            first, bar, last = cells.rpartition("|")
+            lines = "".join(f"[{''.join(numbers[i : i + 3])}]{{.row}}" for i in range(0, len(numbers), 3))
+            cells, marks = f"{first}{bar} [{last.strip()}{lines}]{{.stack}}", ""
+        return f"|{anchor}{cells.rstrip()}{marks} |\n{rows}"
     if block.kind == "open":
         return f"::: {{{block.attributes}}}"
     if block.kind == "close":
@@ -253,6 +260,21 @@ def kind(book: Book) -> str:
     return f"{words['original']}, {LANGUAGE[book.frame].get(book.record['lang'][0], '')}".rstrip(", ")
 
 
+def disordered(pdf: bytes) -> bool:
+    """A page that gives a state back before it saved one. A reader then loses the rest of the page, or of the book."""
+    for packed in re.findall(rb"stream\r?\n(.*?)endstream", pdf, re.DOTALL):
+        try:
+            drawing = zlib.decompress(packed)
+        except zlib.error:
+            continue
+        depth = 0
+        for sign in re.findall(rb"(?<!\S)[qQ](?!\S)", drawing) if re.match(rb"\s*q\s", drawing) else []:
+            depth += 1 if sign == b"q" else -1
+            if depth < 0:
+                return True
+    return False
+
+
 def make_pdf(book: Book, out: Path, version: str) -> Path:
     folder = out / "tex" / book.name
     folder.mkdir(parents=True, exist_ok=True)
@@ -288,6 +310,8 @@ def make_pdf(book: Book, out: Path, version: str) -> Path:
     wide = [float(x) for x in re.findall(r"Overfull \\hbox \(([\d.]+)pt too wide\)", log)]
     if wide and max(wide) > 12:
         raise BuildError(f"{book.name}.pdf: a line is {max(wide)} pt too wide")
+    if disordered((folder / f"{book.name}.pdf").read_bytes()):
+        raise BuildError(f"{book.name}.pdf: the drawing commands of a page are in the wrong order")
     target = out / f"{book.name}.pdf"
     shutil.copy(folder / f"{book.name}.pdf", target)
     return target

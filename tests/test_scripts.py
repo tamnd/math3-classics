@@ -4,7 +4,7 @@ import shutil
 
 import pytest
 import yaml
-from test_text import LOG, RECORD, WORK
+from test_text import FIGURE, LOG, RECORD, WORK
 
 from mcl import book, catalogue, scripts
 from mcl.text import source_hash
@@ -47,6 +47,7 @@ def library(tmp_path, request):
     folder = tmp_path / "works" / "e19" / "riemann-test"
     marked = f"{text}[]{{.pb n=2}} {text} [{title}]{{.doubt}} {text} [{title}]{{.supplied}} {text}"
     body = f"\n[]{{.pb n=1}}\n\n## {title} {{#h1}}\n\n[]{{#b1}} {' '.join([text] * 4)}\n\n[]{{#b2}} {marked}\n"
+    body += f"\n[]{{#g1}}\n![A figure](figures/g1.svg)\n\n[]{{#b3}} {text}\n"
     english = body.replace(title, f"On {title}").replace(
         text, f"The source has *{title}* here, and the words go on to the end of the line."
     )
@@ -56,6 +57,8 @@ def library(tmp_path, request):
         (folder / part / "01-text.md").write_text(
             f"---\nwork: riemann-test\nsection: 1\ntitle: {title}\nlang: {code}\n{more}---\n{content}", encoding="utf-8"
         )
+    (folder / "figures").mkdir()
+    (folder / "figures" / "g1.svg").write_text(FIGURE.replace("A &amp; Ö", title), encoding="utf-8")
     notes = [{"at": "b1", "en": f"The word {title} is a title, and {title} again, and ꝙ.", "vi": f"Chữ {title}."}]
     work = WORK | {"title": {"orig": title, "en": title, "vi": title}, "state": {"orig": "draft", "en": "draft", "vi": "none"}}
     for name, data in {"work": work, "log": LOG, "notes": notes}.items():
