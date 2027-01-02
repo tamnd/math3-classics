@@ -2447,14 +2447,14 @@
 - id: ramanujan-letters-to-hardy
   tier: A
   title:
-    orig: First letters to G
+    orig: First letters to G. H. Hardy
   date: '1913'
   years: [1913, 1913]
   author: Srinivasa Ramanujan (1887 to 1920)
   people:
     - {who: srinivasa-ramanujan, role: author}
   lang: [eng]
-  why: H. Hardy, January and February 1913. Formulas with no proofs, from a clerk in Madras; extracts are printed in the *Collected Papers*.
+  why: Two letters of January and February 1913. Formulas with no proofs, from a clerk in Madras; extracts are printed in the *Collected Papers*.
   size: ~20p
   pages: 20
   claim: P
@@ -2701,7 +2701,7 @@
   people:
     - {who: edmund-t-whittaker, role: author}
   lang: [eng]
-  why: 1st ed. First of the editions; from 1915 on the book has G. N. Watson (d. 1965) as co-author and is U.
+  why: 1st ed. First of the editions; from 1915 on the book has G. N. Watson (d. 1965) as co-author and is not free in all countries.
   size: ~378p
   pages: 378
   claim: P

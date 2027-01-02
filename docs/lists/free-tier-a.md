@@ -6,7 +6,7 @@ A work is here if the research and the gate both found that it is free.
 
 ## Mesopotamia, Egypt, Greece, Rome, Byzantium
 
-38 works in the area `anc`.
+43 works in the area `anc`.
 
 | Record | Date | Title | Size | Code |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,12 @@ A work is here if the research and the gate both found that it is free.
 | `aristotle-analytics` | c. 350 BCE | Prior and Posterior Analytics | ~250p in 2 vols | P |
 | `euclid-elements` | c. 300 BCE | Elements, books I to XIII, 1883 to 1888 | ~1700p, half of it Greek | P |
 | `euclid-data` | c. 300 BCE | Data, 1896 | 408p | P |
+| `archimedes-sphere-cylinder` | c. 240 BCE | On the sphere and cylinder | ~230p in vol. 1 (1880) | P |
+| `archimedes-circle` | c. 240 BCE | Measurement of the circle | ~14p in vol. 1 (1880) | P |
 | `archimedes-spirals` | c. 240 BCE | On spirals, in vol. 2, 1913 | ~120p | P |
+| `archimedes-plane-equilibrium` | c. 250 BCE | On the equilibrium of planes | ~90p | P |
+| `archimedes-parabola` | c. 250 BCE | Quadrature of the parabola | ~55p | P |
+| `archimedes-floating-bodies` | c. 240 BCE | On floating bodies | ~100p | P |
 | `archimedes-method` | c. 230 BCE | The Method, found in 1906 | ~80p | P |
 | `apollonius-conics` | c. 200 BCE | Conics, books I to IV, with lemmas and the commentary of Eutocius, 1891 to 1893 | 944p | P |
 | `aristarchus-sizes` | c. 270 BCE | On the sizes and distances of the sun and moon, 1913 | 448p, text ~70p | P |
@@ -126,7 +131,7 @@ A work is here if the research and the gate both found that it is free.
 
 ## The Islamic world, Hebrew works, Africa
 
-15 works in the area `isl`.
+16 works in the area `isl`.
 
 | Record | Date | Title | Size | Code |
 | --- | --- | --- | --- | --- |
@@ -139,6 +144,7 @@ A work is here if the research and the gate both found that it is free.
 | `tusi-quadrilateral` | 1260 | Book on the complete quadrilateral | 386p | P |
 | `mutaman-istikmal` | c. 1080 | The book of completion | ~160p | P |
 | `hassar-bayan` | before 1194 | Book of proof and recall | ~174p | P |
+| `ibn-al-banna-talkhis` | c. 1290 | Summary of the operations of arithmetic | 15p | P |
 | `apollonius-conics-5-7` | c. 200 BCE | Conics, Books 5 to 7 | 545p | P |
 | `heron-mechanics` | c. 60 | On lifting heavy things, the Mechanics | 332p | P |
 | `ulugh-beg-zij` | c. 1440 | The sultan's tables | 349p | P |
@@ -148,7 +154,7 @@ A work is here if the research and the gate both found that it is free.
 
 ## Latin Europe to 1600
 
-32 works in the area `lat`.
+33 works in the area `lat`.
 
 | Record | Date | Title | Size | Code |
 | --- | --- | --- | --- | --- |
@@ -162,6 +168,7 @@ A work is here if the research and the gate both found that it is free.
 | `fibonacci-liber-quadratorum` | 1225 | Three unpublished writings | ~140p | P |
 | `jordanus-numeris-datis` | c. 1225 | On given numbers | ~40p | P |
 | `sacrobosco-algorismus` | c. 1230 | The common algorism | ~110p | P |
+| `icelandic-algorismus` | c. 1306 | Algorism | ~8p | P |
 | `bradwardine-proportionibus` | 1328, printed 1505 | Treatise on the ratios of speeds | ~156p | P |
 | `oresme-algorismus-proportionum` | c. 1355 | Algorism of ratios | ~30p | P |
 | `chuquet-triparty` | 1484, printed 1880 | The science of numbers in three parts | ~260p | P |
@@ -239,7 +246,7 @@ A work is here if the research and the gate both found that it is free.
 | `demoivre-doctrine-of-chances` | 1718, third edition 1756 | The Doctrine of Chances | ~382p | P |
 | `berkeley-analyst` | 1734 | The Analyst; or, a Discourse Addressed to an Infidel Mathematician | ~116p | P |
 | `maclaurin-fluxions` | 1742 | A Treatise of Fluxions | ~884p | P |
-| `bayes-essay` | 1763 | An Essay towards solving a Problem in the Doctrine of Chances; Philosophical Transactions | 50p | P |
+| `bayes-essay` | 1763 | An Essay towards solving a Problem in the Doctrine of Chances | 50p | P |
 | `saccheri-euclides` | 1733 | Euclid freed of every flaw | 158p | P |
 | `bernoulli-daniel-sortis` | 1738 | Exposition of a new theory on the measurement of risk | 18p | P |
 | `dalembert-corde-tendue` | 1747, printed 1749 | Researches on the curve formed by a stretched string set in vibration | 36p | P |
@@ -430,7 +437,7 @@ A work is here if the research and the gate both found that it is free.
 | `noether-idealtheorie` | 1921 | Ideal theory in rings | 43p | P |
 | `noether-hyperkomplexe-groessen` | 1929 | Hypercomplex quantities and representation theory | 52p | P |
 | `hecke-zahlen` | 1917 to 1923 | On the zeta function of any number field; Lectures on algebraic numbers | 13p and ~266p | P |
-| `ramanujan-letters-to-hardy` | 1913 | First letters to G | ~20p | P |
+| `ramanujan-letters-to-hardy` | 1913 | First letters to G. H. Hardy | ~20p | P |
 | `ramanujan-collected-papers` | 1927 | Collected Papers of Srinivasa Ramanujan | ~355p | P |
 | `hardy-ramanujan-partitions` | 1918 | Asymptotic Formulae in Combinatory Analysis | 41p | P |
 | `koebe-uniformisierung` | 1907 | On the uniformisation of any analytic curves | 20p and 37p | P |

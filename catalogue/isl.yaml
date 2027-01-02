@@ -1235,6 +1235,7 @@
   sources:
     - name: archive.org
       url: https://archive.org/details/AAskZad-1154485
+  edition: {manuscript: film of a manuscript in Cairo, on archive.org}
   group: Al-Andalus and the Maghreb
 
 - id: ibn-al-banna-raf-al-hijab

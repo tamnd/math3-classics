@@ -1328,15 +1328,14 @@
     - {who: j-l-heiberg, role: editor}
   lang: [grc, lat]
   why: Surface and volume of the sphere, proved without limits.
-  size: ~230p in vol. 1 (1910)
+  size: ~230p in vol. 1 (1880)
   pages: 230
   claim: P
   sources:
-    - name: vol. 1
+    - name: vol. 1, 1880
       url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_I.pdf
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg001/tlg0552.tlg001.1st1K-grc1.xml
-      kind: text
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it.
+  edition: {year: 1880, note: title page of the scan}
   group: Greek geometry from Euclid to Apollonius
 
 - id: archimedes-circle
@@ -1352,15 +1351,14 @@
     - {who: j-l-heiberg, role: editor}
   lang: [grc, lat]
   why: Three short propositions; the third puts pi between 3 10/71 and 3 1/7.
-  size: ~14p in vol. 1 (1910)
+  size: ~14p in vol. 1 (1880)
   pages: 14
   claim: P
   sources:
-    - name: vol. 1
+    - name: vol. 1, 1880
       url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_I.pdf
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg002/tlg0552.tlg002.1st1K-grc1.xml
-      kind: text
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it.
+  edition: {year: 1880, note: title page of the scan}
   group: Greek geometry from Euclid to Apollonius
 
 - id: archimedes-conoids
@@ -1376,15 +1374,14 @@
     - {who: j-l-heiberg, role: editor}
   lang: [grc, lat]
   why: Volumes of solids of revolution by sums of slices.
-  size: ~190p in vol. 1 (1910)
+  size: ~190p in vol. 1 (1880)
   pages: 190
   claim: P
   sources:
-    - name: vol. 1
+    - name: vol. 1, 1880
       url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_I.pdf
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg003/tlg0552.tlg003.1st1K-grc1.xml
-      kind: text
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it.
+  edition: {year: 1880, note: title page of the scan}
   group: Greek geometry from Euclid to Apollonius
 
 - id: archimedes-spirals
@@ -1404,12 +1401,10 @@
   pages: 120
   claim: P
   sources:
-    - name: vol. 2
+    - name: vol. 2, 1881
       url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg004/tlg0552.tlg004.1st1K-grc1.xml
-      kind: text
-  edition: {year: 1913}
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it.
+  edition: {year: 1881, note: title page of the scan}
   group: Greek geometry from Euclid to Apollonius
 
 - id: archimedes-plane-equilibrium
@@ -1429,11 +1424,10 @@
   pages: 90
   claim: P
   sources:
-    - name: vol. 2
+    - name: vol. 2, 1881
       url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg005/tlg0552.tlg005.1st1K-grc1.xml
-      kind: text
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it.
+  edition: {year: 1881, note: title page of the scan}
   group: Greek geometry from Euclid to Apollonius
 
 - id: archimedes-sand-reckoner
@@ -1453,11 +1447,10 @@
   pages: 45
   claim: P
   sources:
-    - name: vol. 2
+    - name: vol. 2, 1881
       url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg006/tlg0552.tlg006.1st1K-grc1.xml
-      kind: text
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it.
+  edition: {year: 1881, note: title page of the scan}
   group: Greek geometry from Euclid to Apollonius
 
 - id: archimedes-parabola
@@ -1477,11 +1470,10 @@
   pages: 55
   claim: P
   sources:
-    - name: vol. 2
+    - name: vol. 2, 1881
       url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg007/tlg0552.tlg007.1st1K-grc1.xml
-      kind: text
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it.
+  edition: {year: 1881, note: title page of the scan}
   group: Greek geometry from Euclid to Apollonius
 
 - id: archimedes-floating-bodies
@@ -1501,11 +1493,10 @@
   pages: 100
   claim: P
   sources:
-    - name: vol. 2
+    - name: vol. 2, 1881
       url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg008/tlg0552.tlg008.1st1K-grc1.xml
-      kind: text
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it.
+  edition: {year: 1881, note: title page of the scan}
   group: Greek geometry from Euclid to Apollonius
 
 - id: archimedes-method
@@ -1524,13 +1515,8 @@
   size: ~80p
   pages: 80
   claim: P
-  sources:
-    - name: vol. 2
-      url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg010/tlg0552.tlg010.1st1K-grc1.xml
-      kind: text
-  edition: {year: 1906}
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it. The volume of 1881 does not have this work, because the manuscript was found in 1906. We have no scan of the second edition yet.
+  edition: {year: 1913, note: second edition of Heiberg, volume 2}
   group: Greek geometry from Euclid to Apollonius
 
 - id: archimedes-cattle-stomachion
@@ -1550,11 +1536,10 @@
   pages: 20
   claim: P
   sources:
-    - name: vol. 2
+    - name: vol. 2, 1881, with the cattle problem only
       url: https://www.wilbourhall.org/pdfs/Archimedes_VOL_II.pdf
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0552/tlg012/tlg0552.tlg012.1st1K-grc1.xml
-      kind: text
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it. The Greek text of the Stomachion was found in 1906. We have no scan of the second edition yet.
+  edition: {year: 1913, note: second edition of Heiberg, volume 2}
   group: Greek geometry from Euclid to Apollonius
 
 - id: eratosthenes-fragments
@@ -2586,9 +2571,7 @@
   sources:
     - name: archive.org
       url: https://archive.org/details/archimedisoperao0000jlhe
-    - name: text
-      url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg4072/tlg001/tlg4072.tlg001.1st1K-grc1.xml
-      kind: text
+  source_note: The typed text of First1KGreek comes from the edition of Charles Mugler, Paris 1970 to 1972. That is a modern edition, so we do not use it.
   edition: {year: 1915}
   group: Late antique teachers and commentators
 

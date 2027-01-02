@@ -39,7 +39,7 @@ Do not cite a text in the state `draft` or `checked` without a look at the page 
 
 ## Plan
 
-Each [milestone](https://github.com/tamnd/math3-classics/milestones) has one tracking issue with a checklist. The file [docs/plan.md](docs/plan.md) gives the reason for the order.
+Each [milestone](https://github.com/tamnd/math3-classics/milestones) has one tracking issue with a checklist. The file [docs/plan.md](docs/plan.md) gives the reason for the order, and [docs/first-shelf.md](docs/first-shelf.md) has the 50 works that come next.
 
 ## Help
 

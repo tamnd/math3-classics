@@ -468,6 +468,7 @@
   sources:
     - name: archive.org, Hauksbók
       url: https://archive.org/details/hauksbokudgivene00kobeuoft
+  edition: {year: 1892, note: archive.org record of the scan}
   group: The thirteenth century
 
 - id: alfonsine-tables

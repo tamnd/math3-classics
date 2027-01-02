@@ -1109,14 +1109,14 @@
 - id: arbuthnott-divine-providence
   tier: B
   title:
-    orig: An Argument for Divine Providence, taken from the constant Regularity observ'd in the Births of both Sexes; Philosophical Transactions
+    orig: An Argument for Divine Providence, taken from the constant Regularity observ'd in the Births of both Sexes
   date: '1710'
   years: [1710, 1710]
   author: John Arbuthnott (1667 to 1735)
   people:
     - {who: john-arbuthnott, role: author}
   lang: [eng]
-  why: 27, pp. 186 to 190. The first significance test, on 82 years of christenings.
+  why: '*Philosophical Transactions* 27, pp. 186 to 190. The first significance test, on 82 years of christenings.'
   size: 6p
   pages: 6
   claim: P
@@ -1253,7 +1253,7 @@
 - id: bayes-essay
   tier: A
   title:
-    orig: An Essay towards solving a Problem in the Doctrine of Chances; Philosophical Transactions
+    orig: An Essay towards solving a Problem in the Doctrine of Chances
   date: '1763'
   years: [1763, 1763]
   author: Thomas Bayes (c. 1701 to 1761), ed. Richard Price (1723 to 1791)
@@ -1261,7 +1261,7 @@
     - {who: thomas-bayes, role: author}
     - {who: richard-price, role: editor}
   lang: [eng]
-  why: 53, pp. 370 to 418. It reasons from data back to an unknown chance.
+  why: '*Philosophical Transactions* 53, pp. 370 to 418. It reasons from data back to an unknown chance.'
   size: 50p
   pages: 50
   claim: P
