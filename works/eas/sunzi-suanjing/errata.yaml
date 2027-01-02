@@ -1,0 +1,60 @@
+- at: 02/b10
+  page: 103a
+  printed: 法退二法
+  correct: 法退二位
+  why: 'The sense needs "two places". The typed text on zh.wikisource.org has 位.'
+- at: 02/v2
+  page: 103b
+  printed: 米粟求糲米
+  correct: 以粟求糲米
+  why: 'The other five lines begin with 以. The typed text on zh.wikisource.org has 以.'
+- at: 03/b33
+  page: 204b
+  printed: 三分升之一
+  correct: 三分升之二
+  why: '86940 divided by 1.62 is 53666 hu 6 dou 6 2/3 sheng.'
+- at: 03/b62
+  page: 209a
+  printed: 上啇置六百餘於實之上
+  correct: 上啇置六百於實之上
+  why: 'The first quotient is exactly 600. Problem b59 has no 餘 at this step, and the typed text on zh.wikisource.org has none here.'
+- at: 03/b62
+  page: 209b
+  printed: 一千二百九十七
+  correct: 一千二百九十六
+  why: 'The divisor is twice 648, that is 1296, as in the answer b61. The print has the wrong number two times in this block.'
+- at: 03/v3
+  page: 213b
+  printed: 三十一分之二十八
+  correct: 三十一分寸之二十八
+  why: 'The unit 寸 is left out. The other four lines have it.'
+- at: 04/b2
+  page: 301a
+  printed: 乙出四十斛
+  correct: 乙出四十六斛
+  why: 'The sum 1000 hu needs 46, and the method b3 has 46.'
+- at: 04/v1
+  page: 301b
+  printed: 丙四十五斛
+  correct: 丙四十五斛六㪷
+  why: 'Four fifths of 57 hu is 45 hu 6 dou. The method b3 has the right number.'
+- at: 04/b18
+  page: 303b
+  printed: 九萬八千七百六十斛
+  correct: 九萬八千七百六十二斛
+  why: 'The question b16 has 98762, and the answer with 12 hu over needs it.'
+- at: 04/b41
+  page: 306b
+  printed: 貸絲五十斤
+  correct: 貸絲五十七斤
+  why: 'The question b39 has 57 jin, and the answer is 256 divided by 57.'
+- at: 04/b82
+  page: 312a
+  printed: 鹿盡四
+  correct: 鹿不盡四
+  why: 'With 72 families 96 deer are taken and 4 are left. The sentence needs "not used up".'
+- at: 04/b84
+  page: 312b
+  printed: 三雞所喙粟
+  correct: 三雞所啄粟
+  why: 'The character 喙 is a beak. The question b83 has 啄, to peck, four times.'

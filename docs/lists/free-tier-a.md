@@ -51,10 +51,11 @@ A work is here if the research and the gate both found that it is free.
 
 ## China, Japan, Korea
 
-22 works in the area `eas`.
+23 works in the area `eas`.
 
 | Record | Date | Title | Size | Code |
 | --- | --- | --- | --- | --- |
+| `sunzi-suanjing` | c. 400 | Mathematical Classic of Sunzi | 86p | P |
 | `yongle-dadian-suan` | 1408 | The Yongle Encyclopedia, chapters on mathematics | 113p | P |
 | `cheng-dawei-suanfa-tongzong` | 1592 | Systematic Treatise on Arithmetic | 821p | P |
 | `ricci-xu-jihe-yuanben` | 1607 | Elements of Geometry | 313p | P |
