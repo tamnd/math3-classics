@@ -17,7 +17,8 @@ This is the way from a scan to a book in three languages. One work is one pull r
 4. Translate the original into English. Then translate the original, and not the English, into Vietnamese.
 5. Write notes. A note explains an old sign, names a source, or says that a statement is false or was proved later. Each statement about history needs a source that you opened. About one note for each page is enough.
 6. Test a formula with numbers if it looks wrong. Put a slip of the printer into `errata.yaml`, and an error of the author into a note. The text keeps both.
-7. Set the states to `draft`, write the log, and run `uv run mcl check <work>`.
+7. Put the terms of the work into `glossary/<language>.yaml`, with the English and the Vietnamese word and the block where they stand. Look into [the glossary](lists/glossary.md) before you choose a word, because another work can have the term already. `mcl check` looks if the block has the term and both words, and `mcl lists` writes the page.
+8. Set the states to `draft`, write the log, and run `uv run mcl check <work>`.
 
 ## The second reading
 

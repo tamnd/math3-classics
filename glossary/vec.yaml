@@ -1,0 +1,201 @@
+- term: numero
+  en: number
+  vi: số
+  see: treviso-arithmetic/b3
+- term: vnitade
+  en: unit
+  vi: đơn vị
+  see: treviso-arithmetic/b3
+- term: numero simplice
+  en: simple number
+  vi: số đơn
+  see: treviso-arithmetic/b3
+  note:
+    en: One of the numbers from 1 to 9.
+    vi: Là một trong các số từ 1 đến 9.
+- term: numero articulo
+  en: article number
+  vi: số tròn
+  see: treviso-arithmetic/b3
+  note:
+    en: A multiple of ten.
+    vi: Là bội của mười.
+- term: numero mixto
+  en: mixed number
+  vi: số hỗn hợp
+  see: treviso-arithmetic/b3
+  note:
+    en: A number such as 11 or 125, not a whole number with a fraction.
+    vi: Là số như 11 hay 125, không phải hỗn số có phân số.
+- term: figura
+  en: figure
+  vi: chữ số
+  see: treviso-arithmetic/b5
+- term: cifra
+  en: cipher
+  vi: cifra
+  see: treviso-arithmetic/b5
+  note:
+    en: A name of the figure 0.
+    vi: Là một tên của chữ số 0.
+- term: nulla
+  en: 'null'
+  vi: nulla
+  see: treviso-arithmetic/b5
+  note:
+    en: A name of the figure 0.
+    vi: Là một tên của chữ số 0.
+- term: valore
+  en: value
+  vi: giá trị
+  see: treviso-arithmetic/b6
+- term: luogo
+  en: place
+  vi: hàng
+  see: treviso-arithmetic/b6
+- term: dexena
+  en: ten
+  vi: chục
+  see: treviso-arithmetic/b6
+- term: centenaro
+  en: hundred
+  vi: trăm
+  see: treviso-arithmetic/b6
+- term: par
+  en: even
+  vi: chẵn
+  see: treviso-arithmetic/b29
+- term: dispar
+  en: odd
+  vi: lẻ
+  see: treviso-arithmetic/b29
+- term: atto
+  en: act
+  vi: phép
+  see: treviso-arithmetic/b7
+- term: numerare
+  en: numbering
+  vi: đọc viết số
+  see: treviso-arithmetic/b7
+- term: jongere
+  en: adding
+  vi: cộng
+  see: treviso-arithmetic/b8
+- term: cauare
+  en: taking away
+  vi: trừ
+  see: treviso-arithmetic/b8
+- term: moltiplicare
+  en: multiplying
+  vi: nhân
+  see: treviso-arithmetic/b8
+- term: partire
+  en: dividing
+  vi: chia
+  see: treviso-arithmetic/b8
+- term: articulo
+  en: article
+  vi: tiếng nối
+  see: treviso-arithmetic/v1
+  note:
+    en: The small word that belongs to each act, such as "fia" for multiplying. In "numero articulo" it has another sense.
+    vi: Là tiếng đi với mỗi phép tính, như "fia" của phép nhân. Trong "numero articulo" nó có nghĩa khác.
+- term: somma
+  en: sum
+  vi: tổng
+  see: treviso-arithmetic/b13
+- term: resto
+  en: remainder
+  vi: số còn lại
+  see: treviso-arithmetic/b13
+- term: soperauanzo
+  en: remainder
+  vi: dư
+  see: treviso-arithmetic/b3
+- term: moltiplicatione
+  en: product
+  vi: tích
+  see: treviso-arithmetic/b30
+- term: fia
+  en: times
+  vi: nhân
+  see: treviso-arithmetic/b30
+- term: mita
+  en: half
+  vi: một nửa
+  see: treviso-arithmetic/b29
+- term: tien
+  en: keep
+  vi: nhớ
+  see: treviso-arithmetic/b17
+- term: posta
+  en: entry
+  vi: khoản
+  see: treviso-arithmetic/b13
+  note:
+    en: An item in a merchant's account, here one of the numbers that one adds.
+    vi: Là một mục trong sổ của nhà buôn, ở đây là một trong các số đem cộng.
+- term: rezimento
+  en: denomination
+  vi: bậc
+  see: treviso-arithmetic/b24
+  note:
+    en: The number at which a smaller unit becomes a greater one, such as 12 pizoli for 1 soldo.
+    vi: Là số mà ở đó đơn vị nhỏ thành đơn vị lớn hơn, như 12 pizoli là 1 soldo.
+- term: pizolo
+  en: pizoli
+  vi: pizoli
+  see: treviso-arithmetic/b38
+  seen:
+    orig: pizoli
+  note:
+    en: The smallest coin of the book. 12 pizoli are 1 soldo, and 32 pizoli are 1 grosso.
+    vi: Là đồng tiền nhỏ nhất trong sách. 12 pizoli là 1 soldo, 32 pizoli là 1 grosso.
+- term: grosso
+  en: grosso
+  vi: grosso
+  see: treviso-arithmetic/b38
+- term: soldo
+  en: soldo
+  vi: soldo
+  see: treviso-arithmetic/b38
+  note:
+    en: In some sums of the book it is 12 pizoli, in others 12 grossi.
+    vi: Trong sách có tổng lấy 12 pizoli là 1 soldo, có tổng lấy 12 grossi là 1 soldo.
+- term: lira
+  en: lira
+  vi: lira
+  see: treviso-arithmetic/b38
+  note:
+    en: 20 soldi.
+    vi: Bằng 20 soldi.
+- term: ducato
+  en: ducat
+  vi: ducat
+  see: treviso-arithmetic/b36
+  note:
+    en: 24 grossi.
+    vi: Bằng 24 grossi.
+- term: pruoua
+  en: proof
+  vi: phép thử
+  see: treviso-arithmetic/b13
+  note:
+    en: A check of a calculation, not a proof of a theorem.
+    vi: Là cách kiểm tra một phép tính, không phải chứng minh một định lý.
+- term: pruoua de .9
+  en: proof of 9
+  vi: phép thử 9
+  see: treviso-arithmetic/b46
+- term: raxone
+  en: reckoning
+  vi: phép tính
+  see: treviso-arithmetic/b18
+- term: exempio
+  en: example
+  vi: ví dụ
+  see: treviso-arithmetic/b42
+- term: practica
+  en: practice
+  vi: môn thực hành
+  see: treviso-arithmetic/b1

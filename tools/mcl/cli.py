@@ -7,7 +7,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from mcl import book, catalogue, claim, docs, export, gate, lists, plant, text
+from mcl import book, catalogue, claim, docs, export, gate, glossary, lists, plant, text
 
 
 def report(name: str, faults: list[str]) -> int:
@@ -65,7 +65,7 @@ def check_texts(args: argparse.Namespace) -> int:
     """All texts, or one work with the hashes that its translations need."""
     cat = catalogue.load(args.root)
     if not args.work:
-        return report("texts", text.check(args.root, cat))
+        return report("texts", text.check(args.root, cat) + glossary.check(args.root))
     folders = [f for f in text.works(args.root) if f.name == args.work]
     if not folders:
         return report("texts", [f"no text {args.work}"])
@@ -116,7 +116,7 @@ def main(argv: list[str] | None = None) -> int:
     group = commands.add_parser("catalogue", help="the records of works and people").add_subparsers(dest="action", required=True)
     group.add_parser("check", help="check each record").set_defaults(run=lambda a: report("catalogue", catalogue.check(a.root)))
 
-    command = commands.add_parser("check", help="check the texts and their translations")
+    command = commands.add_parser("check", help="check the texts, their translations and the glossary")
     command.add_argument("work", nargs="?", help="check one work, and show the hash of each original section")
     command.set_defaults(run=check_texts)
 

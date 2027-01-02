@@ -1,0 +1,306 @@
+- term: 筭
+  roman: suàn
+  en: calculation
+  vi: tính toán
+  see: sunzi-suanjing/01/b1
+- term: 筭
+  roman: suàn
+  en: rod
+  vi: que tính
+  see: sunzi-suanjing/03/b59
+- term: 位
+  roman: wèi
+  en: place
+  vi: hàng
+  see: sunzi-suanjing/02/b7
+- term: 從
+  roman: zòng
+  en: upright
+  vi: dọc
+  see: sunzi-suanjing/02/b7
+- term: 橫
+  roman: héng
+  en: across
+  vi: ngang
+  see: sunzi-suanjing/02/b7
+- term: 置
+  roman: zhì
+  en: set
+  vi: đặt
+  see: sunzi-suanjing/02/b18
+  note:
+    en: To lay a number with rods on the board.
+    vi: Là bày một số bằng que tính trên bàn tính que.
+- term: 并
+  roman: bìng
+  en: add
+  vi: cộng
+  see: sunzi-suanjing/03/b7
+- term: 减
+  roman: jiǎn
+  en: take away
+  vi: bớt
+  see: sunzi-suanjing/04/b52
+  note:
+    en: The Vietnamese also has trừ, in the order greater number, trừ, smaller number.
+    vi: Cũng dịch là trừ, khi câu văn nêu số lớn trước rồi mới đến số nhỏ.
+- term: 乗
+  roman: chéng
+  en: multiplication
+  vi: phép nhân
+  see: sunzi-suanjing/02/b8
+- term: 自相乗
+  roman: zì xiāng chéng
+  en: multiplied by itself
+  vi: nhân với chính nó
+  see: sunzi-suanjing/02/b13
+- term: 倍
+  roman: bèi
+  en: double
+  vi: nhân đôi
+  see: sunzi-suanjing/03/b44
+- term: 除
+  roman: chú
+  en: division
+  vi: phép chia
+  see: sunzi-suanjing/02/b9
+  note:
+    en: In the finding of a root the same word means to take away.
+    vi: Trong phép khai căn, cũng từ này có nghĩa là bớt đi.
+- term: 實
+  roman: shí
+  en: dividend
+  vi: số bị chia
+  see: sunzi-suanjing/02/b9
+- term: 法
+  roman: fǎ
+  en: divisor
+  vi: số chia
+  see: sunzi-suanjing/02/b9
+  note:
+    en: The same word is also a rule or a method.
+    vi: Cũng từ này còn có nghĩa là phép tắc, cách làm.
+- term: 啇
+  roman: shāng
+  en: quotient
+  vi: thương
+  see: sunzi-suanjing/03/b59
+- term: 餘
+  roman: yú
+  en: remainder
+  vi: phần còn lại
+  see: sunzi-suanjing/03/b78
+- term: 不盡
+  roman: bù jìn
+  en: not used up
+  vi: không hết
+  see: sunzi-suanjing/03/b19
+  note:
+    en: The rest of a division.
+    vi: Là phần dư của phép chia.
+- term: 方法
+  roman: fāng fǎ
+  en: square divisor
+  vi: số chia vuông
+  see: sunzi-suanjing/03/b59
+  note:
+    en: A part of the divisor when one finds a square root. It is not the word for a method.
+    vi: Là một phần của số chia khi khai căn bậc hai. Ở đây không có nghĩa là cách làm.
+- term: 廉法
+  roman: lián fǎ
+  en: side divisor
+  vi: số chia cạnh
+  see: sunzi-suanjing/03/b59
+- term: 隅法
+  roman: yú fǎ
+  en: corner divisor
+  vi: số chia góc
+  see: sunzi-suanjing/03/b59
+- term: 率
+  roman: lǜ
+  en: rate
+  vi: suất
+  see: sunzi-suanjing/03/b16
+- term: 盈不足
+  roman: yíng bù zú
+  en: excess and deficit
+  vi: thừa thiếu
+  see: sunzi-suanjing/04/b82
+- term: 方程
+  roman: fāng chéng
+  en: rectangular table
+  vi: phương trình
+  see: sunzi-suanjing/04/b79
+  note:
+    en: The solution of linear equations on the board, with one column for each equation.
+    vi: Là cách giải hệ phương trình bậc nhất trên bàn tính que, mỗi phương trình là một cột.
+- term: 分
+  roman: fēn
+  en: part
+  vi: phần
+  see: sunzi-suanjing/03/b7
+- term: 母
+  roman: mǔ
+  en: denominator
+  vi: mẫu
+  see: sunzi-suanjing/02/b11
+- term: 子
+  roman: zǐ
+  en: numerator
+  vi: tử
+  see: sunzi-suanjing/02/b11
+- term: 約
+  roman: yuē
+  en: reduce
+  vi: rút gọn
+  see: sunzi-suanjing/03/b2
+- term: 等數
+  roman: děng shù
+  en: equal number
+  vi: số bằng nhau
+  see: sunzi-suanjing/03/b4
+  note:
+    en: The greatest common divisor. One takes the less from the more until both are equal.
+    vi: Là ước chung lớn nhất. Người ta lấy số lớn trừ số nhỏ cho đến khi hai số bằng nhau.
+- term: 維乗
+  roman: wéi chéng
+  en: multiply crosswise
+  vi: nhân chéo
+  see: sunzi-suanjing/03/b85
+  seen:
+    en: Multiply them crosswise
+- term: 太半
+  roman: tài bàn
+  en: greater half
+  vi: phần lớn hơn nửa
+  see: sunzi-suanjing/04/b78
+  note:
+    en: Two thirds.
+    vi: Là hai phần ba.
+- term: 方
+  roman: fāng
+  en: square
+  vi: hình vuông
+  see: sunzi-suanjing/03/b57
+- term: 圓
+  roman: yuán
+  en: circle
+  vi: hình tròn
+  see: sunzi-suanjing/03/b60
+- term: 周
+  roman: zhōu
+  en: circumference
+  vi: chu vi
+  see: sunzi-suanjing/03/b38
+- term: 徑
+  roman: jìng
+  en: diameter
+  vi: đường kính
+  see: sunzi-suanjing/03/b38
+- term: 積
+  roman: jī
+  en: area
+  vi: diện tích
+  see: sunzi-suanjing/03/b57
+  note:
+    en: For a body the same word is the volume.
+    vi: Với một khối, cũng từ này là thể tích.
+- term: 廣
+  roman: guǎng
+  en: width
+  vi: chiều rộng
+  see: sunzi-suanjing/03/b34
+- term: 長
+  roman: cháng
+  en: length
+  vi: chiều dài
+  see: sunzi-suanjing/03/b34
+- term: 寸
+  roman: cùn
+  en: cun
+  vi: tấc
+  see: sunzi-suanjing/02/b2
+- term: 尺
+  roman: chǐ
+  en: chi
+  vi: thước
+  see: sunzi-suanjing/02/b2
+  note:
+    en: 10 cun.
+    vi: Bằng 10 tấc.
+- term: 丈
+  roman: zhàng
+  en: zhang
+  vi: trượng
+  see: sunzi-suanjing/02/b2
+  note:
+    en: 10 chi.
+    vi: Bằng 10 thước.
+- term: 歩
+  roman: bù
+  en: bu
+  vi: bộ
+  see: sunzi-suanjing/02/b2
+  note:
+    en: 6 chi. The word also counts square bu in an area.
+    vi: Bằng 6 thước. Từ này cũng đếm bộ vuông khi nói về diện tích.
+- term: 畆
+  roman: mǔ
+  en: mu
+  vi: mẫu
+  see: sunzi-suanjing/02/b2
+  note:
+    en: 240 square bu.
+    vi: Bằng 240 bộ vuông.
+- term: 里
+  roman: lǐ
+  en: li
+  vi: dặm
+  see: sunzi-suanjing/02/b2
+  note:
+    en: 300 bu.
+    vi: Bằng 300 bộ.
+- term: 兩
+  roman: liǎng
+  en: liang
+  vi: lạng
+  see: sunzi-suanjing/02/b3
+- term: 斤
+  roman: jīn
+  en: jin
+  vi: cân
+  see: sunzi-suanjing/02/b3
+  note:
+    en: 16 liang.
+    vi: Bằng 16 lạng.
+- term: 升
+  roman: shēng
+  en: sheng
+  vi: thăng
+  see: sunzi-suanjing/02/b4
+- term: 㪷
+  roman: dǒu
+  en: dou
+  vi: đấu
+  see: sunzi-suanjing/02/b4
+  note:
+    en: 10 sheng. The print also writes 斗.
+    vi: Bằng 10 thăng. Bản khắc cũng viết là 斗.
+- term: 斛
+  roman: hú
+  en: hu
+  vi: hộc
+  see: sunzi-suanjing/02/b4
+  note:
+    en: 100 sheng.
+    vi: Bằng 100 thăng.
+- term: 荅
+  roman: dá
+  en: answer
+  vi: đáp
+  see: sunzi-suanjing/02/b14
+- term: 術
+  roman: shù
+  en: method
+  vi: cách làm
+  see: sunzi-suanjing/02/b15

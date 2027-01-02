@@ -1,0 +1,265 @@
+- term: रूप
+  roman: rūpa
+  en: one
+  vi: một
+  see: aryabhata-aryabhatiya/02/v20
+- term: दश
+  roman: daśa
+  en: ten
+  vi: mười
+  see: aryabhata-aryabhatiya/02/v2
+- term: शत
+  roman: śata
+  en: hundred
+  vi: một trăm
+  see: aryabhata-aryabhatiya/02/v2
+- term: सहस्र
+  roman: sahasra
+  en: thousand
+  vi: một nghìn
+  see: aryabhata-aryabhatiya/02/v2
+- term: अयुत
+  roman: ayuta
+  en: ayuta
+  vi: ayuta
+  see: aryabhata-aryabhatiya/02/v10
+  note:
+    en: Ten thousand.
+    vi: Là mười nghìn.
+- term: स्थान
+  roman: sthāna
+  en: place
+  vi: hàng
+  see: aryabhata-aryabhatiya/02/v2
+- term: योग
+  roman: yoga
+  en: sum
+  vi: tổng
+  see: aryabhata-aryabhatiya/02/v8
+- term: अन्तर
+  roman: antara
+  en: difference
+  vi: hiệu
+  see: aryabhata-aryabhatiya/02/v24
+- term: विशेष
+  roman: viśeṣa
+  en: difference
+  vi: hiệu
+  see: aryabhata-aryabhatiya/02/v15
+- term: गुणित
+  roman: guṇita
+  en: multiplied by
+  vi: nhân với
+  see: aryabhata-aryabhatiya/02/v16
+- term: संवर्ग
+  roman: saṃvarga
+  en: product
+  vi: tích
+  see: aryabhata-aryabhatiya/02/v3
+- term: गुणकार
+  roman: guṇakāra
+  en: multiplier
+  vi: số nhân
+  see: aryabhata-aryabhatiya/02/v28
+- term: भक्त
+  roman: bhakta
+  en: divided by
+  vi: chia cho
+  see: aryabhata-aryabhatiya/02/v21
+- term: भागहार
+  roman: bhāgahāra
+  en: divisor
+  vi: số chia
+  see: aryabhata-aryabhatiya/02/v32
+- term: अग्र
+  roman: agra
+  en: remainder
+  vi: số dư
+  see: aryabhata-aryabhatiya/02/v32
+  seen:
+    orig: अधिकाग्र
+  note:
+    en: In verse 16 the same word is the tip of a shadow.
+    vi: Ở câu 16, cũng từ này là đầu bóng.
+- term: वर्ग
+  roman: varga
+  en: square
+  vi: bình phương
+  see: aryabhata-aryabhatiya/02/v14
+  note:
+    en: The word is also used for the square figure and its area.
+    vi: Từ này cũng dùng cho hình vuông và diện tích của nó.
+- term: घन
+  roman: ghana
+  en: cube
+  vi: lập phương
+  see: aryabhata-aryabhatiya/02/v5
+- term: वर्गमूल
+  roman: vargamūla
+  en: square root
+  vi: căn bậc hai
+  see: aryabhata-aryabhatiya/02/v14
+- term: गच्छ
+  roman: gaccha
+  en: number of terms
+  vi: số các số hạng
+  see: aryabhata-aryabhatiya/02/v20
+- term: मुख
+  roman: mukha
+  en: first term
+  vi: số hạng đầu
+  see: aryabhata-aryabhatiya/02/v19
+- term: उत्तर
+  roman: uttara
+  en: common difference
+  vi: công sai
+  see: aryabhata-aryabhatiya/02/v20
+  seen:
+    orig: स्वोत्तर
+- term: त्रैराशिक
+  roman: trairāśika
+  en: rule of three
+  vi: quy tắc tam suất
+  see: aryabhata-aryabhatiya/02/v26
+- term: प्रमाण
+  roman: pramāṇa
+  en: measure
+  vi: lượng đo
+  see: aryabhata-aryabhatiya/02/v26
+  note:
+    en: The first of the three known numbers in the rule of three.
+    vi: Là số thứ nhất trong ba số đã biết của quy tắc tam suất.
+- term: फल
+  roman: phala
+  en: fruit
+  vi: quả
+  see: aryabhata-aryabhatiya/02/v26
+  note:
+    en: In the rule of three, the number that belongs to the measure.
+    vi: Trong quy tắc tam suất, đó là số ứng với lượng đo.
+- term: इच्छा
+  roman: icchā
+  en: wish
+  vi: điều muốn
+  see: aryabhata-aryabhatiya/02/v26
+  seen:
+    orig: तस्मादिच्छाफलमिदं
+  note:
+    en: The third known number, for which one seeks the fruit.
+    vi: Là số đã biết thứ ba, người ta tìm quả ứng với nó.
+- term: अर्ध
+  roman: ardha
+  en: half
+  vi: nửa
+  see: aryabhata-aryabhatiya/02/v23
+  seen:
+    orig: भवत्यर्धं
+- term: छेद
+  roman: cheda
+  en: denominator
+  vi: mẫu số
+  see: aryabhata-aryabhatiya/02/v27
+- term: सवर्णत्व
+  roman: savarṇatva
+  en: having the same denominator
+  vi: quy đồng mẫu số
+  see: aryabhata-aryabhatiya/02/v27
+- term: क्षेत्र
+  roman: kṣetra
+  en: figure
+  vi: hình
+  see: aryabhata-aryabhatiya/02/v9
+- term: फल
+  roman: phala
+  en: area
+  vi: diện tích
+  see: aryabhata-aryabhatiya/02/v9
+- term: त्रिभुज
+  roman: tribhuja
+  en: triangle
+  vi: tam giác
+  see: aryabhata-aryabhatiya/02/v6
+- term: चतुर्भुज
+  roman: caturbhuja
+  en: quadrilateral
+  vi: tứ giác
+  see: aryabhata-aryabhatiya/02/v11
+- term: भुजा
+  roman: bhujā
+  en: bhujā
+  vi: bhujā
+  see: aryabhata-aryabhatiya/02/v17
+  note:
+    en: One of the two sides at the right angle of a triangle. In verse 6 it is the base.
+    vi: Là một trong hai cạnh của góc vuông trong tam giác. Ở câu 6 nó là cạnh đáy.
+- term: कोटी
+  roman: koṭī
+  en: koṭī
+  vi: koṭī
+  see: aryabhata-aryabhatiya/02/v17
+  note:
+    en: The other side at the right angle.
+    vi: Là cạnh kia của góc vuông.
+- term: कर्ण
+  roman: karṇa
+  en: hypotenuse
+  vi: cạnh huyền
+  see: aryabhata-aryabhatiya/02/v17
+- term: कर्ण
+  roman: karṇa
+  en: diagonal
+  vi: đường chéo
+  see: aryabhata-aryabhatiya/02/v13
+- term: वृत्त
+  roman: vṛtta
+  en: circle
+  vi: đường tròn
+  see: aryabhata-aryabhatiya/02/v10
+- term: परिणाह
+  roman: pariṇāha
+  en: circumference
+  vi: chu vi
+  see: aryabhata-aryabhatiya/02/v10
+- term: विष्कम्भ
+  roman: viṣkambha
+  en: diameter
+  vi: đường kính
+  see: aryabhata-aryabhatiya/02/v10
+- term: ज्या
+  roman: jyā
+  en: chord
+  vi: dây cung
+  see: aryabhata-aryabhatiya/02/v9
+- term: शर
+  roman: śara
+  en: arrow
+  vi: mũi tên
+  see: aryabhata-aryabhatiya/02/v17
+  note:
+    en: One of the two parts into which a chord divides the diameter.
+    vi: Là một trong hai phần mà dây cung chia ra trên đường kính.
+- term: गोल
+  roman: gola
+  en: sphere
+  vi: khối cầu
+  see: aryabhata-aryabhatiya/02/v7
+- term: शङ्कु
+  roman: śaṅku
+  en: gnomon
+  vi: cọc
+  see: aryabhata-aryabhatiya/02/v15
+  note:
+    en: An upright stick whose shadow one measures.
+    vi: Là một cái cọc thẳng đứng mà người ta đo bóng của nó.
+- term: छाया
+  roman: chāyā
+  en: shadow
+  vi: bóng
+  see: aryabhata-aryabhatiya/02/v14
+- term: आसन्न
+  roman: āsanna
+  en: approximate
+  vi: gần đúng
+  see: aryabhata-aryabhatiya/02/v10
+  seen:
+    orig: विष्कम्भस्यासन्नो
