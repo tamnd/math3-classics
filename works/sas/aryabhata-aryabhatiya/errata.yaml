@@ -1,0 +1,15 @@
+- at: 01/v10
+  page: 16
+  printed: स्वकि
+  correct: स्ककि
+  why: The printed letters have the value 250, but the number here must be 191. The commentary on page 17 gives the figures 1, 9, 1, although it prints the same letters. With 191 the sum of all 24 numbers is 3438.
+- at: 02/v3
+  page: 19
+  printed: द्वादशाग्रस्स्यात्
+  correct: द्वादशाश्रस्स्यात्
+  why: The cube has twelve edges, and aśra is the word for edge. The printed word agra means tip. The commentary on the same page explains the word as a body with twelve aśra. The metre is the same with both words.
+- at: 02/v14
+  page: 33
+  printed: खवृत्तस्य
+  correct: स्ववृत्तस्य
+  why: The printed word means "of the sky circle". The commentary on the same page explains स्ववृत्त, "its own circle", and the rule gives the radius of that circle. The letters for kha and sva look almost the same in this type. The metre is the same with both words.

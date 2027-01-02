@@ -566,7 +566,9 @@
   pages: 126
   claim: P
   sources:
-    - name: Leiden 1874
+    - name: Leiden 1874, copy of the University of Toronto
+      url: https://archive.org/details/ryabhayaamanualo00ryabuoft
+    - name: Leiden 1874, second copy
       url: https://archive.org/details/aryabhatiyaamanualofastronomycommentarybhatadipikaofparamadishvarakernh.1874_545_B
     - name: text
       url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryabhaTa-AryabhaTIya.xml

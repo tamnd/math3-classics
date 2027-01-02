@@ -1,0 +1,84 @@
+- date: 2027-01-03
+  step: transcribe
+  part: orig
+  by: Claude Opus 5.6
+  kind: model
+  what: Read from enlarged images of pages 2, 16, 17 and 18 to 47 in the scan of the copy of the University of Toronto. Each line of each verse was compared again with an enlarged crop. The text has the verses only. The Gītikāpāda verses stand first, as a short part, because they come first in the print. We added them because chapter 2 uses the half-chords and the numbers are written in the letter code.
+- date: 2027-01-03
+  step: transcribe
+  part: orig
+  by: Claude Opus 5.6
+  kind: model
+  what: 'A typed text of another edition (GRETIL, sa_AryabhaTa-AryabhaTIya) was compared after the reading. The page of Kern decides, and no reading was taken from there. It differs in verses 3 and 14, which we list as misprints of Kern, and in the form of some words in verses 8, 16, 18, 25, 28, 29 and 31, where the rule stays the same.'
+- date: 2027-01-03
+  step: transcribe
+  part: orig
+  by: Claude Opus 5.6
+  kind: program
+  what: 'A small program counted the units of the metre and checked the feet. Verse 1 and verses 3 to 33 are āryā verses with 30 and 27 units, and all feet are regular. In verse 2 the first line has 29 units and its sixth foot is not regular. The page was read again and has these letters, and Kern himself notes the break. The verse of the letter code is a gīti with 30 and 30 units. In the verse of the half-chords the sixth foot of the first line is not regular and the second line has 32 units. The page was read again and has these letters, and Kern notes the break here too. The two misprints in verses 3 and 14 do not change the metre, so this check cannot find them.'
+- date: 2027-01-03
+  step: translate
+  part: en
+  by: Claude Opus 5.6
+  kind: model
+  what: Translated from the Sanskrit, with the commentary of Parameśvara in the same print as the help for short passages. No other translation was opened.
+- date: 2027-01-03
+  step: translate
+  part: vi
+  by: Claude Opus 5.6
+  kind: model
+  what: Translated from the Sanskrit, with the commentary of Parameśvara in the same print as the help for short passages. No other translation was opened.
+- date: 2027-01-03
+  step: note
+  part: notes
+  by: Claude Opus 5.6
+  kind: model
+  what: Notes and list of misprints. All rules were written in modern form and tested with numbers. The table of half-chords, the rule of verse 12 and the example of verses 32 and 33 were calculated with a program. The sources are the preface, the footnotes and the commentary in the print of Kern, the article Kali Yuga of the English Wikipedia for one date, and the English Wiktionary for the sense of two words (āsanna, kuṭṭ).
+- date: 2027-01-03
+  step: score
+  part: orig
+  by: Claude Opus 5.6
+  kind: model
+  what: A new reader, a program (Claude Opus 5.6), compared a copy with 20 planted errors with the images of the pages, and did not know about the planted errors. It found all 20 and named no other place.
+- date: 2027-01-03
+  step: compare
+  part: orig
+  by: Claude Opus 5.6
+  kind: model
+  what: The same reading was the second reading of the Sanskrit. No person has read the text. The reader read each line of the verses on enlarged images and found no error of ours. It says that the i sign of धखि in the verse of the half-chords is broken in the print, and that the letter झ there has an old form.
+- date: 2027-01-03
+  step: compare
+  part: en
+  by: Claude Opus 5.6
+  kind: model
+  what: 'A second reading of the English against the Sanskrit and the images of the pages, by another reader, a program (Claude Opus 5.6). No person has read the text. The reading of the two translations, the notes and work.yaml together gave 51 places: 5 of meaning, 9 where a calculation could go wrong, 19 of language and 18 small ones. The reader opened no dictionary.'
+- date: 2027-01-03
+  step: compare
+  part: vi
+  by: Claude Opus 5.6
+  kind: model
+  what: 'A second reading of the Vietnamese against the Sanskrit, by the same reader (Claude Opus 5.6). No person has read the text. The entry for the English gives the counts.'
+- date: 2027-01-03
+  step: compare
+  part: notes
+  by: Claude Opus 5.6
+  kind: model
+  what: 'A second reading of the notes, the list of misprints and work.yaml, by the same reader (Claude Opus 5.6). No person has read them. The commentary Prakāśikā, which two notes name after the footnotes of Kern, was not seen.'
+- date: 2027-01-03
+  step: correct
+  part: en
+  by: Claude Opus 5.6
+  kind: model
+  what: 'Corrected after the second reading at the letter code and at verses 5, 6, 7, 10, 11, 12, 14, 16, 19, 21, 26, 27, 29, 30, 31 and 32. In verse 29 each quantity is now taken away in turn, and in verse 32 the product is added to the difference of the remainders. In verses 27 and 31 the added words follow Parameśvara, and the reader was not sure of them.'
+- date: 2027-01-03
+  step: correct
+  part: vi
+  by: Claude Opus 5.6
+  kind: model
+  what: 'Corrected after the second reading at both verses of the first part and at verses 3, 6, 7, 10, 11, 12, 14, 15, 16, 17, 19, 21, 27, 29, 30, 31 and 32. The half-chord is now "nửa dây cung" everywhere. The word gulikā is now "hạt", because nothing in it says that the bead is a pearl.'
+- date: 2027-01-03
+  step: correct
+  part: notes
+  by: Claude Opus 5.6
+  kind: model
+  what: 'Corrected after the second reading at verses 1, 3, 4, 9, 10, 12, 16, 17, 28, 30, 31 and 33, and in work.yaml. The English notes write a division with a stroke, and the Vietnamese notes write the decimal comma.'
