@@ -8,7 +8,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from mcl import figure
+from mcl import docs, figure
 from mcl.catalogue import Catalogue, read_yaml
 
 PARTS = ("orig", "en", "vi")
@@ -33,15 +33,15 @@ COMMAND = re.compile(r"\\([A-Za-z]+)")
 
 # Commands that KaTeX, LaTeX and the MathML writer of pandoc all know. Add a command here after a test in the three outputs.
 KNOWN = """
-alpha beta gamma delta epsilon varepsilon zeta eta theta vartheta iota kappa lambda mu nu xi pi varpi rho varrho sigma tau upsilon
+alpha beta gamma delta epsilon varepsilon zeta eta theta vartheta iota kappa varkappa lambda mu nu xi pi varpi rho varrho sigma tau upsilon
 phi varphi chi psi omega Gamma Delta Theta Lambda Xi Pi Sigma Upsilon Phi Psi Omega frac tfrac dfrac binom sqrt sum prod int oint
 iint lim limsup liminf max min sup inf log ln lg exp sin cos tan cot sec csc arcsin arccos arctan sinh cosh tanh arg deg det dim
 gcd ker mod pmod bmod infty partial nabla cdot cdots ldots dots vdots ddots times div pm mp ast star circ bullet oplus otimes cap
 cup setminus subset supset subseteq supseteq in ni notin forall exists neg land lor to gets mapsto rightarrow leftarrow Rightarrow
-Leftarrow leftrightarrow Leftrightarrow longrightarrow iff implies le leq ge geq ne neq equiv sim simeq approx cong propto ll gg
+Leftarrow leftrightarrow Leftrightarrow longrightarrow iff implies le leq leqq ge geq geqq ne neq equiv sim simeq approx cong propto ll gg
 prec succ mid parallel perp angle triangle square left right big Big bigg Bigg bigl bigr Bigl Bigr biggl biggr langle rangle
 lfloor rfloor lceil rceil vert Vert lbrace rbrace overline underline bar hat tilde vec dot ddot widehat widetilde overbrace
-underbrace mathrm mathfrak mathbf mathcal mathbb mathit mathsf operatorname text tag limits nolimits displaystyle textstyle
+underbrace mathrm mathfrak mathbf mathcal mathbb mathit mathsf operatorname mathbin text tag limits nolimits displaystyle textstyle
 scriptstyle quad qquad begin end hline prime ell Re Im wp aleph hbar emptyset varnothing not stackrel overset underset substack
 phantom rlap colon bigcup bigcap bigoplus smallsmile smallfrown asymp therefore because dagger ddagger hfill boxed
 """
@@ -237,9 +237,14 @@ def check_section(section: Section, where: str) -> list[str]:
                 faults.append(f"{at}: the rows of the table have different lengths")
     if depth:
         faults.append(f"{where}: ::: is not closed")
+    repeated = [b.name for b in section.blocks if b.kind == "heading" and b.text == section.head.get("title")]
+    faults += [f"{where}: the heading {name} repeats the title" for name in repeated]
     used = [name for b in section.blocks if b.kind != "footnote" for name in FOOTNOTE.findall(b.text)]
     faults += [f"{where}: the footnote {name} has no text" for name in used if name not in section.footnotes]
     faults += [f"{where}: the footnote {name} has no mark in the text" for name in section.footnotes if name not in used]
+    numbers = [int(name) for name in used if name.isdecimal()]
+    if numbers != [numbers[0] + i for i in range(len(numbers))]:
+        faults.append(f"{where}: the numbers of the footnotes are not in sequence")
     return faults
 
 
@@ -350,6 +355,8 @@ def check_work(folder: Path, cat: Catalogue, where: str) -> list[str]:
     if record is None:
         return [*faults, f"{where}: the catalogue has no work {folder.name}"]
     faults += [f"{where}/work.yaml: no title in {lang}" for lang in ("orig", "en", "vi") if not work["title"].get(lang)]
+    for lang, text in (work.get("why") or {}).items():
+        faults += [f"{where}/work.yaml: why, {lang}: {fault}" for fault in docs.check_why(text, lang)]
     if work["route"] not in ROUTES:
         faults.append(f"{where}/work.yaml: unknown route {work['route']}")
     state = work["state"]

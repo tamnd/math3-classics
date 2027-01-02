@@ -56,6 +56,23 @@ local function div(el)
   end
 end
 
+-- LaTeX starts to count the notes of the author again in each chapter. Some papers count them through all sections.
+local function header(el)
+  local first = el.attributes['data-first-note'] or el.attributes['first-note']
+  if latex and first then
+    return { el, pandoc.RawBlock('latex', '\\setcounter{footnote}{' .. (tonumber(first) - 1) .. '}') }
+  end
+end
+
+-- Each line of a verse is a paragraph, so that the second part of a long line has an indent.
+local function verse(el)
+  if not latex then return nil end
+  local out = pandoc.List({ pandoc.RawBlock('latex', '\\begin{classicsverse}') })
+  for _, line in ipairs(el.content) do out:insert(pandoc.Para(line)) end
+  out:insert(pandoc.RawBlock('latex', '\\end{classicsverse}'))
+  return out
+end
+
 -- The arrow back to the text is for a screen. The font of the PDF does not have it.
 local function link(el)
   if latex and el.classes:includes('back') then return {} end
@@ -73,4 +90,4 @@ local function wide(el)
   end
 end
 
-return { { Meta = meta }, { Span = span, Div = div, Link = link, Table = wide } }
+return { { Meta = meta }, { Span = span, Div = div, Header = header, LineBlock = verse, Link = link, Table = wide } }

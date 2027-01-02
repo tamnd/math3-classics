@@ -62,6 +62,13 @@ def test_a_section_has_its_notes_and_page_marks(library):
     assert "2.  []{#s01-n2}Two." in text
 
 
+def test_a_page_mark_before_a_verse_stays_there(library):
+    one = first(library, "orig")
+    path = one.folder / "orig" / "01-text.md"
+    path.write_text(path.read_text(encoding="utf-8").replace("[]{#v1}", "[]{.pb n=673}\n\n[]{#v1}"), encoding="utf-8")
+    assert "| []{#s01-v1}[]{.pb n=673}Erste Zeile\n| Zweite Zeile" in book.section_text(one, path, "s01-", heading=True)[1]
+
+
 def test_a_long_work_finds_the_notes_of_its_section(library):
     root, cat = library
     folder = root / "works" / "e19" / "riemann-test"
@@ -70,6 +77,43 @@ def test_a_long_work_finds_the_notes_of_its_section(library):
     one = first((root, cat), "orig")
     assert "Here." not in book.section_text(one, folder / "orig" / "01-text.md", "", heading=False)[1]
     assert "Here." in book.section_text(one, folder / "orig" / "02-more.md", "", heading=False)[1]
+
+
+def test_the_sections_of_a_long_work_are_in_their_order(library):
+    root, cat = library
+    folder = root / "works" / "e19" / "riemann-test"
+    for number in (2, 3):
+        (folder / "orig" / f"0{number}-more.md").write_text(ORIG.replace("section: 1", f"section: {number}"), encoding="utf-8")
+    text = book.whole(first((root, cat), "orig"))
+    assert [line.split("#")[-1] for line in text.split("\n") if line.startswith("# ")] == ["s01-top}", "s02-top}", "s03-top}", "about}"]
+    assert text.index("{.state") < text.index("{#s02-top}")
+
+
+def later(library):
+    """A work whose second section has the note 2 of the author, because the source counts its notes through all sections."""
+    root, cat = library
+    folder = root / "works" / "e19" / "riemann-test"
+    for path in folder.glob("*/01-text.md"):
+        text = path.read_text(encoding="utf-8").replace("section: 1", "section: 2").replace("[^1]", "[^2]")
+        (path.parent / "02-more.md").write_text(text, encoding="utf-8")
+    return root, cat
+
+
+def test_a_heading_has_the_number_of_the_first_note(library):
+    text = book.whole(first(later(library), "orig"))
+    assert "{#s01-top}" in text
+    assert "{#s02-top data-first-note=2}" in text
+
+
+def test_the_notes_of_the_author_have_their_numbers():
+    web = '<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>'
+    web += '<section id="footnotes" class="x">\n<hr />\n<ol>\n<li id="fn1">'
+    assert "<sup>7</sup>" in book.number_notes(web, 7)
+    assert '<ol start="7">\n<li id="fn1">' in book.number_notes(web, 7)
+    epub = '<a href="#fn2" class="footnote-ref" id="fnref2" epub:type="noteref">2</a>'
+    epub += '<aside epub:type="footnote" role="doc-footnote" id="fn2">\n<p>So.</p>'
+    assert 'epub:type="noteref">8</a>' in book.number_notes(epub, 7)
+    assert 'id="fn2">\n<p>8. So.</p>' in book.number_notes(epub, 7)
 
 
 def test_the_state_stands_under_the_first_heading(library):
@@ -130,6 +174,24 @@ def test_web_pages_and_epub(library, tmp_path):
     assert '<span class="math display">' in page
     assert '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300"' in page
     assert "tikz" not in page
+
+
+@pytest.mark.skipif(not shutil.which("pandoc"), reason="pandoc is not installed")
+def test_all_formats_keep_the_numbers_of_the_notes(library, tmp_path):
+    one = first(later(library), "orig")
+    book.make_web(one, tmp_path)
+    page = (tmp_path / "web" / "riemann-test" / "orig" / "02.html").read_text(encoding="utf-8")
+    assert "<sup>2</sup></a>" in page
+    assert '<ol start="2">' in page
+    with zipfile.ZipFile(book.make_epub(one, tmp_path, "v0.0.1")) as pack:
+        assert pack.infolist()[0].filename == "mimetype"
+        assert pack.infolist()[0].compress_type == zipfile.ZIP_STORED
+        pages = [pack.read(name).decode() for name in pack.namelist() if "/ch" in name]
+    assert ["1. Eine Note." in book.plain(p) for p in pages] == [True, False, False]
+    assert ["2. Eine Note." in book.plain(p) for p in pages] == [False, True, False]
+    latex = book.pandoc(one, "latex", book.whole(one), "--top-level-division=chapter")
+    assert latex.count("\\setcounter{footnote}{1}") == 1
+    assert latex.index("s02-top") < latex.index("\\setcounter{footnote}{1}")
 
 
 def test_a_page_in_the_wrong_order_is_found():
