@@ -1,0 +1,125 @@
+- at: b2
+  page: 1
+  printed: افتحه
+  correct: افتتحه
+  why: A letter is missing. The Cairo edition of 1937 has this word (page 15).
+- at: b2
+  page: 1
+  printed: نقع اسم الشكر ونستوجب
+  correct: يقع اسم الشكر ويستوجب
+  why: 'The Cairo edition of 1937 (page 15) has the two verbs without "we". Both forms give a sense: "we earn the name of thanks and deserve", or "the name of thanks is earned and deserves". Our translation follows the print.'
+- at: b3
+  page: 1
+  printed: ويبغي
+  correct: ويبقي
+  why: A dot is missing, so that qaf became ghayn. The sentence needs "and remains". The Cairo edition of 1937 has this word (page 15).
+- at: b3
+  page: 1
+  printed: في جنبة
+  correct: في جنبه
+  why: The last letter has two dots too many. The sense is "beside it". The Cairo edition of 1937 has this word (page 15).
+- at: b4
+  page: 2
+  printed: غير زاد عليه
+  correct: غير راد عليه
+  why: The first letter has a dot too many. The printed word does not fit the sentence. The Cairo edition of 1937 has this word (page 15).
+- at: b5
+  page: 2
+  printed: جاز له ارثها
+  correct: حاز له ارثها
+  why: 'A dot too many. Both forms give a sense: "whose inheritance was permitted to him", or "whose inheritance He secured for him". In the second form God is the subject, as in the two verbs that follow. The Cairo edition of 1937 has this word (page 15). Our translation follows it.'
+- at: b5
+  page: 2
+  printed: وادناءهم
+  correct: وادنائهم
+  why: The word stands in the same case as the word for "drawing near" before it, and this case needs the other form of the hamza. The Cairo edition of 1937 has this word (page 15).
+- at: b5
+  page: 2
+  printed: يبذله
+  correct: ينزله
+  why: The dots are in the wrong places. The verb belongs to the word "its place" at the end of the sentence. The Cairo edition of 1937 has this word (page 16).
+- at: b7
+  page: 3
+  printed: بعضهم
+  correct: بعضها
+  why: The pronoun is the one for persons, but it stands for kinds of numbers. The Cairo edition of 1937 has this word (page 17).
+- at: b10
+  page: 5
+  printed: والجذر الواحد
+  correct: فالجذر الواحد
+  why: 'Both forms give a sense: "and the one root" or "then the one root". The sentences before and after this one have "then". The Cairo edition of 1937 has this word (page 18). Our translation follows it.'
+- at: b12
+  page: 5
+  printed: المسئله
+  correct: المسئلة
+  why: The two dots of the last letter are missing. Page 6 has the word with the dots.
+- at: b12
+  page: 5
+  printed: عشرة اجذار بلغ
+  correct: عشرة اجذاره بلغ
+  why: 'Both forms give a sense: "ten roots" or "ten of its roots". The same question on page 6 has "of its roots" two times. The Cairo edition of 1937 has this word (page 18). Our translation follows it.'
+- at: b12
+  page: 6
+  printed: احدمها
+  correct: احدهما
+  why: Two letters have changed places.
+- at: b12
+  page: 7
+  printed: يصب
+  correct: تصب
+  why: The dots are in the wrong place. The sentence speaks to the reader, "do the same", so it needs "you will be right" and not "he will be right". The Cairo edition of 1937 has this word (page 20).
+- at: b17
+  page: 9
+  printed: سطح اب وعرضه
+  correct: سطح اب اربعة سطوح متساوية طول كل سطح منها مثل جذر سطح اب وعرضه
+  why: Some words are missing. Without them "its width" has nothing to refer to. We take the words from the Cairo edition of 1937 (page 22). In the translations they stand as supplied words.
+- at: b17
+  page: 9
+  printed: سطوح ج ط
+  correct: سطوح ح ط
+  why: A dot too many. The figure has the letter without the dot in the upper strip, and the other letter stands in the next pair. The Cairo edition of 1937 has the correct letter (page 22).
+- at: b17
+  page: 10
+  printed: وهذا صورته
+  correct: وهذه صورته
+  why: The word for figure is feminine. Pages 11 and 14 have the correct form.
+- at: b18
+  page: 11
+  printed: سطج ره
+  correct: سطح ره
+  why: The last letter has a dot too many. The same word in the same line has no dot.
+- at: b19
+  page: 11
+  printed: نصم
+  correct: نضم
+  why: A dot is missing. The sense is "we join". The Cairo edition of 1937 has this word (page 24).
+- at: b19
+  page: 12
+  printed: مثل فصل
+  correct: مثل فضل
+  why: A dot is missing. The sense is "the excess". The Cairo edition of 1937 has this word (page 24).
+- at: b19
+  page: 12
+  printed: وفصل من خط
+  correct: وفضل من خط
+  why: 'A dot is missing, as in the two other places of this page. Both forms give a sense: "was cut off" or "was left over". The Cairo edition of 1937 has this word (page 24). Our translation follows it.'
+- at: b19
+  page: 12
+  printed: هما واحد وعشرين
+  correct: هما واحد وعشرون
+  why: The case of the number is wrong in this place. The Cairo edition of 1937 has the correct form (page 24).
+- at: b19
+  page: 12
+  printed: وهو فصل ما بين
+  correct: وهو فضل ما بين
+  why: A dot is missing. The sense is "the excess". The Cairo edition of 1937 has this word (page 24).
+- at: b19
+  page: 13
+  printed: وهذا صورته
+  correct: وهذه صورته
+  why: The word for figure is feminine. Pages 11 and 14 have the correct form.
+- at: b20
+  page: 14
+  printed: فنفصل من سطح
+  correct: فيفضل من سطح
+  why: 'The dots are in the wrong places. Both forms give a sense: "so we separate" or "so there is left over". The second form fits the proof, because EB without AN is as much as KL. The Cairo edition of 1937 has this word (page 26). Our translation follows it.'

@@ -1,0 +1,18 @@
+id: khwarizmi-algebra
+title:
+  orig: الكتاب المختصر في حساب الجبر والمقابلة
+  en: The short book on calculating by restoring and balancing
+  vi: Cuốn sách ngắn về phép tính khôi phục và cân đối
+why:
+  en: The word algebra comes from the title of this book. The part here solves six kinds of equations with rules in words. For three of them it shows with drawn squares why the rule is right.
+  vi: Từ algebra, tức là đại số, lấy từ nhan đề cuốn sách này. Phần ở đây giải sáu loại phương trình bằng những quy tắc viết bằng lời. Với ba loại trong đó, tác giả dùng các hình vuông để chỉ ra vì sao quy tắc đúng.
+edition:
+  what: The Arabic text in The Algebra of Mohammed ben Musa, edited and translated by Frederic Rosen, London 1831 (the Arabic title page, leaf n357 of the scan, has the year 1830). We give pages 1 to 15 of the Arabic text. They contain the introduction of the author, the six kinds of equations and the three proofs with figures. The book goes on with the chapter on multiplication, and that part is not here.
+  vi: Phần chữ Ả Rập trong cuốn The Algebra of Mohammed ben Musa do Frederic Rosen biên tập và dịch, London 1831 (trang nhan đề tiếng Ả Rập, tờ n357 của bản quét, ghi năm 1830). Chúng tôi đưa vào đây trang 1 đến 15 của phần chữ Ả Rập, gồm lời mở đầu của tác giả, sáu loại phương trình và ba chứng minh có hình. Cuốn sách còn tiếp với chương về phép nhân, và phần ấy không có ở đây.
+  url: https://archive.org/details/algebraofmohamme00khuwuoft
+route: scan
+licence: CC0-1.0
+state:
+  orig: checked
+  en: checked
+  vi: checked

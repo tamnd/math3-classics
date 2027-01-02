@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 292">
+<line x1="30" y1="28" x2="268" y2="28" stroke="currentColor" stroke-width="1"/>
+<line x1="30" y1="91" x2="268" y2="91" stroke="currentColor" stroke-width="1"/>
+<line x1="115" y1="178" x2="268" y2="178" stroke="currentColor" stroke-width="1"/>
+<line x1="30" y1="264" x2="268" y2="264" stroke="currentColor" stroke-width="1"/>
+<line x1="30" y1="28" x2="30" y2="264" stroke="currentColor" stroke-width="1"/>
+<line x1="115" y1="28" x2="115" y2="178" stroke="currentColor" stroke-width="1"/>
+<line x1="177" y1="91" x2="177" y2="178" stroke="currentColor" stroke-width="1"/>
+<line x1="268" y1="28" x2="268" y2="264" stroke="currentColor" stroke-width="1"/>
+<text x="33" y="22" text-anchor="middle" font-size="15">ب</text>
+<text x="115" y="20" text-anchor="middle" font-size="15">م</text>
+<text x="264" y="22" text-anchor="middle" font-size="15">ا</text>
+<text x="279" y="96" text-anchor="middle" font-size="15">ه</text>
+<text x="19" y="96" text-anchor="middle" font-size="15">ر</text>
+<text x="177" y="85" text-anchor="middle" font-size="15">ك</text>
+<text x="106" y="107" text-anchor="middle" font-size="15">ن</text>
+<text x="105" y="184" text-anchor="middle" font-size="15">ل</text>
+<text x="177" y="195" text-anchor="middle" font-size="15">ط</text>
+<text x="280" y="183" text-anchor="middle" font-size="15">ح</text>
+<text x="35" y="279" text-anchor="middle" font-size="15">د</text>
+<text x="259" y="279" text-anchor="middle" font-size="15">ج</text>
+</svg>
