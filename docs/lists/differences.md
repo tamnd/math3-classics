@@ -4,13 +4,13 @@ The command `mcl lists` made this file from the catalogue. The rights are those 
 
 The research gave each work a code by hand. The gate calculates the code from facts. The code of the gate counts.
 
-The codes are different for 191 of 1585 works. Most of them have the code `?`, because a fact is missing.
+The codes are different for 181 of 1585 works. Most of them have the code `?`, because a fact is missing.
 
 To correct a row, add the missing fact and its source to the record. Do not change the code `claim` to make the row go away.
 
 | Research | Gate | Works |
 | --- | --- | --- |
-| `P` | `?` | 106 |
+| `P` | `?` | 96 |
 | `C` | `?` | 33 |
 | `?` | `C` | 14 |
 | `?` | `P` | 9 |
@@ -40,14 +40,6 @@ To correct a row, add the missing fact and its source to the record. Do not chan
 | `jupiter-trapezoid-texts` | `C` | `?` | missing: the year of the edition that we read from |
 | `kugler-sternkunde` | `P` | `?` | published in 1907, free in the United States since 2003; missing: the year of death of the editor of the edition of 1907 |
 | `egyptian-star-clocks` | `C` | `?` | missing: the year of the edition that we read from |
-| `archimedes-sphere-cylinder` | `P` | `?` | missing: the year of the edition that we read from |
-| `archimedes-circle` | `P` | `?` | missing: the year of the edition that we read from |
-| `archimedes-conoids` | `P` | `?` | missing: the year of the edition that we read from |
-| `archimedes-plane-equilibrium` | `P` | `?` | missing: the year of the edition that we read from |
-| `archimedes-sand-reckoner` | `P` | `?` | missing: the year of the edition that we read from |
-| `archimedes-parabola` | `P` | `?` | missing: the year of the edition that we read from |
-| `archimedes-floating-bodies` | `P` | `?` | missing: the year of the edition that we read from |
-| `archimedes-cattle-stomachion` | `P` | `?` | missing: the year of the edition that we read from |
 | `anthemius-burning-mirrors` | `P` | `C` | published in 1959, in copyright in the United States until the end of 2054; no year of death for the editor of the edition of 1959 |
 | `antikythera-mechanism` | `?` | `C` | published in 2021, in copyright in the United States until the end of 2116; no year of death for the author; no year of death for the editor of the edition of 2021 |
 | `salamis-tablet` | `P` | `?` | published in 1899, free in the United States since 1995; missing: the year of death of the author; missing: the year of death of the editor of the edition of 1899 |
@@ -184,7 +176,6 @@ To correct a row, add the missing fact and its source to the record. Do not chan
 | `jabir-ibn-aflah-islah` | `P` | `?` | missing: the year of the edition that we read from |
 | `ibn-al-yasamin-urjuza` | `P` | `?` | missing: the year of the edition that we read from |
 | `abu-bakr-mensurationum` | `C` | `?` | missing: the year of the edition that we read from |
-| `ibn-al-banna-talkhis` | `P` | `?` | missing: the year of the edition that we read from |
 | `ibn-al-banna-raf-al-hijab` | `P` | `?` | missing: the year of the edition that we read from |
 | `qalasadi-kashf-al-asrar` | `P` | `?` | missing: the year of the edition that we read from |
 | `archimedes-heptagon` | `P` | `?` | missing: the year of the edition that we read from |
@@ -212,7 +203,6 @@ To correct a row, add the missing fact and its source to the record. Do not chan
 | --- | --- | --- | --- |
 | `hrotsvit-sapientia` | `P` | `?` | missing: the year of the edition that we read from |
 | `kirik-uchenie` | `P` | `?` | missing: the year of the edition that we read from |
-| `icelandic-algorismus` | `P` | `?` | missing: the year of the edition that we read from |
 | `oresme-configurationibus` | `C` | `?` | missing: the year of the edition that we read from |
 | `jacopo-tractatus-algorismi` | `C` | `?` | missing: the year of the edition that we read from |
 | `dardi-aliabraa` | `C` | `?` | missing: the year of the edition that we read from |
