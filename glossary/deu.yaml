@@ -1,0 +1,88 @@
+- term: Primzahl
+  en: prime
+  vi: số nguyên tố
+  see: riemann-primes/b25
+- term: Primfactor
+  en: prime factor
+  vi: thừa số nguyên tố
+  see: riemann-primes/b54
+- term: Logarithmus
+  en: logarithm
+  vi: lôgarit
+  see: riemann-primes/b8
+- term: Gleichung
+  en: equation
+  vi: đẳng thức
+  see: riemann-primes/b10
+  note:
+    en: Where the equation has roots, the Vietnamese says phương trình.
+    vi: Khi nói về nghiệm, bản dịch tiếng Việt viết là phương trình.
+- term: Wurzel
+  en: root
+  vi: nghiệm
+  see: riemann-primes/b23
+  note:
+    en: Here it is a solution of an equation, not a square root.
+    vi: Ở đây là nghiệm của phương trình, không phải căn bậc hai.
+- term: Reihe
+  en: series
+  vi: chuỗi
+  see: riemann-primes/b14
+- term: Glied
+  en: term
+  vi: số hạng
+  see: riemann-primes/b14
+- term: complexe Veränderliche
+  en: complex variable
+  vi: biến phức
+  see: riemann-primes/b4
+  seen:
+    orig: complexen Veränderlichen
+- term: reeller Theil
+  en: real part
+  vi: phần thực
+  see: riemann-primes/b22
+- term: imaginärer Theil
+  en: imaginary part
+  vi: phần ảo
+  see: riemann-primes/b22
+- term: Modul
+  en: modulus
+  vi: môđun
+  see: riemann-primes/b11
+- term: Function
+  en: function
+  vi: hàm
+  see: riemann-primes/b4
+- term: einwerthig
+  en: single-valued
+  vi: đơn trị
+  see: riemann-primes/b10
+- term: vieldeutig
+  en: many-valued
+  vi: đa trị
+  see: riemann-primes/b8
+- term: verschwinden
+  en: vanish
+  vi: triệt tiêu
+  see: riemann-primes/b21
+- term: convergiren
+  en: converge
+  vi: hội tụ
+  see: riemann-primes/b4
+- term: Integral
+  en: integral
+  vi: tích phân
+  see: riemann-primes/b6
+- term: Derivirte
+  en: derivative
+  vi: đạo hàm
+  see: riemann-primes/b55
+- term: Dichtigkeit
+  en: density
+  vi: mật độ
+  see: riemann-primes/b56
+- term: Beweis
+  en: proof
+  vi: chứng minh
+  see: riemann-primes/b22

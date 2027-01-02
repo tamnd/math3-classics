@@ -1,0 +1,228 @@
+- term: عدد
+  roman: ʿadad
+  en: number
+  vi: số
+  see: khwarizmi-algebra/b6
+- term: واحد
+  roman: wāḥid
+  en: one
+  vi: số một
+  see: khwarizmi-algebra/b6
+- term: عقد
+  roman: ʿaqd
+  en: round number
+  vi: số tròn
+  see: khwarizmi-algebra/b6
+- term: عدد مفرد
+  roman: ʿadad mufrad
+  en: simple number
+  vi: số đơn
+  see: khwarizmi-algebra/b7
+  note:
+    en: A number that is not a root and not a possession.
+    vi: Là số không phải căn và không phải tài sản.
+- term: جذر
+  roman: jidhr
+  en: root
+  vi: căn
+  see: khwarizmi-algebra/b8
+  note:
+    en: The unknown number of the problem. In signs of today it is x.
+    vi: Là số chưa biết của bài toán. Theo ký hiệu ngày nay, đó là x.
+- term: مال
+  roman: māl
+  en: possession
+  vi: tài sản
+  see: khwarizmi-algebra/b8
+  note:
+    en: The root multiplied by itself, in signs of today x². In daily language the word means goods or wealth.
+    vi: Là căn nhân với chính nó, theo ký hiệu ngày nay là x². Trong lời nói hằng ngày, từ này chỉ của cải.
+- term: درهم
+  roman: dirham
+  en: dirham
+  vi: dirham
+  see: khwarizmi-algebra/b12
+  note:
+    en: A unit of money. Here it counts the units of a simple number.
+    vi: Là một đơn vị tiền. Ở đây nó đếm các đơn vị của số đơn.
+- term: حساب
+  roman: ḥisāb
+  en: calculation
+  vi: phép tính
+  see: khwarizmi-algebra/b6
+- term: الجبر
+  roman: al-jabr
+  en: restoring
+  vi: khôi phục
+  see: khwarizmi-algebra/b7
+  note:
+    en: When something is taken away from a quantity, this step makes it whole. The missing part goes to the other side.
+    vi: Khi một lượng bị bớt đi một phần, bước này làm cho nó đủ lại. Phần thiếu được chuyển sang vế kia.
+- term: المقابلة
+  roman: al-muqābala
+  en: balancing
+  vi: cân đối
+  see: khwarizmi-algebra/b7
+  note:
+    en: This step takes away what is equal on both sides.
+    vi: Bước này bỏ đi phần bằng nhau ở hai vế.
+- term: عدل
+  roman: ʿadala
+  en: equal to
+  vi: bằng
+  see: khwarizmi-algebra/b8
+- term: زيادة
+  roman: ziyāda
+  en: addition
+  vi: phép cộng
+  see: khwarizmi-algebra/b13
+- term: نقصان
+  roman: nuqṣān
+  en: subtraction
+  vi: phép trừ
+  see: khwarizmi-algebra/b13
+- term: زاد
+  roman: zāda
+  en: add
+  vi: cộng
+  see: khwarizmi-algebra/b15
+  seen:
+    orig: فزدها
+- term: نقص
+  roman: naqaṣa
+  en: subtract
+  vi: bớt
+  see: khwarizmi-algebra/b13
+- term: ضرب
+  roman: ḍaraba
+  en: multiply
+  vi: nhân
+  see: khwarizmi-algebra/b13
+- term: نصّف
+  roman: naṣṣafa
+  en: halve
+  vi: chia đôi
+  see: khwarizmi-algebra/b12
+- term: اضعف
+  roman: aḍʿafa
+  en: double
+  vi: nhân đôi
+  see: khwarizmi-algebra/b12
+- term: بقي
+  roman: baqiya
+  en: remain
+  vi: còn lại
+  see: khwarizmi-algebra/b12
+- term: ردّ
+  roman: radda
+  en: bring back
+  vi: đưa về
+  see: khwarizmi-algebra/b12
+  note:
+    en: Here it means to make the number of possessions one, and to change the roots and the number in the same ratio.
+    vi: Ở đây là làm cho số tài sản thành một, rồi đổi số căn và số đơn theo cùng tỉ lệ.
+- term: كسر
+  roman: kasr
+  en: fraction
+  vi: phân số
+  see: khwarizmi-algebra/b7
+  seen:
+    orig: الكسور
+- term: نصف
+  roman: niṣf
+  en: half
+  vi: một nửa
+  see: khwarizmi-algebra/b12
+- term: ثلث
+  roman: thulth
+  en: third
+  vi: một phần ba
+  see: khwarizmi-algebra/b8
+- term: ربع
+  roman: rubʿ
+  en: quarter
+  vi: một phần tư
+  see: khwarizmi-algebra/b15
+- term: هندسة
+  roman: handasa
+  en: geometry
+  vi: hình học
+  see: khwarizmi-algebra/b5
+- term: نقطة
+  roman: nuqṭa
+  en: point
+  vi: điểm
+  see: khwarizmi-algebra/b19
+- term: خط
+  roman: khaṭṭ
+  en: line
+  vi: đường
+  see: khwarizmi-algebra/b19
+- term: ضلع
+  roman: ḍilʿ
+  en: side
+  vi: cạnh
+  see: khwarizmi-algebra/b17
+- term: زاوية
+  roman: zāwiya
+  en: corner
+  vi: góc
+  see: khwarizmi-algebra/b17
+- term: سطح
+  roman: saṭḥ
+  en: surface
+  vi: mặt
+  see: khwarizmi-algebra/b17
+- term: مربعة
+  roman: murabbaʿa
+  en: square
+  vi: hình vuông
+  see: khwarizmi-algebra/b18
+- term: متوازي الاضلاع
+  roman: mutawāzī l-aḍlāʿ
+  en: with parallel sides
+  vi: có các cạnh song song
+  see: khwarizmi-algebra/b19
+- term: طول
+  roman: ṭūl
+  en: length
+  vi: chiều dài
+  see: khwarizmi-algebra/b18
+- term: عرض
+  roman: ʿarḍ
+  en: width
+  vi: chiều rộng
+  see: khwarizmi-algebra/b18
+- term: مجهول
+  roman: majhūl
+  en: unknown
+  vi: chưa biết
+  see: khwarizmi-algebra/b17
+- term: مسئلة
+  roman: masʾala
+  en: problem
+  vi: bài toán
+  see: khwarizmi-algebra/b13
+- term: باب
+  roman: bāb
+  en: chapter
+  vi: chương
+  see: khwarizmi-algebra/b16
+  note:
+    en: The author uses this word for each of the six kinds of problems.
+    vi: Tác giả dùng từ này cho mỗi loại trong sáu loại bài toán.
+- term: قياس
+  roman: qiyās
+  en: rule
+  vi: quy tắc
+  see: khwarizmi-algebra/b12
+- term: صورة
+  roman: ṣūra
+  en: figure
+  vi: hình
+  see: khwarizmi-algebra/b16
+- term: علة
+  roman: ʿilla
+  en: reason
+  vi: lý do
+  see: khwarizmi-algebra/b16

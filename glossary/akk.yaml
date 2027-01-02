@@ -1,0 +1,48 @@
+- term: takiltum
+  en: takiltum
+  vi: takiltum
+  see: plimpton-322/b1
+  seen:
+    orig: ta-ki-il-ti
+  note:
+    en: The meaning of this word is debated, so we keep it.
+    vi: Nghĩa của từ này còn được bàn cãi nên chúng tôi giữ nguyên.
+- term: in-na-as-sà-ḫu-ú
+  en: is pulled out
+  vi: được rút ra
+  see: plimpton-322/b1
+- term: i-il-lu-ú
+  en: comes up
+  vi: hiện ra
+  see: plimpton-322/b1
+- term: ÍB.SI₈
+  en: side of the square
+  vi: cạnh hình vuông
+  see: plimpton-322/b2
+  note:
+    en: The word can mean a square and also its side. Here it is the side.
+    vi: Từ này có thể chỉ hình vuông, cũng có thể chỉ cạnh của nó. Ở đây là cạnh.
+- term: SAG
+  en: short side
+  vi: cạnh ngắn
+  see: plimpton-322/b2
+- term: ṣiliptum
+  en: diagonal
+  vi: đường chéo
+  see: plimpton-322/b3
+  seen:
+    orig: ṣi-li-ip-tim
+- term: MU.BI.IM
+  en: its name
+  vi: tên của nó
+  see: plimpton-322/b4
+  note:
+    en: The heading of a column that only numbers the lines.
+    vi: Đây là tên của cột chỉ ghi số thứ tự các dòng.
+- term: KI
+  en: place
+  vi: vị trí
+  see: plimpton-322/t1
+  note:
+    en: Here the word may only mark the number of the line.
+    vi: Ở đây từ này có thể chỉ đánh dấu số thứ tự của dòng.

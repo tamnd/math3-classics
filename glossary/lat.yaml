@@ -1,0 +1,155 @@
+- term: numerus
+  en: number
+  vi: số
+  see: euler-e053-koenigsberg/b9
+- term: numerus par
+  en: even number
+  vi: số chẵn
+  see: euler-e053-koenigsberg/b21
+  seen:
+    orig: numerum parem
+- term: numerus impar
+  en: odd number
+  vi: số lẻ
+  see: euler-e053-koenigsberg/b9
+- term: unitas
+  en: one
+  vi: một
+  see: euler-e053-koenigsberg/b9
+  seen:
+    orig: vnitate
+- term: numerare
+  en: count
+  vi: đếm
+  see: euler-e053-koenigsberg/b20
+  seen:
+    orig: numerantur
+- term: augere
+  en: increase
+  vi: cộng thêm
+  see: euler-e053-koenigsberg/b18
+  seen:
+    orig: augeo
+- term: addere
+  en: add
+  vi: cộng
+  see: euler-e053-koenigsberg/b19
+  seen:
+    orig: addo
+- term: summa
+  en: sum
+  vi: tổng
+  see: euler-e053-koenigsberg/b22
+- term: dividere
+  en: divide
+  vi: chia
+  see: euler-e053-koenigsberg/b22
+  seen:
+    orig: diuisam
+- term: dimidium
+  en: half
+  vi: một nửa
+  see: euler-e053-koenigsberg/b13
+- term: duplum
+  en: twice
+  vi: hai lần
+  see: euler-e053-koenigsberg/b22
+- term: aequalis
+  en: equal
+  vi: bằng
+  see: euler-e053-koenigsberg/b11
+- term: quantitas
+  en: quantity
+  vi: đại lượng
+  see: euler-e053-koenigsberg/b2
+  seen:
+    orig: quantitates
+    en: quantities
+- term: calculus
+  en: calculation
+  vi: phép tính
+  see: euler-e053-koenigsberg/b2
+- term: combinatio
+  en: combination
+  vi: tổ hợp
+  see: euler-e053-koenigsberg/b4
+  seen:
+    orig: combinationum
+- term: series
+  en: series
+  vi: dãy
+  see: euler-e053-koenigsberg/b8
+  note:
+    en: Here it is a row of letters, not an infinite sum.
+    vi: Ở đây là một dãy chữ cái, không phải chuỗi vô hạn.
+- term: columna
+  en: column
+  vi: cột
+  see: euler-e053-koenigsberg/b19
+- term: geometria situs
+  en: geometry of position
+  vi: hình học vị trí
+  see: euler-e053-koenigsberg/b2
+  seen:
+    orig: Geometriam situs
+- term: figura
+  en: figure
+  vi: hình
+  see: euler-e053-koenigsberg/b3
+- term: regio
+  en: region
+  vi: vùng
+  see: euler-e053-koenigsberg/b5
+  note:
+    en: Land that the water cuts off from the rest. Today it is a vertex of a graph.
+    vi: Phần đất bị nước ngăn cách với các phần khác. Ngày nay đó là một đỉnh của đồ thị.
+- term: transitus
+  en: crossing
+  vi: lượt qua cầu
+  see: euler-e053-koenigsberg/b5
+- term: cursus
+  en: route
+  vi: hành trình
+  see: euler-e053-koenigsberg/b3
+  seen:
+    orig: cursum
+- term: problema
+  en: problem
+  vi: bài toán
+  see: euler-e053-koenigsberg/b3
+- term: quaestio
+  en: question
+  vi: câu hỏi
+  see: euler-e053-koenigsberg/b3
+- term: casus
+  en: case
+  vi: trường hợp
+  see: euler-e053-koenigsberg/b24
+  seen:
+    orig: casu
+- term: methodus
+  en: method
+  vi: phương pháp
+  see: euler-e053-koenigsberg/b5
+- term: regula
+  en: rule
+  vi: quy tắc
+  see: euler-e053-koenigsberg/b24
+- term: solutio
+  en: solution
+  vi: lời giải
+  see: euler-e053-koenigsberg/b2
+  seen:
+    orig: solutione
+- term: demonstrare
+  en: prove
+  vi: chứng minh
+  see: euler-e053-koenigsberg/b8
+  seen:
+    orig: demonstrari
+- term: exemplum
+  en: example
+  vi: ví dụ
+  see: euler-e053-koenigsberg/b21
+  seen:
+    orig: exemplo

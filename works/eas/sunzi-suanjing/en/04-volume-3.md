@@ -178,7 +178,7 @@ Quails 18 000 000. Yan 180 000 000.
 
 []{#b67} Answer: 81 pieces.
 
-[]{#b68} Method: Set it again, in two places. Take 8 away from the upper place, and add what is left to the lower place. Go on until it is used up. Add one for the void, and you have it.
+[]{#b68} Method: Set it twice, in two places. Take 8 away from the upper place, and add what is left to the lower place. Go on until it is used up. Add one for the void, and you have it.
 
 []{#b69} There is a pole, and its length is not known. Measure its shadow, and you get 1 zhang 5 chi. Set up apart a marker 1 chi 5 cun long, and its shadow is 5 cun. How long is the pole?
 

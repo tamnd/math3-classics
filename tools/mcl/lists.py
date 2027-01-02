@@ -1,4 +1,4 @@
-"""The lists in `docs/lists`, made from the catalogue by the gate. Nobody edits them by hand."""
+"""The lists in `docs/lists`, made from the catalogue, the gate and the glossary. Nobody edits them by hand."""
 
 from __future__ import annotations
 
@@ -7,12 +7,14 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
+from mcl import glossary
 from mcl.catalogue import AREAS, TIERS, Catalogue
 from mcl.gate import Result, differences, january, permitted, run
 
 MADE = "The command `mcl lists` made this file from the catalogue."
 ORDER = "POULC?"
 FIRST_LIST = "free-tier-a.md"
+GLOSSARY = "glossary.md"
 
 
 def _name(record: dict[str, Any]) -> str:
@@ -132,7 +134,7 @@ def make(cat: Catalogue, year: int) -> dict[str, str]:
 def write(root: Path, cat: Catalogue, year: int) -> list[str]:
     folder = root / "docs" / "lists"
     folder.mkdir(parents=True, exist_ok=True)
-    lists = make(cat, year)
+    lists = {**make(cat, year), GLOSSARY: glossary.page(root)}
     for name, content in lists.items():
         (folder / name).write_text(content, encoding="utf-8")
     return list(lists)
@@ -145,8 +147,8 @@ def check(root: Path, cat: Catalogue) -> list[str]:
     if not found:
         return ["docs/lists: the lists are missing, run `mcl lists`"]
     faults = []
-    for name, content in make(cat, int(found[1])).items():
+    for name, content in {**make(cat, int(found[1])), GLOSSARY: glossary.page(root)}.items():
         path = root / "docs" / "lists" / name
         if not path.exists() or path.read_text(encoding="utf-8") != content:
-            faults.append(f"docs/lists/{name}: the catalogue changed, run `mcl lists`")
+            faults.append(f"docs/lists/{name}: the source changed, run `mcl lists`")
     return faults
