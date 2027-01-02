@@ -40,6 +40,13 @@ SCRIPTS = {
     ),
     "abbr": Script("\ua751-\ua75d\ua76b\ua770\ua76f", "{Junicode}[Extension=.ttf]"),  # letters of old abbreviations
 }
+# The Chinese font does not have the characters that were made in Vietnam, so a book in Hán and Nôm has a font of its own.
+NOM = Script(
+    SCRIPTS["hani"].letters,
+    "{NomNaTong}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Regular,BoldFont=*-Regular,BoldFeatures={FakeBold=2}]",
+    " lang=vi-Hani",
+    "NomNaTong-Regular.otf",
+)
 OF_LANGUAGE = {"ara": "arab", "san": "deva", "lzh": "hani", "zho": "hani"}
 RUNS = "|".join(f"(?P<{name}>[{s.letters}]+(?:[ \u200c\u200d]+[{s.letters}]+)*)" for name, s in SCRIPTS.items())
 RUN = re.compile(RUNS)
@@ -70,13 +77,17 @@ def used(text: str) -> list[str]:
     return [name for name, script in SCRIPTS.items() if re.search(f"[{script.letters}]", text)]
 
 
-def load(names: list[str]) -> str:
+def script(name: str, nom: bool = False) -> Script:
+    return NOM if nom and name == "hani" else SCRIPTS[name]
+
+
+def load(names: list[str], nom: bool = False) -> str:
     """The lines of LaTeX for the fonts. A book loads only the fonts that it needs."""
-    return "\n".join(f"\\newfontfamily\\{name}font{SCRIPTS[name].font}" for name in names)
+    return "\n".join(f"\\newfontfamily\\{name}font{script(name, nom).font}" for name in names)
 
 
-def font_files(names: list[str]) -> list[Path]:
+def font_files(names: list[str], nom: bool = False) -> list[Path]:
     """The fonts that are not in the bundle of Tectonic. scripts/install-tools.sh puts them next to the tools."""
     default = Path(shutil.which("tectonic") or "/usr/local/bin/tectonic").parent.parent / "share" / "classics-fonts"
     folder = Path(os.environ.get("CLASSICS_FONTS", default))
-    return [folder / SCRIPTS[name].file for name in names if SCRIPTS[name].file]
+    return [folder / script(name, nom).file for name in names if script(name, nom).file]

@@ -78,6 +78,11 @@ class Book:
         return scripts.OF_LANGUAGE.get(self.record["lang"][0]) if self.part == "orig" else None
 
     @property
+    def nom(self) -> bool:
+        """A work in Hán and Nôm. It needs the characters that were made in Vietnam."""
+        return {"lzh", "vie"} <= set(self.record["lang"])
+
+    @property
     def title(self) -> str:
         return self.work["title"][self.part]
 
@@ -197,7 +202,7 @@ def section_text(book: Book, path: Path, prefix: str, heading: bool) -> tuple[st
         out.append(page)
     out = [scripts.mark("\n\n".join(out), book.script)]
     if book.script:
-        out = [f":::::: {{.body .{book.script}{scripts.SCRIPTS[book.script].attributes}}}", *out, "::::::"]
+        out = [f":::::: {{.body .{book.script}{scripts.script(book.script, book.nom).attributes}}}", *out, "::::::"]
     if heading:
         first = first_note(section)
         count = f" data-first-note={first}" if first > 1 else ""
@@ -301,12 +306,12 @@ def make_pdf(book: Book, out: Path, version: str) -> Path:
     words = WORDS[book.frame]
     content = whole(book)
     need = scripts.used(content + book.title + book.work["title"]["orig"] + "".join(book.people))
-    for font in scripts.font_files(need):
+    for font in scripts.font_files(need, book.nom):
         if not font.exists():
-            raise BuildError(f"{book.name}.pdf: no font {font}. Run scripts/install-tools.sh noto_serif_tc")
+            raise BuildError(f"{book.name}.pdf: no font {font}. Run scripts/install-tools.sh noto_serif_tc nom_na_tong")
         shutil.copy(font, folder)
     fields = {
-        "fonts": scripts.load(need),
+        "fonts": scripts.load(need, book.nom),
         "title": tex(book.title),
         "author": tex(", ".join(book.people)),
         "subtitle": tex(book.work["title"]["orig"]) if book.part != "orig" else "",

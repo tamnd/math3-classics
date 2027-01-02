@@ -14,7 +14,10 @@ SAMPLES = {
     "ara": (ARABIC, "كتاب الجبر"),
     "san": ("चतुरधिकं शतमष्टगुणं द्वाषष्टिस्तथा सहस्राणाम्।", "आर्यभटीयम्"),
     "lzh": ("凡算之法，先識其位，一從十橫，百立千僵，千十相望，萬百相當。", "孫子算經"),
+    "nom": ("𤾓𢆥𥪝𡎝𠊛些，𡦂才𡦂命窖羅恄饒。", "𡦂喃"),
 }
+CODES = {"nom": ["lzh", "vie"]}
+READING = "[Trăm năm trong cõi người ta]{.reading}"
 
 
 @pytest.mark.parametrize(
@@ -45,15 +48,18 @@ def library(tmp_path, request):
     lang = request.param
     text, title = SAMPLES[lang]
     folder = tmp_path / "works" / "e19" / "riemann-test"
+    codes = CODES.get(lang, [lang])
     marked = f"{text}[]{{.pb n=2}} {text} [{title}]{{.doubt}} {text} [{title}]{{.supplied}} {text}"
     body = f"\n[]{{.pb n=1}}\n\n## {title} {{#h1}}\n\n[]{{#b1}} {' '.join([text] * 4)}\n\n[]{{#b2}} {marked}\n"
     body += f"\n[]{{#g1}}\n![A figure](figures/g1.svg)\n\n[]{{#b3}} {text}\n"
-    english = body.replace(title, f"On {title}").replace(
-        text, f"The source has *{title}* here, and the words go on to the end of the line."
+    english = (
+        body.replace("[]{#b3} ", f"[]{{#b3}} {READING} ")
+        .replace(title, f"On {title}")
+        .replace(text, f"The source has *{title}* here, and the words go on to the end of the line.")
     )
     for part, content, more in (("orig", body, ""), ("en", english, f"translator: Claude\nsource_hash: {source_hash(body)}\n")):
         (folder / part).mkdir(parents=True)
-        code = lang if part == "orig" else "en"
+        code = codes[-1] if part == "orig" else "en"
         (folder / part / "01-text.md").write_text(
             f"---\nwork: riemann-test\nsection: 1\ntitle: {title}\nlang: {code}\n{more}---\n{content}", encoding="utf-8"
         )
@@ -64,7 +70,7 @@ def library(tmp_path, request):
     for name, data in {"work": work, "log": LOG, "notes": notes}.items():
         (folder / f"{name}.yaml").write_text(yaml.safe_dump(data, allow_unicode=True), encoding="utf-8")
     cat = catalogue.Catalogue()
-    cat.works["riemann-test"] = RECORD | {"lang": [lang], "people": [], "date": "1859", "years": [1859, 1859]}
+    cat.works["riemann-test"] = RECORD | {"lang": codes, "people": [], "date": "1859", "years": [1859, 1859]}
     cat.area["riemann-test"] = "e19"
     return tmp_path, cat, lang
 
@@ -76,13 +82,16 @@ def test_the_page_has_the_language_and_the_direction(library, tmp_path):
     page = (tmp_path / "out" / "web" / "riemann-test" / "orig" / "01.html").read_text(encoding="utf-8")
     page = " ".join(page.split())
     assert ('dir="rtl"' in page) == (lang == "ara")
+    assert ('lang="vi-Hani"' in page) == (lang == "nom")
     assert page.count('lang="en"') == 1  # our notes
     assert SAMPLES[lang][0] in page
+    english = (tmp_path / "out" / "web" / "riemann-test" / "en" / "01.html").read_text(encoding="utf-8")
+    assert '<span class="reading">Trăm năm trong cõi người ta</span>' in " ".join(english.split())
 
 
 @pytest.mark.skipif(not shutil.which("tectonic"), reason="Tectonic is not installed")
 def test_pdf_in_another_script(library, tmp_path):
     root, cat, _ = library
-    if any(not f.exists() for f in scripts.font_files(["hani"])):
+    if any(not f.exists() for f in scripts.font_files(["hani"]) + scripts.font_files(["hani"], nom=True)):
         pytest.skip("the Chinese font is not installed")
     assert len(book.build(root, cat, tmp_path / "out", "v0.0.1", formats=("pdf",))) == 2
