@@ -1,0 +1,18 @@
+id: euler-e053-koenigsberg
+title:
+  orig: Solutio problematis ad geometriam situs pertinentis
+  en: Solution of a problem that belongs to the geometry of position
+  vi: Lời giải một bài toán thuộc về hình học vị trí
+why:
+  en: Nobody can cross the seven bridges of Königsberg once each. Euler proves it by counting letters. He also gives a rule for other cases, but he proves only the part that says when there is no such walk. The work is often cited as the earliest paper on graph theory.
+  vi: Không ai có thể đi qua bảy cây cầu Königsberg, mỗi cầu một lần. Euler chứng minh điều đó bằng cách đếm chữ. Ông cũng cho một quy tắc cho các trường hợp khác, nhưng chỉ chứng minh phần nói khi nào không có chuyến đi như thế. Công trình này thường được nhắc đến như bài báo sớm nhất về lý thuyết đồ thị.
+edition:
+  what: Commentarii academiae scientiarum imperialis Petropolitanae, volume 8, for the year 1736, St. Petersburg 1741, pages 128 to 140 and plate VIII.
+  vi: Commentarii academiae scientiarum imperialis Petropolitanae, tập 8, của năm 1736, St. Petersburg 1741, trang 128 đến 140 và bản khắc VIII.
+  url: https://archive.org/details/commentariiacade08impe
+route: scan
+licence: CC0-1.0
+state:
+  orig: checked
+  en: checked
+  vi: checked

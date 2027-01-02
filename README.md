@@ -17,6 +17,7 @@ Each [release](https://github.com/tamnd/math3-classics/releases/latest) has all 
 | Work | Original | English | Vietnamese |
 | --- | --- | --- | --- |
 | Riemann, *On the number of primes below a given size*, 1859 | [PDF](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-orig.pdf), [EPUB](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-orig.epub) | [PDF](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-en.pdf), [EPUB](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-en.epub) | [PDF](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-vi.pdf), [EPUB](https://github.com/tamnd/math3-classics/releases/latest/download/riemann-primes-vi.epub) |
+| Euler, *Solution of a problem that belongs to the geometry of position* (the bridges of Königsberg), 1741 | [PDF](https://github.com/tamnd/math3-classics/releases/latest/download/euler-e053-koenigsberg-orig.pdf), [EPUB](https://github.com/tamnd/math3-classics/releases/latest/download/euler-e053-koenigsberg-orig.epub) | [PDF](https://github.com/tamnd/math3-classics/releases/latest/download/euler-e053-koenigsberg-en.pdf), [EPUB](https://github.com/tamnd/math3-classics/releases/latest/download/euler-e053-koenigsberg-en.epub) | [PDF](https://github.com/tamnd/math3-classics/releases/latest/download/euler-e053-koenigsberg-vi.pdf), [EPUB](https://github.com/tamnd/math3-classics/releases/latest/download/euler-e053-koenigsberg-vi.epub) |
 
 ## How much is checked
 

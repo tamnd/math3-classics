@@ -1,0 +1,30 @@
+- at: b6
+  page: 130
+  printed: quatuor litteris ABDG
+  correct: quatuor litteris ABDC
+  why: The sentence before has ABDC, the walk ends in region C, and no region has the letter G. Our translations keep ABDG.
+- at: b15
+  page: 135
+  printed: iuuestigandum
+  correct: inuestigandum
+  why: The printer put the letter n upside down.
+- at: b15
+  page: 135
+  printed: perfici posset
+  correct: perfici posse
+  why: The verb "concludo" with "transitum desideratum" needs the infinitive. § 15 has "transitum desiderato modo fieri posse".
+- at: b15
+  page: 135
+  printed: asteristico
+  correct: asterisco
+  why: The same word is correct some lines above and in § 15.
+- at: b18
+  page: 136
+  printed: Traiecto porro sint
+  correct: Traiecti porro sint
+  why: The word belongs to "quindecim pontes", so it must have the plural form.
+- at: b21
+  page: 138
+  printed: A, B, C, etc, adscripti
+  correct: A, B, C, etc. adscripti
+  why: The short form "etc." has a full stop in all other places.

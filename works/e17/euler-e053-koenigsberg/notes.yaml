@@ -1,0 +1,45 @@
+- at: b1
+  en: The volume is the one for the year 1736, and the Euler Archive gives 1735 as the year of writing and 1741 as the year of print. The article "Seven Bridges of Königsberg" in the English Wikipedia says that the work was presented to the Academy of St. Petersburg on 26 August 1735. We did not see the minutes of the Academy.
+  vi: Tập này là tập của năm 1736; trang Euler Archive ghi năm viết là 1735 và năm in là 1741. Bài "Seven Bridges of Königsberg" trên Wikipedia tiếng Anh cho biết công trình này được trình bày trước Viện Hàn lâm St. Petersburg ngày 26 tháng 8 năm 1735. Chúng tôi chưa xem được biên bản của Viện Hàn lâm.
+- at: b2
+  en: The print has the words "Tabula VIII." in the margin of this paragraph. They refer to the plate with the three figures. The margins of §§ 2 and 9 refer to figure 1, those of §§ 8 and 10 to figure 2, and that of § 15 to figure 3. We put each figure at the first paragraph that speaks of it.
+  vi: Bên lề đoạn này, bản in có dòng chữ "Tabula VIII.", chỉ đến bản khắc có ba hình. Lề của § 2 và § 9 chỉ đến hình 1, lề của § 8 và § 10 chỉ đến hình 2, lề của § 15 chỉ đến hình 3. Chúng tôi đặt mỗi hình ở đoạn đầu tiên nói về nó.
+- at: b3
+  en: Königsberg is the town of Kaliningrad today. Kneiphof was a quarter of it, on an island of the same name in the river Pregel (article "Kneiphof" in the English Wikipedia).
+  vi: Königsberg ngày nay là thành phố Kaliningrad. Kneiphof từng là một khu của thành phố này, nằm trên hòn đảo cùng tên giữa sông Pregel (bài "Kneiphof" trên Wikipedia tiếng Anh).
+- at: b4
+  en: Seven bridges can be put in an order in 5040 ways. We let a program try all routes in figure 1. No route goes over all seven bridges once.
+  vi: Bảy cây cầu có thể xếp thứ tự theo 5040 cách. Chúng tôi cho một chương trình thử mọi hành trình trên hình 1. Không có hành trình nào qua cả bảy cây cầu, mỗi cầu một lần.
+- at: b5
+  en: In the words of today, each region is a vertex, each bridge is an edge, and both together are a graph. The number of bridges at a region is the degree of the vertex. Euler uses none of these words, and his plate shows only maps. The page of the Euler Archive on this work says that it is often cited as the earliest paper in both topology and graph theory.
+  vi: Theo cách nói ngày nay, mỗi vùng là một đỉnh, mỗi cây cầu là một cạnh, và tất cả hợp thành một đồ thị. Số cầu dẫn tới một vùng là bậc của đỉnh. Euler không dùng những từ này, và bản khắc của ông chỉ vẽ bản đồ. Trang Euler Archive về công trình này viết rằng nó thường được nhắc đến như bài báo sớm nhất của cả tô pô lẫn lý thuyết đồ thị.
+- at: b9
+  en: The reason is as follows. Take a route that goes over each bridge at A exactly once. A letter A in the middle of the series uses two bridges at A, one to come and one to go. A letter A at the start or at the end of the series uses only one. If the number of bridges at A is odd, one bridge has no partner, so the series starts or ends with A, but not both. With $2k+1$ bridges the letter occurs $k+1$ times.
+  vi: Lý do như sau. Ta xét một hành trình đi qua mỗi cầu dẫn tới A đúng một lần. Một chữ A ở giữa dãy dùng hai cầu dẫn tới A, một để đến và một để đi. Một chữ A ở đầu hoặc cuối dãy chỉ dùng một cầu. Nếu số cầu dẫn tới A là số lẻ thì có một cầu không được ghép đôi, nên dãy bắt đầu hoặc kết thúc bằng A, nhưng không phải cả hai. Với $2k+1$ cầu, chữ A xuất hiện $k+1$ lần.
+- at: b10
+  en: The letters would have to occur $3+2+2+2=9$ times, but there is place for only 8. This is a complete proof that the walk in Königsberg is impossible.
+  vi: Các chữ phải xuất hiện tất cả $3+2+2+2=9$ lần, nhưng dãy chỉ có 8 chỗ. Đây là chứng minh đầy đủ rằng chuyến đi ở Königsberg là không thể.
+- at: b11
+  en: Two statements stand here side by side. If the sum is greater than the number of bridges increased by one, no route exists. Euler has proved this. If the two numbers are equal, Euler says that a route exists, but he gives no proof. See the note to § 20.
+  vi: Ở đây có hai khẳng định đứng cạnh nhau. Nếu tổng lớn hơn số cầu cộng thêm một thì không có hành trình. Điều này Euler đã chứng minh. Nếu hai số bằng nhau, Euler nói rằng có hành trình, nhưng không chứng minh. Xem chú thích ở § 20.
+- at: b13
+  en: If the number of bridges at A is even and the route starts at A, then the route also ends at A. This follows from the count, because only a letter at the start or at the end of the series uses a single bridge.
+  vi: Nếu số cầu dẫn tới A là số chẵn và hành trình bắt đầu ở A thì hành trình cũng kết thúc ở A. Điều này suy ra từ cách đếm, vì chỉ có chữ ở đầu hoặc ở cuối dãy mới dùng một cầu duy nhất.
+- at: b16
+  en: The print gives no sum under the table that follows. The sum of the last column is 9. The table of § 15 has both numbers, the one at the head and the sum.
+  vi: Dưới bảng sau đây, bản in không ghi tổng. Tổng của cột cuối là 9. Bảng ở § 15 thì có cả hai số, số ghi ở đầu và tổng.
+- at: b19
+  en: We compared the route with figure 3. It uses each of the 15 bridges once, and each bridge joins the two regions that stand next to it. The route starts at E and ends at D, the two regions with an odd number of bridges. In the route the letters A, B, C, D, E, F occur 4, 2, 2, 2, 3, 3 times, as the third column says.
+  vi: Chúng tôi đã đối chiếu hành trình này với hình 3. Nó dùng mỗi cầu trong 15 cầu một lần, và cầu nào cũng nối đúng hai vùng đứng hai bên nó. Hành trình bắt đầu ở E và kết thúc ở D, hai vùng có số cầu lẻ. Trong hành trình, các chữ A, B, C, D, E, F xuất hiện lần lượt 4, 2, 2, 2, 3, 3 lần, đúng như cột thứ ba.
+- at: b20
+  en: In the words of today, the sum of the degrees of all vertices is twice the number of edges.
+  vi: Theo cách nói ngày nay, tổng bậc của mọi đỉnh bằng hai lần số cạnh.
+- at: b22
+  en: Euler shows here that the start fits the count. He does not show that one can really find a route. The same is true of the first part of § 19, on two odd numbers. The second part of § 19, on four or more odd numbers, proves that no route exists.
+  vi: Ở đây Euler chỉ ra rằng điểm bắt đầu phù hợp với cách đếm. Ông không chỉ ra rằng thực sự tìm được một hành trình. Phần đầu của § 19, về hai số lẻ, cũng vậy. Phần sau của § 19, về bốn số lẻ trở lên, thì chứng minh rằng không có hành trình.
+- at: b24
+  en: The first part of the rule is proved in the text. For the other two parts Euler gives no proof that a route exists. Carl Hierholzer's proof was printed in 1873 (Mathematische Annalen, volume 6, pages 30 to 32). He had died in 1871, and Christian Wiener wrote the proof down from memory with the help of Lüroth. Hierholzer says that the figure must be connected. Euler does not say it, but the rule needs it. Take for example four regions, where two bridges join A with B, two join C with D, and there is no other bridge. All numbers are even, but no route goes over all four bridges.
+  vi: Phần đầu của quy tắc được chứng minh trong bài. Với hai phần còn lại, Euler không chứng minh rằng hành trình tồn tại. Chứng minh của Carl Hierholzer được in năm 1873 (Mathematische Annalen, tập 6, trang 30 đến 32). Ông mất năm 1871, và Christian Wiener viết lại chứng minh theo trí nhớ với sự giúp đỡ của Lüroth. Hierholzer nói rõ rằng hình phải liên thông. Euler không nói điều đó, nhưng quy tắc cần đến nó. Chẳng hạn, xét bốn vùng, trong đó hai cầu nối A với B, hai cầu nối C với D, ngoài ra không có cầu nào khác. Mọi số đều chẵn, nhưng không có hành trình nào qua cả bốn cầu.
+- at: b25
+  en: In figure 3 one can take away the pairs *b* and *c*, *d* and *e*, *g* and *h*, *m* and *n*. Seven bridges remain, with the route E*a*F*f*C*i*D*k*A*p*B*o*E*l*D. If each pair is put back as a walk over one bridge and back over the other, the route of § 15 comes out. An even number stays even and an odd number stays odd. But a pair must stay if without it the remaining bridges lie in two or more separate parts, because then no route goes over all of them.
+  vi: Trong hình 3 có thể bỏ đi các đôi cầu *b* và *c*, *d* và *e*, *g* và *h*, *m* và *n*. Còn lại bảy cầu, với hành trình E*a*F*f*C*i*D*k*A*p*B*o*E*l*D. Nếu thêm lại mỗi đôi như một lượt đi qua cầu này rồi về qua cầu kia, ta được hành trình của § 15. Số chẵn vẫn chẵn, số lẻ vẫn lẻ. Nhưng phải giữ lại một đôi cầu nếu khi bỏ nó đi, các cầu còn lại nằm ở hai hay nhiều phần rời nhau, vì khi đó không có hành trình nào qua hết các cầu ấy.
