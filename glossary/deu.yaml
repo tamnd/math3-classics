@@ -86,3 +86,170 @@
   en: proof
   vi: chứng minh
   see: riemann-primes/b22
+- term: Ringbereich
+  en: ring
+  vi: vành
+  see: noether-idealtheorie/01/b2
+  seen:
+    orig: Integritäts-, allgemeiner Ringbereichen
+- term: Ring
+  en: ring
+  vi: vành
+  see: noether-idealtheorie/02/b8
+- term: Integritätsbereich
+  en: integral domain
+  vi: miền nguyên
+  see: noether-idealtheorie/02/b8
+  note:
+    en: Noether calls a ring with a unit element and without zero divisors a proper integral domain.
+    vi: Noether gọi vành có phần tử đơn vị và không có ước của không là miền nguyên thực sự.
+- term: Einheit
+  en: unit element
+  vi: phần tử đơn vị
+  see: noether-idealtheorie/02/b8
+  note:
+    en: Here it is the element 1 itself, not each element that has an inverse.
+    vi: Ở đây là chính phần tử 1, không phải mọi phần tử khả nghịch.
+- term: Ideal
+  en: ideal
+  vi: iđêan
+  see: noether-idealtheorie/01/b2
+- term: Idealbasis
+  en: ideal basis
+  vi: cơ sở iđêan
+  see: noether-idealtheorie/02/b15
+  note:
+    en: A finite system of generators. It need not be independent.
+    vi: Một hệ sinh hữu hạn, không nhất thiết độc lập.
+- term: Endlichkeitsbedingung
+  en: finiteness condition
+  vi: điều kiện hữu hạn
+  see: noether-idealtheorie/02/b16
+  note:
+    en: Each ideal has a finite basis. Such a ring is called Noetherian today.
+    vi: Mọi iđêan đều có cơ sở hữu hạn. Ngày nay vành như thế gọi là vành Noether.
+- term: Auswahlpostulat
+  en: postulate of choice
+  vi: tiên đề chọn
+  see: noether-idealtheorie/02/9
+- term: Teiler
+  en: divisor
+  vi: ước
+  see: noether-idealtheorie/01/b9
+  note:
+    en: A divisor of an ideal is an ideal that contains it.
+    vi: Ước của một iđêan là một iđêan chứa nó.
+- term: Vielfaches
+  en: multiple
+  vi: bội
+  see: noether-idealtheorie/01/b13
+  seen:
+    orig: kleinstes gemeinsames Vielfaches
+  note:
+    en: A multiple of an ideal is an ideal that it contains.
+    vi: Bội của một iđêan là một iđêan nằm trong nó.
+- term: teilbar
+  en: divisible
+  vi: chia hết
+  see: noether-idealtheorie/01/b6
+- term: größter gemeinsamer Teiler
+  en: greatest common divisor
+  vi: ước chung lớn nhất
+  see: noether-idealtheorie/05/b12
+  note:
+    en: For ideals it is the sum.
+    vi: Với các iđêan, đó là tổng.
+- term: kleinstes gemeinsames Vielfaches
+  en: least common multiple
+  vi: bội chung nhỏ nhất
+  see: noether-idealtheorie/01/b13
+  note:
+    en: For ideals it is the intersection.
+    vi: Với các iđêan, đó là giao.
+- term: Zerlegung
+  en: decomposition
+  vi: phân tích
+  see: noether-idealtheorie/01/b13
+- term: Darstellung
+  en: representation
+  vi: biểu diễn
+  see: noether-idealtheorie/03/b3
+- term: reduzierte Darstellung
+  en: reduced representation
+  vi: biểu diễn rút gọn
+  see: noether-idealtheorie/03/b3
+- term: Komponente
+  en: component
+  vi: thành phần
+  see: noether-idealtheorie/01/b14
+- term: irreduzibel
+  en: irreducible
+  vi: bất khả quy
+  see: noether-idealtheorie/01/b7
+- term: Primideal
+  en: prime ideal
+  vi: iđêan nguyên tố
+  see: noether-idealtheorie/05/b12
+- term: zugehöriges Primideal
+  en: associated prime ideal
+  vi: iđêan nguyên tố liên kết
+  see: noether-idealtheorie/01/b14
+  seen:
+    orig: zugehörigen Primideale
+- term: primär
+  en: primary
+  vi: nguyên sơ
+  see: noether-idealtheorie/01/b9
+- term: Exponent
+  en: exponent
+  vi: số mũ
+  see: noether-idealtheorie/01/b9
+- term: relativprim
+  en: relatively prime
+  vi: nguyên tố tương đối
+  see: noether-idealtheorie/01/b6
+  note:
+    en: In a ring with a unit element this is weaker than coprime. It does not always hold in both directions.
+    vi: Trong vành có phần tử đơn vị, tính chất này yếu hơn nguyên tố cùng nhau. Nó không nhất thiết đúng theo cả hai chiều.
+- term: teilerfremd
+  en: coprime
+  vi: nguyên tố cùng nhau
+  see: noether-idealtheorie/01/b13
+  note:
+    en: Two ideals with the whole ring as their sum.
+    vi: Hai iđêan có tổng là cả vành.
+- term: isoliert
+  en: isolated
+  vi: cô lập
+  see: noether-idealtheorie/01/b14
+- term: Restklasse
+  en: residue class
+  vi: lớp thặng dư
+  see: noether-idealtheorie/12/b8
+- term: Polynom
+  en: polynomial
+  vi: đa thức
+  see: noether-idealtheorie/11/b3
+- term: Nullstelle
+  en: zero
+  vi: không điểm
+  see: noether-idealtheorie/11/b3
+- term: zweiseitiges Ideal
+  en: two-sided ideal
+  vi: iđêan hai phía
+  see: noether-idealtheorie/13/b6
+  seen:
+    orig: zweiseitige Ideale
+- term: Matrix
+  en: matrix
+  vi: ma trận
+  see: noether-idealtheorie/13/b6
+  seen:
+    orig: Matrizen
+    en: matrices
+- term: Elementarteiler
+  en: elementary divisor
+  vi: ước sơ cấp
+  see: noether-idealtheorie/13/b6
+  seen:
+    orig: Elementarteilertheorie

@@ -1,0 +1,105 @@
+- at: 02/b18
+  page: 30
+  printed: Anwenwendungen
+  correct: Anwendungen
+  why: The word stands in footnote 9. The printer set two letters twice where the line breaks.
+- at: 03/b8
+  page: 32
+  printed: durch seinen echten Teiler ersetzen
+  correct: durch keinen echten Teiler ersetzen
+  why: The sentence has to say that no proper divisor can take the place of the ideal. This is the condition in Definition I, and the proof goes on with "dies gilt a fortiori".
+- at: 04/b23
+  page: 36
+  printed: Satz II erfüllt
+  correct: Satz III erfüllt
+  why: The conditions (2) belong to Satz III. Satz II has no conditions with this number.
+- at: 04/f14
+  page: 36
+  printed: $\mathfrak{D}_{j_2}\mathfrak{B}_3$
+  correct: $\mathfrak{D}_{j_2},\mathfrak{B}_3$
+  why: The comma between the two ideals is missing.
+- at: 04/b35
+  page: 37
+  printed: enstehen
+  correct: entstehen
+  why: A letter is missing.
+- at: 04/b37
+  page: 37
+  printed: $\mathfrak{M}=[\mathfrak{N}_i^*,\mathfrak{L}]$
+  correct: $\mathfrak{M}=[\mathfrak{N}_i^*,\mathfrak{L}_i]$
+  why: The complement of $\mathfrak{N}_i^*$ depends on $i$. The same sentence has $\mathfrak{L}_i$ before.
+- at: 04/b37
+  page: 37
+  printed: zu weniger als $\sum_i\lambda_i$ Ideale
+  correct: zu weniger als $\sum_i\lambda_i$ Idealen
+  why: The preposition takes the dative.
+- at: 06/f2
+  page: 42
+  printed: $\mathfrak{B}^k\not\equiv(\mathfrak{N}_i)$
+  correct: $\mathfrak{B}^k\not\equiv0(\mathfrak{N}_i)$
+  why: The sign 0 is missing in the congruence.
+- at: 06/b13
+  page: 43
+  printed: $\mathfrak{Q}=[x^2,xy,y^\lambda]$
+  correct: $\mathfrak{Q}=(x^2,xy,y^\lambda)$
+  why: The formula stands in footnote 22. Square brackets mean the least common multiple, but the three polynomials are the basis of an ideal.
+- at: 06/b14
+  page: 43
+  printed: $\mathfrak{N}\not\equiv(\mathfrak{P})$
+  correct: $\mathfrak{N}\not\equiv0(\mathfrak{P})$
+  why: The sign 0 is missing in the congruence. It is there in the two congruences beside it.
+- at: 06/b16
+  page: 43
+  printed: einem festem
+  correct: einem festen
+  why: After the article the adjective has the other ending.
+- at: 06/b17
+  page: 44
+  printed: Zusamenfassend
+  correct: Zusammenfassend
+  why: A letter is missing.
+- at: 07/b33
+  page: 47
+  printed: $\mathfrak{P}_{j_1\ldots j_\lambda}^{)i_1\ldots i_\lambda)}$
+  correct: $\mathfrak{P}_{j_1\ldots j_\lambda}^{(i_1\ldots i_\lambda)}$
+  why: The first bracket of the upper index is turned the wrong way.
+- at: 09/b10
+  page: 52
+  printed: mit den nicht in $G$ enthaltenen Gruppen
+  correct: mit den nicht in $G$ enthaltenen Idealen
+  why: Only one group exists at this point, and the ideals outside it are left. The same sentence in § 6 speaks of ideals.
+- at: 12/f2
+  page: 62
+  printed: $(2p_1)^{\varrho_1},\ldots,(2p_a)^{\varrho_a}$
+  correct: $(2p_1^{\varrho_1}),\ldots,(2p_\alpha^{\varrho_\alpha})$
+  why: The primary ideals of the ring are $(2p^\varrho)$, as the paragraph before says. The ideal $(2p)^\varrho$ is a different one. The last index has the letter $a$, which already means the number that is decomposed.
+- at: 12/b7
+  page: 63
+  printed: Zerleguug
+  correct: Zerlegung
+  why: A letter is upside down.
+- at: 13/b2
+  page: 63
+  printed: ibid,,
+  correct: ibid.,
+  why: The text is in footnote 48. A comma stands in the place of the full stop.
+- at: 13/b8
+  page: 65
+  printed: größten gemeinsamen Teiler,
+  correct: größten gemeinsamen Teiler.
+  why: The sentence and the paragraph end here.
+- at: 13/b11
+  page: 65
+  printed: ensprechen
+  correct: entsprechen
+  why: A letter is missing.
+- at: 13/b12
+  page: 66
+  printed: $s_1\leqq s_2\leqq s_\lambda$
+  correct: $s_1\leqq s_2\leqq\ldots\leqq s_\lambda$
+  why: The dots between the second and the last exponent are missing.
+- at: 13/b12
+  page: 66
+  printed: irrreduzible
+  correct: irreduzible
+  why: A letter is set twice.

@@ -184,7 +184,8 @@ def score(copy: Path, key: Path, report: Path) -> dict[str, Any]:
     found: set[int] = set()
     other = []
     for entry in load_yaml(report) or []:
-        section, _, at = str(entry["at"]).rpartition("/")
+        address = re.sub(r"/\S+ \((?:foot)?note \^?(\w+)\)$", r"/\1", str(entry["at"]).strip())
+        section, _, at = address.rpartition("/")
         hit = False
         for number, error in enumerate(content["errors"]):
             if error["at"] != at or (section and not error["section"].startswith(section)):
